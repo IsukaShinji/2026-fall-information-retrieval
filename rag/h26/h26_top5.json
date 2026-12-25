@@ -1,0 +1,156 @@
+{
+  "query": "东方女子学堂招生简章",
+  "query_info": {
+    "root": "艺术学院",
+    "node": "东方女子学堂",
+    "kind": "child",
+    "node_id": "艺术学院:东方女子学堂",
+    "query_chars": 10
+  },
+  "factors": {
+    "content": {
+      "exact": 1.0,
+      "same_root": 0.75,
+      "other_root": 0.6,
+      "no_unit": 0.65
+    },
+    "list": {
+      "exact": 1.0,
+      "same_root": 0.85,
+      "other_root": 0.75,
+      "no_unit": 0.8
+    }
+  },
+  "search": {
+    "took_ms": 191.121,
+    "top5": [
+      {
+        "rank": 1,
+        "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+        "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+        "url": "http://art.ruc.edu.cn/info/1020/1190.htm",
+        "score": 55.671578,
+        "snippet": "中国人民大学艺术学院东方女子学堂招生简章\n中国人民大学艺术学院 东方女子学堂招生简章 中国人民大学艺术学院是一所集音乐、美术为一体的综合性艺术学院，在多年的发展过程中，借鉴国内外众多艺术院校的经验，形成了审美理论和审美实践相结合、纯艺术和实用艺术相结合、专业艺术教育和艺术素质教育相结合的办学特色。学院倡导在“全球化”背景下，弘扬徐悲鸿等老一代杰出艺术家的爱国主义精神，积极探索借鉴、学习世界各国优秀",
+        "relevance": "target_art_admission_brochure",
+        "page_class": "content_page",
+        "unit_label": "exact",
+        "unit_factor": 1.0
+      },
+      {
+        "rank": 2,
+        "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+        "title": "中国人民大学徐悲鸿艺术学院开办首届“优雅女子学堂”",
+        "url": "https://www1.ruc.edu.cn/news/campus/department/16467.html",
+        "score": 13.502386,
+        "snippet": "9月26日下午，中国人民大学徐悲鸿艺术学院首届“优雅女子学堂”在中国人民大学逸夫会议中心第二报告厅举行了开学典礼。\n中国曲艺家协会党组书记、著名相声表演艺术家姜昆、中国文联办公厅主任罗杨、北京大学新闻发言人、党委宣传部部长赵为民、中国人民大学徐悲鸿艺术学院院长徐庆平教授、党委书记兼常务副院长郑晓华教授以及国学院等相关学院负责人出席了，首届“优雅女子学堂”全体学员以及徐悲鸿艺术学院部分教师和学生参加",
+        "relevance": "related_art_school",
+        "page_class": "content_page",
+        "unit_label": "same_root",
+        "unit_factor": 0.75
+      },
+      {
+        "rank": 3,
+        "sha1": "82cce96cde65e04f450ded86929035bb39448310",
+        "title": "中国人民大学优雅女子学堂举行2008春季开学典礼",
+        "url": "https://www1.ruc.edu.cn/news/focus/5131.html",
+        "score": 13.013743,
+        "snippet": "3月22日下午3时，由中国人民大学艺术学院主办的“中国人民大学优雅女子学堂”2008春季开学典礼在中国人民大学逸夫会议中心第二报告厅举行。\n全国政协委员、中国人民大学党委书记程天权教授，全国政协委员、中国曲艺家协会党组书记、著名相声表演艺术家、中国人民大学艺术学院兼职教授姜昆先生，全国人大代表、中国广播电视学会主持人节目研究会副会长、中央电视台著名节目主持人敬一丹女士，全国政协委员、中国人民大学艺",
+        "relevance": "related_art_school",
+        "page_class": "content_page",
+        "unit_label": "same_root",
+        "unit_factor": 0.75
+      },
+      {
+        "rank": 4,
+        "sha1": "f84e957ce67830d973acf1eeadf1810e833cf061",
+        "title": "日语系_中国人民大学外国语学院",
+        "url": "http://fl.ruc.edu.cn/sy/szdw/zzjs/ryx/fc8d76a315fd4506818f5e071f394db2.htm",
+        "score": 12.587869,
+        "snippet": "专著 《横光利一研究——从<上海>到<旅愁>》吉林大学出版社，2014年3月 学术论文 1，「雑誌『改造』と中国の関連性について」『神户松荫女子学院大学研究纪要文学部篇』2017年3月 2，《冲绳和平反战旗手的文学挑战——论目取真俊与面影相携》》《文艺争鸣》2016年3月 3，《韩国现代主义旗手李箱对日本现代主义文学的受容》《东北师大学报》2014年1月 4，《敗戦と日本知識人―横光利一＜微笑＞論",
+        "relevance": "unrelated_foreign_language_department",
+        "page_class": "list_page",
+        "unit_label": "other_root",
+        "unit_factor": 0.75
+      },
+      {
+        "rank": 5,
+        "sha1": "510672534113ea96b5a08651f1a65fb4bb0efc54",
+        "title": "我院和西安曲江旅游文化集团共建曲江尔雅女子游学院举行揭牌仪式和开学典礼-中国人民大学艺术学院",
+        "url": "http://art.ruc.edu.cn/info/1019/2301.htm",
+        "score": 12.477681,
+        "snippet": "我院和西安曲江旅游文化集团共建曲江尔雅女子游学院举行揭牌仪式和开学典礼\n我院和西安曲江旅游文化集团共建 曲江尔雅女子游学院举行揭牌仪式和开学典礼 2010 年 4 月 16 日 ，西安传统的上巳节，由中国人民大学艺术学院和西安曲江旅游文化集团共建的曲江尔雅女子游学院，在西安市曲江大唐芙蓉园举行了隆重的揭牌仪式和开学典礼。西安市政府副秘书长郭艳文、西安曲江新区管委会副主任寇雅玲、中国人民大学艺术学院",
+        "relevance": "related_art_school",
+        "page_class": "content_page",
+        "unit_label": "same_root",
+        "unit_factor": 0.75
+      }
+    ]
+  },
+  "ask": {
+    "status": "answered",
+    "reason": null,
+    "took_ms": 18118.391,
+    "top5": [
+      {
+        "n": 1,
+        "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+        "para_id": 40915,
+        "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+        "url": "http://art.ruc.edu.cn/info/1020/1190.htm",
+        "text": "中国人民大学艺术学院东方女子学堂招生简章\n中国人民大学艺术学院 东方女子学堂招生简章 中国人民大学艺术学院是一所集音乐、美术为一体的综合性艺术学院，在多年的发展过程中，借鉴国内外众多艺术院校的经验，形成了审美理论和审美实践相结合、纯艺术和实用艺术相结合、专业艺术教育和艺术素质教育相结合的办学特色。学院倡导在“全球化”背景下，弘扬徐悲鸿等老一代杰出艺术家的爱国主义精神，积极探索借鉴、学习世界各国优秀",
+        "relevance": "target_art_admission_brochure",
+        "page_class": "content_page",
+        "unit_label": "exact",
+        "unit_factor": 1.0
+      },
+      {
+        "n": 2,
+        "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+        "para_id": 40917,
+        "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+        "url": "http://art.ruc.edu.cn/info/1020/1190.htm",
+        "text": "3 、学校开课后，学员因故不能坚持学习者视作自动退学，已经交纳的学费不再退还。 【证书颁发】 完成规定学习课程的学员，通过艺术学院的审核后颁发中国人民大学艺术学院结业证（红印、统一编号）； 【报名须知】 1、 填写报名登记表（见附件），提供本人最后学历证书及身份证复印件； 2、 提交本人近期免冠一寸彩照 6 张、两寸彩照 2 张（蓝底或白底）。 【资格审查】 由中国人民大学艺术学院东方女子学堂资格",
+        "relevance": "target_art_admission_brochure",
+        "page_class": "content_page",
+        "unit_label": "exact",
+        "unit_factor": 1.0
+      },
+      {
+        "n": 3,
+        "sha1": "6c1ea652003cfa94573d0f05a63b3d21e146d06e",
+        "para_id": 528764,
+        "title": "政坛轶闻 _中国人民大学清史研究所",
+        "url": "http://iqh.ruc.edu.cn/old/qdzzsyj/ztyw/1a48b8c891c44aa18afa5930becadaa8.htm",
+        "text": "端方对美国的慷慨赠予极为赞赏，称 “ 为各国不多有之事 ” （ 1906 年 12 月《请褒美洋员片》，《端忠敏公奏稿》， 844 、 848 页）。 端方归国后，即开始着手选拔留学生。根据约定，所派留学生 “ 惟须程度合宜，方可免收学费”，而“其程度能否赠给学额，尚须待各校校长察看功课”（ 1907 年 12 月 20 日 《选派学生留学折》，南京大学校庆办公室校史资料编辑组等编《南京大学校史资",
+        "relevance": "unrelated_qing_history",
+        "page_class": "content_page",
+        "unit_label": "other_root",
+        "unit_factor": 0.6
+      },
+      {
+        "n": 4,
+        "sha1": "6c1ea652003cfa94573d0f05a63b3d21e146d06e",
+        "para_id": 528763,
+        "title": "政坛轶闻 _中国人民大学清史研究所",
+        "url": "http://iqh.ruc.edu.cn/old/qdzzsyj/ztyw/1a48b8c891c44aa18afa5930becadaa8.htm",
+        "text": "实际上，在当时的条件下，将女子留学的设想变成实践是不容易的，湖南巡抚端方即承担起了这一职责。黄曾甫在一篇文章中回忆： 1905 年，湖南巡抚端方奏准选派 20 名湖南女学生出国，由黄萱祐领队，就读日本东京青山实践女校师范科。这 20 名女子多是影珠女学的学生，影珠女学于 1903 年由老同盟会会员黄镆联合其姊妹黄唐琼、黄萱祐等人，在长沙福临乡西冲樟树脚下黄镆私宅创办 . 为 “ 湖南私人倡办乡村女",
+        "relevance": "unrelated_qing_history",
+        "page_class": "content_page",
+        "unit_label": "other_root",
+        "unit_factor": 0.6
+      },
+      {
+        "n": 5,
+        "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+        "para_id": 3050802,
+        "title": "中国人民大学徐悲鸿艺术学院开办首届“优雅女子学堂”",
+        "url": "https://www1.ruc.edu.cn/news/campus/department/16467.html",
+        "text": "问：郑教授，日前中国人民大学推出“优雅女子学堂”女子素养培训课程，在社会上引起较大反响。据我所知，目前国内类似的“女子学堂”已有不少，像“北大现代女性管理研修班”、“水木清华卓越女性研修班”等。你们为什么要举办“优雅女子学堂”，人大“优雅女子学堂”和他们有什么不同？\n答：提高国民素质，是现代化建设的重要组成部分。没有高素质的国民，就不可能有中华民族的伟大复兴。审美素养是国民素质的重要组成部分。当年",
+        "relevance": "related_art_school",
+        "page_class": "content_page",
+        "unit_label": "same_root",
+        "unit_factor": 0.75
+      }
+    ]
+  }
+}

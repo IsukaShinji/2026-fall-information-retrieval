@@ -1,0 +1,2083 @@
+{
+  "generated_at_utc": "2026-11-25T12:24:00.083359+00:00",
+  "base_url": "http://127.0.0.1:8765",
+  "warmup": 3,
+  "rounds": 3,
+  "query_count": 50,
+  "request_count": 150,
+  "cases": [
+    {
+      "source": "dev",
+      "qid": "dev-001",
+      "query": "中国人民大学艺术学院东方女子学堂招生简章对申请者有哪些条件要求？",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 374.455,
+          "server_took_ms": 372.228,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 385.505,
+          "server_took_ms": 383.56,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 363.684,
+          "server_took_ms": 361.477,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "dev",
+      "qid": "dev-002",
+      "query": "中国人民大学商学院EMBA 2026年硕士复试的报到和抽签时间是怎么安排的？",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 444.328,
+          "server_took_ms": 442.347,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 438.572,
+          "server_took_ms": 435.758,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 451.051,
+          "server_took_ms": 449.117,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "dev",
+      "qid": "dev-003",
+      "query": "中国人民大学高瓴人工智能学院2022年优秀大学生夏令营的申请条件是什么？",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 377.768,
+          "server_took_ms": 375.877,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 429.439,
+          "server_took_ms": 427.676,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 436.728,
+          "server_took_ms": 435.224,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "dev",
+      "qid": "dev-004",
+      "query": "劳动人事学院2026年学术型硕士复试各专业分别什么时候报到？",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 933.494,
+          "server_took_ms": 928.684,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 408.964,
+          "server_took_ms": 406.687,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 437.62,
+          "server_took_ms": 435.621,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "dev",
+      "qid": "dev-005",
+      "query": "统计与大数据研究院2026年硕士复试什么时候报到？",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 880.554,
+          "server_took_ms": 878.677,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 429.384,
+          "server_took_ms": 427.166,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 424.488,
+          "server_took_ms": 422.302,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "dev",
+      "qid": "dev-006",
+      "query": "第二十六届中国专利奖北京地区申报材料的截止时间是什么时候？",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 379.094,
+          "server_took_ms": 376.636,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 237.21,
+          "server_took_ms": 235.118,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 240.473,
+          "server_took_ms": 229.489,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "dev",
+      "qid": "dev-007",
+      "query": "2025-2026学年秋季学期同等学力人员申请硕士学位题库课程考试的考点监督举报电话是多少？",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 745.739,
+          "server_took_ms": 743.413,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 464.158,
+          "server_took_ms": 461.5,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 451.313,
+          "server_took_ms": 448.906,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "dev",
+      "qid": "dev-008",
+      "query": "第三届“中科杯”全国软件设计大赛的报名流程是什么？",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 597.728,
+          "server_took_ms": 595.199,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 392.294,
+          "server_took_ms": 390.191,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 379.644,
+          "server_took_ms": 377.397,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "dev",
+      "qid": "dev-009",
+      "query": "2024年秋季第二批校级境外交换学习项目及港澳地区高校交换项目的面试地点在哪里？",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 973.544,
+          "server_took_ms": 971.742,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 347.311,
+          "server_took_ms": 344.901,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 364.225,
+          "server_took_ms": 362.036,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "dev",
+      "qid": "dev-010",
+      "query": "2017级英语口译专业培养方案的公共课和必修课学分要求是什么？",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 801.147,
+          "server_took_ms": 798.724,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 467.579,
+          "server_took_ms": 465.05,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 500.413,
+          "server_took_ms": 497.896,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "dev",
+      "qid": "dev-011",
+      "query": "2023-2024学年秋季学期重修、补修等特殊类型选课的时间是怎么安排的？",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 817.199,
+          "server_took_ms": 814.862,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 433.354,
+          "server_took_ms": 431.251,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 428.647,
+          "server_took_ms": 424.905,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "dev",
+      "qid": "dev-012",
+      "query": "2017级日语语言文学（日语语言学）专业培养方案的公共课学分要求是什么？",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 664.195,
+          "server_took_ms": 662.022,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 395.996,
+          "server_took_ms": 394.156,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 409.361,
+          "server_took_ms": 407.104,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "dev",
+      "qid": "dev-013",
+      "query": "2016级俄语语言文学（俄罗斯文学与文化）专业培养方案的公共课学分要求是什么？",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 866.342,
+          "server_took_ms": 863.641,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 439.881,
+          "server_took_ms": 437.437,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 469.31,
+          "server_took_ms": 467.196,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "dev",
+      "qid": "dev-014",
+      "query": "2017级高等教育学专业硕士培养方案的公共课学分要求是什么？",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 792.427,
+          "server_took_ms": 790.432,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 445.633,
+          "server_took_ms": 443.396,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 433.426,
+          "server_took_ms": 430.943,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "dev",
+      "qid": "dev-015",
+      "query": "艺术学院2025年接收推免生的报名方式是什么？",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 653.199,
+          "server_took_ms": 650.654,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 421.593,
+          "server_took_ms": 419.218,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 400.848,
+          "server_took_ms": 399.114,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "dev",
+      "qid": "dev-016",
+      "query": "信息学院图灵计算机拔尖班（2024）的选拔对象是哪些人？",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 698.727,
+          "server_took_ms": 696.517,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 376.303,
+          "server_took_ms": 374.032,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 393.727,
+          "server_took_ms": 392.048,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "dev",
+      "qid": "dev-017",
+      "query": "在职女职工特殊疾病互助保障活动怎么办理？",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 447.326,
+          "server_took_ms": 444.894,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 365.96,
+          "server_took_ms": 363.828,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 367.394,
+          "server_took_ms": 365.608,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "dev",
+      "qid": "dev-018",
+      "query": "以同等学力申请硕士学位，课程考试有什么要求？",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 77.51,
+          "server_took_ms": 75.173,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 63.379,
+          "server_took_ms": 61.351,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 63.091,
+          "server_took_ms": 61.127,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "time",
+      "qid": "time-1",
+      "query": "中国人民大学2023年接收推免生的报名方式是什么？",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 572.316,
+          "server_took_ms": 556.091,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 365.744,
+          "server_took_ms": 363.769,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 361.516,
+          "server_took_ms": 359.715,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "time",
+      "qid": "time-2",
+      "query": "2013-2014学年秋季学期选课时间是怎么安排的？",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 547.303,
+          "server_took_ms": 545.504,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 365.531,
+          "server_took_ms": 363.556,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 373.279,
+          "server_took_ms": 371.114,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "time",
+      "qid": "time-3",
+      "query": "中国人民大学最新本科招生简章在哪里查看？",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 325.673,
+          "server_took_ms": 323.584,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 222.596,
+          "server_took_ms": 220.342,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 217.416,
+          "server_took_ms": 215.072,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "time",
+      "qid": "time-4",
+      "query": "今年商学院EMBA复试报到时间是什么时候？",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 479.143,
+          "server_took_ms": 477.29,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 328.025,
+          "server_took_ms": 326.229,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 330.778,
+          "server_took_ms": 328.368,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "time",
+      "qid": "time-5",
+      "query": "2020年以前同等学力人员申请硕士学位课程考试有什么要求？",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 659.785,
+          "server_took_ms": 657.571,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 426.824,
+          "server_took_ms": 425.001,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 423.563,
+          "server_took_ms": 421.043,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "time",
+      "qid": "time-6",
+      "query": "2027年秋季学期校历什么时候发布？",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 333.07,
+          "server_took_ms": 330.809,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 210.652,
+          "server_took_ms": 208.289,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 212.605,
+          "server_took_ms": 210.132,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "time",
+      "qid": "time-7",
+      "query": "中国人民大学高瓴人工智能学院2022年优秀大学生夏令营申请条件是什么？",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 616.979,
+          "server_took_ms": 614.753,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 429.264,
+          "server_took_ms": 426.897,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 449.955,
+          "server_took_ms": 447.685,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "time",
+      "qid": "time-8",
+      "query": "2019年校级境外交换学习项目面试地点在哪里？",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 508.545,
+          "server_took_ms": 506.304,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 318.015,
+          "server_took_ms": 315.119,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 319.195,
+          "server_took_ms": 316.688,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "time",
+      "qid": "time-9",
+      "query": "目前在职女职工特殊疾病互助保障活动怎么办理？",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 475.336,
+          "server_took_ms": 473.298,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 345.58,
+          "server_took_ms": 343.647,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 362.815,
+          "server_took_ms": 360.446,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "time",
+      "qid": "time-10",
+      "query": "历年统计与大数据研究院硕士复试报到安排有什么变化？",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 769.771,
+          "server_took_ms": 767.385,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 427.396,
+          "server_took_ms": 425.439,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 434.04,
+          "server_took_ms": 431.9,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "entity",
+      "qid": "entity-1",
+      "pair": "口译 vs 笔译",
+      "query": "英语口译专业硕士培养方案",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 86.042,
+          "server_took_ms": 83.765,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 67.593,
+          "server_took_ms": 65.874,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 73.153,
+          "server_took_ms": 71.133,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "entity",
+      "qid": "entity-2",
+      "pair": "博士 vs 硕士",
+      "query": "博士招生简章",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 70.583,
+          "server_took_ms": 67.932,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 56.994,
+          "server_took_ms": 54.987,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 67.441,
+          "server_took_ms": 65.717,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "entity",
+      "qid": "entity-3",
+      "pair": "金融 vs 法律",
+      "query": "金融学专业硕士招生",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 103.364,
+          "server_took_ms": 101.708,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 80.609,
+          "server_took_ms": 63.538,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 65.32,
+          "server_took_ms": 63.452,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "entity",
+      "qid": "entity-4",
+      "pair": "新闻 vs 计算机",
+      "query": "新闻学院本科培养方案",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 127.19,
+          "server_took_ms": 125.294,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 84.157,
+          "server_took_ms": 82.17,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 83.675,
+          "server_took_ms": 82.045,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "entity",
+      "qid": "entity-5",
+      "pair": "会计 vs 统计",
+      "query": "会计学专业硕士招生",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 92.637,
+          "server_took_ms": 90.5,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 76.992,
+          "server_took_ms": 74.345,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 72.825,
+          "server_took_ms": 70.227,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "entity",
+      "qid": "entity-6",
+      "pair": "最新口译 vs 纯笔译",
+      "query": "最新英语口译培养方案",
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 44.049,
+          "server_took_ms": 42.33,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 38.922,
+          "server_took_ms": 37.113,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 39.638,
+          "server_took_ms": 37.883,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "manifest",
+      "qid": "random-1",
+      "query": "马克思主义学院师生赴中国人民抗日战争纪念馆、卢沟桥参观学习",
+      "manifest_sha1": "9e0ae81e7a096c139c2ba575a4e810e28d174f10",
+      "manifest_row": 428043,
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 432.794,
+          "server_took_ms": 430.601,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 253.216,
+          "server_took_ms": 250.906,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 260.864,
+          "server_took_ms": 257.103,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "manifest",
+      "qid": "random-2",
+      "query": "财政金融学院教师论文国际发表新成果 两篇论文被经济学顶尖学术期刊录用",
+      "manifest_sha1": "20f33632904b37a1eec909334e9f6558b04ef0ec",
+      "manifest_row": 430701,
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 971.749,
+          "server_took_ms": 969.47,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 387.589,
+          "server_took_ms": 385.638,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 396.836,
+          "server_took_ms": 394.797,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "manifest",
+      "qid": "random-3",
+      "query": "[新华网]守望相助 高校开通临时困难补助通道！",
+      "manifest_sha1": "b228d263ec5a707347db243a704c8e0d2643c398",
+      "manifest_row": 474649,
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 464.627,
+          "server_took_ms": 448.556,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 323.884,
+          "server_took_ms": 322.133,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 341.478,
+          "server_took_ms": 339.745,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "manifest",
+      "qid": "random-4",
+      "query": "冤案何以产生：清代的司法档案与审转制度",
+      "manifest_sha1": "8d25bb34cdcdffc426f6e11647b683f5d1b85d88",
+      "manifest_row": 509811,
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 561.933,
+          "server_took_ms": 559.859,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 353.789,
+          "server_took_ms": 351.778,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 337.727,
+          "server_took_ms": 336.002,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "manifest",
+      "qid": "random-5",
+      "query": "Notice_丝路学院",
+      "manifest_sha1": "852425adf5f6f0bde26de8bb72842e6149302b85",
+      "manifest_row": 306117,
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 55.697,
+          "server_took_ms": 53.861,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 17.49,
+          "server_took_ms": 15.726,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 17.497,
+          "server_took_ms": 15.32,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "manifest",
+      "qid": "random-6",
+      "query": "纪宝成校长会见意大利佛罗伦萨大学校长",
+      "manifest_sha1": "a11710ae796db0963efa7fb7b2418a76d99fa096",
+      "manifest_row": 440264,
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 183.663,
+          "server_took_ms": 181.655,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 120.931,
+          "server_took_ms": 119.032,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 116.367,
+          "server_took_ms": 114.545,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "manifest",
+      "qid": "random-7",
+      "query": "人大重阳网 王鹏：中国五大举措将为G20和全球治理做出新贡献",
+      "manifest_sha1": "ceb68c9d487b78a3ed3872aba670027d0d146c5e",
+      "manifest_row": 207021,
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 1140.997,
+          "server_took_ms": 1139.136,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 314.045,
+          "server_took_ms": 312.272,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 318.594,
+          "server_took_ms": 316.638,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "manifest",
+      "qid": "random-8",
+      "query": "中国人民大学农业与农村发展学院",
+      "manifest_sha1": "470dc538f8763d1166cad4befe2b0450f7ac4672",
+      "manifest_row": 264964,
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 187.701,
+          "server_took_ms": 184.809,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 130.422,
+          "server_took_ms": 128.545,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 137.865,
+          "server_took_ms": 135.923,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "manifest",
+      "qid": "random-9",
+      "query": "评《居民资产与消费选择行为分析》",
+      "manifest_sha1": "454914ebcdd4dda62489cd18c24ff3c4b6970411",
+      "manifest_row": 136413,
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 128.418,
+          "server_took_ms": 126.688,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 39.159,
+          "server_took_ms": 37.438,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 40.526,
+          "server_took_ms": 38.128,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "manifest",
+      "qid": "random-10",
+      "query": "“重技术引进,轻消化吸收”问题研究——基于中国高技术产业的面板数据分析",
+      "manifest_sha1": "cbbf6dbdcb90f5d05272ffc5f32834b5e2b2c701",
+      "manifest_row": 134873,
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 727.959,
+          "server_took_ms": 725.625,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 280.235,
+          "server_took_ms": 278.471,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 273.588,
+          "server_took_ms": 271.765,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "manifest",
+      "qid": "random-11",
+      "query": "20190601-2日《城市经济学》课题",
+      "manifest_sha1": "918e226aa2d26c7b6f61a2f7fd5f29f55d22d8a8",
+      "manifest_row": 32690,
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 505.758,
+          "server_took_ms": 503.539,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 276.956,
+          "server_took_ms": 274.991,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 276.891,
+          "server_took_ms": 275.022,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "manifest",
+      "qid": "random-12",
+      "query": "杜鹏副校长会见2023年港澳教育界国庆访问团一行",
+      "manifest_sha1": "787522d9ddc4c052a35ef9d972894a6652eafe1c",
+      "manifest_row": 413475,
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 551.923,
+          "server_took_ms": 549.821,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 329.592,
+          "server_took_ms": 327.242,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 324.915,
+          "server_took_ms": 323.133,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "manifest",
+      "qid": "random-13",
+      "query": "王易：《中国特色社会主义道路的历史文化渊源》，《马克思主义研究》 - 习近平新时代中国特色社会主义思想研究院newera",
+      "manifest_sha1": "91b0d87b3869d673e425d72879d2a382776ddb58",
+      "manifest_row": 174490,
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 1318.077,
+          "server_took_ms": 1316.075,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 405.6,
+          "server_took_ms": 403.802,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 402.56,
+          "server_took_ms": 400.029,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "manifest",
+      "qid": "random-14",
+      "query": "William Jones：COVID-19 prevention and immunization tops the agenda at G20 summit",
+      "manifest_sha1": "62b38c9caa60864b1ef5f0c85c7979d696efad72",
+      "manifest_row": 192681,
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 737.548,
+          "server_took_ms": 735.316,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 487.979,
+          "server_took_ms": 485.982,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 463.214,
+          "server_took_ms": 461.237,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "manifest",
+      "qid": "random-15",
+      "query": "2003届优秀毕业生评出",
+      "manifest_sha1": "01b0c4f4117c89461feb56fc3430b73ae720e815",
+      "manifest_row": 457427,
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 422.612,
+          "server_took_ms": 420.851,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 255.857,
+          "server_took_ms": 240.271,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 258.335,
+          "server_took_ms": 255.737,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    },
+    {
+      "source": "manifest",
+      "qid": "random-16",
+      "query": "论抽象劳动在市场经济条件下的特点和表现",
+      "manifest_sha1": "1a4501b485f4e8e07cbcbc80fcf1b029710aca4f",
+      "manifest_row": 342330,
+      "attempts": [
+        {
+          "http_status": 200,
+          "client_ms": 179.825,
+          "server_took_ms": 178.12,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 1
+        },
+        {
+          "http_status": 200,
+          "client_ms": 111.936,
+          "server_took_ms": 110.075,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 2
+        },
+        {
+          "http_status": 200,
+          "client_ms": 92.385,
+          "server_took_ms": 90.455,
+          "n": 10,
+          "client_error": null,
+          "timed_out": false,
+          "error_code": null,
+          "round": 3
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "http_non_200": 0,
+    "http_5xx": 0,
+    "empty_results": 0,
+    "client_errors": 0,
+    "timeouts": 0,
+    "server_took": {
+      "n": 150,
+      "p50": 371.671,
+      "p95": 807.6,
+      "max": 1316.075,
+      "mean": 369.056
+    },
+    "client_ms": {
+      "n": 150,
+      "p50": 373.867,
+      "p95": 809.976,
+      "max": 1318.077,
+      "mean": 371.642
+    }
+  },
+  "sampled_manifest": {
+    "seed": 20261125,
+    "eligible_rows": 463526,
+    "rows": [
+      {
+        "row_number": 428043,
+        "sha1": "9e0ae81e7a096c139c2ba575a4e810e28d174f10",
+        "title": "马克思主义学院师生赴中国人民抗日战争纪念馆、卢沟桥参观学习",
+        "url": "https://www1.ruc.edu.cn/news/campus/department/22678.html"
+      },
+      {
+        "row_number": 430701,
+        "sha1": "20f33632904b37a1eec909334e9f6558b04ef0ec",
+        "title": "财政金融学院教师论文国际发表新成果 两篇论文被经济学顶尖学术期刊录用",
+        "url": "https://www1.ruc.edu.cn/news/campus/department/35736.html"
+      },
+      {
+        "row_number": 474649,
+        "sha1": "b228d263ec5a707347db243a704c8e0d2643c398",
+        "title": "[新华网]守望相助 高校开通临时困难补助通道！",
+        "url": "https://www1.ruc.edu.cn/news/media/57136.html"
+      },
+      {
+        "row_number": 509811,
+        "sha1": "8d25bb34cdcdffc426f6e11647b683f5d1b85d88",
+        "title": "冤案何以产生：清代的司法档案与审转制度",
+        "url": "https://qsyj.ruc.edu.cn/EN/lexeme/showArticleByLexeme.do?articleID=2520"
+      },
+      {
+        "row_number": 306117,
+        "sha1": "852425adf5f6f0bde26de8bb72842e6149302b85",
+        "title": "Notice_丝路学院",
+        "url": "http://srs.ruc.edu.cn/English/Notice/5f2462f9b358439ba375e84cc37c48e2.htm"
+      },
+      {
+        "row_number": 440264,
+        "sha1": "a11710ae796db0963efa7fb7b2418a76d99fa096",
+        "title": "纪宝成校长会见意大利佛罗伦萨大学校长",
+        "url": "https://www1.ruc.edu.cn/news/communication/4145.html"
+      },
+      {
+        "row_number": 207021,
+        "sha1": "ceb68c9d487b78a3ed3872aba670027d0d146c5e",
+        "title": "人大重阳网 王鹏：中国五大举措将为G20和全球治理做出新贡献",
+        "url": "http://rdcy.ruc.edu.cn/zw/hxly/hxlyqqzl/60c35c6d790147ed94bade2eca39b448.htm"
+      },
+      {
+        "row_number": 264964,
+        "sha1": "470dc538f8763d1166cad4befe2b0450f7ac4672",
+        "title": "中国人民大学农业与农村发展学院",
+        "url": "http://sard.ruc.edu.cn/xysy/tzgg/index11.htm"
+      },
+      {
+        "row_number": 136413,
+        "sha1": "454914ebcdd4dda62489cd18c24ff3c4b6970411",
+        "title": "评《居民资产与消费选择行为分析》",
+        "url": "http://jjll.ruc.edu.cn/EN/lexeme/showArticleByLexeme.do?articleID=9998"
+      },
+      {
+        "row_number": 134873,
+        "sha1": "cbbf6dbdcb90f5d05272ffc5f32834b5e2b2c701",
+        "title": "“重技术引进,轻消化吸收”问题研究——基于中国高技术产业的面板数据分析",
+        "url": "http://jjll.ruc.edu.cn/EN/lexeme/showArticleByLexeme.do?articleID=8458"
+      },
+      {
+        "row_number": 32690,
+        "sha1": "918e226aa2d26c7b6f61a2f7fd5f29f55d22d8a8",
+        "title": "20190601-2日《城市经济学》课题",
+        "url": "http://econ.ruc.edu.cn/gdpx1/tdxljw/jxap11/bdaf4be983994cbab580058dbda817ea.htm"
+      },
+      {
+        "row_number": 413475,
+        "sha1": "787522d9ddc4c052a35ef9d972894a6652eafe1c",
+        "title": "杜鹏副校长会见2023年港澳教育界国庆访问团一行",
+        "url": "https://www1.ruc.edu.cn/cn/Cooperation/Exchanges/detail/85141.html"
+      },
+      {
+        "row_number": 174490,
+        "sha1": "91b0d87b3869d673e425d72879d2a382776ddb58",
+        "title": "王易：《中国特色社会主义道路的历史文化渊源》，《马克思主义研究》 - 习近平新时代中国特色社会主义思想研究院newera",
+        "url": "http://newera.ruc.edu.cn/xsdt/llcs/73579820aec44dd39ba33a2bade91479.htm"
+      },
+      {
+        "row_number": 192681,
+        "sha1": "62b38c9caa60864b1ef5f0c85c7979d696efad72",
+        "title": "William Jones：COVID-19 prevention and immunization tops the agenda at G20 summit",
+        "url": "http://rdcy.ruc.edu.cn/yw/LATEST_INSIGHTS/06d97810470b4d9c89f705ac307b8fcf.htm"
+      },
+      {
+        "row_number": 457427,
+        "sha1": "01b0c4f4117c89461feb56fc3430b73ae720e815",
+        "title": "2003届优秀毕业生评出",
+        "url": "https://www1.ruc.edu.cn/news/focus/8791.html"
+      },
+      {
+        "row_number": 342330,
+        "sha1": "1a4501b485f4e8e07cbcbc80fcf1b029710aca4f",
+        "title": "论抽象劳动在市场经济条件下的特点和表现",
+        "url": "http://xuebao.ruc.edu.cn/CN/lexeme/showArticleByLexeme.do?articleID=10695"
+      },
+      {
+        "row_number": 292972,
+        "sha1": "462c47160cc82df6402e6ebf3b6e35347efdc809",
+        "title": "人类学_社会学视野网",
+        "url": "http://sociologyol.ruc.edu.cn/shxyj/fzshx/rlx/1b99a617a57c4e949903012db2690db2.htm"
+      },
+      {
+        "row_number": 119490,
+        "sha1": "632816e14e07d057eb61cf0d7f5c979810dd8c93",
+        "title": "我国耕地非农占用及其发展趋势分析",
+        "url": "http://jjll.ruc.edu.cn/CN/Y1998/V/I1/54"
+      }
+    ]
+  },
+  "health_before": {
+    "http_status": 200,
+    "body": {
+      "status": "ok",
+      "doc_count": 544615,
+      "index_path": "~/search3_work/full_index_v2/full_index_544615_simhash.sqlite",
+      "version": "h9-20261125",
+      "prompt_version": "v1"
+    },
+    "client_ms": 11.347,
+    "client_error": null,
+    "timed_out": false
+  },
+  "range_started_utc": "2026-11-25T12:22:51.919906+00:00",
+  "audit": {
+    "finished_at_utc": "2026-11-25T12:24:00.163725+00:00",
+    "health_after": {
+      "http_status": 200,
+      "body": {
+        "status": "ok",
+        "doc_count": 544615,
+        "index_path": "~/search3_work/full_index_v2/full_index_544615_simhash.sqlite",
+        "version": "h9-20261125",
+        "prompt_version": "v1"
+      },
+      "client_ms": 3.672,
+      "client_error": null,
+      "timed_out": false
+    },
+    "logs": {
+      "scanned_bytes": 215002,
+      "matches": {
+        "sk_token": 0,
+        "bearer": 0,
+        "api_key": 0,
+        "env_key_name": 0
+      },
+      "lines": {
+        "sk_token": 0,
+        "bearer": 0,
+        "api_key": 0,
+        "env_key_name": 0
+      },
+      "missing": [
+        "~/search3_work/rag/logs/h10_8765.log"
+      ],
+      "total_matches": 0,
+      "total_lines": 0
+    }
+  }
+}

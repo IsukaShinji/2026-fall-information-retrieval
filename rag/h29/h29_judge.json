@@ -1,0 +1,23 @@
+{
+  "mode": "read-only",
+  "query": "2013-2014学年第一学期本科生选课的时间安排是什么？",
+  "code": {
+    "llm_timeout_s": 30,
+    "retry_loops": 0,
+    "max_attempts": 1
+  },
+  "response": {
+    "status": "degraded",
+    "reason": "verification_unavailable",
+    "judge_ms": 30303.627,
+    "generation_ms": 8579.379,
+    "took_ms": 39807.942,
+    "client_ms": 39845.767,
+    "claims": 8,
+    "citations": 5
+  },
+  "h28_baseline": {
+    "judge_gt_30s_rate": 0.0273,
+    "note": "Previous retry could rescue a >30s first attempt but worst was 60s; now >30s degrades directly."
+  }
+}

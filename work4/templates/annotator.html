@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Annotator</title>
+</head>
+<body>
+    <p> userid（学号）: {{ userid }}</p>
+    <p>当前的查询是：{{ urls['query'] }}</p>
+    <div id="desdiv" style="width: 1400px;height: 580px;">
+                <iframe src="{{ urls['url'] }}" width="1400" height="580"></iframe>
+    </div>
+    <a href="{{ urls['url'] }}" target="_blank">如果显示拒绝了我们的连接请求，请手动点击链接进行跳转查看</a>
+    <p>相关度是？（0-4）</p>
+    <form action="next" method="get">
+        <div>
+            <label><input name = "rel" type = "radio" value = "0" />0（不相关） </label>
+            <label><input name = "rel" type = "radio" value = "1" />1（有点相关） </label>
+            <label><input name = "rel" type = "radio" value = "2" />2（比较相关） </label>
+            <label><input name = "rel" type = "radio" value = "3" />3（很相关） </label>
+            <label><input name = "rel" type = "radio" value = "4" />4（完美匹配） </label>
+        </div>
+        <div>
+          <button type="submit">Next</button>
+        </div>
+      </form>
+
+    <p>还有 {{num_left}}文档需要标注，加油:)</p>
+
+</body>
+</html>

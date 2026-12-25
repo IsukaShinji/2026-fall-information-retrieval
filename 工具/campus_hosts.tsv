@@ -1,0 +1,67 @@
+# RUC 校园内网 IP 覆盖表  (IP<TAB>主机名)
+# 背景：2026-09-28 实测——部分 *.ruc.edu.cn 站点的公网 CDN 会对非校内来源返回「vpn提示」403，
+#       只有从校园网访问其内网地址才通（例：news1.ruc.edu.cn -> 10.21.35.57，200 / 77KB）。
+#       WSL 解析器是 8.8.8.8/1.1.1.1，拿不到内网地址，故用 工具/campus_dns.py 在 socket 层覆盖。
+# 生成：2026-09-28，来源 = 232 个「零成功 host」批量探测结果（52 个有响应）。
+10.21.35.57	xygl.peixun.ruc.edu.cn
+10.21.35.58	rsc.ruc.edu.cn
+10.21.35.57	old.zlzx.ruc.edu.cn
+10.21.35.57	news1.ruc.edu.cn
+10.21.35.57	app.ruc.edu.cn
+10.21.35.58	chem.ruc.edu.cn
+10.21.1.140	www1.ruc.edu.cn
+10.21.1.140	gs.ruc.edu.cn
+10.21.35.57	cdblp.ruc.edu.cn
+111.124.200.44	mail.ruc.edu.cn
+10.21.35.58	tdxl.ruc.edu.cn
+10.21.35.58	arc.ruc.edu.cn
+10.21.35.57	yjswb.ruc.edu.cn
+10.21.35.57	service.ruc.edu.cn
+10.21.35.34	my.ruc.edu.cn
+10.171.131.14	pan.ruc.edu.cn
+10.21.35.57	vstudy.ruc.edu.cn
+10.21.35.58	rdsh.ruc.edu.cn
+10.21.35.58	aepx.ruc.edu.cn
+10.21.35.58	bdai.ruc.edu.cn
+10.21.35.57	capri.ruc.edu.cn
+10.21.35.58	ethics.ruc.edu.cn
+10.21.35.57	gcxm.ruc.edu.cn
+10.21.35.57	gsp.ruc.edu.cn
+10.21.35.57	icp.ruc.edu.cn
+10.21.35.57	irmcase.ruc.edu.cn
+10.21.35.58	irmlab.ruc.edu.cn
+10.21.35.57	jcrbooking.ruc.edu.cn
+10.21.35.57	kjyy.lib.ruc.edu.cn
+111.124.200.42	mail.rmbs.ruc.edu.cn
+10.21.35.57	psyinfo.ruc.edu.cn
+202.112.118.14	www.libproxy.ruc.edu.cn
+10.21.35.58	xs.ruc.edu.cn
+10.21.35.58	yjh.ruc.edu.cn
+10.21.35.57	zx.ruc.edu.cn
+10.21.35.57	bjads.ruc.edu.cn
+10.21.35.57	bkbm.ruc.edu.cn
+10.21.35.58	chinadb.ruc.edu.cn
+10.21.35.58	edulaw.ruc.edu.cn
+202.112.118.14	hfcfb3124ee6ecc3b443ds9b0upo0nxxkw60bcfzzh.libproxy.ruc.edu.cn
+10.21.35.57	i.ruc.edu.cn
+10.21.35.58	ilab.ruc.edu.cn
+10.21.35.58	lawtc.ruc.edu.cn
+10.172.0.11	log.ruc.edu.cn
+10.21.35.57	lxy.ruc.edu.cn
+10.21.35.58	mail.alu.ruc.edu.cn
+10.21.35.57	obe.ruc.edu.cn
+10.21.35.57	unicourse.ruc.edu.cn
+10.21.35.57	xinping.ruc.edu.cn
+# 2026-09-28 晚补：校园内网 DNS(10.3.3.3) 能解析出内网 IP，su/sc 经内网可绕过 botd 机器人墙
+10.21.35.58	su.ruc.edu.cn
+# 2026-09-28 晚补：cmst 公网 DNS 无记录，只有校园内网解析；根路径被 gpowersoft ACL 挡 403，
+# 但 /publish/ 子树放行（清史国际通讯 aciqh）—— 见 项目笔记 §59
+10.21.35.58	cmst.ruc.edu.cn
+
+# 2026-10-23 pending 收尾：WSL 本地 DNS 失效后，用 Windows 校园 DNS(10.3.3.3) 复测；
+# 下列主机均实测经 10.21.35.57 可连通（law 的 CNAME 指向 10.21.35.57/58）。
+10.21.35.57	law.ruc.edu.cn
+10.21.35.57	portal.ruc.edu.cn
+10.21.35.57	shjs.ruc.edu.cn
+10.21.35.57	jjll.ruc.edu.cn
+10.21.35.57	gsai.ruc.edu.cn

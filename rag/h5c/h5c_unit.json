@@ -1,0 +1,418 @@
+{
+  "generated_at_utc": "2026-11-24T12:07:03.312216+00:00",
+  "server_version": "h5c-20261124",
+  "required": [
+    {
+      "case": "2027校历→future_guard",
+      "intent": {
+        "type": "explicit",
+        "years": [
+          2027
+        ],
+        "ranges": [],
+        "is_range": false,
+        "canonical_year": 2027,
+        "upper": null,
+        "lower": null,
+        "recency": false
+      },
+      "factors": {},
+      "future_guard": true,
+      "changed": false,
+      "pass": true
+    },
+    {
+      "case": "2020年以前→historical_upper",
+      "intent": {
+        "type": "historical_upper",
+        "years": [
+          2020
+        ],
+        "ranges": [],
+        "is_range": false,
+        "canonical_year": 2020,
+        "upper": 2020,
+        "lower": null,
+        "recency": false
+      },
+      "factors": {
+        "upper-2022": 0.8
+      },
+      "pass": true
+    },
+    {
+      "case": "2018年最新修订→recency保护",
+      "intent": {
+        "type": "explicit",
+        "years": [
+          2018
+        ],
+        "ranges": [],
+        "is_range": false,
+        "canonical_year": 2018,
+        "upper": null,
+        "lower": null,
+        "recency": true
+      },
+      "factors": {
+        "recency-2015": 0.8,
+        "recency-2024": 0.8
+      },
+      "pass": true
+    },
+    {
+      "case": "1999年规定→标题命中",
+      "intent": {
+        "type": "explicit",
+        "years": [
+          1999
+        ],
+        "ranges": [],
+        "is_range": false,
+        "canonical_year": 1999,
+        "upper": null,
+        "lower": null,
+        "recency": false
+      },
+      "title_info": {
+        "years": [
+          1999
+        ],
+        "ranges": []
+      },
+      "pass": true
+    },
+    {
+      "case": "2020-2023年度→年份补全",
+      "intent": {
+        "type": "explicit",
+        "years": [
+          2020,
+          2021,
+          2022,
+          2023
+        ],
+        "ranges": [
+          [
+            2020,
+            2023
+          ]
+        ],
+        "is_range": true,
+        "canonical_year": 2020,
+        "upper": null,
+        "lower": null,
+        "recency": false
+      },
+      "pass": true
+    },
+    {
+      "case": "2026—2027学年→规范名2026",
+      "intent": {
+        "type": "explicit",
+        "years": [
+          2026,
+          2027
+        ],
+        "ranges": [
+          [
+            2026,
+            2027
+          ]
+        ],
+        "is_range": true,
+        "canonical_year": 2026,
+        "upper": null,
+        "lower": null,
+        "recency": false
+      },
+      "pass": true
+    },
+    {
+      "case": "2026年最新→explicit+recency",
+      "intent": {
+        "type": "explicit",
+        "years": [
+          2026
+        ],
+        "ranges": [],
+        "is_range": false,
+        "canonical_year": 2026,
+        "upper": null,
+        "lower": null,
+        "recency": true
+      },
+      "factors": {
+        "recent-2024": 0.8
+      },
+      "pass": true
+    },
+    {
+      "case": "今年报到之前→current",
+      "intent": {
+        "type": "current",
+        "years": [],
+        "ranges": [],
+        "is_range": false,
+        "canonical_year": null,
+        "upper": null,
+        "lower": null,
+        "recency": true
+      },
+      "pass": true
+    },
+    {
+      "case": "2027-2028学年→future_guard",
+      "intent": {
+        "type": "explicit",
+        "years": [
+          2027,
+          2028
+        ],
+        "ranges": [
+          [
+            2027,
+            2028
+          ]
+        ],
+        "is_range": true,
+        "canonical_year": 2027,
+        "upper": null,
+        "lower": null,
+        "recency": false
+      },
+      "factors": {},
+      "future_guard": true,
+      "pass": true
+    },
+    {
+      "case": "2020-2023年选课→年份补全",
+      "intent": {
+        "type": "explicit",
+        "years": [
+          2020,
+          2021,
+          2022,
+          2023
+        ],
+        "ranges": [
+          [
+            2020,
+            2023
+          ]
+        ],
+        "is_range": true,
+        "canonical_year": 2020,
+        "upper": null,
+        "lower": null,
+        "recency": false
+      },
+      "pass": true
+    },
+    {
+      "case": "2018标题+2019发布→不降权",
+      "intent": {
+        "type": "explicit",
+        "years": [
+          2018
+        ],
+        "ranges": [],
+        "is_range": false,
+        "canonical_year": 2018,
+        "upper": null,
+        "lower": null,
+        "recency": true
+      },
+      "factors": {
+        "recency-trigger": 0.8
+      },
+      "pass": true
+    },
+    {
+      "case": "前后两段→两段都记录",
+      "intent": {
+        "type": "historical_upper",
+        "years": [
+          2020,
+          2023
+        ],
+        "ranges": [],
+        "is_range": false,
+        "canonical_year": 2020,
+        "upper": 2020,
+        "lower": 2023,
+        "recency": false
+      },
+      "pass": true
+    },
+    {
+      "case": "去年以前→historical_upper 2025",
+      "intent": {
+        "type": "historical_upper",
+        "years": [
+          2025
+        ],
+        "ranges": [],
+        "is_range": false,
+        "canonical_year": 2025,
+        "upper": 2025,
+        "lower": null,
+        "recency": false
+      },
+      "pass": true
+    }
+  ],
+  "title_boundary_checks": [
+    {
+      "title": "1901",
+      "expected": [],
+      "got": [],
+      "pass": true
+    },
+    {
+      "title": "1998",
+      "expected": [],
+      "got": [],
+      "pass": true
+    },
+    {
+      "title": "1998年",
+      "expected": [
+        1998
+      ],
+      "got": [
+        1998
+      ],
+      "pass": true
+    },
+    {
+      "title": "2035",
+      "expected": [
+        2035
+      ],
+      "got": [
+        2035
+      ],
+      "pass": true
+    },
+    {
+      "title": "2036",
+      "expected": [],
+      "got": [],
+      "pass": true
+    },
+    {
+      "title": "20240元",
+      "expected": [],
+      "got": [],
+      "pass": true
+    },
+    {
+      "title": "联系电话62512023",
+      "expected": [],
+      "got": [],
+      "pass": true
+    }
+  ],
+  "intent_key_checks": [
+    {
+      "query": "2027年校历",
+      "keys": [
+        "canonical_year",
+        "is_range",
+        "lower",
+        "ranges",
+        "recency",
+        "type",
+        "upper",
+        "years"
+      ],
+      "pass": true
+    },
+    {
+      "query": "2020年以前",
+      "keys": [
+        "canonical_year",
+        "is_range",
+        "lower",
+        "ranges",
+        "recency",
+        "type",
+        "upper",
+        "years"
+      ],
+      "pass": true
+    },
+    {
+      "query": "2020年以后",
+      "keys": [
+        "canonical_year",
+        "is_range",
+        "lower",
+        "ranges",
+        "recency",
+        "type",
+        "upper",
+        "years"
+      ],
+      "pass": true
+    },
+    {
+      "query": "去年以前",
+      "keys": [
+        "canonical_year",
+        "is_range",
+        "lower",
+        "ranges",
+        "recency",
+        "type",
+        "upper",
+        "years"
+      ],
+      "pass": true
+    },
+    {
+      "query": "今年报到之前",
+      "keys": [
+        "canonical_year",
+        "is_range",
+        "lower",
+        "ranges",
+        "recency",
+        "type",
+        "upper",
+        "years"
+      ],
+      "pass": true
+    },
+    {
+      "query": "历年通知",
+      "keys": [
+        "canonical_year",
+        "is_range",
+        "lower",
+        "ranges",
+        "recency",
+        "type",
+        "upper",
+        "years"
+      ],
+      "pass": true
+    },
+    {
+      "query": "普通查询",
+      "keys": [
+        "canonical_year",
+        "is_range",
+        "lower",
+        "ranges",
+        "recency",
+        "type",
+        "upper",
+        "years"
+      ],
+      "pass": true
+    }
+  ],
+  "pass": true
+}

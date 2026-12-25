@@ -1,0 +1,172 @@
+{
+  "n_items": 300,
+  "n_labels": 300,
+  "task_distribution": {
+    "A": 100,
+    "B": 102,
+    "C": 48,
+    "D": 50
+  },
+  "tasks": {
+    "A": {
+      "kappa": null,
+      "observed_agreement": 1.0,
+      "expected_agreement": 1.0,
+      "note": "undefined because expected agreement is 1.0",
+      "n": 100,
+      "task": "A",
+      "task_name": "citation_support",
+      "human_distribution": {
+        "support": 100
+      },
+      "judge_distribution": {
+        "support": 100
+      },
+      "confusion_matrix": {
+        "support": {
+          "support": 100
+        }
+      }
+    },
+    "B": {
+      "kappa": 0.634202,
+      "observed_agreement": 0.813725,
+      "expected_agreement": 0.490773,
+      "note": null,
+      "n": 102,
+      "task": "B",
+      "task_name": "key_point_coverage",
+      "human_distribution": {
+        "covered": 54,
+        "not_covered": 48
+      },
+      "judge_distribution": {
+        "covered": 35,
+        "not_covered": 67
+      },
+      "confusion_matrix": {
+        "covered": {
+          "covered": 35,
+          "not_covered": 19
+        },
+        "not_covered": {
+          "covered": 0,
+          "not_covered": 48
+        }
+      }
+    },
+    "C": {
+      "kappa": 0.641791,
+      "observed_agreement": 0.8125,
+      "expected_agreement": 0.476562,
+      "note": null,
+      "n": 48,
+      "task": "C",
+      "task_name": "three_state",
+      "human_distribution": {
+        "should_answer": 18,
+        "should_refuse": 30
+      },
+      "judge_distribution": {
+        "should_answer": 26,
+        "should_degrade": 1,
+        "should_refuse": 21
+      },
+      "confusion_matrix": {
+        "should_answer": {
+          "should_answer": 18,
+          "should_degrade": 0,
+          "should_refuse": 0
+        },
+        "should_degrade": {
+          "should_answer": 0,
+          "should_degrade": 0,
+          "should_refuse": 0
+        },
+        "should_refuse": {
+          "should_answer": 8,
+          "should_degrade": 1,
+          "should_refuse": 21
+        }
+      }
+    },
+    "D": {
+      "kappa": 0.516908,
+      "observed_agreement": 0.8,
+      "expected_agreement": 0.586,
+      "note": null,
+      "n": 50,
+      "task": "D",
+      "task_name": "mismatch_citation",
+      "human_distribution": {
+        "contradict": 4,
+        "partial": 2,
+        "support": 1,
+        "unrelated": 43
+      },
+      "judge_distribution": {
+        "contradict": 8,
+        "partial": 5,
+        "support": 4,
+        "unrelated": 33
+      },
+      "confusion_matrix": {
+        "contradict": {
+          "contradict": 4,
+          "partial": 0,
+          "support": 0,
+          "unrelated": 0
+        },
+        "partial": {
+          "contradict": 0,
+          "partial": 2,
+          "support": 0,
+          "unrelated": 0
+        },
+        "support": {
+          "contradict": 0,
+          "partial": 0,
+          "support": 1,
+          "unrelated": 0
+        },
+        "unrelated": {
+          "contradict": 4,
+          "partial": 3,
+          "support": 3,
+          "unrelated": 33
+        }
+      }
+    }
+  },
+  "balanced_citation": {
+    "kappa": 0.953808,
+    "observed_agreement": 0.98,
+    "expected_agreement": 0.567022,
+    "note": "positive=support; partial/contradict/unrelated are negative",
+    "n": 150,
+    "task_name": "A_plus_D_binary_support",
+    "human_positive": 101,
+    "human_negative": 49,
+    "judge_positive": 104,
+    "judge_negative": 46,
+    "positive_negative_ratio": "101:49",
+    "confusion_matrix": {
+      "positive": {
+        "positive": 101,
+        "negative": 0
+      },
+      "negative": {
+        "positive": 3,
+        "negative": 46
+      }
+    }
+  },
+  "disagreement_count": 38,
+  "disagreement_rate": 0.126667,
+  "strict_checks": {
+    "missing_labels": 0,
+    "duplicate_labels": 0,
+    "unknown_items": 0,
+    "invalid_labels": 0
+  }
+}

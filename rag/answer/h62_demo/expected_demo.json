@@ -1,0 +1,68 @@
+{
+  "items": [
+    {
+      "index": 1,
+      "qid": "dev-001",
+      "status": "answered",
+      "reason": null,
+      "took_ms": null,
+      "citations": 5
+    },
+    {
+      "index": 2,
+      "qid": "dev-018",
+      "status": "answered",
+      "reason": null,
+      "took_ms": null,
+      "citations": 5
+    },
+    {
+      "index": 3,
+      "qid": "test-007",
+      "status": "answered",
+      "reason": null,
+      "took_ms": null,
+      "citations": 5
+    },
+    {
+      "index": 4,
+      "qid": "test-010",
+      "status": "answered",
+      "reason": null,
+      "took_ms": null,
+      "citations": 5
+    },
+    {
+      "index": 5,
+      "qid": "dev-019",
+      "status": "refused",
+      "reason": "generator_insufficient",
+      "took_ms": null,
+      "citations": 5
+    },
+    {
+      "index": 6,
+      "qid": "dev-024",
+      "status": "refused",
+      "reason": "generator_insufficient",
+      "took_ms": null,
+      "citations": 5
+    },
+    {
+      "index": 7,
+      "qid": "dev-004",
+      "status": "answered",
+      "reason": null,
+      "took_ms": null,
+      "citations": 5
+    },
+    {
+      "index": 8,
+      "qid": "dev-001",
+      "status": "degraded",
+      "reason": "model_unavailable",
+      "took_ms": null,
+      "citations": 5
+    }
+  ]
+}

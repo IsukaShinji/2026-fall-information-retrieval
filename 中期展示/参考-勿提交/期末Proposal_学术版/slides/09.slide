@@ -1,0 +1,42 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, position: 'relative' }} notes={`评测是这个项目的一部分，不是最后补几张表。\n\n检索侧报 nDCG@10、MAP、MRR，还有有无 PageRank 的消融。答案侧看忠实度、相关性和引用支持率，用大模型打分。但大模型裁判不能自说自话，所以我会自己标大约 300 对，做一致性检验——这是校准，不是金标准，因为我们只有一个人标。\n\n效率我要拆开报：检索延迟、首 token 延迟、整段答案延迟。检索半秒以内不等于生成也半秒以内，这两件事混在一起说就是误导。最后我会把失败案例分类，因为哪一类失败最多，决定了下一步该改什么。`}>
+    <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 72, background: '#1E4FA8', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold' }}>评测设计：不只挑几个好例子</Text>
+        <Text style={{ fontSize: 16, color: '#C9D8F0' }}>08 · EVALUATION</Text>
+    </Box>
+    <Box style={{ position: 'absolute', left: 60, top: 104, width: 1160, height: 548, flexDirection: 'column' }}>
+        <Box style={{ flexDirection: 'row', gap: 40 }}>
+            <Box style={{ flex: 1, flexDirection: 'column', gap: 22 }}>
+                <Box style={{ flexDirection: 'column', borderTop: '2px solid #1E4FA8', paddingTop: 14 }}>
+                    <Text style={{ fontSize: 22, color: '#1A2230', fontWeight: 'bold' }}>① 检索质量</Text>
+                    <Text style={{ fontSize: 20, color: '#4A5568', lineHeight: 1.6, marginTop: 8 }}>nDCG@10、MAP、MRR；有无 PageRank 的消融对照。</Text>
+                </Box>
+                <Box style={{ flexDirection: 'column', borderTop: '2px solid #1E4FA8', paddingTop: 14 }}>
+                    <Text style={{ fontSize: 22, color: '#1A2230', fontWeight: 'bold' }}>② 答案质量</Text>
+                    <Text style={{ fontSize: 20, color: '#4A5568', lineHeight: 1.6, marginTop: 8 }}>忠实度、相关性、引用支持率；LLM-as-judge 批量打分。</Text>
+                </Box>
+                <Box style={{ flexDirection: 'column', borderTop: '2px solid #1E4FA8', paddingTop: 14 }}>
+                    <Text style={{ fontSize: 22, color: '#1A2230', fontWeight: 'bold' }}>③ 人工校准</Text>
+                    <Text style={{ fontSize: 20, color: '#4A5568', lineHeight: 1.6, marginTop: 8 }}>自标约 300 对，与裁判做 κ / Spearman 一致性检验。</Text>
+                </Box>
+            </Box>
+            <Box style={{ flex: 1, flexDirection: 'column', gap: 22 }}>
+                <Box style={{ flexDirection: 'column', borderTop: '2px solid #3D7BD9', paddingTop: 14 }}>
+                    <Text style={{ fontSize: 22, color: '#1A2230', fontWeight: 'bold' }}>④ 效率</Text>
+                    <Text style={{ fontSize: 20, color: '#4A5568', lineHeight: 1.6, marginTop: 8 }}>检索延迟、首 token 延迟、整段答案延迟<span style={{ color: '#D9534F', fontWeight: 'bold' }}>分开报告</span>。</Text>
+                </Box>
+                <Box style={{ flexDirection: 'column', borderTop: '2px solid #3D7BD9', paddingTop: 14 }}>
+                    <Text style={{ fontSize: 22, color: '#1A2230', fontWeight: 'bold' }}>⑤ 失败分析</Text>
+                    <Text style={{ fontSize: 20, color: '#4A5568', lineHeight: 1.6, marginTop: 8 }}>按召回失败、证据不足、引用错误、答案冗余四类归档，指导下一轮改进。</Text>
+                </Box>
+                <Box style={{ background: '#F7F9FC', border: '1px solid #D6DCE5', padding: 18, marginTop: 6 }}>
+                    <Text style={{ fontSize: 18, color: '#8B97A8' }}>样本口径</Text>
+                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.55, marginTop: 6 }}>168 查询 × top-10 = <span style={{ fontWeight: 'bold' }}>1,680</span> 个候选对，人工复核覆盖约 20%。</Text>
+                </Box>
+            </Box>
+        </Box>
+    </Box>
+    <Box style={{ position: 'absolute', left: 60, top: 668, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#8B97A8' }}>增强校园搜索引擎 · 第 10 周 Proposal</Text>
+        <Text style={{ fontSize: 14, color: '#8B97A8' }}>09 / 11</Text>
+    </Box>
+</Slide>

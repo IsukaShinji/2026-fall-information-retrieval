@@ -1,0 +1,56 @@
+{
+  "old_sha256": "3d436cd1626ff11f85d01e0dca366a913ac7c7bb81ba330812d64429c2f76154",
+  "new_sha256": "c205322a1dad4f0153d70109914f9d726d3e0ce1871aeabcc427d80d893d8e5b",
+  "py_compile": "OK",
+  "comparison": "tokenize ignores comments, docstrings, and layout tokens",
+  "old_significant_tokens": 22049,
+  "new_significant_tokens": 22049,
+  "code_tokens_identical": true,
+  "target_docstrings": {
+    "fast_query": "doc",
+    "entity_tree_doc_info": "doc",
+    "apply_list_time_factors": "doc",
+    "time_doc_info": "doc",
+    "call_llm": "doc",
+    "split_claims": "doc",
+    "verify_answer": "doc",
+    "retrieve_for_ask": "doc",
+    "warmup_vocab_cache": "doc",
+    "handle_page": "doc",
+    "handle_archive": "doc",
+    "handle_search": "doc",
+    "handle_ask": "doc"
+  },
+  "all_targets_documented": true,
+  "batch1_count": 8,
+  "batch2_items": [
+    "handle_search",
+    "/page route",
+    "/archive route",
+    "handle_archive",
+    "warmup_vocab_cache",
+    "call_llm"
+  ],
+  "batch1_functions": [
+    "fast_query",
+    "retrieve_for_ask",
+    "time_doc_info",
+    "entity_tree_doc_info",
+    "apply_list_time_factors",
+    "split_claims",
+    "verify_answer",
+    "handle_ask"
+  ],
+  "route_comments": {
+    "page": true,
+    "archive": true
+  },
+  "handle_page_docstring": true,
+  "current_sha_entries_updated": [
+    "server.py",
+    "MANIFEST.md"
+  ],
+  "manifest_note": "MANIFEST.md 自身被 current/SHA256SUMS 绑定，因此同步更新其哈希；清单条目集合仍为 7。",
+  "g1_manifest_unchanged": true,
+  "runtime_server_sha256": "c205322a1dad4f0153d70109914f9d726d3e0ce1871aeabcc427d80d893d8e5b"
+}

@@ -1,0 +1,208 @@
+{
+  "generated_at_utc": "2026-11-25T15:28:24.558174+00:00",
+  "version": "h17-20261125",
+  "policy": {
+    "page_input": "sha1 only; url parameter is ignored",
+    "allowed_hosts": [
+      "ruc.edu.cn",
+      "*.ruc.edu.cn"
+    ],
+    "head_timeout_s": 2,
+    "head_fallback_get_on": [
+      405,
+      501
+    ],
+    "cache_ttl_online_s": 600,
+    "cache_ttl_offline_s": 60
+  },
+  "cases": {
+    "page_url_only": {
+      "http": 400,
+      "location": null,
+      "bytes": 74
+    },
+    "page_art": {
+      "http": 302,
+      "location": "/archive?sha1=01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+      "bytes": 0
+    },
+    "page_art_with_url": {
+      "http": 302,
+      "location": "/archive?sha1=01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+      "bytes": 0
+    },
+    "page_cmst": {
+      "http": 302,
+      "location": "https://cmst.ruc.edu.cn/publish/jcr/zw/xwgg/tzgg/fc8c7751c879458abfed77eb22541592.htm",
+      "bytes": 0
+    },
+    "page_unknown": {
+      "http": 404,
+      "location": null,
+      "bytes": 74
+    },
+    "archive_art": {
+      "http": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 4935,
+      "has_archive_note": true,
+      "has_nobody_note": false,
+      "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院"
+    },
+    "archive_nobody": {
+      "http": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 1365,
+      "has_archive_note": true,
+      "has_nobody_note": true,
+      "title": "清史国际"
+    }
+  },
+  "frontend": {
+    "search_title_uses_page_sha1": true,
+    "search_card_has_archive_link": true,
+    "qa_source_card_keeps_url_param": true
+  },
+  "ui_edge": {
+    "mode": "search",
+    "query": "中国人民大学艺术学院东方女子学堂招生简章对申请者有哪些条件要求？",
+    "result_title_href": "/page?sha1=01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+    "archive_href": "/archive?sha1=01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+    "pass": true
+  },
+  "probe_test": {
+    "probe_cases": [
+      {
+        "case": "head_405_get_200",
+        "online": true,
+        "expected": true,
+        "ttl_s": 599.983,
+        "pass": true
+      },
+      {
+        "case": "head_501_get_200",
+        "online": true,
+        "expected": true,
+        "ttl_s": 599.997,
+        "pass": true
+      },
+      {
+        "case": "head_405_get_404",
+        "online": false,
+        "expected": false,
+        "ttl_s": 59.997,
+        "pass": true
+      },
+      {
+        "case": "head_200",
+        "online": true,
+        "expected": true,
+        "ttl_s": 599.999,
+        "pass": true
+      }
+    ],
+    "allow_cases": [
+      {
+        "case": "example.com",
+        "url": "https://example.com",
+        "allowed": false,
+        "expected": false,
+        "pass": true
+      },
+      {
+        "case": "ruc.edu.cn",
+        "url": "https://ruc.edu.cn",
+        "allowed": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "case": "art.ruc.edu.cn",
+        "url": "https://art.ruc.edu.cn/a",
+        "allowed": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "case": "uppercase_trailing_dot",
+        "url": "https://ART.RUC.EDU.CN./a",
+        "allowed": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "case": "evilruc.edu.cn",
+        "url": "https://evilruc.edu.cn/a",
+        "allowed": false,
+        "expected": false,
+        "pass": true
+      },
+      {
+        "case": "ruc.edu.cn.evil.com",
+        "url": "https://ruc.edu.cn.evil.com/a",
+        "allowed": false,
+        "expected": false,
+        "pass": true
+      }
+    ],
+    "pass": true
+  },
+  "regression": {
+    "generated_at_utc": "2026-11-25T15:27:18.541586+00:00",
+    "dev": {
+      "all18": {
+        "n": 18,
+        "hit_any": 14,
+        "hit_all": 11,
+        "mrr": 0.5046,
+        "fail_qids": [
+          "dev-004",
+          "dev-011",
+          "dev-013",
+          "dev-018"
+        ]
+      },
+      "doc17": {
+        "n": 17,
+        "hit_any": 14,
+        "hit_all": 11,
+        "mrr": 0.5343,
+        "fail_qids": [
+          "dev-004",
+          "dev-011",
+          "dev-013"
+        ]
+      },
+      "pass": true
+    },
+    "time": {
+      "n": 10,
+      "all_10_top5_unchanged": true,
+      "pass": true
+    },
+    "f0": {
+      "pass": true,
+      "identical": [
+        "dev-001",
+        "dev-006",
+        "dev-008",
+        "dev-024"
+      ]
+    },
+    "pass": true,
+    "server_version": "h17-20261125"
+  },
+  "checks": {
+    "url_only_400": true,
+    "art_falls_to_archive": true,
+    "url_param_not_trusted": true,
+    "cmst_goes_online": true,
+    "unknown_404": true,
+    "nobody_200_html": true,
+    "probe_pass": true,
+    "frontend_pass": true,
+    "ui_edge_pass": true,
+    "regression_pass": true
+  },
+  "pass": true
+}

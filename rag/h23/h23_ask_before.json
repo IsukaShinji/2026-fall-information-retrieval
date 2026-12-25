@@ -1,0 +1,75 @@
+{
+  "citations": [
+    {
+      "n": 1,
+      "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+      "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+      "para_id": 40915
+    },
+    {
+      "n": 2,
+      "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+      "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+      "para_id": 40917
+    },
+    {
+      "n": 3,
+      "sha1": "6c1ea652003cfa94573d0f05a63b3d21e146d06e",
+      "title": "政坛轶闻 _中国人民大学清史研究所",
+      "para_id": 528764
+    },
+    {
+      "n": 4,
+      "sha1": "6c1ea652003cfa94573d0f05a63b3d21e146d06e",
+      "title": "政坛轶闻 _中国人民大学清史研究所",
+      "para_id": 528763
+    },
+    {
+      "n": 5,
+      "sha1": "b003ccf4a18a7ccdd1a5adfe0f17e0406391a637",
+      "title": "思想_前沿新论 _中国人民大学清史研究所",
+      "para_id": 491758
+    }
+  ],
+  "used": [
+    "东方",
+    "女子",
+    "学堂",
+    "招生简章"
+  ],
+  "pool": 499,
+  "meta": {
+    "type": "none",
+    "years": [],
+    "recency": false,
+    "upper": null,
+    "lower": null,
+    "is_range": false,
+    "canonical_year": null,
+    "docs": 0,
+    "content_docs": 0,
+    "eligible": 0,
+    "title_matched": 0,
+    "in_window": 0,
+    "has_recent": false,
+    "downweighted": 0,
+    "changed": false,
+    "reordered": false,
+    "entity_changed": false,
+    "entity_reordered": false,
+    "entity": {
+      "query_entities": {
+        "degree": [],
+        "major": [],
+        "college": []
+      },
+      "docs": 0,
+      "content_docs": 0,
+      "conflicting": 0,
+      "changed": false,
+      "downweighted": 0,
+      "conflicts": {},
+      "reordered": false
+    }
+  }
+}

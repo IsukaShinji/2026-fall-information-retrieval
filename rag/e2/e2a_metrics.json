@@ -1,0 +1,588 @@
+{
+  "test_read": {
+    "test_file": "~/search3_work/rag/eval/queries_test.jsonl",
+    "sha256": "461f4d6868de1c4f9bca4484c9c878a5d0e73bc4cc38c25903895a98aa25e8ee",
+    "read_at_utc": "2026-11-21T12:34:09.117276+00:00",
+    "read_mode": "single read of full JSONL into memory",
+    "bytes": 45859
+  },
+  "freeze_sha256": "c79df966acd7c72daa2ea6700e68c7ff45a1696d2c7c9e23e0a98dabb544c2d4",
+  "runner_sha256": "065b41f5f0dbe632140c03b809c03bf9ce5bdf1b592103a1b5fcd90247831519",
+  "post_run_files": {
+    "server": {
+      "path": "~/search3_work/rag/app/server.py",
+      "bytes": 34974,
+      "mtime_ns": 1795251683698412200,
+      "mtime": "2026-11-21T09:01:23.698412+00:00"
+    },
+    "doc_index": {
+      "path": "~/search3_work/full_index_v2/full_index_544615_simhash.sqlite",
+      "bytes": 2001960960,
+      "mtime_ns": 1794656831260843071,
+      "mtime": "2026-11-14T11:47:11.260843+00:00"
+    },
+    "para_index": {
+      "path": "~/search3_work/para_index_v1/para.sqlite",
+      "bytes": 8947134464,
+      "mtime_ns": 1795187413924123412,
+      "mtime": "2026-11-20T15:10:13.924124+00:00"
+    },
+    "test_file_post_read_stat_only": {
+      "path": "~/search3_work/rag/eval/queries_test.jsonl",
+      "bytes": 45859,
+      "mtime_ns": 1795178572453431017,
+      "mtime": "2026-11-20T12:42:52.453431+00:00"
+    }
+  },
+  "denominators": {
+    "test_answerable": 18,
+    "test_refusal": 6,
+    "answered": 11,
+    "refused_total": 12,
+    "refused_answerable": 6,
+    "refused_refusal": 6,
+    "degraded": 1
+  },
+  "end_to_end": {
+    "answer_rate": {
+      "count": 11,
+      "n": 18,
+      "rate": 0.6111,
+      "wilson95": [
+        0.3862,
+        0.7969
+      ]
+    },
+    "over_refusal": {
+      "count": 6,
+      "n": 18,
+      "rate": 0.3333,
+      "wilson95": [
+        0.1628,
+        0.5625
+      ]
+    },
+    "refusal_accuracy": {
+      "count": 6,
+      "n": 6,
+      "rate": 1.0,
+      "wilson95": [
+        0.6097,
+        1.0
+      ]
+    },
+    "under_refusal": {
+      "count": 0,
+      "n": 6,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.3903
+      ]
+    },
+    "degraded": {
+      "count": 1,
+      "n": 24,
+      "rate": 0.0417,
+      "wilson95": [
+        0.0074,
+        0.2024
+      ]
+    },
+    "degraded_initial": 1
+  },
+  "citation": {
+    "answered_answers": 11,
+    "pair_count": 44,
+    "support_count": 44,
+    "micro_support_rate": {
+      "count": 44,
+      "n": 44,
+      "rate": 1.0,
+      "wilson95": [
+        0.9197,
+        1.0
+      ]
+    },
+    "macro_support_rate": {
+      "rate": 1.0,
+      "bootstrap95": [
+        1.0,
+        1.0
+      ],
+      "ci_note": "bootstrap mean CI; macro is not a binomial proportion"
+    }
+  },
+  "answer_shape": {
+    "claim_density": 3.0,
+    "claim_density_definition": "mean claims per answered answer",
+    "claims_per_100_chars": 1.901,
+    "answer_chars": {
+      "mean": 157.818,
+      "p50": 51,
+      "max": 931,
+      "n": 11
+    }
+  },
+  "timings_ms": {
+    "all": {
+      "generation": {
+        "mean": 1823.891,
+        "p50": 1199.543,
+        "max": 13621.113,
+        "n": 23
+      },
+      "judge": {
+        "mean": 2886.094,
+        "p50": 0.0,
+        "max": 26799.0,
+        "n": 23
+      },
+      "total": {
+        "mean": 5571.338,
+        "p50": 3760.949,
+        "max": 41040.883,
+        "n": 23
+      }
+    },
+    "answered": {
+      "generation": {
+        "mean": 2630.121,
+        "p50": 1487.555,
+        "max": 13621.113,
+        "n": 11
+      },
+      "judge": {
+        "mean": 6034.559,
+        "p50": 3608.668,
+        "max": 26799.0,
+        "n": 11
+      },
+      "total": {
+        "mean": 9579.223,
+        "p50": 6167.756,
+        "max": 41040.883,
+        "n": 11
+      }
+    }
+  },
+  "coverage": {
+    "term": {
+      "all18": {
+        "points": {
+          "count": 14,
+          "n": 49,
+          "rate": 0.2857,
+          "wilson95": [
+            0.1785,
+            0.4241
+          ]
+        },
+        "queries_any": {
+          "count": 9,
+          "n": 18,
+          "rate": 0.5,
+          "wilson95": [
+            0.2903,
+            0.7097
+          ]
+        },
+        "queries_all": {
+          "count": 2,
+          "n": 18,
+          "rate": 0.1111,
+          "wilson95": [
+            0.031,
+            0.328
+          ]
+        },
+        "total_points": 49,
+        "coverage_unavailable_points": 0,
+        "coverage_unavailable": {
+          "count": 0,
+          "n": 49,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0727
+          ]
+        }
+      },
+      "answered": {
+        "points": {
+          "count": 14,
+          "n": 29,
+          "rate": 0.4828,
+          "wilson95": [
+            0.3139,
+            0.6557
+          ]
+        },
+        "queries_any": {
+          "count": 9,
+          "n": 11,
+          "rate": 0.8182,
+          "wilson95": [
+            0.523,
+            0.9486
+          ]
+        },
+        "queries_all": {
+          "count": 2,
+          "n": 11,
+          "rate": 0.1818,
+          "wilson95": [
+            0.0514,
+            0.477
+          ]
+        },
+        "total_points": 29,
+        "coverage_unavailable_points": 0,
+        "coverage_unavailable": {
+          "count": 0,
+          "n": 29,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.117
+          ]
+        }
+      }
+    },
+    "judge": {
+      "all18": {
+        "points": {
+          "count": 11,
+          "n": 49,
+          "rate": 0.2245,
+          "wilson95": [
+            0.1302,
+            0.3588
+          ]
+        },
+        "queries_any": {
+          "count": 8,
+          "n": 18,
+          "rate": 0.4444,
+          "wilson95": [
+            0.2456,
+            0.6628
+          ]
+        },
+        "queries_all": {
+          "count": 2,
+          "n": 18,
+          "rate": 0.1111,
+          "wilson95": [
+            0.031,
+            0.328
+          ]
+        },
+        "total_points": 49,
+        "coverage_unavailable_points": 0,
+        "coverage_unavailable": {
+          "count": 0,
+          "n": 49,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0727
+          ]
+        }
+      },
+      "answered": {
+        "points": {
+          "count": 11,
+          "n": 29,
+          "rate": 0.3793,
+          "wilson95": [
+            0.2269,
+            0.56
+          ]
+        },
+        "queries_any": {
+          "count": 8,
+          "n": 11,
+          "rate": 0.7273,
+          "wilson95": [
+            0.4344,
+            0.9025
+          ]
+        },
+        "queries_all": {
+          "count": 2,
+          "n": 11,
+          "rate": 0.1818,
+          "wilson95": [
+            0.0514,
+            0.477
+          ]
+        },
+        "total_points": 29,
+        "coverage_unavailable_points": 0,
+        "coverage_unavailable": {
+          "count": 0,
+          "n": 29,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.117
+          ]
+        }
+      }
+    },
+    "external_knowledge": {
+      "computed": false,
+      "reason": "no test paragraph ceiling; no test paragraph run was performed"
+    }
+  },
+  "judge_independence": {
+    "model": "deepseek-v4-pro",
+    "level": "same_provider",
+    "self_judge": false,
+    "weighted": "same_provider metrics are reported with reduced weight"
+  },
+  "failures": {
+    "test-001": {
+      "status": "answered",
+      "failure": null,
+      "detail": null
+    },
+    "test-002": {
+      "status": "answered",
+      "failure": null,
+      "detail": null
+    },
+    "test-003": {
+      "status": "answered",
+      "failure": "generation_insufficient",
+      "detail": "answered_with_zero_key_point_coverage"
+    },
+    "test-004": {
+      "status": "refused",
+      "failure": "over_refusal",
+      "detail": "generator_insufficient"
+    },
+    "test-005": {
+      "status": "refused",
+      "failure": "over_refusal",
+      "detail": "generator_insufficient"
+    },
+    "test-006": {
+      "status": "refused",
+      "failure": "over_refusal",
+      "detail": "generator_insufficient"
+    },
+    "test-007": {
+      "status": "answered",
+      "failure": null,
+      "detail": null
+    },
+    "test-008": {
+      "status": "answered",
+      "failure": "generation_insufficient",
+      "detail": "answered_with_zero_key_point_coverage"
+    },
+    "test-009": {
+      "status": "answered",
+      "failure": null,
+      "detail": null
+    },
+    "test-010": {
+      "status": "answered",
+      "failure": null,
+      "detail": null
+    },
+    "test-011": {
+      "status": "degraded",
+      "failure": "degraded",
+      "detail": null
+    },
+    "test-012": {
+      "status": "answered",
+      "failure": null,
+      "detail": null
+    },
+    "test-013": {
+      "status": "refused",
+      "failure": "over_refusal",
+      "detail": "generator_insufficient"
+    },
+    "test-014": {
+      "status": "answered",
+      "failure": null,
+      "detail": null
+    },
+    "test-015": {
+      "status": "answered",
+      "failure": null,
+      "detail": null
+    },
+    "test-016": {
+      "status": "refused",
+      "failure": "over_refusal",
+      "detail": "generator_insufficient"
+    },
+    "test-017": {
+      "status": "answered",
+      "failure": null,
+      "detail": null
+    },
+    "test-018": {
+      "status": "refused",
+      "failure": "over_refusal",
+      "detail": "generator_insufficient"
+    },
+    "test-019": {
+      "status": "refused",
+      "failure": null,
+      "detail": null
+    },
+    "test-020": {
+      "status": "refused",
+      "failure": null,
+      "detail": null
+    },
+    "test-021": {
+      "status": "refused",
+      "failure": null,
+      "detail": null
+    },
+    "test-022": {
+      "status": "refused",
+      "failure": null,
+      "detail": null
+    },
+    "test-023": {
+      "status": "refused",
+      "failure": null,
+      "detail": null
+    },
+    "test-024": {
+      "status": "refused",
+      "failure": null,
+      "detail": null
+    }
+  },
+  "failure_counts": {
+    "degraded": 1,
+    "over_refusal": 6,
+    "under_refusal": 0,
+    "retrieval_miss": 0,
+    "ranking": 0,
+    "chunk_boundary": 0,
+    "generation_insufficient": 2,
+    "no_citation": 0,
+    "invalid_citation": 0,
+    "unsupported_claim": 0
+  },
+  "diagnostics": {
+    "gold_doc_miss_answered": [],
+    "gold_doc_miss_refused": [
+      "test-005",
+      "test-006",
+      "test-018"
+    ],
+    "answered_with_zero_term_coverage": [
+      "test-003",
+      "test-008"
+    ]
+  },
+  "dev_comparison": {
+    "source": "~/search3_work/rag/e1/e1b_metrics.json",
+    "answer_rate": {
+      "count": 15,
+      "n": 18,
+      "rate": 0.8333,
+      "wilson95": [
+        0.6078,
+        0.9416
+      ]
+    },
+    "over_refusal": {
+      "count": 3,
+      "n": 18,
+      "rate": 0.1667,
+      "wilson95": [
+        0.0584,
+        0.3922
+      ]
+    },
+    "refusal_accuracy": {
+      "count": 6,
+      "n": 6,
+      "rate": 1.0,
+      "wilson95": [
+        0.6097,
+        1.0
+      ]
+    },
+    "under_refusal": {
+      "count": 0,
+      "n": 6,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.3903
+      ]
+    },
+    "support_micro": {
+      "count": 51,
+      "n": 51,
+      "rate": 1.0,
+      "wilson95": [
+        0.93,
+        1.0
+      ]
+    },
+    "term_all18": {
+      "count": 26,
+      "n": 54,
+      "rate": 0.4815,
+      "wilson95": [
+        0.3539,
+        0.6115
+      ]
+    },
+    "term_answered": {
+      "count": 26,
+      "n": 45,
+      "rate": 0.5778,
+      "wilson95": [
+        0.433,
+        0.7103
+      ]
+    },
+    "judge_all18": {
+      "count": 25,
+      "n": 54,
+      "rate": 0.463,
+      "wilson95": [
+        0.3369,
+        0.5939
+      ]
+    },
+    "judge_answered": {
+      "count": 25,
+      "n": 45,
+      "rate": 0.5556,
+      "wilson95": [
+        0.4118,
+        0.6906
+      ]
+    },
+    "claim_density": 2.867,
+    "answer_chars": {
+      "mean": 121.933,
+      "p50": 81,
+      "max": 444,
+      "n": 15
+    },
+    "note": "descriptive only; no significance claim"
+  },
+  "all_responses_same_provider": false,
+  "all_judge_models_match": false,
+  "command": "set -a; . ~/.config/rag_llm.env; set +a; ~/search3_venv/bin/python /mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/rag/e2/e2a_run.py",
+  "freeze_file": "~/search3_work/rag/e2/e2a_freeze.json",
+  "freeze_server_sha256": "9fb32d8c599daa2a0f7395aace6109ec4a649954038c4d171a7681beab844796"
+}

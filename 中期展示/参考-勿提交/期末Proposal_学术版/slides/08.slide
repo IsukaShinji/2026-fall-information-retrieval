@@ -1,0 +1,31 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, position: 'relative' }} notes={`幻觉这件事，我不打算用"提示词写好一点"来解决，而是用结构去约束。\n\n每个候选段落先带编号、标题和 URL；提示词里明确只允许使用这些证据，不够就说不知道；生成之后再做一次校验，看引用编号是不是有效、引用的段落是不是真的支持那句话。三道都过了才输出。\n\n前端上我做的是并置：上面是答案，下面是来源，旁边还保留原来的关键词结果列表。用户不需要相信我的答案，他可以直接顺着编号去看原文。`}>
+    <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 72, background: '#1E4FA8', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold' }}>证据约束：让答案有据可查</Text>
+        <Text style={{ fontSize: 16, color: '#C9D8F0' }}>07 · GROUNDING</Text>
+    </Box>
+    <Box style={{ position: 'absolute', left: 60, top: 104, width: 1160, height: 548, flexDirection: 'column' }}>
+        <Box style={{ flexDirection: 'row', borderBottom: '1px solid #E5E7EB', paddingBottom: 18 }}>
+            <Text style={{ width: 200, fontSize: 22, color: '#1E4FA8', fontWeight: 'bold' }}>编号来源</Text>
+            <Text style={{ flex: 1, fontSize: 20, color: '#1A2230', lineHeight: 1.6 }}>每个候选段落带 <span style={{ fontWeight: 'bold' }}>[1]…[k]</span> 编号、标题与 URL，答案中的每条结论都必须标注编号。</Text>
+        </Box>
+        <Box style={{ flexDirection: 'row', borderBottom: '1px solid #E5E7EB', paddingTop: 18, paddingBottom: 18 }}>
+            <Text style={{ width: 200, fontSize: 22, color: '#1E4FA8', fontWeight: 'bold' }}>拒答策略</Text>
+            <Text style={{ flex: 1, fontSize: 20, color: '#1A2230', lineHeight: 1.6 }}>提示词限定只使用给定证据；不足以回答时输出“无法从现有校园网页确认”，<span style={{ color: '#D9534F', fontWeight: 'bold' }}>不猜测、不外推</span>。</Text>
+        </Box>
+        <Box style={{ flexDirection: 'row', borderBottom: '1px solid #E5E7EB', paddingTop: 18, paddingBottom: 18 }}>
+            <Text style={{ width: 200, fontSize: 22, color: '#1E4FA8', fontWeight: 'bold' }}>引用校验</Text>
+            <Text style={{ flex: 1, fontSize: 20, color: '#1A2230', lineHeight: 1.6 }}>生成后检查引用编号是否有效、引用段落是否真的支持该结论；校验不通过则降级为拒答。</Text>
+        </Box>
+        <Box style={{ flexDirection: 'row', paddingTop: 18 }}>
+            <Text style={{ width: 200, fontSize: 22, color: '#1E4FA8', fontWeight: 'bold' }}>并置展示</Text>
+            <Text style={{ flex: 1, fontSize: 20, color: '#1A2230', lineHeight: 1.6 }}>答案区与来源区并列，且保留原关键词结果列表——用户可以绕开答案直接看原文。</Text>
+        </Box>
+        <Box style={{ marginTop: 'auto', background: '#E8EFF8', borderLeft: '4px solid #1E4FA8', padding: '18px 24px' }}>
+            <Text style={{ fontSize: 20, color: '#1E4FA8', lineHeight: 1.55 }}>拒答不是失败，而是系统诚实；演示时我会专门举一个证据不足的问题。</Text>
+        </Box>
+    </Box>
+    <Box style={{ position: 'absolute', left: 60, top: 668, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#8B97A8' }}>增强校园搜索引擎 · 第 10 周 Proposal</Text>
+        <Text style={{ fontSize: 14, color: '#8B97A8' }}>08 / 11</Text>
+    </Box>
+</Slide>

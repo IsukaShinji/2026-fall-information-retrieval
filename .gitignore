@@ -1,0 +1,29 @@
+# 版本库忽略清单（2026-11-30 初始化时生成）
+# 目标：保留代码、脚本、文档和评测结果；排除原始抓取数据与大文件
+
+# 1. 爬虫原始数据：63 万份 HTML + 数 GB 的 sqlite/csv（仅保留数据说明文档）
+crawler/data/**
+!crawler/data/README_数据说明.md
+*.html
+*.htm
+
+# 2. 数据库 / 备份 / 派生大数据
+*.sqlite
+*.sqlite-*
+*.slow_backup
+*.bak-*
+*.gz
+
+# 3. 超过 GitHub 单文件 100 MB 上限的演示文件
+中期展示/智能信息检索导论01班期末展示汇总.pptx
+
+# 4. 其他大体积中间数据
+作业要求/作业1爬虫要求/ruc_urls2026.json
+search3/work3/temp_url.json
+
+# 5. 运行产物
+__pycache__/
+*.py[cod]
+*.tmp
+*.log
+*.stdout

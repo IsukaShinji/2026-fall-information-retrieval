@@ -1,0 +1,565 @@
+{
+  "generated_at_utc": "2026-11-25T14:20:52.638743+00:00",
+  "server_version": "h11_2-20261125",
+  "dictionary_counts": {
+    "degree": 3,
+    "major": 30,
+    "college": 29
+  },
+  "required": [
+    {
+      "check": "extract:硕士口译",
+      "name": "硕士口译",
+      "query": "英语口译专业硕士培养方案",
+      "expected": {
+        "degree": [
+          "硕士"
+        ],
+        "major": [
+          "口译"
+        ]
+      },
+      "got": {
+        "degree": [
+          "硕士"
+        ],
+        "major": [
+          "口译"
+        ],
+        "college": []
+      },
+      "pass": true
+    },
+    {
+      "check": "extract:博士",
+      "name": "博士",
+      "query": "博士招生简章",
+      "expected": {
+        "degree": [
+          "博士"
+        ]
+      },
+      "got": {
+        "degree": [
+          "博士"
+        ],
+        "major": [],
+        "college": []
+      },
+      "pass": true
+    },
+    {
+      "check": "extract:金融本科",
+      "name": "金融本科",
+      "query": "金融学本科招生",
+      "expected": {
+        "degree": [
+          "本科"
+        ],
+        "major": [
+          "金融"
+        ]
+      },
+      "got": {
+        "degree": [
+          "本科"
+        ],
+        "major": [
+          "金融"
+        ],
+        "college": []
+      },
+      "pass": true
+    },
+    {
+      "check": "extract:法学博士",
+      "name": "法学博士",
+      "query": "法学博士招生",
+      "expected": {
+        "degree": [
+          "博士"
+        ],
+        "major": [
+          "法学"
+        ]
+      },
+      "got": {
+        "degree": [
+          "博士"
+        ],
+        "major": [
+          "法学"
+        ],
+        "college": []
+      },
+      "pass": true
+    },
+    {
+      "check": "extract:新闻计算机",
+      "name": "新闻计算机",
+      "query": "新闻学院计算机专业",
+      "expected": {
+        "major": [
+          "计算机"
+        ],
+        "college": [
+          "新闻学院"
+        ]
+      },
+      "got": {
+        "degree": [],
+        "major": [
+          "计算机"
+        ],
+        "college": [
+          "新闻学院"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "check": "extract:会计硕士",
+      "name": "会计硕士",
+      "query": "会计学硕士招生",
+      "expected": {
+        "degree": [
+          "硕士"
+        ],
+        "major": [
+          "会计"
+        ]
+      },
+      "got": {
+        "degree": [
+          "硕士"
+        ],
+        "major": [
+          "会计"
+        ],
+        "college": []
+      },
+      "pass": true
+    },
+    {
+      "check": "extract:统计本科",
+      "name": "统计本科",
+      "query": "统计学院本科培养方案",
+      "expected": {
+        "degree": [
+          "本科"
+        ],
+        "college": [
+          "统计学院"
+        ]
+      },
+      "got": {
+        "degree": [
+          "本科"
+        ],
+        "major": [],
+        "college": [
+          "统计学院"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "check": "extract:财政金融",
+      "name": "财政金融",
+      "query": "财政金融学院招生",
+      "expected": {
+        "college": [
+          "财政金融学院"
+        ]
+      },
+      "got": {
+        "degree": [],
+        "major": [],
+        "college": [
+          "财政金融学院"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "check": "extract:人工智能",
+      "name": "人工智能",
+      "query": "高瓴人工智能学院夏令营",
+      "expected": {
+        "major": [],
+        "college": [
+          "高瓴人工智能学院"
+        ]
+      },
+      "got": {
+        "degree": [],
+        "major": [],
+        "college": [
+          "高瓴人工智能学院"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "check": "extract:推免",
+      "name": "推免",
+      "query": "2026届推免生报名",
+      "expected": {
+        "degree": []
+      },
+      "got": {
+        "degree": [],
+        "major": [],
+        "college": []
+      },
+      "pass": true
+    },
+    {
+      "check": "conflict:口译vs笔译",
+      "name": "口译vs笔译",
+      "query": "英语口译硕士",
+      "title": "英语笔译硕士培养方案",
+      "first_para": "",
+      "entities": {
+        "degree": [
+          "硕士"
+        ],
+        "major": [
+          "口译"
+        ],
+        "college": []
+      },
+      "conflicts": {
+        "major": [
+          "笔译"
+        ]
+      },
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "conflict:博士vs硕士",
+      "name": "博士vs硕士",
+      "query": "博士招生",
+      "title": "硕士研究生招生简章",
+      "first_para": "",
+      "entities": {
+        "degree": [
+          "博士"
+        ],
+        "major": [],
+        "college": []
+      },
+      "conflicts": {
+        "degree": [
+          "硕士"
+        ]
+      },
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "conflict:金融vs法律",
+      "name": "金融vs法律",
+      "query": "金融硕士招生",
+      "title": "法学硕士招生简章",
+      "first_para": "",
+      "entities": {
+        "degree": [
+          "硕士"
+        ],
+        "major": [
+          "金融"
+        ],
+        "college": []
+      },
+      "conflicts": {
+        "major": [
+          "法学"
+        ]
+      },
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "conflict:新闻vs计算机",
+      "name": "新闻vs计算机",
+      "query": "新闻学本科培养方案",
+      "title": "计算机专业本科培养方案",
+      "first_para": "",
+      "entities": {
+        "degree": [
+          "本科"
+        ],
+        "major": [
+          "新闻"
+        ],
+        "college": []
+      },
+      "conflicts": {
+        "major": [
+          "计算机"
+        ]
+      },
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "conflict:会计vs统计",
+      "name": "会计vs统计",
+      "query": "会计硕士招生",
+      "title": "统计学硕士招生简章",
+      "first_para": "",
+      "entities": {
+        "degree": [
+          "硕士"
+        ],
+        "major": [
+          "会计"
+        ],
+        "college": []
+      },
+      "conflicts": {
+        "major": [
+          "统计"
+        ]
+      },
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "conflict:口译命中",
+      "name": "口译命中",
+      "query": "英语口译硕士",
+      "title": "英语口译硕士培养方案",
+      "first_para": "",
+      "entities": {
+        "degree": [
+          "硕士"
+        ],
+        "major": [
+          "口译"
+        ],
+        "college": []
+      },
+      "conflicts": {},
+      "expected": false,
+      "pass": true
+    },
+    {
+      "check": "conflict:金融命中学院",
+      "name": "金融命中学院",
+      "query": "金融硕士招生",
+      "title": "财政金融学院金融硕士招生",
+      "first_para": "",
+      "entities": {
+        "degree": [
+          "硕士"
+        ],
+        "major": [
+          "金融"
+        ],
+        "college": []
+      },
+      "conflicts": {},
+      "expected": false,
+      "pass": true
+    },
+    {
+      "check": "conflict:跨类不判",
+      "name": "跨类不判",
+      "query": "金融专业招生",
+      "title": "博士招生简章",
+      "first_para": "",
+      "entities": {
+        "degree": [],
+        "major": [
+          "金融"
+        ],
+        "college": []
+      },
+      "conflicts": {},
+      "expected": false,
+      "pass": true
+    },
+    {
+      "check": "h7.1:硕士vs博士研究生",
+      "entities": {
+        "degree": [
+          "硕士"
+        ],
+        "major": [],
+        "college": []
+      },
+      "conflicts": {
+        "degree": [
+          "博士"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "check": "h7.1:医疗保险不抽保险",
+      "entities": {
+        "degree": [],
+        "major": [],
+        "college": []
+      },
+      "pass": true
+    },
+    {
+      "check": "h7.1:历史学院不抽历史学",
+      "entities": {
+        "degree": [],
+        "major": [],
+        "college": [
+          "历史学院"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "check": "h7.1:最新口译仍做实体检查",
+      "entities": {
+        "degree": [],
+        "major": [
+          "口译"
+        ],
+        "college": []
+      },
+      "intent": {
+        "type": "current",
+        "years": [],
+        "ranges": [],
+        "is_range": false,
+        "canonical_year": null,
+        "upper": null,
+        "lower": null,
+        "recency": true
+      },
+      "entity_allowed": true,
+      "pass": true
+    },
+    {
+      "check": "h7.1:法律非法学与法学可区分",
+      "illegal_entities": {
+        "degree": [],
+        "major": [
+          "法律(非法学)"
+        ],
+        "college": []
+      },
+      "legal_entities": {
+        "degree": [],
+        "major": [
+          "法律(法学)"
+        ],
+        "college": []
+      },
+      "conflicts": {
+        "major": [
+          "法律(法学)"
+        ]
+      },
+      "reverse_conflicts": {
+        "major": [
+          "法律(非法学)"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "check": "h7.2:仅推免不触发实体召回",
+      "entities": {
+        "degree": [],
+        "major": [],
+        "college": []
+      },
+      "entity_active": false,
+      "pass": true
+    },
+    {
+      "check": "h7.2:纯新闻学院不抽专业",
+      "entities": {
+        "degree": [],
+        "major": [],
+        "college": [
+          "新闻学院"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "check": "h7.3:法律硕士规范名与冲突",
+      "illegal_entities": {
+        "degree": [
+          "硕士"
+        ],
+        "major": [
+          "法律(非法学)"
+        ],
+        "college": []
+      },
+      "legal_entities": {
+        "degree": [
+          "硕士"
+        ],
+        "major": [
+          "法律(法学)"
+        ],
+        "college": []
+      },
+      "conflicts": {
+        "major": [
+          "法律(法学)"
+        ]
+      },
+      "reverse_conflicts": {
+        "major": [
+          "法律(非法学)"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "check": "h7.2:entity_text_many只取前两段",
+      "returned_text": "p0\np1",
+      "pass": true
+    },
+    {
+      "check": "h7.3:硕士非法学与本科非法学不冲突",
+      "query_entities": {
+        "degree": [
+          "硕士"
+        ],
+        "major": [
+          "法律(非法学)"
+        ],
+        "college": []
+      },
+      "conflicts": {},
+      "pass": true
+    },
+    {
+      "check": "h7.3:法学硕士与非法学仍冲突",
+      "query_entities": {
+        "degree": [
+          "硕士"
+        ],
+        "major": [
+          "法律(法学)"
+        ],
+        "college": []
+      },
+      "conflicts": {
+        "major": [
+          "法律(非法学)"
+        ]
+      },
+      "pass": true
+    }
+  ],
+  "required_count": 29,
+  "passed": 29,
+  "pass": true
+}

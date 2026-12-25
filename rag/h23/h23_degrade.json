@@ -1,0 +1,33 @@
+{
+  "process_pid": 36572,
+  "env_8766": {
+    "RAG_LLM_MODEL": "deepseek-flash",
+    "RAG_LLM_BASE_URL": "http://127.0.0.1:9",
+    "RAG_LLM_JUDGE_MODEL": "deepseek-v4-pro"
+  },
+  "env_has_bad_base_url": true,
+  "ask_8766": {
+    "status": "degraded",
+    "reason": "model_unavailable",
+    "model": "deepseek-flash",
+    "judge_model": "deepseek-v4-pro",
+    "generation_ms": 1.063,
+    "judge_ms": 0.0,
+    "took_ms": 422.222,
+    "evidence_count": 5,
+    "citations": 5
+  },
+  "ask_8765": {
+    "status": "answered",
+    "reason": null,
+    "model": "deepseek-flash",
+    "judge_model": "deepseek-v4-pro",
+    "generation_ms": 5799.601,
+    "judge_ms": 20085.843,
+    "took_ms": 26354.54,
+    "evidence_count": 5,
+    "citations": 5
+  },
+  "verdict": "degraded/model_unavailable on 8766; 8765 unaffected",
+  "pass": true
+}

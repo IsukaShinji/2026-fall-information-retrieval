@@ -1,0 +1,13 @@
+# H0.6 标题/正文日期可用性审查
+- 结论：manifest 日级最新为 2026-10-14，H0 的 2026-10-12 只是样本值；publish 类页面覆盖 <40%：日期只作 low 弱降权。
+- manifest 扫描：544,615 行；10,187 页命中（1.87%），共 10,244 次；日级最新 2026-10-14 | https://en.ruc.edu.cn/2026-10/14/c_3685.htm | url。
+- 月级最大：2026-10(月级) | http://ae.ruc.edu.cn/kcyx/zzkcpxb/jxapyx/9b278d5aadf54986be9f9ad297dbb851.htm | title；精度分布 {'day': 8640, 'month': 1604}。
+- manifest 年份尾部：2019=740；2020=1028；2021=910；2022=806；2023=838；2024=944；2025=1196；2026=698；完整分布见 h0_6_stats.json。
+- 448 残差页候选：pages_with_any=38/448；zero=410；候选 43（title=0 / body=43）。
+- 四类候选：publish=0；event=0；reference=0；unknown=43。
+- 页面覆盖：publish 0/448（0.00%）；event=0；reference=0。
+- 多日期：conflict 4/448（0.89%）；选择槽 {'earliest_any': 38}。
+- 50 页抽检：pages=50，候选行 51，零候选页 47；表见 h0_6_review50.csv。
+- 规则：event/reference 优先排除出 publish；selected slot 只表示规则选择，不等于人工认定。
+- 完整性：未改 doc/para/JSONL；未读 448 页之外 HTML，未重爬。
+- 重跑：`~/search3_venv/bin/python ~/search3_work/rag/h0_6/h0_6_probe.py`

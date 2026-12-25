@@ -1,0 +1,32 @@
+﻿{
+    "url":  "http://127.0.0.1:8765/",
+    "render":  {
+                   "qid":  "test-007",
+                   "sources":  5,
+                   "stale":  [
+                                 "信息为 5 年前，可能已过期",
+                                 "信息为 5 年前，可能已过期",
+                                 "信息为 5 年前，可能已过期",
+                                 "信息为 12 年前，可能已过期",
+                                 "信息为 5 年前，可能已过期"
+                             ],
+                   "years":  [
+                                 "2021 年",
+                                 "2021 年",
+                                 "2021 年",
+                                 "2014 年",
+                                 "2021 年"
+                             ]
+               },
+    "layout":  {
+                   "panels":  {
+                                  "answerHidden":  false,
+                                  "resultsHidden":  true
+                              },
+                   "staleCount":  5,
+                   "sources":  5,
+                   "bodyWidth":  1280,
+                   "innerWidth":  1280
+               },
+    "screenshot":  "E:\\大学学习\\大三\\大三第一学期\\智能信息检索导论\\rag\\f1\\screenshots\\f1_test007_stale.png"
+}

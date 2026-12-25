@@ -1,0 +1,2764 @@
+{
+  "meta": {
+    "started_at": "2026-11-29T13:45:48+0800",
+    "finished_at": "2026-11-29T13:47:35+0800",
+    "server_sha256": "3d4a44610d8cd4e8d032671a9ab60e5e9b0b3eec76406e232c5bfeb6cd42dea3",
+    "index_sha256": "1faf72a2cdfcbdd81c398073e3e523c0c024f159af165e8724a67f7a4e1aba80",
+    "evalset_sha256": "a759ec2d337abde063f861a79b1a625d6b76e541c67b49a19b214c18b613a83c",
+    "q_before_sha256": "fd9e535fed1502f9c45682a85423025a2413b7907f6b4678297fb17a2eff82e0",
+    "q_after_sha256": "850f5b4ee1b1839b561cae7e9b83996a0eddb1c30c3b6d3d4cddf923f8442f8e",
+    "q_archive_pre_comment_sha256": "fd9e535fed1502f9c45682a85423025a2413b7907f6b4678297fb17a2eff82e0",
+    "q_archive_post_comment_sha256": "3d50c25b2927556b3a84202174ac6d23955e82334593ab025e7828c2df0ce5fb",
+    "domain_stop_len": 122,
+    "domain_stop_exact_s1": true,
+    "version": "h51-20261128",
+    "rag_current_sha256sums_7_7": true,
+    "phase1_behavior_note": "server.py imports Q/DOMAIN_STOP; after merge, rag/current 7/7 no longer certifies Phase-1 query behavior."
+  },
+  "light_checks": {
+    "dev": {
+      "metrics": {
+        "n_doc17": 17,
+        "hit_any": 14,
+        "hit_all": 11,
+        "mrr": 0.544118,
+        "all18_hit_any": 14,
+        "all18_hit_all": 11,
+        "all18_mrr": 0.513889
+      },
+      "checks": {
+        "n_doc17": true,
+        "hit_any_ge_14": true,
+        "hit_all_ge_11": true,
+        "mrr_ge_0.5343": true,
+        "mrr_near_expected_0.5441": true
+      },
+      "pass": true,
+      "rows": [
+        {
+          "qid": "dev-001",
+          "query": "中国人民大学艺术学院东方女子学堂招生简章对申请者有哪些条件要求？",
+          "gold_sha1": [
+            "01ac9e54030043d3d56ab9ef8685b70383fa01d5"
+          ],
+          "gold_para_ids": [
+            40916,
+            40916,
+            40916
+          ],
+          "layer1": {
+            "semantics": "OR",
+            "hits": 176628,
+            "first_gold_rank": 1,
+            "doc_recall_at_50": true
+          },
+          "layer2": {
+            "status": "ok",
+            "semantics": "OR",
+            "hits": 176628,
+            "pool_size": 527,
+            "error": null,
+            "hit_any": true,
+            "hit_all": true,
+            "mrr": 1.0,
+            "point_hits": 3,
+            "point_total": 3,
+            "top5": [
+              {
+                "rank": 1,
+                "para_id": 40916,
+                "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+                "doc_rank": 1
+              },
+              {
+                "rank": 2,
+                "para_id": 40915,
+                "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+                "doc_rank": 1
+              },
+              {
+                "rank": 3,
+                "para_id": 3050807,
+                "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+                "doc_rank": 2
+              },
+              {
+                "rank": 4,
+                "para_id": 3050805,
+                "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+                "doc_rank": 2
+              },
+              {
+                "rank": 5,
+                "para_id": 2752882,
+                "sha1": "e2501a34072a017b4e7889afa1e9b30d5843d229",
+                "doc_rank": 3
+              }
+            ],
+            "point_diagnostics": [
+              {
+                "point_index": 1,
+                "point": "【招生条件】 1 、遵守国家法律、法规，品德端正，无不良嗜好，容貌端正；",
+                "span": {
+                  "para_id": 40916,
+                  "start": 413,
+                  "end": 449
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              },
+              {
+                "point_index": 2,
+                "point": "2 、高中及以上学历 ,16-24 周岁；",
+                "span": {
+                  "para_id": 40916,
+                  "start": 450,
+                  "end": 471
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              },
+              {
+                "point_index": 3,
+                "point": "3 、条件优秀者，可适当放宽学历要求。",
+                "span": {
+                  "para_id": 40916,
+                  "start": 472,
+                  "end": 491
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              }
+            ]
+          }
+        },
+        {
+          "qid": "dev-002",
+          "query": "中国人民大学商学院EMBA 2026年硕士复试的报到和抽签时间是怎么安排的？",
+          "gold_sha1": [
+            "04d806d25fec4bb9335304895bbd922d77f40be6"
+          ],
+          "gold_para_ids": [
+            2785481,
+            2785481,
+            2785481
+          ],
+          "layer1": {
+            "semantics": "OR",
+            "hits": 190349,
+            "first_gold_rank": 1,
+            "doc_recall_at_50": true
+          },
+          "layer2": {
+            "status": "ok",
+            "semantics": "OR",
+            "hits": 190349,
+            "pool_size": 643,
+            "error": null,
+            "hit_any": true,
+            "hit_all": true,
+            "mrr": 1.0,
+            "point_hits": 3,
+            "point_total": 3,
+            "top5": [
+              {
+                "rank": 1,
+                "para_id": 2785481,
+                "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+                "doc_rank": 1
+              },
+              {
+                "rank": 2,
+                "para_id": 3779524,
+                "sha1": "1b40ab252b0d1c56693075b3042fbe2547ac7808",
+                "doc_rank": 3
+              },
+              {
+                "rank": 3,
+                "para_id": 2785484,
+                "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+                "doc_rank": 1
+              },
+              {
+                "rank": 4,
+                "para_id": 3778559,
+                "sha1": "bce88005a04fbae429e1d5920c75de4b5b78cfa5",
+                "doc_rank": 2
+              },
+              {
+                "rank": 5,
+                "para_id": 3779526,
+                "sha1": "1b40ab252b0d1c56693075b3042fbe2547ac7808",
+                "doc_rank": 3
+              }
+            ],
+            "point_diagnostics": [
+              {
+                "point_index": 1,
+                "point": "（四）报到、抽签分组 复试考生应于2026年3月25日或3月26日（每天08时00分至08时30分或13时00分至13时30分），到达指定的地点进行线下报到（地点另行通知）。",
+                "span": {
+                  "para_id": 2785481,
+                  "start": 1800,
+                  "end": 1887
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              },
+              {
+                "point_index": 2,
+                "point": "报到时，考生应按照我院考务人员的指导，完成抽签，确定复试分组和复试顺序。",
+                "span": {
+                  "para_id": 2785481,
+                  "start": 1888,
+                  "end": 1924
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              },
+              {
+                "point_index": 3,
+                "point": "（五）复试过程安排 考生应按照我院通知的复试时间准时参加复试，无特殊原因未按照考务人员通知时间到场的， 迟到15分钟以上的视为放弃复试资格 。",
+                "span": {
+                  "para_id": 2785481,
+                  "start": 1925,
+                  "end": 1996
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              }
+            ]
+          }
+        },
+        {
+          "qid": "dev-003",
+          "query": "中国人民大学高瓴人工智能学院2022年优秀大学生夏令营的申请条件是什么？",
+          "gold_sha1": [
+            "060dc4adbf0111c294eece7c04e8ed3d41d53e8a"
+          ],
+          "gold_para_ids": [
+            2715235,
+            2715235,
+            2715235
+          ],
+          "layer1": {
+            "semantics": "OR",
+            "hits": 169780,
+            "first_gold_rank": 2,
+            "doc_recall_at_50": true
+          },
+          "layer2": {
+            "status": "ok",
+            "semantics": "OR",
+            "hits": 169780,
+            "pool_size": 290,
+            "error": null,
+            "hit_any": true,
+            "hit_all": true,
+            "mrr": 0.5,
+            "point_hits": 3,
+            "point_total": 3,
+            "top5": [
+              {
+                "rank": 1,
+                "para_id": 2715307,
+                "sha1": "19af1b7a81c92fd2683f49fefe9f4e4b0bfb0ad0",
+                "doc_rank": 3
+              },
+              {
+                "rank": 2,
+                "para_id": 2715235,
+                "sha1": "060dc4adbf0111c294eece7c04e8ed3d41d53e8a",
+                "doc_rank": 4
+              },
+              {
+                "rank": 3,
+                "para_id": 2715091,
+                "sha1": "18a4d1f72891b7882e10213e195285aa04a30637",
+                "doc_rank": 5
+              },
+              {
+                "rank": 4,
+                "para_id": 2714814,
+                "sha1": "9acad25c57f809bf3e2b779ba7c4620da41937ff",
+                "doc_rank": 1
+              },
+              {
+                "rank": 5,
+                "para_id": 2714955,
+                "sha1": "b000cb10be5db3a3736af61bbfb6b8cea41b1c53",
+                "doc_rank": 2
+              }
+            ],
+            "point_diagnostics": [
+              {
+                "point_index": 1,
+                "point": "1．申请人须是重点院校本科三年级在校生（2023年应届毕业生），其专业排名和综合素质排名均名列前茅。",
+                "span": {
+                  "para_id": 2715235,
+                  "start": 1717,
+                  "end": 1767
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              },
+              {
+                "point_index": 2,
+                "point": "2．申请人的国家英语六级考试成绩须达到426分以上。",
+                "span": {
+                  "para_id": 2715235,
+                  "start": 1768,
+                  "end": 1794
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              },
+              {
+                "point_index": 3,
+                "point": "3．在申请专业相关方面有浓厚兴趣，并有较强的研究潜力。",
+                "span": {
+                  "para_id": 2715235,
+                  "start": 1795,
+                  "end": 1822
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              }
+            ]
+          }
+        },
+        {
+          "qid": "dev-004",
+          "query": "劳动人事学院2026年学术型硕士复试各专业分别什么时候报到？",
+          "gold_sha1": [
+            "067fe82a1b9d0054046c28c7473d0aef8419298e"
+          ],
+          "gold_para_ids": [
+            2056203,
+            2056203,
+            2056203
+          ],
+          "layer1": {
+            "semantics": "OR",
+            "hits": 194986,
+            "first_gold_rank": 1,
+            "doc_recall_at_50": true
+          },
+          "layer2": {
+            "status": "ok",
+            "semantics": "OR",
+            "hits": 194986,
+            "pool_size": 437,
+            "error": null,
+            "hit_any": false,
+            "hit_all": false,
+            "mrr": 0.0,
+            "point_hits": 1,
+            "point_total": 3,
+            "top5": [
+              {
+                "rank": 1,
+                "para_id": 2056202,
+                "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+                "doc_rank": 1
+              },
+              {
+                "rank": 2,
+                "para_id": 2056201,
+                "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+                "doc_rank": 1
+              },
+              {
+                "rank": 3,
+                "para_id": 2056324,
+                "sha1": "69b403e40c9377de68faf4bd8a9d1cb409044aff",
+                "doc_rank": 4
+              },
+              {
+                "rank": 4,
+                "para_id": 2056611,
+                "sha1": "242f4f6e028c9674616a520ae7be23be015dd437",
+                "doc_rank": 2
+              },
+              {
+                "rank": 5,
+                "para_id": 2056342,
+                "sha1": "2b8acbe79fc2a14bcdf0398e29f14927cbb754f0",
+                "doc_rank": 3
+              }
+            ],
+            "point_diagnostics": [
+              {
+                "point_index": 1,
+                "point": "劳动经济学专业 3 月24日9:00-10:00 人力资源管理专业 3 月24日10:00-11:30 劳动关系专业 3 月24日11:30-12:30 社会保障专业 3 月24日12:30-14:00 报到时，考生应按照我院考务人员的指导，完成抽签，确定复试分组和复试顺序。",
+                "span": {
+                  "para_id": 2056203,
+                  "start": 1879,
+                  "end": 2025
+                },
+                "covered": false,
+                "method": null
+              },
+              {
+                "point_index": 2,
+                "point": "（五）复试过程安排 考生应按照我院通知的复试时间准时参加复试，无特殊原 因未按照考务人员通知时间到场的，迟到15分钟以上的视为放弃复试资格。",
+                "span": {
+                  "para_id": 2056203,
+                  "start": 2026,
+                  "end": 2096
+                },
+                "covered": false,
+                "method": null
+              },
+              {
+                "point_index": 3,
+                "point": "复试当天，我院安排值班电话（电话号码：010-62510320） ，考生遇到紧急情况，应提前与我院联系。",
+                "span": {
+                  "para_id": 2056203,
+                  "start": 2096,
+                  "end": 2148
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              }
+            ]
+          }
+        },
+        {
+          "qid": "dev-005",
+          "query": "统计与大数据研究院2026年硕士复试什么时候报到？",
+          "gold_sha1": [
+            "0839c9481c33062a3f5ae5efa98790c9867bf2ba"
+          ],
+          "gold_para_ids": [
+            567895,
+            567895,
+            567895
+          ],
+          "layer1": {
+            "semantics": "OR",
+            "hits": 198154,
+            "first_gold_rank": 2,
+            "doc_recall_at_50": true
+          },
+          "layer2": {
+            "status": "ok",
+            "semantics": "OR",
+            "hits": 198154,
+            "pool_size": 498,
+            "error": null,
+            "hit_any": true,
+            "hit_all": true,
+            "mrr": 0.5,
+            "point_hits": 3,
+            "point_total": 3,
+            "top5": [
+              {
+                "rank": 1,
+                "para_id": 2378294,
+                "sha1": "384b326a771db82bc099087795d748a37f979e5f",
+                "doc_rank": 1
+              },
+              {
+                "rank": 2,
+                "para_id": 567895,
+                "sha1": "0839c9481c33062a3f5ae5efa98790c9867bf2ba",
+                "doc_rank": 2
+              },
+              {
+                "rank": 3,
+                "para_id": 2378293,
+                "sha1": "384b326a771db82bc099087795d748a37f979e5f",
+                "doc_rank": 1
+              },
+              {
+                "rank": 4,
+                "para_id": 567893,
+                "sha1": "0839c9481c33062a3f5ae5efa98790c9867bf2ba",
+                "doc_rank": 2
+              },
+              {
+                "rank": 5,
+                "para_id": 2911695,
+                "sha1": "7a899a55344b74dc99517c52ff503c9ee16454f1",
+                "doc_rank": 3
+              }
+            ],
+            "point_diagnostics": [
+              {
+                "point_index": 1,
+                "point": "（四）报到、抽签分组 复试考生应于 2026年 3 月 27 日 9：00-10:00 到达指定的地点进行线下报到（地点另行通知）。",
+                "span": {
+                  "para_id": 567895,
+                  "start": 1969,
+                  "end": 2035
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              },
+              {
+                "point_index": 2,
+                "point": "报到时，考生应按照我院考务人员的指导，完成抽签，确定复试分组和复试顺序。",
+                "span": {
+                  "para_id": 567895,
+                  "start": 2036,
+                  "end": 2072
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              },
+              {
+                "point_index": 3,
+                "point": "（五）复试过程安排 考生应按照我院通知的复试时间准时参加复试，无特殊原因未按照考务人员通知时间到场的， 迟到15分钟以上的视为放弃复试资格 。",
+                "span": {
+                  "para_id": 567895,
+                  "start": 2073,
+                  "end": 2144
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              }
+            ]
+          }
+        },
+        {
+          "qid": "dev-006",
+          "query": "第二十六届中国专利奖北京地区申报材料的截止时间是什么时候？",
+          "gold_sha1": [
+            "007d317a137ab868fdcf676d638b81872c6e02fb"
+          ],
+          "gold_para_ids": [
+            1968041,
+            1968041,
+            1968041
+          ],
+          "layer1": {
+            "semantics": "OR",
+            "hits": 62978,
+            "first_gold_rank": 1,
+            "doc_recall_at_50": true
+          },
+          "layer2": {
+            "status": "ok",
+            "semantics": "OR",
+            "hits": 62978,
+            "pool_size": 260,
+            "error": null,
+            "hit_any": true,
+            "hit_all": true,
+            "mrr": 1.0,
+            "point_hits": 3,
+            "point_total": 3,
+            "top5": [
+              {
+                "rank": 1,
+                "para_id": 1968041,
+                "sha1": "007d317a137ab868fdcf676d638b81872c6e02fb",
+                "doc_rank": 1
+              },
+              {
+                "rank": 2,
+                "para_id": 1970387,
+                "sha1": "5b979cf58ac081f525cb32c9276a02f769355bb4",
+                "doc_rank": 2
+              },
+              {
+                "rank": 3,
+                "para_id": 1970388,
+                "sha1": "5b979cf58ac081f525cb32c9276a02f769355bb4",
+                "doc_rank": 2
+              },
+              {
+                "rank": 4,
+                "para_id": 1968034,
+                "sha1": "007d317a137ab868fdcf676d638b81872c6e02fb",
+                "doc_rank": 1
+              },
+              {
+                "rank": 5,
+                "para_id": 1969787,
+                "sha1": "0922776e3573c711b9afd9cad4c4c9fb455b2806",
+                "doc_rank": 3
+              }
+            ],
+            "point_diagnostics": [
+              {
+                "point_index": 1,
+                "point": "1.报送时间 北京地区中国专利奖申报材料受理截止日期为 2025年12月5日 （以快递寄出日为准）。",
+                "span": {
+                  "para_id": 1968041,
+                  "start": 2625,
+                  "end": 2675
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              },
+              {
+                "point_index": 2,
+                "point": "逾期申报、材料不符合要求以及未在截止日期内补正或更正的申报项目，不予受理。",
+                "span": {
+                  "para_id": 1968041,
+                  "start": 2676,
+                  "end": 2713
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              },
+              {
+                "point_index": 3,
+                "point": "2.报送方式 具体报送方式请关注北京市知识产权局官网发布的正式通知。",
+                "span": {
+                  "para_id": 1968041,
+                  "start": 2714,
+                  "end": 2748
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              }
+            ]
+          }
+        },
+        {
+          "qid": "dev-007",
+          "query": "2025-2026学年秋季学期同等学力人员申请硕士学位题库课程考试的考点监督举报电话是多少？",
+          "gold_sha1": [
+            "00bd8ea62afc666c37fde970729014edc8bd75e0"
+          ],
+          "gold_para_ids": [
+            343115,
+            343115,
+            -3
+          ],
+          "layer1": {
+            "semantics": "OR",
+            "hits": 169834,
+            "first_gold_rank": 2,
+            "doc_recall_at_50": true
+          },
+          "layer2": {
+            "status": "ok",
+            "semantics": "OR",
+            "hits": 169834,
+            "pool_size": 219,
+            "error": null,
+            "hit_any": true,
+            "hit_all": false,
+            "mrr": 0.5,
+            "point_hits": 2,
+            "point_total": 3,
+            "top5": [
+              {
+                "rank": 1,
+                "para_id": 411936,
+                "sha1": "1ae4c05954de647ee267310d974c0f9dd0331531",
+                "doc_rank": 1
+              },
+              {
+                "rank": 2,
+                "para_id": 343115,
+                "sha1": "00bd8ea62afc666c37fde970729014edc8bd75e0",
+                "doc_rank": 2
+              },
+              {
+                "rank": 3,
+                "para_id": 343128,
+                "sha1": "25c8d0928552e2c964765adc43eb73a04716120f",
+                "doc_rank": 3
+              },
+              {
+                "rank": 4,
+                "para_id": 2903111,
+                "sha1": "6cd5e22c2ed69836ea77dfff96e629fcc6042f20",
+                "doc_rank": 4
+              },
+              {
+                "rank": 5,
+                "para_id": 343116,
+                "sha1": "00bd8ea62afc666c37fde970729014edc8bd75e0",
+                "doc_rank": 2
+              }
+            ],
+            "point_diagnostics": [
+              {
+                "point_index": 1,
+                "point": "4.考点监督举报电话：010-62511054。",
+                "span": {
+                  "para_id": 343115,
+                  "start": 1135,
+                  "end": 1159
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              },
+              {
+                "point_index": 2,
+                "point": "祝全体考生考试顺利！",
+                "span": {
+                  "para_id": 343115,
+                  "start": 1160,
+                  "end": 1170
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              },
+              {
+                "point_index": 3,
+                "point": "中国人民大学研究生院 2025年10月 附件【 附件1：考场规则.docx 】已下载 次 附件【 附件2：研究生院关于同等学力人员申请硕士学位题库课程考试违规处理实施细则.pdf 】已下载 次 分享： 北京市海淀区中关村大街59号 院长信箱：yjsyleader@ruc.edu.cn 网站地图 丨 法律声明 丨 联系地址 Copyright © 2005-2023 RUC.EDU.CN  京公网安备110402430004号  京ICP备05066828号-1 top",
+                "span": null,
+                "covered": false,
+                "method": null
+              }
+            ]
+          }
+        },
+        {
+          "qid": "dev-008",
+          "query": "第三届“中科杯”全国软件设计大赛的报名流程是什么？",
+          "gold_sha1": [
+            "0132591e94fdd2e49d548fa21a15cbeddcbe26e8"
+          ],
+          "gold_para_ids": [
+            412929,
+            412929,
+            412929
+          ],
+          "layer1": {
+            "semantics": "OR",
+            "hits": 151617,
+            "first_gold_rank": 1,
+            "doc_recall_at_50": true
+          },
+          "layer2": {
+            "status": "ok",
+            "semantics": "OR",
+            "hits": 151617,
+            "pool_size": 274,
+            "error": null,
+            "hit_any": true,
+            "hit_all": true,
+            "mrr": 1.0,
+            "point_hits": 3,
+            "point_total": 3,
+            "top5": [
+              {
+                "rank": 1,
+                "para_id": 412929,
+                "sha1": "0132591e94fdd2e49d548fa21a15cbeddcbe26e8",
+                "doc_rank": 1
+              },
+              {
+                "rank": 2,
+                "para_id": 419193,
+                "sha1": "b5b645ba8966752f4f520c5ef9e9b86619b5a1a0",
+                "doc_rank": 2
+              },
+              {
+                "rank": 3,
+                "para_id": 412931,
+                "sha1": "0132591e94fdd2e49d548fa21a15cbeddcbe26e8",
+                "doc_rank": 1
+              },
+              {
+                "rank": 4,
+                "para_id": 409740,
+                "sha1": "bc4cbe243004ade1b5c3f0bc65974d08fbb70ef2",
+                "doc_rank": 3
+              },
+              {
+                "rank": 5,
+                "para_id": 419192,
+                "sha1": "b5b645ba8966752f4f520c5ef9e9b86619b5a1a0",
+                "doc_rank": 2
+              }
+            ],
+            "point_diagnostics": [
+              {
+                "point_index": 1,
+                "point": "二、大赛流程 注册报名: 2013年4月26日0时至6月15日24时，大陆和港澳台地区的在校青年学生可自由组队参加大赛（每队最多由3人组成），登陆大赛官方网站（http://cscup.iscas.ac.cn）在线报名。",
+                "span": {
+                  "para_id": 412929,
+                  "start": 363,
+                  "end": 473
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              },
+              {
+                "point_index": 2,
+                "point": "中期报告：2013 年7月15日前大赛参赛队伍需向大赛组委会提交中期报告，以便组委会对各支参赛队伍的工作进行跟踪、监督和指导。",
+                "span": {
+                  "para_id": 412929,
+                  "start": 474,
+                  "end": 537
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              },
+              {
+                "point_index": 3,
+                "point": "作品提交：2013年8月31日前各支参赛队伍需向大赛组委会提交参赛作品终稿，包括可执行程序、源代码、作品演示视频以及相关文档（如软件过程相关文档、用户说明书等）。",
+                "span": {
+                  "para_id": 412929,
+                  "start": 538,
+                  "end": 619
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              }
+            ]
+          }
+        },
+        {
+          "qid": "dev-009",
+          "query": "2024年秋季第二批校级境外交换学习项目及港澳地区高校交换项目的面试地点在哪里？",
+          "gold_sha1": [
+            "01722fe731c591643b29add464dd731e9eb18308"
+          ],
+          "gold_para_ids": [
+            619052,
+            619052,
+            -3
+          ],
+          "layer1": {
+            "semantics": "OR",
+            "hits": 154606,
+            "first_gold_rank": 2,
+            "doc_recall_at_50": true
+          },
+          "layer2": {
+            "status": "ok",
+            "semantics": "OR",
+            "hits": 154606,
+            "pool_size": 237,
+            "error": null,
+            "hit_any": true,
+            "hit_all": false,
+            "mrr": 0.5,
+            "point_hits": 2,
+            "point_total": 3,
+            "top5": [
+              {
+                "rank": 1,
+                "para_id": 614496,
+                "sha1": "bf3790ebe02e03eaebcb3ec933cdb44f1a81b481",
+                "doc_rank": 1
+              },
+              {
+                "rank": 2,
+                "para_id": 619052,
+                "sha1": "01722fe731c591643b29add464dd731e9eb18308",
+                "doc_rank": 2
+              },
+              {
+                "rank": 3,
+                "para_id": 614498,
+                "sha1": "bf3790ebe02e03eaebcb3ec933cdb44f1a81b481",
+                "doc_rank": 1
+              },
+              {
+                "rank": 4,
+                "para_id": 619054,
+                "sha1": "01722fe731c591643b29add464dd731e9eb18308",
+                "doc_rank": 2
+              },
+              {
+                "rank": 5,
+                "para_id": 614698,
+                "sha1": "d5f283a6234008b3a3d14dffb1702a500cf93466",
+                "doc_rank": 6
+              }
+            ],
+            "point_diagnostics": [
+              {
+                "point_index": 1,
+                "point": "二、面试地点：立德楼 912",
+                "span": {
+                  "para_id": 619052,
+                  "start": 117,
+                  "end": 131
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              },
+              {
+                "point_index": 2,
+                "point": "三、候场地点：立德楼 910",
+                "span": {
+                  "para_id": 619052,
+                  "start": 132,
+                  "end": 146
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              },
+              {
+                "point_index": 3,
+                "point": "四、面试名单及具体面试时间： 面试时间 学号 姓名 第一组 14:30-14:45 2022***782 张珮瑶 2022***144 娄静远 2022***983 王一多 2022***435 陈冠羽 2022***372 胡熙媛 第二组 14:45-15:00 2022***239 郑麒桐 2022***034 张涵宇 2022***205 张田野 2021***775 梁君瑜 2022***249 任荣筝 第三组 15:00-15:15 2022***067 李彦恒 2022***805 阿燕 · 阿依等 2022***159 唐寅钦 2023***213 任虹宇 2020***292 倪贝丫 第四组 15:15-15:30 2022***218 林依辰 2022***802 胡芯瑜 2022***389 路思齐 2022***619 周乐淳 2022***792 简涛 2022***062 楚雅淇 第五组 15:30-15:45 2022***752 孟芷卉 2021***073 石雨函 2021***477 张泗杭 2021***732 姚添予 2022***131 高兰丫 2021***335 王雨菁 第六组 15:45-16:00 2021***149 林 铧 2022***598 柳智炀 2023***011 林芝勤 2021***048 向婧奕 第七组 16:00-16:15 2021***792 刘斯婕 2021***025 潘田奕飏 2021***825 沈慕文 2022***056 刘雨涵 请携带学生证或 一 卡通参加面试，并至少提前 10 分钟到达候场地点签到，候场 期间 及面试结束后请保持安静。",
+                "span": null,
+                "covered": false,
+                "method": null
+              }
+            ]
+          }
+        },
+        {
+          "qid": "dev-010",
+          "query": "2017级英语口译专业培养方案的公共课和必修课学分要求是什么？",
+          "gold_sha1": [
+            "025cce45d528f8c1ecf161d357b7a84fbca4649d"
+          ],
+          "gold_para_ids": [
+            303739,
+            303739,
+            303739
+          ],
+          "layer1": {
+            "semantics": "OR",
+            "hits": 154493,
+            "first_gold_rank": 1,
+            "doc_recall_at_50": true
+          },
+          "layer2": {
+            "status": "ok",
+            "semantics": "OR",
+            "hits": 154493,
+            "pool_size": 610,
+            "error": null,
+            "hit_any": true,
+            "hit_all": true,
+            "mrr": 0.5,
+            "point_hits": 3,
+            "point_total": 3,
+            "top5": [
+              {
+                "rank": 1,
+                "para_id": 303736,
+                "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+                "doc_rank": 1
+              },
+              {
+                "rank": 2,
+                "para_id": 303739,
+                "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+                "doc_rank": 1
+              },
+              {
+                "rank": 3,
+                "para_id": 303766,
+                "sha1": "211778cf87e221dcc9c3be99319744c34bd9b64d",
+                "doc_rank": 2
+              },
+              {
+                "rank": 4,
+                "para_id": 303769,
+                "sha1": "211778cf87e221dcc9c3be99319744c34bd9b64d",
+                "doc_rank": 2
+              },
+              {
+                "rank": 5,
+                "para_id": 303785,
+                "sha1": "652ae3c05ca02553fa23bba5b126dcc3ea61ea16",
+                "doc_rank": 3
+              }
+            ],
+            "point_diagnostics": [
+              {
+                "point_index": 1,
+                "point": "1、公共课（3学分） (1)政治理论课 中国特色社会主义理论与实践研究 2学分 1学期 (The Theories and Practice of Socialism with Chinese Characteristic) 马克思主义与社会科学方法论 1学分 1学期 (Marxism and method social sciences) (2)第一外国语",
+                "span": {
+                  "para_id": 303739,
+                  "start": 1099,
+                  "end": 1302
+                },
+                "covered": true,
+                "method": "gold_span_para"
+              },
+              {
+                "point_index": 2,
+                "point": "2、必修课（23学分） 交替传译I 4学分 1学期 (Consecutive Interpreting I) (本课程主要培养学生在两种语言之间的快速转换能力和反应能力。",
+                "span": {
+                  "para_id": 303739,
+                  "start": 1312,
+                  "end": 1404
+                },
+                "covered": true,
+                "method": "gold_span_para"
+              },
+              {
+                "point_index": 3,
+                "point": "通过大量专题训练培养学生的逻辑思维能力和语言表达能力，并着重培养和训练学生的语义分析能力、听力理解能力和短期记忆能力，使他们初步具备英汉交替传译的基本技巧及能力。",
+                "span": {
+                  "para_id": 303739,
+                  "start": 1404,
+                  "end": 1485
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              }
+            ]
+          }
+        },
+        {
+          "qid": "dev-011",
+          "query": "2023-2024学年秋季学期重修、补修等特殊类型选课的时间是怎么安排的？",
+          "gold_sha1": [
+            "042f8365d9878a2a79347fc7d0ca81897c1af9cd"
+          ],
+          "gold_para_ids": [
+            -1,
+            619599,
+            619599
+          ],
+          "layer1": {
+            "semantics": "OR",
+            "hits": 179544,
+            "first_gold_rank": 4,
+            "doc_recall_at_50": true
+          },
+          "layer2": {
+            "status": "ok",
+            "semantics": "OR",
+            "hits": 179544,
+            "pool_size": 423,
+            "error": null,
+            "hit_any": false,
+            "hit_all": false,
+            "mrr": 0.0,
+            "point_hits": 0,
+            "point_total": 3,
+            "top5": [
+              {
+                "rank": 1,
+                "para_id": 617739,
+                "sha1": "e32b580fc0fa937eec3cf298d490307111874ead",
+                "doc_rank": 1
+              },
+              {
+                "rank": 2,
+                "para_id": 619820,
+                "sha1": "2f5ff6791a5410e83a2ab949c7634a4eefc9b968",
+                "doc_rank": 2
+              },
+              {
+                "rank": 3,
+                "para_id": 618045,
+                "sha1": "bf2b0cf4c4af749f499ea43730a376fa7653c820",
+                "doc_rank": 3
+              },
+              {
+                "rank": 4,
+                "para_id": 619598,
+                "sha1": "042f8365d9878a2a79347fc7d0ca81897c1af9cd",
+                "doc_rank": 4
+              },
+              {
+                "rank": 5,
+                "para_id": 617740,
+                "sha1": "e32b580fc0fa937eec3cf298d490307111874ead",
+                "doc_rank": 1
+              }
+            ],
+            "point_diagnostics": [
+              {
+                "point_index": 1,
+                "point": "1.重修、补修、数学分层改选、结业 生 选退课 第一阶段(不含2023级新生课程） 选课时间： 9 月 5 日 15 :00 - 9 月 15 日17:00 退课时间：9月 5 日 15 :00 - 9月 23 日17:00 （ 其中9月22日退课暂停一天）",
+                "span": null,
+                "covered": false,
+                "method": null
+              },
+              {
+                "point_index": 2,
+                "point": "2.重修、补修、数学分层改选、结业生选退课第二时段（202 3 级新生课程） 选课时间：9月 23 日9:00 - 9月 25 日17:00 退课时间：9月 23 日9:00 - 9月 29 日17:00 需要重修、补修202 3 级新生课程 以及需要选择2023级新生课程双选认证课堂 的同学可在本时间段内选课。",
+                "span": {
+                  "para_id": 619599,
+                  "start": 266,
+                  "end": 423
+                },
+                "covered": false,
+                "method": null
+              },
+              {
+                "point_index": 3,
+                "point": "请注意：本阶段仅对新生课程进行选退课，其他年级课程退课操作需要在2 3 日17:00前完成。",
+                "span": {
+                  "para_id": 619599,
+                  "start": 423,
+                  "end": 469
+                },
+                "covered": false,
+                "method": null
+              }
+            ]
+          }
+        },
+        {
+          "qid": "dev-012",
+          "query": "2017级日语语言文学（日语语言学）专业培养方案的公共课学分要求是什么？",
+          "gold_sha1": [
+            "064a3bbf4f8312404722a81a7a3c3d0e337f721d"
+          ],
+          "gold_para_ids": [
+            303844,
+            303844,
+            303844
+          ],
+          "layer1": {
+            "semantics": "OR",
+            "hits": 149155,
+            "first_gold_rank": 1,
+            "doc_recall_at_50": true
+          },
+          "layer2": {
+            "status": "ok",
+            "semantics": "OR",
+            "hits": 149155,
+            "pool_size": 447,
+            "error": null,
+            "hit_any": true,
+            "hit_all": true,
+            "mrr": 0.5,
+            "point_hits": 3,
+            "point_total": 3,
+            "top5": [
+              {
+                "rank": 1,
+                "para_id": 303841,
+                "sha1": "064a3bbf4f8312404722a81a7a3c3d0e337f721d",
+                "doc_rank": 1
+              },
+              {
+                "rank": 2,
+                "para_id": 303844,
+                "sha1": "064a3bbf4f8312404722a81a7a3c3d0e337f721d",
+                "doc_rank": 1
+              },
+              {
+                "rank": 3,
+                "para_id": 303937,
+                "sha1": "6406937e85157075225b4fc22858f85e67de12d6",
+                "doc_rank": 2
+              },
+              {
+                "rank": 4,
+                "para_id": 303933,
+                "sha1": "6406937e85157075225b4fc22858f85e67de12d6",
+                "doc_rank": 2
+              },
+              {
+                "rank": 5,
+                "para_id": 303304,
+                "sha1": "249a883a441b9f4396b82f53a68b8a224835a5f9",
+                "doc_rank": 4
+              }
+            ],
+            "point_diagnostics": [
+              {
+                "point_index": 1,
+                "point": "1、公共课（6学分） (1)政治理论课 中国特色社会主义理论与实践研究 2学分 PUM505 1学期 (Research on the Theories and Practice of Socialism with Chinese Characteristics) 自然 辨证法 概论 1学分 PUP504 2学期 (Introduction to Dialectics of Nature) 马克思主义与社会科学方法论 1学分 PUP505 2学期 (Marxism and Methods of Social Sciences) (2)第一外国语 语言基础 3学分 PUF500 1学期 (Foreign Language)",
+                "span": {
+                  "para_id": 303844,
+                  "start": 812,
+                  "end": 1168
+                },
+                "covered": true,
+                "method": "gold_span_para"
+              },
+              {
+                "point_index": 2,
+                "point": "2、方法课（4学分） 跨学科文化研究方法论 2学分 ENG501 1学期 (Introduction to Transdisciplinary Cultural Studies) (本课程分为“理论与方法”和“批评与实践”两大部分，第一部分讨论文化的概念、研究范式、问题与方法；",
+                "span": {
+                  "para_id": 303844,
+                  "start": 1169,
+                  "end": 1314
+                },
+                "covered": true,
+                "method": "gold_span_para"
+              },
+              {
+                "point_index": 3,
+                "point": "第二部分讨论文化研究的批评与实践。",
+                "span": {
+                  "para_id": 303844,
+                  "start": 1314,
+                  "end": 1331
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              }
+            ]
+          }
+        },
+        {
+          "qid": "dev-013",
+          "query": "2016级俄语语言文学（俄罗斯文学与文化）专业培养方案的公共课学分要求是什么？",
+          "gold_sha1": [
+            "0b22336cdfbbbd2bd11af0a676c91eacb542b1b3"
+          ],
+          "gold_para_ids": [
+            303980,
+            303980,
+            303980
+          ],
+          "layer1": {
+            "semantics": "OR",
+            "hits": 172604,
+            "first_gold_rank": 1,
+            "doc_recall_at_50": true
+          },
+          "layer2": {
+            "status": "ok",
+            "semantics": "OR",
+            "hits": 172604,
+            "pool_size": 455,
+            "error": null,
+            "hit_any": false,
+            "hit_all": false,
+            "mrr": 0.0,
+            "point_hits": 0,
+            "point_total": 3,
+            "top5": [
+              {
+                "rank": 1,
+                "para_id": 303981,
+                "sha1": "0b22336cdfbbbd2bd11af0a676c91eacb542b1b3",
+                "doc_rank": 1
+              },
+              {
+                "rank": 2,
+                "para_id": 303983,
+                "sha1": "0b22336cdfbbbd2bd11af0a676c91eacb542b1b3",
+                "doc_rank": 1
+              },
+              {
+                "rank": 3,
+                "para_id": 303945,
+                "sha1": "1eed601245d5a4ecb659f77df10e66e3e3a3b113",
+                "doc_rank": 2
+              },
+              {
+                "rank": 4,
+                "para_id": 303944,
+                "sha1": "1eed601245d5a4ecb659f77df10e66e3e3a3b113",
+                "doc_rank": 2
+              },
+              {
+                "rank": 5,
+                "para_id": 303926,
+                "sha1": "2950cde13aa24724ceedf509666cbb77845a713b",
+                "doc_rank": 3
+              }
+            ],
+            "point_diagnostics": [
+              {
+                "point_index": 1,
+                "point": "1、公共课（6学分） (1)政治理论课 中国特色社会主义理论与实践研究 2学分 PUM505 1学期 (Research on the Theories and Practice of Socialism with Chinese Characteristics) 自然 辨证法 概论 1学分 PUP504 2学期 (Introduction to Dialectics of Nature) 马克思主义与社会科学方法论 1学分 PUP505 2学期 (Marxism and Method of Social Sciences) (2)第一外国语 语言基础 3学分 PUF500 1学期 (Foreign Language)",
+                "span": {
+                  "para_id": 303980,
+                  "start": 824,
+                  "end": 1179
+                },
+                "covered": false,
+                "method": null
+              },
+              {
+                "point_index": 2,
+                "point": "2、方法课（4学分） 跨学科文化研究方法论 2学分 ENG501 1学期 (Introduction to Cultural Studies) (本课程分为“理论与方法”和“批评与实践”两大部分，第一部分讨论文化的概念、研究范式、问题与方法；",
+                "span": {
+                  "para_id": 303980,
+                  "start": 1180,
+                  "end": 1307
+                },
+                "covered": false,
+                "method": null
+              },
+              {
+                "point_index": 3,
+                "point": "第二部分讨论文化研究的批评与实践。",
+                "span": {
+                  "para_id": 303980,
+                  "start": 1307,
+                  "end": 1324
+                },
+                "covered": false,
+                "method": null
+              }
+            ]
+          }
+        },
+        {
+          "qid": "dev-014",
+          "query": "2017级高等教育学专业硕士培养方案的公共课学分要求是什么？",
+          "gold_sha1": [
+            "22d847433b19d6a7fdebe1a407c5d9bbba3371ef"
+          ],
+          "gold_para_ids": [
+            2331862,
+            2331862,
+            2331862
+          ],
+          "layer1": {
+            "semantics": "OR",
+            "hits": 195864,
+            "first_gold_rank": 1,
+            "doc_recall_at_50": true
+          },
+          "layer2": {
+            "status": "ok",
+            "semantics": "OR",
+            "hits": 195864,
+            "pool_size": 584,
+            "error": null,
+            "hit_any": true,
+            "hit_all": true,
+            "mrr": 0.5,
+            "point_hits": 3,
+            "point_total": 3,
+            "top5": [
+              {
+                "rank": 1,
+                "para_id": 2331865,
+                "sha1": "22d847433b19d6a7fdebe1a407c5d9bbba3371ef",
+                "doc_rank": 1
+              },
+              {
+                "rank": 2,
+                "para_id": 2331862,
+                "sha1": "22d847433b19d6a7fdebe1a407c5d9bbba3371ef",
+                "doc_rank": 1
+              },
+              {
+                "rank": 3,
+                "para_id": 2331950,
+                "sha1": "f78372071ae19203ed8fcbded5fb3cc3f09eeb07",
+                "doc_rank": 6
+              },
+              {
+                "rank": 4,
+                "para_id": 2331847,
+                "sha1": "e8a062f0215a30407ef4e0286a2ef5b497c91814",
+                "doc_rank": 2
+              },
+              {
+                "rank": 5,
+                "para_id": 2331854,
+                "sha1": "e8a062f0215a30407ef4e0286a2ef5b497c91814",
+                "doc_rank": 2
+              }
+            ],
+            "point_diagnostics": [
+              {
+                "point_index": 1,
+                "point": "1、公共课（6学分） (1)政治理论课 中国特色社会主义理论与实践研究\t2学分\tPUM505\t1学期 (Research on the Theories and Practice of Socialism with Chinese Characteristic) 自然辨证法概论\t1学分\tPUP504\t1学期 (Introduction of dialectics of nature) 马克思主义与社会科学方法论\t1学分\tPUP505\t1学期 (Marxism and method social sciences) (2)第一外国语 语言基础\t3学分\tPUF500\t1学期 (Foreign Language)",
+                "span": {
+                  "para_id": 2331862,
+                  "start": 656,
+                  "end": 963
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              },
+              {
+                "point_index": 2,
+                "point": "2、方法课（4学分） 质的研究方法\t2学分\tEAP501\t2学期 (Qualitative Methods) (本课程将介绍质的研究方法之理论基础，以及其中各具体方法，如：行动研究、叙事研究、人种志及历史比较法。",
+                "span": {
+                  "para_id": 2331862,
+                  "start": 964,
+                  "end": 1070
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              },
+              {
+                "point_index": 3,
+                "point": ") 教育调查与实验\t2学分\tEAP502\t2学期 (Surveys and experiments of Education) (结合教育实践和与研究的实际介绍教育调查、教育实践的基本知识、基本方法、基本经验，并用案例详加说明，教育调查和教育实验是教育研究和实践的基本方法和重要基础。",
+                "span": {
+                  "para_id": 2331862,
+                  "start": 1070,
+                  "end": 1212
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              }
+            ]
+          }
+        },
+        {
+          "qid": "dev-015",
+          "query": "艺术学院2025年接收推免生的报名方式是什么？",
+          "gold_sha1": [
+            "00458669b7411c854b9016261c186b14a7d0248e"
+          ],
+          "gold_para_ids": [
+            44291,
+            44291,
+            44291
+          ],
+          "layer1": {
+            "semantics": "OR",
+            "hits": 162803,
+            "first_gold_rank": 5,
+            "doc_recall_at_50": true
+          },
+          "layer2": {
+            "status": "ok",
+            "semantics": "OR",
+            "hits": 162803,
+            "pool_size": 384,
+            "error": null,
+            "hit_any": true,
+            "hit_all": true,
+            "mrr": 0.25,
+            "point_hits": 3,
+            "point_total": 3,
+            "top5": [
+              {
+                "rank": 1,
+                "para_id": 40757,
+                "sha1": "40b84a26bb04a4294937f02400f95fd80d75629b",
+                "doc_rank": 2
+              },
+              {
+                "rank": 2,
+                "para_id": 41649,
+                "sha1": "696f6f4db349c4c9a2376edd6c98fed6c275bdb6",
+                "doc_rank": 3
+              },
+              {
+                "rank": 3,
+                "para_id": 44006,
+                "sha1": "ad5cb21cd649a3a9984c0f7c071018241ae0b71c",
+                "doc_rank": 1
+              },
+              {
+                "rank": 4,
+                "para_id": 44291,
+                "sha1": "00458669b7411c854b9016261c186b14a7d0248e",
+                "doc_rank": 5
+              },
+              {
+                "rank": 5,
+                "para_id": 44007,
+                "sha1": "ad5cb21cd649a3a9984c0f7c071018241ae0b71c",
+                "doc_rank": 1
+              }
+            ],
+            "point_diagnostics": [
+              {
+                "point_index": 1,
+                "point": "（一）申请方式 申请人须按教育部规定，并在我院规定的时间内，在我校推免生信息采集系统（具体安排及填报方式见各学院网站通知）和教育部“全国推荐免试攻读研究生信息公开暨管 理 服 务 系 统 ” （ 以 下 简 称 “ 推 免 服 务 系 统 ” ， 网址:http://yz.chsi.com.cn/tm）两个平台填报报考信息，完成网上报名、缴纳复试费，两个平台填报的信息应当一致。",
+                "span": {
+                  "para_id": 44291,
+                  "start": 1107,
+                  "end": 1297
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              },
+              {
+                "point_index": 2,
+                "point": "系统开通和填报时间由我院另行通知，请申请人及时关注我校研究生招生网、微信订阅号以及各院系网站通知。",
+                "span": {
+                  "para_id": 44291,
+                  "start": 1297,
+                  "end": 1346
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              },
+              {
+                "point_index": 3,
+                "point": "（二）复试办法及要求",
+                "span": {
+                  "para_id": 44291,
+                  "start": 1347,
+                  "end": 1357
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              }
+            ]
+          }
+        },
+        {
+          "qid": "dev-016",
+          "query": "信息学院图灵计算机拔尖班（2024）的选拔对象是哪些人？",
+          "gold_sha1": [
+            "00bdfe1ed4f4d76bd4167e27bf463149ef88ccf6"
+          ],
+          "gold_para_ids": [
+            410696,
+            410696,
+            410696
+          ],
+          "layer1": {
+            "semantics": "OR",
+            "hits": 153880,
+            "first_gold_rank": 1,
+            "doc_recall_at_50": true
+          },
+          "layer2": {
+            "status": "ok",
+            "semantics": "OR",
+            "hits": 153880,
+            "pool_size": 292,
+            "error": null,
+            "hit_any": true,
+            "hit_all": true,
+            "mrr": 1.0,
+            "point_hits": 3,
+            "point_total": 3,
+            "top5": [
+              {
+                "rank": 1,
+                "para_id": 410696,
+                "sha1": "00bdfe1ed4f4d76bd4167e27bf463149ef88ccf6",
+                "doc_rank": 1
+              },
+              {
+                "rank": 2,
+                "para_id": 410693,
+                "sha1": "00bdfe1ed4f4d76bd4167e27bf463149ef88ccf6",
+                "doc_rank": 1
+              },
+              {
+                "rank": 3,
+                "para_id": 418269,
+                "sha1": "59f4752135aeaaee8cd63758bfc7c1cbec31cef2",
+                "doc_rank": 2
+              },
+              {
+                "rank": 4,
+                "para_id": 418266,
+                "sha1": "59f4752135aeaaee8cd63758bfc7c1cbec31cef2",
+                "doc_rank": 2
+              },
+              {
+                "rank": 5,
+                "para_id": 411324,
+                "sha1": "d68cb8d107a70a0f141b50cc2344b981d5278699",
+                "doc_rank": 15
+              }
+            ],
+            "point_diagnostics": [
+              {
+                "point_index": 1,
+                "point": "1. 选拔对象为2024级全校本科新生（非高考改革省份新生限理科生）。",
+                "span": {
+                  "para_id": 410696,
+                  "start": 855,
+                  "end": 890
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              },
+              {
+                "point_index": 2,
+                "point": "2. 在高考录取时明确有专业调整限制的新生，申请本项目时要符合高考录取相关要求。",
+                "span": {
+                  "para_id": 410696,
+                  "start": 891,
+                  "end": 931
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              },
+              {
+                "point_index": 3,
+                "point": "3. 图灵实验班的同学未来会接受大量的编程和思维训练，要求学生要有积极的学习态度，具有较强的创新意识和创造力。",
+                "span": {
+                  "para_id": 410696,
+                  "start": 932,
+                  "end": 987
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              }
+            ]
+          }
+        },
+        {
+          "qid": "dev-017",
+          "query": "在职女职工特殊疾病互助保障活动怎么办理？",
+          "gold_sha1": [
+            "2482a8e585f5acf2825f9d877960fed999847075"
+          ],
+          "gold_para_ids": [
+            332573,
+            332573,
+            332574
+          ],
+          "layer1": {
+            "semantics": "OR",
+            "hits": 179152,
+            "first_gold_rank": 1,
+            "doc_recall_at_50": true
+          },
+          "layer2": {
+            "status": "ok",
+            "semantics": "OR",
+            "hits": 179152,
+            "pool_size": 268,
+            "error": null,
+            "hit_any": true,
+            "hit_all": false,
+            "mrr": 0.5,
+            "point_hits": 2,
+            "point_total": 3,
+            "top5": [
+              {
+                "rank": 1,
+                "para_id": 332572,
+                "sha1": "2482a8e585f5acf2825f9d877960fed999847075",
+                "doc_rank": 1
+              },
+              {
+                "rank": 2,
+                "para_id": 332573,
+                "sha1": "2482a8e585f5acf2825f9d877960fed999847075",
+                "doc_rank": 1
+              },
+              {
+                "rank": 3,
+                "para_id": 338527,
+                "sha1": "2167eee7cff2d3a355b24054ae6d9c04c09ee50f",
+                "doc_rank": 2
+              },
+              {
+                "rank": 4,
+                "para_id": 339998,
+                "sha1": "20a2892c6ea7edcead60f6e30b6c79a4d942bbd8",
+                "doc_rank": 4
+              },
+              {
+                "rank": 5,
+                "para_id": 339522,
+                "sha1": "02768a8c3404fe8eba179259e6bae899ce571851",
+                "doc_rank": 6
+              }
+            ],
+            "point_diagnostics": [
+              {
+                "point_index": 1,
+                "point": "对已参加活动的单位，本保障期内新增人员参加活动原则上将在下一保障期本单位续保时统一办理。",
+                "span": {
+                  "para_id": 332573,
+                  "start": 677,
+                  "end": 721
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              },
+              {
+                "point_index": 2,
+                "point": "参加本活动，同一单位必须同等份数。",
+                "span": {
+                  "para_id": 332573,
+                  "start": 721,
+                  "end": 738
+                },
+                "covered": true,
+                "method": "key_point_substring"
+              },
+              {
+                "point_index": 3,
+                "point": "5.参加本活动的会员在约定生效的互助保障期开始之日起，执行60日（含本数，下同）的观察期。",
+                "span": {
+                  "para_id": 332574,
+                  "start": 739,
+                  "end": 784
+                },
+                "covered": false,
+                "method": null
+              }
+            ]
+          }
+        },
+        {
+          "qid": "dev-018",
+          "query": "以同等学力申请硕士学位，课程考试有什么要求？",
+          "gold_sha1": [
+            "25b3d48a813df2eeeb57c78e6479e5c3e7833cfb"
+          ],
+          "gold_para_ids": [
+            2901871,
+            2901871,
+            2901871
+          ],
+          "layer1": {
+            "semantics": "AND",
+            "hits": ">=10",
+            "first_gold_rank": null,
+            "doc_recall_at_50": false
+          },
+          "layer2": {
+            "status": "ok",
+            "semantics": "AND",
+            "hits": ">=10",
+            "pool_size": 473,
+            "error": null,
+            "hit_any": false,
+            "hit_all": false,
+            "mrr": 0.0,
+            "point_hits": 0,
+            "point_total": 3,
+            "top5": [
+              {
+                "rank": 1,
+                "para_id": 3820857,
+                "sha1": "5927c77f18936d5bfa2ed6144337026d21a6c127",
+                "doc_rank": 6
+              },
+              {
+                "rank": 2,
+                "para_id": 330942,
+                "sha1": "d2bf338d5dae4fb7a3b8bb700f4d8a8750bb5f06",
+                "doc_rank": 13
+              },
+              {
+                "rank": 3,
+                "para_id": 766896,
+                "sha1": "d9753216ea3b43c04338aee07712d2ec789b7bf7",
+                "doc_rank": 8
+              },
+              {
+                "rank": 4,
+                "para_id": 3820858,
+                "sha1": "5927c77f18936d5bfa2ed6144337026d21a6c127",
+                "doc_rank": 6
+              },
+              {
+                "rank": 5,
+                "para_id": 2750805,
+                "sha1": "ff4954102c7679be01081aea8a7d018e46815952",
+                "doc_rank": 2
+              }
+            ],
+            "point_diagnostics": [
+              {
+                "point_index": 1,
+                "point": "学位授予单位的学位与研究生教育管理部门组织对已经资格审查合格的申请人，按硕士研究生培养方案规定的课程进行考试。",
+                "span": {
+                  "para_id": 2901871,
+                  "start": 965,
+                  "end": 1020
+                },
+                "covered": false,
+                "method": null
+              },
+              {
+                "point_index": 2,
+                "point": "考试应在学位授予单位严格按相同专业在校研究生的考试要求和评卷标准进行。",
+                "span": {
+                  "para_id": 2901871,
+                  "start": 1020,
+                  "end": 1055
+                },
+                "covered": false,
+                "method": null
+              },
+              {
+                "point_index": 3,
+                "point": "2 、国家组织的水平考试。",
+                "span": {
+                  "para_id": 2901871,
+                  "start": 1056,
+                  "end": 1069
+                },
+                "covered": false,
+                "method": null
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "f0": {
+      "n": 4,
+      "matches": 4,
+      "pass": true,
+      "rows": [
+        {
+          "qid": "dev-001",
+          "query": "中国人民大学艺术学院东方女子学堂招生简章对申请者有哪些条件要求？",
+          "got": [
+            {
+              "rank": 1,
+              "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+              "score": 45.796339
+            },
+            {
+              "rank": 2,
+              "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+              "score": 35.200895
+            },
+            {
+              "rank": 3,
+              "sha1": "e2501a34072a017b4e7889afa1e9b30d5843d229",
+              "score": 29.190659
+            },
+            {
+              "rank": 4,
+              "sha1": "e9d652e8e32090b586e4b0aae0bfd6c8ce88b361",
+              "score": 28.810923
+            },
+            {
+              "rank": 5,
+              "sha1": "6c1ea652003cfa94573d0f05a63b3d21e146d06e",
+              "score": 26.049594
+            },
+            {
+              "rank": 6,
+              "sha1": "82cce96cde65e04f450ded86929035bb39448310",
+              "score": 25.826314
+            },
+            {
+              "rank": 7,
+              "sha1": "510672534113ea96b5a08651f1a65fb4bb0efc54",
+              "score": 25.576807
+            },
+            {
+              "rank": 8,
+              "sha1": "b003ccf4a18a7ccdd1a5adfe0f17e0406391a637",
+              "score": 24.864089
+            },
+            {
+              "rank": 9,
+              "sha1": "6c770c2990318759e7b6a42f3248a0b32076e2d7",
+              "score": 23.113651
+            },
+            {
+              "rank": 10,
+              "sha1": "83f82df805bbb8b935fba5133ef9a7ff9a885411",
+              "score": 22.620209
+            }
+          ],
+          "expected": [
+            {
+              "rank": 1,
+              "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+              "score": 45.796339
+            },
+            {
+              "rank": 2,
+              "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+              "score": 35.200895
+            },
+            {
+              "rank": 3,
+              "sha1": "e2501a34072a017b4e7889afa1e9b30d5843d229",
+              "score": 29.190659
+            },
+            {
+              "rank": 4,
+              "sha1": "e9d652e8e32090b586e4b0aae0bfd6c8ce88b361",
+              "score": 28.810923
+            },
+            {
+              "rank": 5,
+              "sha1": "6c1ea652003cfa94573d0f05a63b3d21e146d06e",
+              "score": 26.049594
+            },
+            {
+              "rank": 6,
+              "sha1": "82cce96cde65e04f450ded86929035bb39448310",
+              "score": 25.826314
+            },
+            {
+              "rank": 7,
+              "sha1": "510672534113ea96b5a08651f1a65fb4bb0efc54",
+              "score": 25.576807
+            },
+            {
+              "rank": 8,
+              "sha1": "b003ccf4a18a7ccdd1a5adfe0f17e0406391a637",
+              "score": 24.864089
+            },
+            {
+              "rank": 9,
+              "sha1": "6c770c2990318759e7b6a42f3248a0b32076e2d7",
+              "score": 23.113651
+            },
+            {
+              "rank": 10,
+              "sha1": "83f82df805bbb8b935fba5133ef9a7ff9a885411",
+              "score": 22.620209
+            }
+          ],
+          "identical": true
+        },
+        {
+          "qid": "dev-006",
+          "query": "第二十六届中国专利奖北京地区申报材料的截止时间是什么时候？",
+          "got": [
+            {
+              "rank": 1,
+              "sha1": "007d317a137ab868fdcf676d638b81872c6e02fb",
+              "score": 54.497395
+            },
+            {
+              "rank": 2,
+              "sha1": "5b979cf58ac081f525cb32c9276a02f769355bb4",
+              "score": 53.476005
+            },
+            {
+              "rank": 3,
+              "sha1": "0922776e3573c711b9afd9cad4c4c9fb455b2806",
+              "score": 44.257507
+            },
+            {
+              "rank": 4,
+              "sha1": "35a3c955ab38a4e91e0ad7303c6d9d0a9f71114f",
+              "score": 39.668033
+            },
+            {
+              "rank": 5,
+              "sha1": "cf127343b99b511eeb37d82c7d6aee7e19cad768",
+              "score": 39.48569
+            },
+            {
+              "rank": 6,
+              "sha1": "9cf73654dde0aa70e560fea7a18b826dc63ead1d",
+              "score": 39.084213
+            },
+            {
+              "rank": 7,
+              "sha1": "517402bd0df6ac588ed94c4f72f37aee62571d3d",
+              "score": 36.775674
+            },
+            {
+              "rank": 8,
+              "sha1": "bcd809965e9603c0a72f58c5ed9dab47467e3dfa",
+              "score": 36.727751
+            },
+            {
+              "rank": 9,
+              "sha1": "3e23fcee945098e54694374e94e5366a67fa37a9",
+              "score": 30.236037
+            },
+            {
+              "rank": 10,
+              "sha1": "4557068a7e6573d45f76653b194736337987da01",
+              "score": 28.729667
+            }
+          ],
+          "expected": [
+            {
+              "rank": 1,
+              "sha1": "007d317a137ab868fdcf676d638b81872c6e02fb",
+              "score": 54.497395
+            },
+            {
+              "rank": 2,
+              "sha1": "5b979cf58ac081f525cb32c9276a02f769355bb4",
+              "score": 53.476005
+            },
+            {
+              "rank": 3,
+              "sha1": "0922776e3573c711b9afd9cad4c4c9fb455b2806",
+              "score": 44.257507
+            },
+            {
+              "rank": 4,
+              "sha1": "35a3c955ab38a4e91e0ad7303c6d9d0a9f71114f",
+              "score": 39.668033
+            },
+            {
+              "rank": 5,
+              "sha1": "cf127343b99b511eeb37d82c7d6aee7e19cad768",
+              "score": 39.48569
+            },
+            {
+              "rank": 6,
+              "sha1": "9cf73654dde0aa70e560fea7a18b826dc63ead1d",
+              "score": 39.084213
+            },
+            {
+              "rank": 7,
+              "sha1": "517402bd0df6ac588ed94c4f72f37aee62571d3d",
+              "score": 36.775674
+            },
+            {
+              "rank": 8,
+              "sha1": "bcd809965e9603c0a72f58c5ed9dab47467e3dfa",
+              "score": 36.727751
+            },
+            {
+              "rank": 9,
+              "sha1": "3e23fcee945098e54694374e94e5366a67fa37a9",
+              "score": 30.236037
+            },
+            {
+              "rank": 10,
+              "sha1": "4557068a7e6573d45f76653b194736337987da01",
+              "score": 28.729667
+            }
+          ],
+          "identical": true
+        },
+        {
+          "qid": "dev-008",
+          "query": "第三届“中科杯”全国软件设计大赛的报名流程是什么？",
+          "got": [
+            {
+              "rank": 1,
+              "sha1": "0132591e94fdd2e49d548fa21a15cbeddcbe26e8",
+              "score": 55.759815
+            },
+            {
+              "rank": 2,
+              "sha1": "b5b645ba8966752f4f520c5ef9e9b86619b5a1a0",
+              "score": 52.0797
+            },
+            {
+              "rank": 3,
+              "sha1": "bc4cbe243004ade1b5c3f0bc65974d08fbb70ef2",
+              "score": 50.88606
+            },
+            {
+              "rank": 4,
+              "sha1": "36589728d61ec9bc9072a30bdf237c637a679465",
+              "score": 40.704893
+            },
+            {
+              "rank": 5,
+              "sha1": "96c115b8e73d57b129787bf2905b885efc808171",
+              "score": 40.585162
+            },
+            {
+              "rank": 6,
+              "sha1": "53bd305f6d9aca2599aa6a03403373407336aadd",
+              "score": 40.268344
+            },
+            {
+              "rank": 7,
+              "sha1": "a4396d13b2580b46c8db20f8670be98a7fa4a2da",
+              "score": 36.982583
+            },
+            {
+              "rank": 8,
+              "sha1": "763ff2eda6e2e242877eddf85bbfe9e3b9fde606",
+              "score": 36.552508
+            },
+            {
+              "rank": 9,
+              "sha1": "a94d118d88db944d807569f1a07a2f0226de8f2a",
+              "score": 35.494774
+            },
+            {
+              "rank": 10,
+              "sha1": "82ff36ba31724dedb412fd1c0f13f8dc83b0b25f",
+              "score": 35.061297
+            }
+          ],
+          "expected": [
+            {
+              "rank": 1,
+              "sha1": "0132591e94fdd2e49d548fa21a15cbeddcbe26e8",
+              "score": 55.759815
+            },
+            {
+              "rank": 2,
+              "sha1": "b5b645ba8966752f4f520c5ef9e9b86619b5a1a0",
+              "score": 52.0797
+            },
+            {
+              "rank": 3,
+              "sha1": "bc4cbe243004ade1b5c3f0bc65974d08fbb70ef2",
+              "score": 50.88606
+            },
+            {
+              "rank": 4,
+              "sha1": "36589728d61ec9bc9072a30bdf237c637a679465",
+              "score": 40.704893
+            },
+            {
+              "rank": 5,
+              "sha1": "96c115b8e73d57b129787bf2905b885efc808171",
+              "score": 40.585162
+            },
+            {
+              "rank": 6,
+              "sha1": "53bd305f6d9aca2599aa6a03403373407336aadd",
+              "score": 40.268344
+            },
+            {
+              "rank": 7,
+              "sha1": "a4396d13b2580b46c8db20f8670be98a7fa4a2da",
+              "score": 36.982583
+            },
+            {
+              "rank": 8,
+              "sha1": "763ff2eda6e2e242877eddf85bbfe9e3b9fde606",
+              "score": 36.552508
+            },
+            {
+              "rank": 9,
+              "sha1": "a94d118d88db944d807569f1a07a2f0226de8f2a",
+              "score": 35.494774
+            },
+            {
+              "rank": 10,
+              "sha1": "82ff36ba31724dedb412fd1c0f13f8dc83b0b25f",
+              "score": 35.061297
+            }
+          ],
+          "identical": true
+        },
+        {
+          "qid": "dev-024",
+          "query": "智能信息检索导论 教学大纲 考核方式",
+          "got": [
+            {
+              "rank": 1,
+              "sha1": "976f9d238d384217b15f104de1071611ff9f422e",
+              "score": 29.31246
+            },
+            {
+              "rank": 2,
+              "sha1": "c87c2bfcd5d1d8c0648bb3a6ffc3adcb22976ca8",
+              "score": 28.188389
+            },
+            {
+              "rank": 3,
+              "sha1": "6fbe9dbbf6f60b0c8747edbd382d095c1bb62728",
+              "score": 28.101447
+            },
+            {
+              "rank": 4,
+              "sha1": "6c8ecefa92e8ff2f2114f5279299519d4602be21",
+              "score": 28.060525
+            },
+            {
+              "rank": 5,
+              "sha1": "66a763600c3370b2f165ee0cae0221584379de6a",
+              "score": 26.26475
+            },
+            {
+              "rank": 6,
+              "sha1": "6dee2725c89a197b9918f5d1195c53961f5e4bcc",
+              "score": 26.232998
+            },
+            {
+              "rank": 7,
+              "sha1": "19abcf3b1c92b04f8abdc2d0e25aa59060f94e8e",
+              "score": 25.913239
+            },
+            {
+              "rank": 8,
+              "sha1": "eb17b58ecbea2171e121615b2faaf579e8b41adb",
+              "score": 25.570065
+            },
+            {
+              "rank": 9,
+              "sha1": "26adf9403cf41522bf26a36d64e63396406daea0",
+              "score": 25.564568
+            },
+            {
+              "rank": 10,
+              "sha1": "cc085a410d3650488a43f0dcb1fdf6271c055e1d",
+              "score": 24.720476
+            }
+          ],
+          "expected": [
+            {
+              "rank": 1,
+              "sha1": "976f9d238d384217b15f104de1071611ff9f422e",
+              "score": 29.31246
+            },
+            {
+              "rank": 2,
+              "sha1": "c87c2bfcd5d1d8c0648bb3a6ffc3adcb22976ca8",
+              "score": 28.188389
+            },
+            {
+              "rank": 3,
+              "sha1": "6fbe9dbbf6f60b0c8747edbd382d095c1bb62728",
+              "score": 28.101447
+            },
+            {
+              "rank": 4,
+              "sha1": "6c8ecefa92e8ff2f2114f5279299519d4602be21",
+              "score": 28.060525
+            },
+            {
+              "rank": 5,
+              "sha1": "66a763600c3370b2f165ee0cae0221584379de6a",
+              "score": 26.26475
+            },
+            {
+              "rank": 6,
+              "sha1": "6dee2725c89a197b9918f5d1195c53961f5e4bcc",
+              "score": 26.232998
+            },
+            {
+              "rank": 7,
+              "sha1": "19abcf3b1c92b04f8abdc2d0e25aa59060f94e8e",
+              "score": 25.913239
+            },
+            {
+              "rank": 8,
+              "sha1": "eb17b58ecbea2171e121615b2faaf579e8b41adb",
+              "score": 25.570065
+            },
+            {
+              "rank": 9,
+              "sha1": "26adf9403cf41522bf26a36d64e63396406daea0",
+              "score": 25.564568
+            },
+            {
+              "rank": 10,
+              "sha1": "cc085a410d3650488a43f0dcb1fdf6271c055e1d",
+              "score": 24.720476
+            }
+          ],
+          "identical": true
+        }
+      ]
+    },
+    "time": {
+      "cases": [
+        {
+          "case": 1,
+          "query": "中国人民大学2023年接收推免生的报名方式是什么？",
+          "http_status": 200,
+          "client_error": null,
+          "time_intent": "explicit",
+          "time_changed": true,
+          "result_count": 5,
+          "top5_sha1": [
+            "f1b61943ff6501523c81ede6dfb215f61cd7f53a",
+            "a22db6eb9ba614d8c2fcf37fd1d0993b9ba9a026",
+            "5969e03410f4ea81e979bc51a34ed1e131cbe2c5",
+            "349dd643848135942f4362ec8287b2a0a8262efd",
+            "878ec4058763ccb82948eb67a65368ca9c9edcc3"
+          ],
+          "pass": true
+        },
+        {
+          "case": 2,
+          "query": "2013-2014学年秋季学期选课时间是怎么安排的？",
+          "http_status": 200,
+          "client_error": null,
+          "time_intent": "explicit",
+          "time_changed": true,
+          "result_count": 5,
+          "top5_sha1": [
+            "b377013e29c4d3a957d58af07beca27954fd09a4",
+            "5f0d6f4a676156b22b2c290f08743ce701af72d3",
+            "a90a5019800c54907450f38ad5ec77dfd7a5f67e",
+            "2310737eb66e4387c51754ad714460570dd0c9da",
+            "1f1a90b3aa5eb0c5bd3a1d29bd4de58b02a10060"
+          ],
+          "pass": true
+        },
+        {
+          "case": 3,
+          "query": "中国人民大学最新本科招生简章在哪里查看？",
+          "http_status": 200,
+          "client_error": null,
+          "time_intent": "current",
+          "time_changed": true,
+          "result_count": 5,
+          "top5_sha1": [
+            "5987ba9ab23c170fb896552ef883826fb4e99231",
+            "324b9de7566b2b9aad31681ff1b6731489910c76",
+            "6fd7af54446692aba3a6aeb398d8dc134ddf256f",
+            "8c183c81b649220cbbcecf27342c300419a3376e",
+            "1cc814f161be5a0a403737ef4a858ef18284043a"
+          ],
+          "pass": true
+        },
+        {
+          "case": 4,
+          "query": "今年商学院EMBA复试报到时间是什么时候？",
+          "http_status": 200,
+          "client_error": null,
+          "time_intent": "relative",
+          "time_changed": true,
+          "result_count": 5,
+          "top5_sha1": [
+            "04d806d25fec4bb9335304895bbd922d77f40be6",
+            "bce88005a04fbae429e1d5920c75de4b5b78cfa5",
+            "e237abae32344e3322dddd356b04c8147cbb2749",
+            "e9188794dcc1dfb83f536d11989eda7435b4ed0d",
+            "1b40ab252b0d1c56693075b3042fbe2547ac7808"
+          ],
+          "pass": true
+        },
+        {
+          "case": 5,
+          "query": "2020年以前同等学力人员申请硕士学位课程考试有什么要求？",
+          "http_status": 200,
+          "client_error": null,
+          "time_intent": "historical_upper",
+          "time_changed": true,
+          "result_count": 5,
+          "top5_sha1": [
+            "af3ff3aa976181abb38493fc7b877a2d53c916a7",
+            "18a1d8028fbb5f0c146ad3c839eaa8ec5e14e30c",
+            "25b3d48a813df2eeeb57c78e6479e5c3e7833cfb",
+            "2e72d03a6efe731e1f7e8324016e9657fb813ac8",
+            "259ad89ebac16d6f67077e4a4fb86908da05f923"
+          ],
+          "pass": true
+        },
+        {
+          "case": 6,
+          "query": "2027年秋季学期校历什么时候发布？",
+          "http_status": 200,
+          "client_error": null,
+          "time_intent": "explicit",
+          "time_changed": false,
+          "result_count": 5,
+          "top5_sha1": [
+            "adbd546dac143781ad058987e27e9c6d660515bc",
+            "db197a0b6da3681af249d1ac69118813e4fe76ee",
+            "4826474c0a47179e27038b6089f8b3e56ef6f1d8",
+            "675ca9e174c8b0019a3c385aef5676a0bdd1399e",
+            "1a44fde819b9a8895e6d36c5ce57bd6ed095183d"
+          ],
+          "pass": true
+        },
+        {
+          "case": 7,
+          "query": "中国人民大学高瓴人工智能学院2022年优秀大学生夏令营申请条件是什么？",
+          "http_status": 200,
+          "client_error": null,
+          "time_intent": "explicit",
+          "time_changed": true,
+          "result_count": 5,
+          "top5_sha1": [
+            "19af1b7a81c92fd2683f49fefe9f4e4b0bfb0ad0",
+            "060dc4adbf0111c294eece7c04e8ed3d41d53e8a",
+            "18a4d1f72891b7882e10213e195285aa04a30637",
+            "ded57226c4c00ae4f8c612b2fda992d33f75010e",
+            "225c117a7197f576c71faf4788b5139844c85dcb"
+          ],
+          "pass": true
+        },
+        {
+          "case": 8,
+          "query": "2019年校级境外交换学习项目面试地点在哪里？",
+          "http_status": 200,
+          "client_error": null,
+          "time_intent": "explicit",
+          "time_changed": true,
+          "result_count": 5,
+          "top5_sha1": [
+            "546185012c4424d12d712415388c52e6f5f39437",
+            "bf3790ebe02e03eaebcb3ec933cdb44f1a81b481",
+            "01722fe731c591643b29add464dd731e9eb18308",
+            "d5f283a6234008b3a3d14dffb1702a500cf93466",
+            "aea2c66f55c68a7832a85de73704622de884955f"
+          ],
+          "pass": true
+        },
+        {
+          "case": 9,
+          "query": "目前在职女职工特殊疾病互助保障活动怎么办理？",
+          "http_status": 200,
+          "client_error": null,
+          "time_intent": "current",
+          "time_changed": true,
+          "result_count": 5,
+          "top5_sha1": [
+            "9da9afbb91c5f79c423e86433a8e1ce819ce7ae0",
+            "568e84fed49cdcbdf66ecc6d05ef5880628d2fbf",
+            "36abe1ea620b18a1162ee91dd2f2bdc488835249",
+            "5b9d8fcefa13ea1332153514637dc50050533afc",
+            "2482a8e585f5acf2825f9d877960fed999847075"
+          ],
+          "pass": true
+        },
+        {
+          "case": 10,
+          "query": "历年统计与大数据研究院硕士复试报到安排有什么变化？",
+          "http_status": 200,
+          "client_error": null,
+          "time_intent": "historical",
+          "time_changed": false,
+          "result_count": 5,
+          "top5_sha1": [
+            "bde5b112f971100d62dd88421600d12279b1bc1a",
+            "6ec965c48dd920a609360ea61f9b97cb31565db6",
+            "7a899a55344b74dc99517c52ff503c9ee16454f1",
+            "dfbbaabac27fb89297252a2b9f9004296a2a3b2e",
+            "4549df8d30c01cf307aff16f89197dc03db00cf8"
+          ],
+          "pass": true
+        }
+      ],
+      "pass_count": 10,
+      "total": 10,
+      "pass": true
+    },
+    "demo": {
+      "n": 8,
+      "matches": 8,
+      "differences": [],
+      "pass": true,
+      "rows": [
+        {
+          "index": 1,
+          "qid": "dev-001",
+          "port": 8765,
+          "query": "中国人民大学艺术学院东方女子学堂招生简章对申请者有哪些条件要求？",
+          "http_status": 200,
+          "status": "answered",
+          "reason": null,
+          "client_error": null,
+          "expected": "answered",
+          "expected_match": true,
+          "terminal": true,
+          "citations": 5,
+          "first_pub_date": "2022-09-05"
+        },
+        {
+          "index": 2,
+          "qid": "dev-018",
+          "port": 8765,
+          "query": "以同等学力申请硕士学位，课程考试有什么要求？",
+          "http_status": 200,
+          "status": "answered",
+          "reason": null,
+          "client_error": null,
+          "expected": "answered",
+          "expected_match": true,
+          "terminal": true,
+          "citations": 5,
+          "first_pub_date": "2021-11-17"
+        },
+        {
+          "index": 3,
+          "qid": "test-007",
+          "port": 8765,
+          "query": "农业经济管理类专业教指委“本科教学质量与教学改革工程”项目的申报截止时间是什么时候？",
+          "http_status": 200,
+          "status": "answered",
+          "reason": null,
+          "client_error": null,
+          "expected": "answered",
+          "expected_match": true,
+          "terminal": true,
+          "citations": 5,
+          "first_pub_date": "2021-09-06"
+        },
+        {
+          "index": 4,
+          "qid": "test-010",
+          "port": 8765,
+          "query": "2013-2014学年第一学期本科生选课的时间安排是什么？",
+          "http_status": 200,
+          "status": "answered",
+          "reason": null,
+          "client_error": null,
+          "expected": "answered",
+          "expected_match": true,
+          "terminal": true,
+          "citations": 5,
+          "first_pub_date": "2013-06-05"
+        },
+        {
+          "index": 5,
+          "qid": "dev-019",
+          "port": 8765,
+          "query": "2030年中国人民大学本科招生简章什么时候发布？",
+          "http_status": 200,
+          "status": "refused",
+          "reason": "generator_insufficient",
+          "client_error": null,
+          "expected": "refused",
+          "expected_match": true,
+          "terminal": true,
+          "citations": 5,
+          "first_pub_date": "2020-11-01"
+        },
+        {
+          "index": 6,
+          "qid": "dev-024",
+          "port": 8765,
+          "query": "智能信息检索导论 教学大纲 考核方式",
+          "http_status": 200,
+          "status": "refused",
+          "reason": "generator_insufficient",
+          "client_error": null,
+          "expected": "refused",
+          "expected_match": true,
+          "terminal": true,
+          "citations": 5,
+          "first_pub_date": "2025-04-17"
+        },
+        {
+          "index": 7,
+          "qid": "dev-004",
+          "port": 8765,
+          "query": "劳动人事学院2026年学术型硕士复试各专业分别什么时候报到？",
+          "http_status": 200,
+          "status": "answered",
+          "reason": null,
+          "client_error": null,
+          "expected": "answered",
+          "expected_match": true,
+          "terminal": true,
+          "citations": 5,
+          "first_pub_date": "2026-03-18"
+        },
+        {
+          "index": 8,
+          "qid": "dev-001",
+          "port": 8766,
+          "query": "中国人民大学艺术学院东方女子学堂招生简章对申请者有哪些条件要求？",
+          "http_status": 200,
+          "status": "degraded",
+          "reason": "model_unavailable",
+          "client_error": null,
+          "expected": "degraded",
+          "expected_match": true,
+          "terminal": true,
+          "citations": 5,
+          "first_pub_date": "2022-09-05"
+        }
+      ]
+    },
+    "entity": {
+      "n": 6,
+      "pass": true,
+      "cases": [
+        {
+          "pair": "口译 vs 笔译",
+          "query": "英语口译专业硕士培养方案",
+          "search": {
+            "top1_conflict": false,
+            "entity_changed": true,
+            "entity_reordered": null,
+            "top5_pure_biyi": []
+          },
+          "ask": {
+            "top1_conflict": false,
+            "entity_changed": true,
+            "entity_reordered": false,
+            "top5_pure_biyi": []
+          }
+        },
+        {
+          "pair": "博士 vs 硕士",
+          "query": "博士招生简章",
+          "search": {
+            "top1_conflict": false,
+            "entity_changed": true,
+            "entity_reordered": null,
+            "top5_pure_biyi": []
+          },
+          "ask": {
+            "top1_conflict": false,
+            "entity_changed": true,
+            "entity_reordered": false,
+            "top5_pure_biyi": []
+          }
+        },
+        {
+          "pair": "金融 vs 法律",
+          "query": "金融学专业硕士招生",
+          "search": {
+            "top1_conflict": false,
+            "entity_changed": true,
+            "entity_reordered": null,
+            "top5_pure_biyi": []
+          },
+          "ask": {
+            "top1_conflict": false,
+            "entity_changed": true,
+            "entity_reordered": false,
+            "top5_pure_biyi": []
+          }
+        },
+        {
+          "pair": "新闻 vs 计算机",
+          "query": "新闻学院本科培养方案",
+          "search": {
+            "top1_conflict": false,
+            "entity_changed": true,
+            "entity_reordered": null,
+            "top5_pure_biyi": []
+          },
+          "ask": {
+            "top1_conflict": false,
+            "entity_changed": true,
+            "entity_reordered": false,
+            "top5_pure_biyi": []
+          }
+        },
+        {
+          "pair": "会计 vs 统计",
+          "query": "会计学专业硕士招生",
+          "search": {
+            "top1_conflict": false,
+            "entity_changed": true,
+            "entity_reordered": null,
+            "top5_pure_biyi": []
+          },
+          "ask": {
+            "top1_conflict": false,
+            "entity_changed": true,
+            "entity_reordered": false,
+            "top5_pure_biyi": []
+          }
+        },
+        {
+          "pair": "最新口译 vs 纯笔译",
+          "query": "最新英语口译培养方案",
+          "search": {
+            "top1_conflict": false,
+            "entity_changed": true,
+            "entity_reordered": null,
+            "top5_pure_biyi": []
+          },
+          "ask": {
+            "top1_conflict": false,
+            "entity_changed": true,
+            "entity_reordered": true,
+            "top5_pure_biyi": [
+              "2017级攻读英语笔译专业培养方案_中国人民大学外国语学院"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "p2_037": {
+    "runs": [
+      {
+        "run": 1,
+        "http_status": 200,
+        "status": "answered",
+        "reason": null,
+        "took_ms": 10196.693,
+        "generation_ms": 2323.804,
+        "judge_ms": 6978.889,
+        "citation_count": 5,
+        "citation_4": {
+          "n": 4,
+          "para_id": 3452621,
+          "sha1": "bc7cf9b0e894c609ebff7b52cd00611b838c2687",
+          "url": "https://www1.ruc.edu.cn/news/media/64379.html",
+          "title": "[工人日报]郑功成：促进劳动法律体系不断完备并向法典化迈进",
+          "text": "科学设计法典框架，加紧研究行动方案\n记者：目前，编纂劳动法典已经具备必要性和可行性，那么，您认为走向法典化还需要做哪些努力？\n郑功成：目前的关键是要明确目标、理清思路、科学设计法典框架并加紧研究行动方案。劳动法典的定位应该是“调整全社会各种类型劳动及其社会关系的法律规范总和”。\n首先，需要确定劳动法典的调整范围。现行劳动法关注的是传统正规就业情形下的劳动关系，将很多灵活就业劳动者排除在法律适用范围之外，这显然与时代发展不相适应。劳动法典的关注点应当是劳动，而不是传统意义的劳动关系，应将全社会所有形态的劳动及其社会关系都纳入进来。如果说民法典是市民生活的百科全书，那么劳动法典应是社会劳动的百科全书。\n其次，需要创新发展。基于劳动领域就业形态的多样性、灵活性、个性化，劳动法典需要逐一分析现有劳动法律法规、部门规章各项基本制度的成败得失，在此基础上根据时代发展需求，进行劳动法律制度和政策的创新升级。劳动法典不能简单地将已有劳动规范的排列组合，而应是总结以往制度实践的再创造。\n第三，需要填补立法空白。如何填补有两种方案：一种是先法后典，即尽快制定基本劳动标准法，到正式编纂劳动法典时再将其纳入；",
+          "pub_date": null,
+          "date_source": null,
+          "date_confidence": null,
+          "validity": "none"
+        },
+        "citation_5": {
+          "n": 5,
+          "para_id": 1439288,
+          "sha1": "93723e9d0fd763a540b6c5a5e75454dcf4fb2904",
+          "url": "http://rdcy.ruc.edu.cn/zw/jszy/syj/syjztlb/7e2cf4ae89504bbc94660eb3088c009d.htm",
+          "title": "人大重阳网 申宇婧：消费金融新规落地，行业将迎来哪些机会？",
+          "text": "抓住发展机遇，适应新消费趋势\n《办法》从多个角度强调了消费金融公司的高质量发展。接下来，消费金融行业可能进入行业分化期。基本符合监管要求的头部消费金融企业将专注于业务发展，扩大业务范围，在不断地发展中逐步完善公司的治理架构。而不符合监管要求的消费金融公司的主要任务是要满足监管的要求，根据《办法》进行大幅度整改。\n01聚焦主业，提供高质量消费金融服务\n未来，消费金融公司应避免原来的粗放式发展和不规范发展模式，更多地聚焦主业，从拓展消费业务角度出发，适应我国新消费的转型趋势，提供更高质量的消费金融服务。2024年《政府工作报告》指出，培育壮大新型消费，实施数字消费、绿色消费、健康消费促进政策，积极培育智能家居、文娱旅游、体育赛事、国货“潮品”等新的消费增长点。消费金融公司应紧跟时代变化趋势，瞄准新消费需求，适应新消费转型。\n注重新的消费方式、消费主体与消费产品，不断挖掘老百姓新的消费需求，加大消费金融产品创新，加强消费金融服务供给。\n02为数字消费提供更加灵活的消费金融服务\n数字消费是以数据和数字技术为基础，通过数字化手段优化传统消费的流程和体验，为消费者提供更加便捷化、个性化、多元化商品",
+          "pub_date": "2024-04-23",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        }
+      },
+      {
+        "run": 2,
+        "http_status": 200,
+        "status": "answered",
+        "reason": null,
+        "took_ms": 10118.915,
+        "generation_ms": 2394.982,
+        "judge_ms": 7498.326,
+        "citation_count": 5,
+        "citation_4": {
+          "n": 4,
+          "para_id": 3452621,
+          "sha1": "bc7cf9b0e894c609ebff7b52cd00611b838c2687",
+          "url": "https://www1.ruc.edu.cn/news/media/64379.html",
+          "title": "[工人日报]郑功成：促进劳动法律体系不断完备并向法典化迈进",
+          "text": "科学设计法典框架，加紧研究行动方案\n记者：目前，编纂劳动法典已经具备必要性和可行性，那么，您认为走向法典化还需要做哪些努力？\n郑功成：目前的关键是要明确目标、理清思路、科学设计法典框架并加紧研究行动方案。劳动法典的定位应该是“调整全社会各种类型劳动及其社会关系的法律规范总和”。\n首先，需要确定劳动法典的调整范围。现行劳动法关注的是传统正规就业情形下的劳动关系，将很多灵活就业劳动者排除在法律适用范围之外，这显然与时代发展不相适应。劳动法典的关注点应当是劳动，而不是传统意义的劳动关系，应将全社会所有形态的劳动及其社会关系都纳入进来。如果说民法典是市民生活的百科全书，那么劳动法典应是社会劳动的百科全书。\n其次，需要创新发展。基于劳动领域就业形态的多样性、灵活性、个性化，劳动法典需要逐一分析现有劳动法律法规、部门规章各项基本制度的成败得失，在此基础上根据时代发展需求，进行劳动法律制度和政策的创新升级。劳动法典不能简单地将已有劳动规范的排列组合，而应是总结以往制度实践的再创造。\n第三，需要填补立法空白。如何填补有两种方案：一种是先法后典，即尽快制定基本劳动标准法，到正式编纂劳动法典时再将其纳入；",
+          "pub_date": null,
+          "date_source": null,
+          "date_confidence": null,
+          "validity": "none"
+        },
+        "citation_5": {
+          "n": 5,
+          "para_id": 1439288,
+          "sha1": "93723e9d0fd763a540b6c5a5e75454dcf4fb2904",
+          "url": "http://rdcy.ruc.edu.cn/zw/jszy/syj/syjztlb/7e2cf4ae89504bbc94660eb3088c009d.htm",
+          "title": "人大重阳网 申宇婧：消费金融新规落地，行业将迎来哪些机会？",
+          "text": "抓住发展机遇，适应新消费趋势\n《办法》从多个角度强调了消费金融公司的高质量发展。接下来，消费金融行业可能进入行业分化期。基本符合监管要求的头部消费金融企业将专注于业务发展，扩大业务范围，在不断地发展中逐步完善公司的治理架构。而不符合监管要求的消费金融公司的主要任务是要满足监管的要求，根据《办法》进行大幅度整改。\n01聚焦主业，提供高质量消费金融服务\n未来，消费金融公司应避免原来的粗放式发展和不规范发展模式，更多地聚焦主业，从拓展消费业务角度出发，适应我国新消费的转型趋势，提供更高质量的消费金融服务。2024年《政府工作报告》指出，培育壮大新型消费，实施数字消费、绿色消费、健康消费促进政策，积极培育智能家居、文娱旅游、体育赛事、国货“潮品”等新的消费增长点。消费金融公司应紧跟时代变化趋势，瞄准新消费需求，适应新消费转型。\n注重新的消费方式、消费主体与消费产品，不断挖掘老百姓新的消费需求，加大消费金融产品创新，加强消费金融服务供给。\n02为数字消费提供更加灵活的消费金融服务\n数字消费是以数据和数字技术为基础，通过数字化手段优化传统消费的流程和体验，为消费者提供更加便捷化、个性化、多元化商品",
+          "pub_date": "2024-04-23",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        }
+      },
+      {
+        "run": 3,
+        "http_status": 200,
+        "status": "answered",
+        "reason": null,
+        "took_ms": 9999.68,
+        "generation_ms": 2488.975,
+        "judge_ms": 7294.102,
+        "citation_count": 5,
+        "citation_4": {
+          "n": 4,
+          "para_id": 3452621,
+          "sha1": "bc7cf9b0e894c609ebff7b52cd00611b838c2687",
+          "url": "https://www1.ruc.edu.cn/news/media/64379.html",
+          "title": "[工人日报]郑功成：促进劳动法律体系不断完备并向法典化迈进",
+          "text": "科学设计法典框架，加紧研究行动方案\n记者：目前，编纂劳动法典已经具备必要性和可行性，那么，您认为走向法典化还需要做哪些努力？\n郑功成：目前的关键是要明确目标、理清思路、科学设计法典框架并加紧研究行动方案。劳动法典的定位应该是“调整全社会各种类型劳动及其社会关系的法律规范总和”。\n首先，需要确定劳动法典的调整范围。现行劳动法关注的是传统正规就业情形下的劳动关系，将很多灵活就业劳动者排除在法律适用范围之外，这显然与时代发展不相适应。劳动法典的关注点应当是劳动，而不是传统意义的劳动关系，应将全社会所有形态的劳动及其社会关系都纳入进来。如果说民法典是市民生活的百科全书，那么劳动法典应是社会劳动的百科全书。\n其次，需要创新发展。基于劳动领域就业形态的多样性、灵活性、个性化，劳动法典需要逐一分析现有劳动法律法规、部门规章各项基本制度的成败得失，在此基础上根据时代发展需求，进行劳动法律制度和政策的创新升级。劳动法典不能简单地将已有劳动规范的排列组合，而应是总结以往制度实践的再创造。\n第三，需要填补立法空白。如何填补有两种方案：一种是先法后典，即尽快制定基本劳动标准法，到正式编纂劳动法典时再将其纳入；",
+          "pub_date": null,
+          "date_source": null,
+          "date_confidence": null,
+          "validity": "none"
+        },
+        "citation_5": {
+          "n": 5,
+          "para_id": 1439288,
+          "sha1": "93723e9d0fd763a540b6c5a5e75454dcf4fb2904",
+          "url": "http://rdcy.ruc.edu.cn/zw/jszy/syj/syjztlb/7e2cf4ae89504bbc94660eb3088c009d.htm",
+          "title": "人大重阳网 申宇婧：消费金融新规落地，行业将迎来哪些机会？",
+          "text": "抓住发展机遇，适应新消费趋势\n《办法》从多个角度强调了消费金融公司的高质量发展。接下来，消费金融行业可能进入行业分化期。基本符合监管要求的头部消费金融企业将专注于业务发展，扩大业务范围，在不断地发展中逐步完善公司的治理架构。而不符合监管要求的消费金融公司的主要任务是要满足监管的要求，根据《办法》进行大幅度整改。\n01聚焦主业，提供高质量消费金融服务\n未来，消费金融公司应避免原来的粗放式发展和不规范发展模式，更多地聚焦主业，从拓展消费业务角度出发，适应我国新消费的转型趋势，提供更高质量的消费金融服务。2024年《政府工作报告》指出，培育壮大新型消费，实施数字消费、绿色消费、健康消费促进政策，积极培育智能家居、文娱旅游、体育赛事、国货“潮品”等新的消费增长点。消费金融公司应紧跟时代变化趋势，瞄准新消费需求，适应新消费转型。\n注重新的消费方式、消费主体与消费产品，不断挖掘老百姓新的消费需求，加大消费金融产品创新，加强消费金融服务供给。\n02为数字消费提供更加灵活的消费金融服务\n数字消费是以数据和数字技术为基础，通过数字化手段优化传统消费的流程和体验，为消费者提供更加便捷化、个性化、多元化商品",
+          "pub_date": "2024-04-23",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        }
+      }
+    ],
+    "answered_count": 3,
+    "verdict": "附解释通过",
+    "i0_citation_4": 3452622,
+    "i0_citation_5": 878839,
+    "current_citation_4": 3452621,
+    "current_citation_5": 1439288,
+    "citation_note": "第4/5位与 I0 不同：3452622→3452621、878839→1439288；不得写完全一致。"
+  },
+  "phase_b_reference": {
+    "dev": {
+      "hit_any": 14,
+      "hit_all": 11,
+      "mrr": 0.544118
+    },
+    "l3": {
+      "answered": 72,
+      "over_refusal": 7,
+      "degraded": 1,
+      "degraded_reason": "parse_error",
+      "support_micro": 0.994286,
+      "citation_all80": 53,
+      "judge_p95_ms": 10550.075
+    },
+    "sample50": {
+      "anomaly_count": 7,
+      "non_super_anomaly_count": 2
+    },
+    "search": {
+      "p95_ms": 255.75,
+      "n": 600
+    }
+  }
+}

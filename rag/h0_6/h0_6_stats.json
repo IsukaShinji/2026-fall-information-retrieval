@@ -1,0 +1,126 @@
+{
+  "candidates": {
+    "body": 43,
+    "pages_with_any": 38,
+    "pages_with_zero": 410,
+    "title": 0,
+    "total": 43
+  },
+  "category_counts": {
+    "unknown": 43
+  },
+  "conflict_pages": 4,
+  "conflict_rate": 0.008928571428571428,
+  "decision": {
+    "code": "low_downweight",
+    "text": "publish 类页面覆盖 <40%：日期只作 low 弱降权"
+  },
+  "elapsed_sec": 3.055,
+  "event_reference_never_publish": true,
+  "generated_at": "2026-11-22T11:31:42+0800",
+  "manifest_scan": {
+    "latest": {
+      "date": "2026-10",
+      "precision": "month",
+      "raw": "2026年10",
+      "url": "http://ae.ruc.edu.cn/kcyx/zzkcpxb/jxapyx/9b278d5aadf54986be9f9ad297dbb851.htm",
+      "where": "title"
+    },
+    "latest_day": {
+      "date": "2026-10-14",
+      "precision": "day",
+      "raw": "2026-10/14",
+      "url": "https://en.ruc.edu.cn/2026-10/14/c_3685.htm",
+      "where": "url"
+    },
+    "occurrences": 10244,
+    "pages_with_date": 10187,
+    "precision_counts": {
+      "day": 8640,
+      "month": 1604
+    },
+    "rows": 544615,
+    "year_distribution_occurrences": {
+      "2000": 22,
+      "2001": 26,
+      "2002": 32,
+      "2003": 32,
+      "2004": 33,
+      "2005": 6,
+      "2006": 12,
+      "2007": 125,
+      "2008": 105,
+      "2009": 72,
+      "2010": 53,
+      "2011": 321,
+      "2012": 173,
+      "2013": 160,
+      "2014": 168,
+      "2015": 390,
+      "2016": 421,
+      "2017": 381,
+      "2018": 519,
+      "2019": 749,
+      "2020": 1031,
+      "2021": 912,
+      "2022": 809,
+      "2023": 839,
+      "2024": 951,
+      "2025": 1203,
+      "2026": 699
+    },
+    "year_distribution_pages": {
+      "2000": 22,
+      "2001": 26,
+      "2002": 32,
+      "2003": 32,
+      "2004": 33,
+      "2005": 6,
+      "2006": 12,
+      "2007": 125,
+      "2008": 105,
+      "2009": 72,
+      "2010": 53,
+      "2011": 321,
+      "2012": 173,
+      "2013": 156,
+      "2014": 166,
+      "2015": 388,
+      "2016": 417,
+      "2017": 375,
+      "2018": 513,
+      "2019": 740,
+      "2020": 1028,
+      "2021": 910,
+      "2022": 806,
+      "2023": 838,
+      "2024": 944,
+      "2025": 1196,
+      "2026": 698
+    }
+  },
+  "pages_with_category": {
+    "event": 0,
+    "publish": 0,
+    "reference": 0,
+    "unknown": 38
+  },
+  "publish_coverage": {
+    "denominator": 448,
+    "pages": 0,
+    "rate": 0.0
+  },
+  "residual_pages": 448,
+  "review50": {
+    "candidate_rows": 51,
+    "pages": 50,
+    "pages_with_zero_candidates": 47
+  },
+  "seed": 20261122,
+  "selected_categories": {
+    "unknown": 38
+  },
+  "selected_slots": {
+    "earliest_any": 38
+  }
+}

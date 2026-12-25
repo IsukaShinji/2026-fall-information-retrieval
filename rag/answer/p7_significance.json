@@ -1,0 +1,237 @@
+{
+  "meta": {
+    "inputs": {
+      "i0_baseline.json": {
+        "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/rag/answer/i0_baseline.json",
+        "sha256": "e774e602cf6b9ab9550a318060811b23584c1132cbf7c8b68e2a90b9eea3c43a"
+      },
+      "i1_phaseb.json": {
+        "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/rag/answer/i1_phaseb.json",
+        "sha256": "6f1ae1473bca8e49f2f96b62b4636b187a1e8dfb37a3da200d2684d87e893bc8"
+      },
+      "p4_citation_layers.json": {
+        "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/rag/answer/p4_citation_layers.json",
+        "sha256": "4ed7e691e1c913e50e5a611201a1da7f028f7b389a6ab797a509a9f303386b8d"
+      }
+    },
+    "constraints": {
+      "http_requests": 0,
+      "llm_calls": 0,
+      "baseline_files_modified": false
+    }
+  },
+  "mcnemar": {
+    "R@10": {
+      "i0_positive": 72,
+      "i1_positive": 74,
+      "n10_i0_true_i1_false": 0,
+      "n01_i0_false_i1_true": 2,
+      "p_exact_two_sided": 0.5,
+      "lost_qids": [],
+      "gained_qids": [
+        "p2-072",
+        "p2-080"
+      ]
+    },
+    "R@50": {
+      "i0_positive": 79,
+      "i1_positive": 80,
+      "n10_i0_true_i1_false": 0,
+      "n01_i0_false_i1_true": 1,
+      "p_exact_two_sided": 1.0,
+      "lost_qids": [],
+      "gained_qids": [
+        "p2-063"
+      ]
+    },
+    "L2 hit_any": {
+      "i0_positive": 61,
+      "i1_positive": 63,
+      "n10_i0_true_i1_false": 0,
+      "n01_i0_false_i1_true": 2,
+      "p_exact_two_sided": 0.5,
+      "lost_qids": [],
+      "gained_qids": [
+        "p2-072",
+        "p2-080"
+      ]
+    },
+    "answered": {
+      "i0_positive": 67,
+      "i1_positive": 72,
+      "n10_i0_true_i1_false": 1,
+      "n01_i0_false_i1_true": 6,
+      "p_exact_two_sided": 0.125,
+      "lost_qids": [
+        "p2-037"
+      ],
+      "gained_qids": [
+        "p2-022",
+        "p2-040",
+        "p2-068",
+        "p2-069",
+        "p2-072",
+        "p2-080"
+      ]
+    },
+    "over_refusal": {
+      "i0_positive": 13,
+      "i1_positive": 7,
+      "n10_i0_true_i1_false": 6,
+      "n01_i0_false_i1_true": 0,
+      "p_exact_two_sided": 0.03125,
+      "lost_qids": [
+        "p2-022",
+        "p2-040",
+        "p2-068",
+        "p2-069",
+        "p2-072",
+        "p2-080"
+      ],
+      "gained_qids": []
+    },
+    "P4 para_exact": {
+      "i0_positive": 51,
+      "i1_positive": 53,
+      "n10_i0_true_i1_false": 1,
+      "n01_i0_false_i1_true": 3,
+      "p_exact_two_sided": 0.625,
+      "lost_qids": [
+        "p2-017"
+      ],
+      "gained_qids": [
+        "p2-053",
+        "p2-072",
+        "p2-080"
+      ]
+    },
+    "P4 doc_hit": {
+      "i0_positive": 61,
+      "i1_positive": 61,
+      "n10_i0_true_i1_false": 2,
+      "n01_i0_false_i1_true": 2,
+      "p_exact_two_sided": 1.0,
+      "lost_qids": [
+        "p2-017",
+        "p2-058"
+      ],
+      "gained_qids": [
+        "p2-072",
+        "p2-080"
+      ]
+    }
+  },
+  "wilson_95ci": {
+    "answered_72_80": {
+      "hits": 72,
+      "n": 80,
+      "rate": 0.9,
+      "ci95": [
+        0.8148931119389591,
+        0.9484523844326191
+      ],
+      "z": 1.959963984540054,
+      "note": "answered / answerable"
+    },
+    "para_exact_53_80": {
+      "hits": 53,
+      "n": 80,
+      "rate": 0.6625,
+      "ci95": [
+        0.5535652339817697,
+        0.756543873919184
+      ],
+      "z": 1.959963984540054,
+      "note": "citation paragraph exact gold"
+    },
+    "doc_hit_61_80": {
+      "hits": 61,
+      "n": 80,
+      "rate": 0.7625,
+      "ci95": [
+        0.6585922106615945,
+        0.8423532713322537
+      ],
+      "z": 1.959963984540054,
+      "note": "citation document gold"
+    },
+    "recall_at_10_74_80": {
+      "hits": 74,
+      "n": 80,
+      "rate": 0.925,
+      "ci95": [
+        0.8458798391878072,
+        0.9651747507069949
+      ],
+      "z": 1.959963984540054,
+      "note": "/search document recall@10"
+    },
+    "refusal_accuracy_20_20": {
+      "hits": 20,
+      "n": 20,
+      "rate": 1.0,
+      "ci95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "z": 1.959963984540054,
+      "note": "refusal set accuracy"
+    },
+    "support_citation_174_175": {
+      "hits": 174,
+      "n": 175,
+      "rate": 0.9942857142857143,
+      "ci95": [
+        0.9683466471933417,
+        0.9989905750636585
+      ],
+      "z": 1.959963984540054,
+      "note": "citation-level support; clustered by query, not independent queries"
+    }
+  },
+  "multiple_comparison": {
+    "m": 7,
+    "alpha": 0.05,
+    "bonferroni_alpha": 0.0071428571428571435,
+    "endpoints": {
+      "R@10": {
+        "p_exact_two_sided": 0.5,
+        "survives_bonferroni": false
+      },
+      "R@50": {
+        "p_exact_two_sided": 1.0,
+        "survives_bonferroni": false
+      },
+      "L2 hit_any": {
+        "p_exact_two_sided": 0.5,
+        "survives_bonferroni": false
+      },
+      "answered": {
+        "p_exact_two_sided": 0.125,
+        "survives_bonferroni": false
+      },
+      "over_refusal": {
+        "p_exact_two_sided": 0.03125,
+        "survives_bonferroni": false
+      },
+      "P4 para_exact": {
+        "p_exact_two_sided": 0.625,
+        "survives_bonferroni": false
+      },
+      "P4 doc_hit": {
+        "p_exact_two_sided": 1.0,
+        "survives_bonferroni": false
+      }
+    }
+  },
+  "sensitivity_note": {
+    "qid": "p2-037",
+    "i0_status": "answered",
+    "i1_first_status": "degraded",
+    "i1_first_reason": "parse_error",
+    "retry_status": "answered",
+    "retry_recovered": true,
+    "primary_uses_first_round": true,
+    "does_not_override_first_round": true
+  }
+}

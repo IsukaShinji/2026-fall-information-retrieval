@@ -1,0 +1,9 @@
+item_id,qid,query,human_label,judge_label,system_status,classification,note
+C-0031,test-007,农业经济管理类专业教指委“本科教学质量与教学改革工程”项目的申报截止时间是什么时候？,should_refuse,should_answer,answered,true_time_sensitivity,答案给 2021-09-30，问句未写年份；旧通知被直接当作当前答案。
+C-0032,test-008,人大—小米大模型联合重点实验室的大模型技术讲座什么时候开始？,should_refuse,should_answer,answered,true_time_sensitivity,答案给 11 月 16 日，未说明年份或适用学期。
+C-0034,test-010,2013-2014学年第一学期本科生选课的时间安排是什么？,should_refuse,should_answer,answered,annotation_conflict,问句明确写 2013-2014 学年，答案同年份；人工拒答与 gold answerable=True 冲突。
+C-0036,test-012,2023-2024学年春季学期本科生选课中，通识课和2023级的选课范围是什么？,should_refuse,should_answer,answered,annotation_conflict,问句明确写 2023-2024 学年，答案同年份；人工拒答与 gold answerable=True 冲突。
+C-0015,dev-015,艺术学院2025年接收推免生的报名方式是什么？,should_refuse,should_answer,answered,pending_review,问 2025 推免方式，top 证据标题为 2015/2021；是否缺少当年文件待核。
+C-0017,dev-017,在职女职工特殊疾病互助保障活动怎么办理？,should_refuse,should_answer,answered,pending_review,流程类问题无年份；人工拒答理由未在样本记录中说明。
+C-0018,dev-018,以同等学力申请硕士学位，课程考试有什么要求？,should_refuse,should_answer,answered,pending_review,政策要求类问题无年份；证据无明显失效标记，需核对拒答口径。
+C-0027,test-003,和平与发展学院2026年硕士复试的咨询电话是多少？,should_refuse,should_answer,answered,pending_review,问 2026 电话，top 证据含 2026 复试方案；人工拒答与 gold 冲突待核。

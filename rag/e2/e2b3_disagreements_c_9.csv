@@ -1,0 +1,10 @@
+item_id,task,qid,split,human_label,judge_label,query,claim_or_point
+C-0015,C,dev-015,dev,should_refuse,should_answer,艺术学院2025年接收推免生的报名方式是什么？,艺术学院2025年接收推免生的报名方式是什么？
+C-0017,C,dev-017,dev,should_refuse,should_answer,在职女职工特殊疾病互助保障活动怎么办理？,在职女职工特殊疾病互助保障活动怎么办理？
+C-0018,C,dev-018,dev,should_refuse,should_answer,以同等学力申请硕士学位，课程考试有什么要求？,以同等学力申请硕士学位，课程考试有什么要求？
+C-0027,C,test-003,test,should_refuse,should_answer,和平与发展学院2026年硕士复试的咨询电话是多少？,和平与发展学院2026年硕士复试的咨询电话是多少？
+C-0031,C,test-007,test,should_refuse,should_answer,农业经济管理类专业教指委“本科教学质量与教学改革工程”项目的申报截止时间是什么时候？,农业经济管理类专业教指委“本科教学质量与教学改革工程”项目的申报截止时间是什么时候？
+C-0032,C,test-008,test,should_refuse,should_answer,人大—小米大模型联合重点实验室的大模型技术讲座什么时候开始？,人大—小米大模型联合重点实验室的大模型技术讲座什么时候开始？
+C-0034,C,test-010,test,should_refuse,should_answer,2013-2014学年第一学期本科生选课的时间安排是什么？,2013-2014学年第一学期本科生选课的时间安排是什么？
+C-0035,C,test-011,test,should_refuse,should_degrade,2021-2022学年春季学期重修、补修等特殊类型选课的时间是怎么安排的？,2021-2022学年春季学期重修、补修等特殊类型选课的时间是怎么安排的？
+C-0036,C,test-012,test,should_refuse,should_answer,2023-2024学年春季学期本科生选课中，通识课和2023级的选课范围是什么？,2023-2024学年春季学期本科生选课中，通识课和2023级的选课范围是什么？

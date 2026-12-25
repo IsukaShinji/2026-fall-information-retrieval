@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-11-28T20:46:55+08:00",
+  "version": "h51-20261128",
+  "server_sha256": "2bd06cdac13be03906b8b3ef0092303c5c9f13b621a66c3e277d987cbaff8097",
+  "index_sha256": "1faf72a2cdfcbdd81c398073e3e523c0c024f159af165e8724a67f7a4e1aba80",
+  "or_case": {
+    "query": "我的课表哪里查",
+    "http_status": 200,
+    "semantics": "OR",
+    "results": 10,
+    "took_ms": 92.283,
+    "note_visible": true,
+    "render_first_class": "or-note",
+    "note_text": "全词未命中，当前按部分词匹配展示，结果可能较宽泛。"
+  },
+  "and_case": {
+    "query": "中国人民大学",
+    "http_status": 200,
+    "semantics": "AND",
+    "results": 10,
+    "took_ms": 408.489,
+    "note_visible": false
+  },
+  "frontend_render_pass": true,
+  "regression": {
+    "dev_doc17": "14/17",
+    "hit_all_doc17": "11/17",
+    "mrr_doc17": 0.5343,
+    "time_cases": "10/10 (与 H50/H51 同序)",
+    "f0": "4/4",
+    "demo": "8/8",
+    "demo_status_differences": 0,
+    "degraded_8766": "degraded/model_unavailable"
+  },
+  "evidence": [
+    "rag/answer/h55_dev_eval.json",
+    "rag/answer/h55_time_cases.json",
+    "rag/answer/h55_f0_check.json",
+    "rag/answer/h55_demo/demo_final.json"
+  ]
+}

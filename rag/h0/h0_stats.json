@@ -1,0 +1,162 @@
+{
+  "by_sample_reason": {
+    "contains_2026": {
+      "any_date": 51,
+      "any_date_rate": 0.51,
+      "high": 49,
+      "high_rate": 0.49,
+      "n": 100,
+      "no_date": 49
+    },
+    "directed_year": {
+      "any_date": 145,
+      "any_date_rate": 0.725,
+      "high": 141,
+      "high_rate": 0.705,
+      "n": 200,
+      "no_date": 55
+    },
+    "random": {
+      "any_date": 998,
+      "any_date_rate": 0.499,
+      "high": 993,
+      "high_rate": 0.4965,
+      "n": 2000,
+      "no_date": 1002
+    }
+  },
+  "conflict": {
+    "count": 83,
+    "multi_source_pages": 526,
+    "rate_all": 0.03608695652173913,
+    "rate_multi_source": 0.15779467680608364
+  },
+  "coverage": {
+    "any_date": 1194,
+    "any_date_rate": 0.5191304347826087,
+    "high": 1183,
+    "high_rate_all": 0.5143478260869565,
+    "high_rate_dated": 0.990787269681742,
+    "high_wilson95": [
+      0.49391492686096394,
+      0.5347328760088166
+    ],
+    "low_only": 11,
+    "low_only_rate_all": 0.004782608695652174,
+    "no_date": 1106,
+    "no_date_rate": 0.4808695652173913
+  },
+  "decision": {
+    "borderline": true,
+    "code": "full_backfill_feasible",
+    "random_only_high_rate": 0.4965,
+    "text": "high 覆盖率 ≥50%：全量发布时间回填名义过门；随机组 <50%，按边界通过处理"
+  },
+  "elapsed_sec": 28.144,
+  "generated_at": "2026-11-22T10:52:35+0800",
+  "high_year_distribution": {
+    "2000": 2,
+    "2001": 4,
+    "2002": 5,
+    "2003": 3,
+    "2004": 7,
+    "2005": 8,
+    "2006": 10,
+    "2007": 14,
+    "2008": 16,
+    "2009": 20,
+    "2010": 19,
+    "2011": 20,
+    "2012": 41,
+    "2013": 31,
+    "2014": 43,
+    "2015": 64,
+    "2016": 76,
+    "2017": 70,
+    "2018": 66,
+    "2019": 78,
+    "2020": 101,
+    "2021": 96,
+    "2022": 101,
+    "2023": 76,
+    "2024": 68,
+    "2025": 75,
+    "2026": 69
+  },
+  "latest": {
+    "date": "2026-10-12",
+    "raw": "2026-10-12",
+    "sample_reason": "random",
+    "sha1": "96c26ffb361779c3d78eea6e73822e7452ed9999",
+    "source": "P1:pubdate",
+    "url": "https://phi.ruc.edu.cn/xwtz/jzxx/d5c3b34dc8734d2e848ae49246504ee8.htm"
+  },
+  "pool_counts": {
+    "contains_2026_pool": 55360,
+    "directed_pool": 110272,
+    "random_pool": 544615
+  },
+  "pre_2020": {
+    "count": 602,
+    "rate_dated": 0.5041876046901173
+  },
+  "priority_hits": {
+    "P1": 1070,
+    "P2": 624,
+    "P3": 7,
+    "P4": 5
+  },
+  "priority_rates": {
+    "P1": 0.4652173913043478,
+    "P2": 0.271304347826087,
+    "P3": 0.003043478260869565,
+    "P4": 0.002173913043478261
+  },
+  "processed": 2300,
+  "read_failure_samples": [],
+  "read_failures": 0,
+  "sample_counts": {
+    "contains_2026": 100,
+    "directed_year": 200,
+    "random": 2000
+  },
+  "samples_total": 2300,
+  "seed": 20261122,
+  "source_hits": {
+    "P1:dc.date": 159,
+    "P1:pubdate": 911,
+    "P2:发布日期": 166,
+    "P2:发布时间": 511,
+    "P3:url": 7,
+    "P4:title_start": 5
+  },
+  "year_distribution": {
+    "2000": 2,
+    "2001": 4,
+    "2002": 5,
+    "2003": 3,
+    "2004": 7,
+    "2005": 8,
+    "2006": 10,
+    "2007": 14,
+    "2008": 16,
+    "2009": 20,
+    "2010": 19,
+    "2011": 20,
+    "2012": 42,
+    "2013": 31,
+    "2014": 43,
+    "2015": 65,
+    "2016": 76,
+    "2017": 70,
+    "2018": 69,
+    "2019": 78,
+    "2020": 102,
+    "2021": 99,
+    "2022": 102,
+    "2023": 76,
+    "2024": 68,
+    "2025": 76,
+    "2026": 69
+  }
+}

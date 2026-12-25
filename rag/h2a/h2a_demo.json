@@ -1,0 +1,210 @@
+{
+  "run_at": "2026-11-24T14:14:38+0800",
+  "version": "h2a-20261124",
+  "prompt_version": "v1",
+  "health_status": 200,
+  "health_ms": 18.3,
+  "baseline_rank_sha1_score_same": true,
+  "search_status": 200,
+  "search_results": 10,
+  "search_date_fields_ok": true,
+  "search_ms": 1309.7,
+  "demos": [
+    {
+      "qid": "dev-001",
+      "port": 8765,
+      "http_status": 200,
+      "status": "answered",
+      "expected_status": "answered",
+      "reason": null,
+      "citations": 5,
+      "date_fields_ok": true,
+      "client_ms": 7427.1,
+      "match": true
+    },
+    {
+      "qid": "dev-018",
+      "port": 8765,
+      "http_status": 200,
+      "status": "answered",
+      "expected_status": "answered",
+      "reason": null,
+      "citations": 5,
+      "date_fields_ok": true,
+      "client_ms": 20402.9,
+      "match": true
+    },
+    {
+      "qid": "test-007",
+      "port": 8765,
+      "http_status": 200,
+      "status": "answered",
+      "expected_status": "answered",
+      "reason": null,
+      "citations": 5,
+      "date_fields_ok": true,
+      "client_ms": 5012.2,
+      "match": true
+    },
+    {
+      "qid": "test-010",
+      "port": 8765,
+      "http_status": 200,
+      "status": "answered",
+      "expected_status": "answered",
+      "reason": null,
+      "citations": 5,
+      "date_fields_ok": true,
+      "client_ms": 17970.8,
+      "match": true
+    },
+    {
+      "qid": "dev-019",
+      "port": 8765,
+      "http_status": 200,
+      "status": "refused",
+      "expected_status": "refused",
+      "reason": "generator_insufficient",
+      "citations": 5,
+      "date_fields_ok": true,
+      "client_ms": 1977.0,
+      "match": true
+    },
+    {
+      "qid": "dev-024",
+      "port": 8765,
+      "http_status": 200,
+      "status": "refused",
+      "expected_status": "refused",
+      "reason": "generator_insufficient",
+      "citations": 5,
+      "date_fields_ok": true,
+      "client_ms": 2376.7,
+      "match": true
+    },
+    {
+      "qid": "dev-004",
+      "port": 8765,
+      "http_status": 200,
+      "status": "refused",
+      "expected_status": "refused",
+      "reason": "generator_insufficient",
+      "citations": 5,
+      "date_fields_ok": true,
+      "client_ms": 3820.1,
+      "match": true
+    },
+    {
+      "qid": "degraded",
+      "port": 8766,
+      "http_status": 200,
+      "status": "degraded",
+      "expected_status": "degraded",
+      "reason": "model_unavailable",
+      "citations": 5,
+      "date_fields_ok": true,
+      "client_ms": 1488.0,
+      "match": true
+    }
+  ],
+  "demo_mismatches": 0,
+  "test007": {
+    "pub_dates": [
+      "2021-09-06",
+      "2021-09-06",
+      "2021-09-06",
+      "2014-09-19",
+      "2021-09-06"
+    ],
+    "badge_years_expected": [
+      "2021 年",
+      "2021 年",
+      "2021 年",
+      "2014 年",
+      "2021 年"
+    ],
+    "stale_expected": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "exact_2021_09_30_gate": false,
+    "deadline_2021_09_30_is_content_fact": true
+  },
+  "functional_verdict": "PASS",
+  "strict_date_gate": "FAIL_KNOWN_MISMATCH",
+  "ui_fixture": [
+    {
+      "rank": 1,
+      "sha1": "valid",
+      "url": "http://example.test/1",
+      "title": "正常日期",
+      "pub_date": "2021-09-06",
+      "date_source": "P1:pubdate",
+      "date_confidence": "high",
+      "validity": "valid"
+    },
+    {
+      "rank": 2,
+      "sha1": "future",
+      "url": "http://example.test/2",
+      "title": "2029 标题",
+      "pub_date": "2030-01-01",
+      "date_source": "P1:pubdate",
+      "date_confidence": "high",
+      "validity": "suspect_future"
+    },
+    {
+      "rank": 3,
+      "sha1": "none",
+      "url": "http://example.test/3",
+      "title": "2021 回退",
+      "pub_date": null,
+      "date_source": null,
+      "date_confidence": null,
+      "validity": "none"
+    }
+  ],
+  "command": "~/search3_venv/bin/python /mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/rag/h2a/h2a_verify_api.py",
+  "ui_render": {
+    "sourceYears": [
+      "2021 年",
+      "2021 年",
+      "2021 年",
+      "2014 年",
+      "2021 年"
+    ],
+    "sourceStale": [
+      "信息为 5 年前，可能已过期",
+      "信息为 5 年前，可能已过期",
+      "信息为 5 年前，可能已过期",
+      "信息为 12 年前，可能已过期",
+      "信息为 5 年前，可能已过期"
+    ],
+    "sourceInvalid": [],
+    "searchYears": [
+      "2021 年",
+      "日期异常",
+      "2021 年"
+    ],
+    "searchStale": [
+      "信息为 5 年前，可能已过期",
+      "信息为 5 年前，可能已过期"
+    ],
+    "searchInvalid": [
+      "日期异常"
+    ]
+  },
+  "ui_checks": {
+    "source_years_ok": true,
+    "source_stale_5": true,
+    "source_invalid_0": true,
+    "search_years_ok": true,
+    "search_stale_2": true,
+    "search_invalid_1": true
+  },
+  "ui_verdict": "PASS",
+  "verdict": "PASS_WITH_KNOWN_DATE_MISMATCH"
+}

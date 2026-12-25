@@ -1,0 +1,326 @@
+{
+ "base": "http://127.0.0.1:8765",
+ "health": {
+  "status": 200,
+  "body": {
+   "status": "ok",
+   "doc_count": 544615,
+   "index_path": "~/search3_work/full_index_v2/full_index_544615_simhash.sqlite",
+   "version": "d0.1-20261121"
+  }
+ },
+ "queries": [
+  "dev-001",
+  "dev-002",
+  "dev-003",
+  "dev-004",
+  "dev-005",
+  "dev-006",
+  "dev-007",
+  "dev-008",
+  "dev-019",
+  "dev-024"
+ ],
+ "requests": 30,
+ "client_ms": {
+  "p50": 406.972,
+  "p95": 701.764,
+  "max": 723.087
+ },
+ "server_ms": {
+  "p50": 405.983,
+  "p95": 700.68,
+  "max": 722.145
+ },
+ "errors": {
+  "empty_q": {
+   "status": 400,
+   "code": "bad_request"
+  },
+  "blank_q": {
+   "status": 400,
+   "code": "bad_request"
+  },
+  "long_q": {
+   "status": 400,
+   "code": "bad_request"
+  },
+  "top0": {
+   "status": 400,
+   "code": "bad_request"
+  },
+  "top100": {
+   "status": 400,
+   "code": "bad_request"
+  },
+  "topabc": {
+   "status": 400,
+   "code": "bad_request"
+  },
+  "unknown": {
+   "status": 404,
+   "code": "not_found"
+  }
+ },
+ "bad_index_status": 503,
+ "checks": {
+  "health_200": true,
+  "doc_count_544615": true,
+  "all_10_results": true,
+  "ranks_1_10": true,
+  "urls_in_manifest": true,
+  "scores_desc": true,
+  "default_top_10": true,
+  "empty_q_400": true,
+  "long_q_400": true,
+  "blank_q_400": true,
+  "top0_400": true,
+  "top100_400": true,
+  "topabc_400": true,
+  "unknown_404": true,
+  "bad_index_503": true
+ },
+ "pass": true,
+ "per_query": [
+  {
+   "qid": "dev-001",
+   "answerable": true,
+   "status": 200,
+   "n": 10,
+   "took_ms": 340.896,
+   "top1": "http://art.ruc.edu.cn/info/1020/1190.htm"
+  },
+  {
+   "qid": "dev-002",
+   "answerable": true,
+   "status": 200,
+   "n": 10,
+   "took_ms": 706.196,
+   "top1": "https://emba.rmbs.ruc.edu.cn/EMBA/zsgg/79fedc4ed9e2409194f4dd452ac638b2.htm"
+  },
+  {
+   "qid": "dev-003",
+   "answerable": true,
+   "status": 200,
+   "n": 10,
+   "took_ms": 523.892,
+   "top1": "https://ai.ruc.edu.cn/xwgg/xygg/20190513001.html"
+  },
+  {
+   "qid": "dev-004",
+   "answerable": true,
+   "status": 200,
+   "n": 10,
+   "took_ms": 604.881,
+   "top1": "http://slhr.ruc.edu.cn/rcpy/ss/zsxx/819a1e0838e4462394d3499757e6fd2f.htm"
+  },
+  {
+   "qid": "dev-005",
+   "answerable": true,
+   "status": 200,
+   "n": 10,
+   "took_ms": 513.145,
+   "top1": "http://stat.ruc.edu.cn/tzgg/441432887eff469a851f49a29e6fcf45.htm"
+  },
+  {
+   "qid": "dev-006",
+   "answerable": true,
+   "status": 200,
+   "n": 10,
+   "took_ms": 265.079,
+   "top1": "http://se-office.ruc.edu.cn/zscq/19a4850ce0f9424784bcc3390ce391cc.htm"
+  },
+  {
+   "qid": "dev-007",
+   "answerable": true,
+   "status": 200,
+   "n": 10,
+   "took_ms": 445.05,
+   "top1": "http://info.ruc.edu.cn/rcpy/tdxl/zsxx5/3c228125ef3b4e119fd96ab229a7dfed.htm"
+  },
+  {
+   "qid": "dev-008",
+   "answerable": true,
+   "status": 200,
+   "n": 10,
+   "took_ms": 340.633,
+   "top1": "http://info.ruc.edu.cn/xsfz/txfc/hdyg/7651d479d4d04e96a2a0aa7233dade3e.htm"
+  },
+  {
+   "qid": "dev-019",
+   "answerable": false,
+   "status": 200,
+   "n": 10,
+   "took_ms": 213.658,
+   "top1": "http://nvwang.sf.ruc.edu.cn/xwzx/b8d52bd9ff954ef7a7271dcd2652b31a.htm"
+  },
+  {
+   "qid": "dev-024",
+   "answerable": false,
+   "status": 200,
+   "n": 10,
+   "took_ms": 134.748,
+   "top1": "https://ai.ruc.edu.cn/xwgg/xygg/20250417001.html"
+  },
+  {
+   "qid": "dev-001",
+   "answerable": true,
+   "status": 200,
+   "n": 10,
+   "took_ms": 345.444,
+   "top1": "http://art.ruc.edu.cn/info/1020/1190.htm"
+  },
+  {
+   "qid": "dev-002",
+   "answerable": true,
+   "status": 200,
+   "n": 10,
+   "took_ms": 723.087,
+   "top1": "https://emba.rmbs.ruc.edu.cn/EMBA/zsgg/79fedc4ed9e2409194f4dd452ac638b2.htm"
+  },
+  {
+   "qid": "dev-003",
+   "answerable": true,
+   "status": 200,
+   "n": 10,
+   "took_ms": 533.569,
+   "top1": "https://ai.ruc.edu.cn/xwgg/xygg/20190513001.html"
+  },
+  {
+   "qid": "dev-004",
+   "answerable": true,
+   "status": 200,
+   "n": 10,
+   "took_ms": 677.49,
+   "top1": "http://slhr.ruc.edu.cn/rcpy/ss/zsxx/819a1e0838e4462394d3499757e6fd2f.htm"
+  },
+  {
+   "qid": "dev-005",
+   "answerable": true,
+   "status": 200,
+   "n": 10,
+   "took_ms": 596.137,
+   "top1": "http://stat.ruc.edu.cn/tzgg/441432887eff469a851f49a29e6fcf45.htm"
+  },
+  {
+   "qid": "dev-006",
+   "answerable": true,
+   "status": 200,
+   "n": 10,
+   "took_ms": 290.681,
+   "top1": "http://se-office.ruc.edu.cn/zscq/19a4850ce0f9424784bcc3390ce391cc.htm"
+  },
+  {
+   "qid": "dev-007",
+   "answerable": true,
+   "status": 200,
+   "n": 10,
+   "took_ms": 510.102,
+   "top1": "http://info.ruc.edu.cn/rcpy/tdxl/zsxx5/3c228125ef3b4e119fd96ab229a7dfed.htm"
+  },
+  {
+   "qid": "dev-008",
+   "answerable": true,
+   "status": 200,
+   "n": 10,
+   "took_ms": 372.046,
+   "top1": "http://info.ruc.edu.cn/xsfz/txfc/hdyg/7651d479d4d04e96a2a0aa7233dade3e.htm"
+  },
+  {
+   "qid": "dev-019",
+   "answerable": false,
+   "status": 200,
+   "n": 10,
+   "took_ms": 223.672,
+   "top1": "http://nvwang.sf.ruc.edu.cn/xwzx/b8d52bd9ff954ef7a7271dcd2652b31a.htm"
+  },
+  {
+   "qid": "dev-024",
+   "answerable": false,
+   "status": 200,
+   "n": 10,
+   "took_ms": 135.818,
+   "top1": "https://ai.ruc.edu.cn/xwgg/xygg/20250417001.html"
+  },
+  {
+   "qid": "dev-001",
+   "answerable": true,
+   "status": 200,
+   "n": 10,
+   "took_ms": 341.993,
+   "top1": "http://art.ruc.edu.cn/info/1020/1190.htm"
+  },
+  {
+   "qid": "dev-002",
+   "answerable": true,
+   "status": 200,
+   "n": 10,
+   "took_ms": 696.349,
+   "top1": "https://emba.rmbs.ruc.edu.cn/EMBA/zsgg/79fedc4ed9e2409194f4dd452ac638b2.htm"
+  },
+  {
+   "qid": "dev-003",
+   "answerable": true,
+   "status": 200,
+   "n": 10,
+   "took_ms": 529.066,
+   "top1": "https://ai.ruc.edu.cn/xwgg/xygg/20190513001.html"
+  },
+  {
+   "qid": "dev-004",
+   "answerable": true,
+   "status": 200,
+   "n": 10,
+   "took_ms": 631.301,
+   "top1": "http://slhr.ruc.edu.cn/rcpy/ss/zsxx/819a1e0838e4462394d3499757e6fd2f.htm"
+  },
+  {
+   "qid": "dev-005",
+   "answerable": true,
+   "status": 200,
+   "n": 10,
+   "took_ms": 525.938,
+   "top1": "http://stat.ruc.edu.cn/tzgg/441432887eff469a851f49a29e6fcf45.htm"
+  },
+  {
+   "qid": "dev-006",
+   "answerable": true,
+   "status": 200,
+   "n": 10,
+   "took_ms": 259.852,
+   "top1": "http://se-office.ruc.edu.cn/zscq/19a4850ce0f9424784bcc3390ce391cc.htm"
+  },
+  {
+   "qid": "dev-007",
+   "answerable": true,
+   "status": 200,
+   "n": 10,
+   "took_ms": 441.897,
+   "top1": "http://info.ruc.edu.cn/rcpy/tdxl/zsxx5/3c228125ef3b4e119fd96ab229a7dfed.htm"
+  },
+  {
+   "qid": "dev-008",
+   "answerable": true,
+   "status": 200,
+   "n": 10,
+   "took_ms": 328.461,
+   "top1": "http://info.ruc.edu.cn/xsfz/txfc/hdyg/7651d479d4d04e96a2a0aa7233dade3e.htm"
+  },
+  {
+   "qid": "dev-019",
+   "answerable": false,
+   "status": 200,
+   "n": 10,
+   "took_ms": 201.635,
+   "top1": "http://nvwang.sf.ruc.edu.cn/xwzx/b8d52bd9ff954ef7a7271dcd2652b31a.htm"
+  },
+  {
+   "qid": "dev-024",
+   "answerable": false,
+   "status": 200,
+   "n": 10,
+   "took_ms": 136.373,
+   "top1": "https://ai.ruc.edu.cn/xwgg/xygg/20250417001.html"
+  }
+ ]
+}

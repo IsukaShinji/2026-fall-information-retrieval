@@ -1,0 +1,376 @@
+{
+  "meta": {
+    "task": "H28",
+    "mode": "read-only",
+    "sources": [
+      "~/search3_work/rag/logs/d0_access.jsonl",
+      "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/rag/h28/h28_live.json",
+      "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/rag/current/server.py"
+    ],
+    "note": "d0_access.jsonl does not store claims text/count; claims were captured from the two live /ask responses."
+  },
+  "judge_structure": {
+    "server_class": "ThreadingHTTPServer",
+    "daemon_threads": true,
+    "requests_per_ask": 1,
+    "batch_mode": "one JSON request containing all judged claim-evidence pairs",
+    "timeout_seconds": 30,
+    "retry_attempts": 1,
+    "max_attempts": 2,
+    "worst_single_request_seconds": 60,
+    "shared_judge_lock": false
+  },
+  "targets": [
+    {
+      "qid": "dev-018",
+      "query": "以同等学力申请硕士学位，课程考试有什么要求？",
+      "status": "answered",
+      "reason": null,
+      "citations": 5,
+      "claims_count": 8,
+      "claim_chars": [
+        62,
+        23,
+        35,
+        40,
+        57,
+        52,
+        35,
+        30
+      ],
+      "claim_chars_total": 334,
+      "judged_pair_count": 10,
+      "lexical_guard_unrelated": 0,
+      "judge_user_chars": 4232,
+      "judge_item_chars": 3519,
+      "pairs": [
+        {
+          "pair_id": "c1_n1",
+          "claim_chars": 62,
+          "evidence_chars": 257,
+          "citation_n": 1
+        },
+        {
+          "pair_id": "c1_n3",
+          "claim_chars": 62,
+          "evidence_chars": 402,
+          "citation_n": 3
+        },
+        {
+          "pair_id": "c2_n1",
+          "claim_chars": 23,
+          "evidence_chars": 257,
+          "citation_n": 1
+        },
+        {
+          "pair_id": "c2_n3",
+          "claim_chars": 23,
+          "evidence_chars": 402,
+          "citation_n": 3
+        },
+        {
+          "pair_id": "c3_n3",
+          "claim_chars": 35,
+          "evidence_chars": 402,
+          "citation_n": 3
+        },
+        {
+          "pair_id": "c4_n4",
+          "claim_chars": 40,
+          "evidence_chars": 276,
+          "citation_n": 4
+        },
+        {
+          "pair_id": "c5_n4",
+          "claim_chars": 57,
+          "evidence_chars": 276,
+          "citation_n": 4
+        },
+        {
+          "pair_id": "c6_n4",
+          "claim_chars": 52,
+          "evidence_chars": 276,
+          "citation_n": 4
+        },
+        {
+          "pair_id": "c7_n4",
+          "claim_chars": 35,
+          "evidence_chars": 276,
+          "citation_n": 4
+        },
+        {
+          "pair_id": "c8_n4",
+          "claim_chars": 30,
+          "evidence_chars": 276,
+          "citation_n": 4
+        }
+      ],
+      "first3_claims": {
+        "claim_count": 3,
+        "pair_count": 5,
+        "judge_user_chars": 2308,
+        "input_reduction": 0.4546,
+        "claim_coverage": 0.375
+      },
+      "live": {
+        "judge_ms": 9986.712,
+        "generation_ms": 4660.155,
+        "took_ms": 15131.87,
+        "client_elapsed_ms": 15167.335
+      },
+      "history": {
+        "n": 18,
+        "min_ms": 4947.336,
+        "p50_ms": 14021.437,
+        "p95_ms": 48180.031,
+        "max_ms": 48180.031,
+        "statuses": {
+          "answered": 17,
+          "refused": 1
+        },
+        "last5": [
+          {
+            "ts": "2026-11-26T20:15:50+0800",
+            "judge_ms": 18828.75,
+            "ask_status": "answered",
+            "reason": null
+          },
+          {
+            "ts": "2026-11-26T20:31:18+0800",
+            "judge_ms": 16545.301,
+            "ask_status": "answered",
+            "reason": null
+          },
+          {
+            "ts": "2026-11-26T20:32:33+0800",
+            "judge_ms": 6779.167,
+            "ask_status": "answered",
+            "reason": null
+          },
+          {
+            "ts": "2026-11-26T20:34:59+0800",
+            "judge_ms": 48180.031,
+            "ask_status": "answered",
+            "reason": null
+          },
+          {
+            "ts": "2026-11-26T20:57:47+0800",
+            "judge_ms": 9986.712,
+            "ask_status": "answered",
+            "reason": null
+          }
+        ]
+      }
+    },
+    {
+      "qid": "test-010",
+      "query": "2013-2014学年第一学期本科生选课的时间安排是什么？",
+      "status": "answered",
+      "reason": null,
+      "citations": 5,
+      "claims_count": 9,
+      "claim_chars": [
+        66,
+        24,
+        56,
+        26,
+        71,
+        55,
+        24,
+        12,
+        35
+      ],
+      "claim_chars_total": 369,
+      "judged_pair_count": 9,
+      "lexical_guard_unrelated": 0,
+      "judge_user_chars": 17508,
+      "judge_item_chars": 16893,
+      "pairs": [
+        {
+          "pair_id": "c1_n1",
+          "claim_chars": 66,
+          "evidence_chars": 1836,
+          "citation_n": 1
+        },
+        {
+          "pair_id": "c2_n1",
+          "claim_chars": 24,
+          "evidence_chars": 1836,
+          "citation_n": 1
+        },
+        {
+          "pair_id": "c3_n1",
+          "claim_chars": 56,
+          "evidence_chars": 1836,
+          "citation_n": 1
+        },
+        {
+          "pair_id": "c4_n1",
+          "claim_chars": 26,
+          "evidence_chars": 1836,
+          "citation_n": 1
+        },
+        {
+          "pair_id": "c5_n1",
+          "claim_chars": 71,
+          "evidence_chars": 1836,
+          "citation_n": 1
+        },
+        {
+          "pair_id": "c6_n1",
+          "claim_chars": 55,
+          "evidence_chars": 1836,
+          "citation_n": 1
+        },
+        {
+          "pair_id": "c7_n1",
+          "claim_chars": 24,
+          "evidence_chars": 1836,
+          "citation_n": 1
+        },
+        {
+          "pair_id": "c8_n1",
+          "claim_chars": 12,
+          "evidence_chars": 1836,
+          "citation_n": 1
+        },
+        {
+          "pair_id": "c9_n1",
+          "claim_chars": 35,
+          "evidence_chars": 1836,
+          "citation_n": 1
+        }
+      ],
+      "first3_claims": {
+        "claim_count": 3,
+        "pair_count": 3,
+        "judge_user_chars": 5897,
+        "input_reduction": 0.6632,
+        "claim_coverage": 0.3333
+      },
+      "live": {
+        "judge_ms": 27691.758,
+        "generation_ms": 6229.415,
+        "took_ms": 34957.446,
+        "client_elapsed_ms": 34960.434
+      },
+      "history": {
+        "n": 13,
+        "min_ms": 6584.373,
+        "p50_ms": 16223.073,
+        "p95_ms": 60525.457,
+        "max_ms": 60525.457,
+        "statuses": {
+          "answered": 12,
+          "degraded": 1
+        },
+        "last5": [
+          {
+            "ts": "2026-11-26T20:16:32+0800",
+            "judge_ms": 29146.501,
+            "ask_status": "answered",
+            "reason": null
+          },
+          {
+            "ts": "2026-11-26T20:31:44+0800",
+            "judge_ms": 15809.304,
+            "ask_status": "answered",
+            "reason": null
+          },
+          {
+            "ts": "2026-11-26T20:33:46+0800",
+            "judge_ms": 60525.457,
+            "ask_status": "degraded",
+            "reason": "verification_unavailable"
+          },
+          {
+            "ts": "2026-11-26T20:35:59+0800",
+            "judge_ms": 52279.075,
+            "ask_status": "answered",
+            "reason": null
+          },
+          {
+            "ts": "2026-11-26T20:58:22+0800",
+            "judge_ms": 27691.758,
+            "ask_status": "answered",
+            "reason": null
+          }
+        ]
+      }
+    }
+  ],
+  "judge_ms_distribution": {
+    "n": 220,
+    "min_ms": 0.078,
+    "p50_ms": 3091.777,
+    "p90_ms": 16338.283,
+    "p95_ms": 22812.189,
+    "max_ms": 60673.849,
+    "buckets": {
+      "<5s": 148,
+      "5-10s": 31,
+      "20-30s": 8,
+      "10-20s": 27,
+      ">=60s": 3,
+      "30-60s": 3
+    },
+    "gt_20s": 14,
+    "gt_20s_rate": 0.0636,
+    "gt_30s": 6,
+    "gt_30s_rate": 0.0273,
+    "gte_60s": 3
+  },
+  "concurrency": {
+    "code_basis": "Server(ThreadingHTTPServer), daemon_threads=True; each /ask runs in its own handler thread.",
+    "judge_locks": "call_llm and verify_answer use only local state; no shared connection or judge lock. LOG_LOCK only serializes the access-log append.",
+    "parallel_2_worst_local_s": 60,
+    "parallel_3_worst_local_s": 60,
+    "parallel_2_worst_if_provider_serializes_s": 120,
+    "parallel_3_worst_if_provider_serializes_s": 180,
+    "caveat": "Provider concurrency/rate limits are not observable from the repo; local code is concurrency-safe."
+  },
+  "schemes": {
+    "parallel_judge_2_3": {
+      "worst_local_s": 60,
+      "coverage": "unchanged",
+      "request_multiplier": "2-3x",
+      "cost": "more requests and repeated system/evidence tokens; any shard failure degrades the whole answer",
+      "note": "Parallelism lowers wall-clock only if provider serves shards concurrently; retry still leaves a 60s local worst case."
+    },
+    "timeout_20_no_retry": {
+      "worst_s": 20,
+      "coverage": "unchanged",
+      "cost": "no extra tokens; higher degraded probability",
+      "history_gt_20s": "14/220 (6.36%)",
+      "history_gt_30s": "6/220 (2.73%)"
+    },
+    "first_3_claims": {
+      "request_count_delta": 0,
+      "coverage": "3/8 dev-018, 3/9 test-010; remaining claims unverified",
+      "worst_s": 60,
+      "cost": "coverage loss; one batch remains one request",
+      "target_reduction": {
+        "dev-018": {
+          "claim_count": 3,
+          "pair_count": 5,
+          "judge_user_chars": 2308,
+          "input_reduction": 0.4546,
+          "claim_coverage": 0.375
+        },
+        "test-010": {
+          "claim_count": 3,
+          "pair_count": 3,
+          "judge_user_chars": 5897,
+          "input_reduction": 0.6632,
+          "claim_coverage": 0.3333
+        }
+      }
+    }
+  },
+  "recommendation": {
+    "primary": "parallel_judge_2_3",
+    "reason": "Only option preserving claim coverage; use 3-way evidence grouping to reduce wall-clock.",
+    "condition": "Also disable the second retry to cap the local worst case at 30s; otherwise the worst remains 60s.",
+    "reject": "timeout_20_no_retry is not preferred because 6.36% of historical judge calls exceed 20s, raising demo degraded risk; first_3_claims loses coverage."
+  }
+}

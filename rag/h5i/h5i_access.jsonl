@@ -1,0 +1,8 @@
+{"ts": "2026-11-24T23:18:48+0800", "path": "/health", "status": 200, "took_ms": 1.394}
+{"ts": "2026-11-24T23:18:48+0800", "path": "/search?q=___&top=10", "status": 400, "took_ms": 613.54, "query": "___", "top": 10}
+{"ts": "2026-11-24T23:18:48+0800", "path": "/ask?q=___", "status": 400, "took_ms": 0.461, "query": "___"}
+{"ts": "2026-11-24T23:18:49+0800", "path": "/search?q=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E5%A4%A7%E5%AD%A6&top=3", "status": 200, "took_ms": 565.265, "query": "中国人民大学", "top": 3, "n": 3, "semantics": "AND", "hits": ">=10", "fts_ms": 558.278, "build_ms": 5.114, "search_ms": 553.164, "snippet_ms": 3.902, "json_ms": 0.066, "time_rerank_ms": 0.0, "time_intent": "none", "time_changed": false, "time_reordered": false, "time_meta": {"type": "none", "changed": false}}
+{"ts": "2026-11-24T23:18:57+0800", "path": "/", "status": 200, "took_ms": 24.767}
+{"ts": "2026-11-24T23:18:57+0800", "path": "/favicon.ico", "status": 404, "took_ms": 0.248}
+{"ts": "2026-11-24T23:19:30+0800", "path": "/", "status": 200, "took_ms": 25.672}
+{"ts": "2026-11-24T23:19:30+0800", "path": "/favicon.ico", "status": 404, "took_ms": 4.403}

@@ -1,0 +1,13 @@
+# H0 发布时间元数据可行性抽样
+- 结论：high 覆盖率 ≥50%：全量发布时间回填名义过门；随机组 <50%，按边界通过处理。
+- 样本：2,300（random=2,000 / directed_year=200 / contains_2026=100）；逐页结果 2,300，读取失败 0。
+- 覆盖率：有日期 1,194/2,300（51.91%）；high 1,183（51.43%，Wilson95 49.39%–53.47%）；low-only 11（0.48%）；no_date 1,106（48.09%）。
+- 分层敏感性：random high 993/2,000（49.65%）；directed high 70.50%；contains_2026 high 49.00%。
+- 优先级命中：P1=1,070；P2=624；P3=7；P4=5。
+- 年份尾部：2019=78；2020=102；2021=99；2022=102；2023=76；2024=68；2025=76；2026=69；完整分布见 h0_stats.json。
+- 最新日期：2026-10-12 | https://phi.ruc.edu.cn/xwtz/jzxx/d5c3b34dc8734d2e848ae49246504ee8.htm | P1:pubdate。
+- 2020 前：602/1,194（50.42%）。
+- conflict：83/2,300（3.61%）；多来源页 526，冲突率 15.78%。
+- 决策门：full_backfill_feasible；borderline=true。
+- 完整性：未改 doc/para/JSONL，只读取 2,300 个单页 HTML。
+- 重跑：`~/search3_venv/bin/python ~/search3_work/rag/h0/h0_probe.py`

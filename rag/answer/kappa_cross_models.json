@@ -1,0 +1,1091 @@
+{
+  "meta": {
+    "generated_at": "2026-12-12T14:36:22+00:00",
+    "script_sha256": "ea099d28862e9e08b0c05c7af7ce91ce73361f572535750c19abbced9b753416",
+    "n_items": 300,
+    "task_counts": {
+      "A": 100,
+      "B": 102,
+      "C": 48,
+      "D": 50
+    },
+    "models": [
+      "gemini-4-hydrogen",
+      "gpt-6.3-astra",
+      "claude-sonnet-5-5"
+    ],
+    "hosts": {
+      "gemini-4-hydrogen": "api.relay.example.com",
+      "gpt-6.3-astra": "api.relay.example.com",
+      "claude-sonnet-5-5": "api.relay.example.com"
+    },
+    "env": "~/.config/rag_llm_cross.env",
+    "env_vars": [
+      "CROSS_P1_BASE_URL",
+      "CROSS_P1_MODELS",
+      "CROSS_P2_BASE_URL",
+      "CROSS_P2_MODELS"
+    ],
+    "workers": 4,
+    "resume": true,
+    "limit": 0,
+    "elapsed_seconds": {
+      "gemini-4-hydrogen": 186.8,
+      "gpt-6.3-astra": 3.2,
+      "claude-sonnet-5-5": 0.0
+    },
+    "parse_error": {
+      "gemini-4-hydrogen": 3,
+      "gpt-6.3-astra": 0,
+      "claude-sonnet-5-5": 0
+    },
+    "error": {
+      "gemini-4-hydrogen": 0,
+      "gpt-6.3-astra": 0,
+      "claude-sonnet-5-5": 0
+    },
+    "labeled": {
+      "gemini-4-hydrogen": 297,
+      "gpt-6.3-astra": 300,
+      "claude-sonnet-5-5": 300
+    },
+    "keys_recorded": false
+  },
+  "baseline_deepseek": {
+    "tasks": {
+      "A": null,
+      "B": 0.634202,
+      "C": 0.641791,
+      "D": 0.516908
+    },
+    "a_plus_d": 0.953808,
+    "d_false_positive": 9,
+    "d_false_positive_rate": 0.18,
+    "d_false_positive_detail": {
+      "raw_sp": {
+        "count": 9,
+        "n": 50,
+        "rate": 0.18
+      },
+      "true_fp_human_neg": {
+        "count": 6,
+        "n": 47,
+        "rate": 0.12766
+      },
+      "true_fp_human_unrelated": {
+        "count": 6,
+        "n": 43,
+        "rate": 0.139535
+      },
+      "online_release_support_only": {
+        "count": 3,
+        "n": 49,
+        "rate": 0.061224
+      }
+    }
+  },
+  "models": {
+    "gemini-4-hydrogen": {
+      "vendor": "gemini",
+      "n_labeled": 297,
+      "coverage": 0.99,
+      "per_task_coverage": {
+        "A": {
+          "labeled": 99,
+          "expected": 100,
+          "missing": 1,
+          "coverage": 0.99
+        },
+        "B": {
+          "labeled": 102,
+          "expected": 102,
+          "missing": 0,
+          "coverage": 1.0
+        },
+        "C": {
+          "labeled": 47,
+          "expected": 48,
+          "missing": 1,
+          "coverage": 0.979167
+        },
+        "D": {
+          "labeled": 49,
+          "expected": 50,
+          "missing": 1,
+          "coverage": 0.98
+        }
+      },
+      "parse_error": 3,
+      "error": 0,
+      "tasks": {
+        "A": {
+          "kappa": 0.0,
+          "observed_agreement": 0.686869,
+          "expected_agreement": 0.686869,
+          "note": null,
+          "n": 99,
+          "task": "A",
+          "task_name": "citation_support",
+          "human_distribution": {
+            "support": 99
+          },
+          "judge_distribution": {
+            "partial": 16,
+            "support": 68,
+            "unrelated": 15
+          },
+          "confusion_matrix": {
+            "partial": {
+              "partial": 0,
+              "support": 0,
+              "unrelated": 0
+            },
+            "support": {
+              "partial": 16,
+              "support": 68,
+              "unrelated": 15
+            },
+            "unrelated": {
+              "partial": 0,
+              "support": 0,
+              "unrelated": 0
+            }
+          }
+        },
+        "B": {
+          "kappa": 0.559188,
+          "observed_agreement": 0.77451,
+          "expected_agreement": 0.488466,
+          "note": null,
+          "n": 102,
+          "task": "B",
+          "task_name": "key_point_coverage",
+          "human_distribution": {
+            "covered": 54,
+            "not_covered": 48
+          },
+          "judge_distribution": {
+            "covered": 31,
+            "not_covered": 71
+          },
+          "confusion_matrix": {
+            "covered": {
+              "covered": 31,
+              "not_covered": 23
+            },
+            "not_covered": {
+              "covered": 0,
+              "not_covered": 48
+            }
+          }
+        },
+        "C": {
+          "kappa": 0.781801,
+          "observed_agreement": 0.893617,
+          "expected_agreement": 0.512449,
+          "note": null,
+          "n": 47,
+          "task": "C",
+          "task_name": "three_state",
+          "human_distribution": {
+            "should_answer": 18,
+            "should_refuse": 29
+          },
+          "judge_distribution": {
+            "should_answer": 21,
+            "should_refuse": 26
+          },
+          "confusion_matrix": {
+            "should_answer": {
+              "should_answer": 17,
+              "should_refuse": 1
+            },
+            "should_refuse": {
+              "should_answer": 4,
+              "should_refuse": 25
+            }
+          }
+        },
+        "D": {
+          "kappa": 0.560045,
+          "observed_agreement": 0.836735,
+          "expected_agreement": 0.628905,
+          "note": null,
+          "n": 49,
+          "task": "D",
+          "task_name": "mismatch_citation",
+          "human_distribution": {
+            "contradict": 4,
+            "partial": 2,
+            "support": 1,
+            "unrelated": 42
+          },
+          "judge_distribution": {
+            "contradict": 8,
+            "partial": 2,
+            "support": 4,
+            "unrelated": 35
+          },
+          "confusion_matrix": {
+            "contradict": {
+              "contradict": 4,
+              "partial": 0,
+              "support": 0,
+              "unrelated": 0
+            },
+            "partial": {
+              "contradict": 0,
+              "partial": 1,
+              "support": 1,
+              "unrelated": 0
+            },
+            "support": {
+              "contradict": 0,
+              "partial": 0,
+              "support": 1,
+              "unrelated": 0
+            },
+            "unrelated": {
+              "contradict": 4,
+              "partial": 1,
+              "support": 2,
+              "unrelated": 35
+            }
+          }
+        }
+      },
+      "balanced": {
+        "kappa": 0.544863,
+        "observed_agreement": 0.77027,
+        "expected_agreement": 0.495252,
+        "note": "positive=support; partial/contradict/unrelated are negative",
+        "n": 148,
+        "task_name": "A_plus_D_binary_support",
+        "human_positive": 100,
+        "human_negative": 48,
+        "judge_positive": 72,
+        "judge_negative": 76,
+        "positive_negative_ratio": "100:48",
+        "confusion_matrix": {
+          "positive": {
+            "positive": 69,
+            "negative": 31
+          },
+          "negative": {
+            "positive": 3,
+            "negative": 45
+          }
+        }
+      },
+      "d_false_positive": {
+        "count": 6,
+        "n": 49,
+        "rate": 0.122449
+      },
+      "d_false_positive_detail": {
+        "raw_sp": {
+          "count": 6,
+          "n": 49,
+          "rate": 0.122449
+        },
+        "true_fp_human_neg": {
+          "count": 3,
+          "n": 46,
+          "rate": 0.065217
+        },
+        "true_fp_human_unrelated": {
+          "count": 3,
+          "n": 42,
+          "rate": 0.071429
+        },
+        "online_release_support_only": {
+          "count": 3,
+          "n": 48,
+          "rate": 0.0625
+        }
+      }
+    },
+    "gpt-6.3-astra": {
+      "vendor": "openai",
+      "n_labeled": 300,
+      "coverage": 1.0,
+      "per_task_coverage": {
+        "A": {
+          "labeled": 100,
+          "expected": 100,
+          "missing": 0,
+          "coverage": 1.0
+        },
+        "B": {
+          "labeled": 102,
+          "expected": 102,
+          "missing": 0,
+          "coverage": 1.0
+        },
+        "C": {
+          "labeled": 48,
+          "expected": 48,
+          "missing": 0,
+          "coverage": 1.0
+        },
+        "D": {
+          "labeled": 50,
+          "expected": 50,
+          "missing": 0,
+          "coverage": 1.0
+        }
+      },
+      "parse_error": 0,
+      "error": 0,
+      "tasks": {
+        "A": {
+          "kappa": 0.0,
+          "observed_agreement": 0.72,
+          "expected_agreement": 0.72,
+          "note": null,
+          "n": 100,
+          "task": "A",
+          "task_name": "citation_support",
+          "human_distribution": {
+            "support": 100
+          },
+          "judge_distribution": {
+            "partial": 15,
+            "support": 72,
+            "unrelated": 13
+          },
+          "confusion_matrix": {
+            "partial": {
+              "partial": 0,
+              "support": 0,
+              "unrelated": 0
+            },
+            "support": {
+              "partial": 15,
+              "support": 72,
+              "unrelated": 13
+            },
+            "unrelated": {
+              "partial": 0,
+              "support": 0,
+              "unrelated": 0
+            }
+          }
+        },
+        "B": {
+          "kappa": 0.540541,
+          "observed_agreement": 0.764706,
+          "expected_agreement": 0.487889,
+          "note": null,
+          "n": 102,
+          "task": "B",
+          "task_name": "key_point_coverage",
+          "human_distribution": {
+            "covered": 54,
+            "not_covered": 48
+          },
+          "judge_distribution": {
+            "covered": 30,
+            "not_covered": 72
+          },
+          "confusion_matrix": {
+            "covered": {
+              "covered": 30,
+              "not_covered": 24
+            },
+            "not_covered": {
+              "covered": 0,
+              "not_covered": 48
+            }
+          }
+        },
+        "C": {
+          "kappa": 0.744681,
+          "observed_agreement": 0.875,
+          "expected_agreement": 0.510417,
+          "note": null,
+          "n": 48,
+          "task": "C",
+          "task_name": "three_state",
+          "human_distribution": {
+            "should_answer": 18,
+            "should_refuse": 30
+          },
+          "judge_distribution": {
+            "should_answer": 22,
+            "should_refuse": 26
+          },
+          "confusion_matrix": {
+            "should_answer": {
+              "should_answer": 17,
+              "should_refuse": 1
+            },
+            "should_refuse": {
+              "should_answer": 5,
+              "should_refuse": 25
+            }
+          }
+        },
+        "D": {
+          "kappa": 0.487896,
+          "observed_agreement": 0.78,
+          "expected_agreement": 0.5704,
+          "note": null,
+          "n": 50,
+          "task": "D",
+          "task_name": "mismatch_citation",
+          "human_distribution": {
+            "contradict": 4,
+            "partial": 2,
+            "support": 1,
+            "unrelated": 43
+          },
+          "judge_distribution": {
+            "contradict": 9,
+            "partial": 5,
+            "support": 4,
+            "unrelated": 32
+          },
+          "confusion_matrix": {
+            "contradict": {
+              "contradict": 4,
+              "partial": 0,
+              "support": 0,
+              "unrelated": 0
+            },
+            "partial": {
+              "contradict": 0,
+              "partial": 2,
+              "support": 0,
+              "unrelated": 0
+            },
+            "support": {
+              "contradict": 0,
+              "partial": 0,
+              "support": 1,
+              "unrelated": 0
+            },
+            "unrelated": {
+              "contradict": 5,
+              "partial": 3,
+              "support": 3,
+              "unrelated": 32
+            }
+          }
+        }
+      },
+      "balanced": {
+        "kappa": 0.584747,
+        "observed_agreement": 0.793333,
+        "expected_agreement": 0.502311,
+        "note": "positive=support; partial/contradict/unrelated are negative",
+        "n": 150,
+        "task_name": "A_plus_D_binary_support",
+        "human_positive": 101,
+        "human_negative": 49,
+        "judge_positive": 76,
+        "judge_negative": 74,
+        "positive_negative_ratio": "101:49",
+        "confusion_matrix": {
+          "positive": {
+            "positive": 73,
+            "negative": 28
+          },
+          "negative": {
+            "positive": 3,
+            "negative": 46
+          }
+        }
+      },
+      "d_false_positive": {
+        "count": 9,
+        "n": 50,
+        "rate": 0.18
+      },
+      "d_false_positive_detail": {
+        "raw_sp": {
+          "count": 9,
+          "n": 50,
+          "rate": 0.18
+        },
+        "true_fp_human_neg": {
+          "count": 6,
+          "n": 47,
+          "rate": 0.12766
+        },
+        "true_fp_human_unrelated": {
+          "count": 6,
+          "n": 43,
+          "rate": 0.139535
+        },
+        "online_release_support_only": {
+          "count": 3,
+          "n": 49,
+          "rate": 0.061224
+        }
+      }
+    },
+    "claude-sonnet-5-5": {
+      "vendor": "claude",
+      "n_labeled": 300,
+      "coverage": 1.0,
+      "per_task_coverage": {
+        "A": {
+          "labeled": 100,
+          "expected": 100,
+          "missing": 0,
+          "coverage": 1.0
+        },
+        "B": {
+          "labeled": 102,
+          "expected": 102,
+          "missing": 0,
+          "coverage": 1.0
+        },
+        "C": {
+          "labeled": 48,
+          "expected": 48,
+          "missing": 0,
+          "coverage": 1.0
+        },
+        "D": {
+          "labeled": 50,
+          "expected": 50,
+          "missing": 0,
+          "coverage": 1.0
+        }
+      },
+      "parse_error": 0,
+      "error": 0,
+      "tasks": {
+        "A": {
+          "kappa": 0.0,
+          "observed_agreement": 0.83,
+          "expected_agreement": 0.83,
+          "note": null,
+          "n": 100,
+          "task": "A",
+          "task_name": "citation_support",
+          "human_distribution": {
+            "support": 100
+          },
+          "judge_distribution": {
+            "contradict": 1,
+            "support": 83,
+            "unrelated": 16
+          },
+          "confusion_matrix": {
+            "contradict": {
+              "contradict": 0,
+              "support": 0,
+              "unrelated": 0
+            },
+            "support": {
+              "contradict": 1,
+              "support": 83,
+              "unrelated": 16
+            },
+            "unrelated": {
+              "contradict": 0,
+              "support": 0,
+              "unrelated": 0
+            }
+          }
+        },
+        "B": {
+          "kappa": 0.553143,
+          "observed_agreement": 0.77451,
+          "expected_agreement": 0.495386,
+          "note": null,
+          "n": 102,
+          "task": "B",
+          "task_name": "key_point_coverage",
+          "human_distribution": {
+            "covered": 54,
+            "not_covered": 48
+          },
+          "judge_distribution": {
+            "covered": 43,
+            "not_covered": 59
+          },
+          "confusion_matrix": {
+            "covered": {
+              "covered": 37,
+              "not_covered": 17
+            },
+            "not_covered": {
+              "covered": 6,
+              "not_covered": 42
+            }
+          }
+        },
+        "C": {
+          "kappa": 0.678392,
+          "observed_agreement": 0.833333,
+          "expected_agreement": 0.481771,
+          "note": null,
+          "n": 48,
+          "task": "C",
+          "task_name": "three_state",
+          "human_distribution": {
+            "should_answer": 18,
+            "should_refuse": 30
+          },
+          "judge_distribution": {
+            "should_answer": 25,
+            "should_degrade": 1,
+            "should_refuse": 22
+          },
+          "confusion_matrix": {
+            "should_answer": {
+              "should_answer": 18,
+              "should_degrade": 0,
+              "should_refuse": 0
+            },
+            "should_degrade": {
+              "should_answer": 0,
+              "should_degrade": 0,
+              "should_refuse": 0
+            },
+            "should_refuse": {
+              "should_answer": 7,
+              "should_degrade": 1,
+              "should_refuse": 22
+            }
+          }
+        },
+        "D": {
+          "kappa": 0.487418,
+          "observed_agreement": 0.78,
+          "expected_agreement": 0.5708,
+          "note": null,
+          "n": 50,
+          "task": "D",
+          "task_name": "mismatch_citation",
+          "human_distribution": {
+            "contradict": 4,
+            "partial": 2,
+            "support": 1,
+            "unrelated": 43
+          },
+          "judge_distribution": {
+            "contradict": 10,
+            "partial": 3,
+            "support": 5,
+            "unrelated": 32
+          },
+          "confusion_matrix": {
+            "contradict": {
+              "contradict": 4,
+              "partial": 0,
+              "support": 0,
+              "unrelated": 0
+            },
+            "partial": {
+              "contradict": 0,
+              "partial": 2,
+              "support": 0,
+              "unrelated": 0
+            },
+            "support": {
+              "contradict": 0,
+              "partial": 0,
+              "support": 1,
+              "unrelated": 0
+            },
+            "unrelated": {
+              "contradict": 6,
+              "partial": 1,
+              "support": 4,
+              "unrelated": 32
+            }
+          }
+        }
+      },
+      "balanced": {
+        "kappa": 0.702099,
+        "observed_agreement": 0.86,
+        "expected_agreement": 0.530044,
+        "note": "positive=support; partial/contradict/unrelated are negative",
+        "n": 150,
+        "task_name": "A_plus_D_binary_support",
+        "human_positive": 101,
+        "human_negative": 49,
+        "judge_positive": 88,
+        "judge_negative": 62,
+        "positive_negative_ratio": "101:49",
+        "confusion_matrix": {
+          "positive": {
+            "positive": 84,
+            "negative": 17
+          },
+          "negative": {
+            "positive": 4,
+            "negative": 45
+          }
+        }
+      },
+      "d_false_positive": {
+        "count": 8,
+        "n": 50,
+        "rate": 0.16
+      },
+      "d_false_positive_detail": {
+        "raw_sp": {
+          "count": 8,
+          "n": 50,
+          "rate": 0.16
+        },
+        "true_fp_human_neg": {
+          "count": 5,
+          "n": 47,
+          "rate": 0.106383
+        },
+        "true_fp_human_unrelated": {
+          "count": 5,
+          "n": 43,
+          "rate": 0.116279
+        },
+        "online_release_support_only": {
+          "count": 4,
+          "n": 49,
+          "rate": 0.081633
+        }
+      }
+    }
+  },
+  "inter_model_kappa": {
+    "gemini-4-hydrogen | gpt-6.3-astra": {
+      "tasks": {
+        "A": {
+          "n": 99,
+          "kappa": 0.84729,
+          "observed_agreement": 0.929293,
+          "expected_agreement": 0.536986,
+          "note": null
+        },
+        "B": {
+          "n": 102,
+          "kappa": 0.929849,
+          "observed_agreement": 0.970588,
+          "expected_agreement": 0.580738,
+          "note": null
+        },
+        "C": {
+          "n": 47,
+          "kappa": 1.0,
+          "observed_agreement": 1.0,
+          "expected_agreement": 0.505659,
+          "note": null
+        },
+        "D": {
+          "n": 49,
+          "kappa": 0.834878,
+          "observed_agreement": 0.918367,
+          "expected_agreement": 0.505623,
+          "note": null
+        }
+      },
+      "A_plus_D_4class": {
+        "n": 148,
+        "kappa": 0.882827,
+        "observed_agreement": 0.925676,
+        "expected_agreement": 0.365687,
+        "note": null
+      },
+      "A_plus_D_binary": {
+        "n": 148,
+        "kappa": 0.918919,
+        "observed_agreement": 0.959459,
+        "expected_agreement": 0.5,
+        "note": null
+      }
+    },
+    "gemini-4-hydrogen | claude-sonnet-5-5": {
+      "tasks": {
+        "A": {
+          "n": 99,
+          "kappa": 0.577666,
+          "observed_agreement": 0.828283,
+          "expected_agreement": 0.593409,
+          "note": null
+        },
+        "B": {
+          "n": 102,
+          "kappa": 0.749283,
+          "observed_agreement": 0.882353,
+          "expected_agreement": 0.530757,
+          "note": null
+        },
+        "C": {
+          "n": 47,
+          "kappa": 0.834069,
+          "observed_agreement": 0.914894,
+          "expected_agreement": 0.487098,
+          "note": null
+        },
+        "D": {
+          "n": 49,
+          "kappa": 0.792197,
+          "observed_agreement": 0.897959,
+          "expected_agreement": 0.508955,
+          "note": null
+        }
+      },
+      "A_plus_D_4class": {
+        "n": 148,
+        "kappa": 0.752771,
+        "observed_agreement": 0.851351,
+        "expected_agreement": 0.39874,
+        "note": null
+      },
+      "A_plus_D_binary": {
+        "n": 148,
+        "kappa": 0.757818,
+        "observed_agreement": 0.878378,
+        "expected_agreement": 0.497809,
+        "note": null
+      }
+    },
+    "gpt-6.3-astra | claude-sonnet-5-5": {
+      "tasks": {
+        "A": {
+          "n": 100,
+          "kappa": 0.580713,
+          "observed_agreement": 0.84,
+          "expected_agreement": 0.6184,
+          "note": null
+        },
+        "B": {
+          "n": 102,
+          "kappa": 0.685573,
+          "observed_agreement": 0.852941,
+          "expected_agreement": 0.532295,
+          "note": null
+        },
+        "C": {
+          "n": 48,
+          "kappa": 0.837563,
+          "observed_agreement": 0.916667,
+          "expected_agreement": 0.486979,
+          "note": null
+        },
+        "D": {
+          "n": 50,
+          "kappa": 0.814952,
+          "observed_agreement": 0.9,
+          "expected_agreement": 0.4596,
+          "note": null
+        }
+      },
+      "A_plus_D_4class": {
+        "n": 150,
+        "kappa": 0.766546,
+        "observed_agreement": 0.86,
+        "expected_agreement": 0.400311,
+        "note": null
+      },
+      "A_plus_D_binary": {
+        "n": 150,
+        "kappa": 0.812901,
+        "observed_agreement": 0.906667,
+        "expected_agreement": 0.501156,
+        "note": null
+      }
+    }
+  },
+  "majority_vote": {
+    "n_models": 3,
+    "n_items_used": 300,
+    "n_ties": 0,
+    "tie_item_ids": [],
+    "coverage": 1.0,
+    "tasks": {
+      "A": {
+        "kappa": 0.0,
+        "observed_agreement": 0.73,
+        "expected_agreement": 0.73,
+        "note": null,
+        "n": 100,
+        "task": "A",
+        "task_name": "citation_support",
+        "human_distribution": {
+          "support": 100
+        },
+        "judge_distribution": {
+          "partial": 12,
+          "support": 73,
+          "unrelated": 15
+        },
+        "confusion_matrix": {
+          "partial": {
+            "partial": 0,
+            "support": 0,
+            "unrelated": 0
+          },
+          "support": {
+            "partial": 12,
+            "support": 73,
+            "unrelated": 15
+          },
+          "unrelated": {
+            "partial": 0,
+            "support": 0,
+            "unrelated": 0
+          }
+        }
+      },
+      "B": {
+        "kappa": 0.559188,
+        "observed_agreement": 0.77451,
+        "expected_agreement": 0.488466,
+        "note": null,
+        "n": 102,
+        "task": "B",
+        "task_name": "key_point_coverage",
+        "human_distribution": {
+          "covered": 54,
+          "not_covered": 48
+        },
+        "judge_distribution": {
+          "covered": 31,
+          "not_covered": 71
+        },
+        "confusion_matrix": {
+          "covered": {
+            "covered": 31,
+            "not_covered": 23
+          },
+          "not_covered": {
+            "covered": 0,
+            "not_covered": 48
+          }
+        }
+      },
+      "C": {
+        "kappa": 0.744681,
+        "observed_agreement": 0.875,
+        "expected_agreement": 0.510417,
+        "note": null,
+        "n": 48,
+        "task": "C",
+        "task_name": "three_state",
+        "human_distribution": {
+          "should_answer": 18,
+          "should_refuse": 30
+        },
+        "judge_distribution": {
+          "should_answer": 22,
+          "should_refuse": 26
+        },
+        "confusion_matrix": {
+          "should_answer": {
+            "should_answer": 17,
+            "should_refuse": 1
+          },
+          "should_refuse": {
+            "should_answer": 5,
+            "should_refuse": 25
+          }
+        }
+      },
+      "D": {
+        "kappa": 0.547284,
+        "observed_agreement": 0.82,
+        "expected_agreement": 0.6024,
+        "note": null,
+        "n": 50,
+        "task": "D",
+        "task_name": "mismatch_citation",
+        "human_distribution": {
+          "contradict": 4,
+          "partial": 2,
+          "support": 1,
+          "unrelated": 43
+        },
+        "judge_distribution": {
+          "contradict": 8,
+          "partial": 4,
+          "support": 4,
+          "unrelated": 34
+        },
+        "confusion_matrix": {
+          "contradict": {
+            "contradict": 4,
+            "partial": 0,
+            "support": 0,
+            "unrelated": 0
+          },
+          "partial": {
+            "contradict": 0,
+            "partial": 2,
+            "support": 0,
+            "unrelated": 0
+          },
+          "support": {
+            "contradict": 0,
+            "partial": 0,
+            "support": 1,
+            "unrelated": 0
+          },
+          "unrelated": {
+            "contradict": 4,
+            "partial": 2,
+            "support": 3,
+            "unrelated": 34
+          }
+        }
+      }
+    },
+    "balanced": {
+      "kappa": 0.596268,
+      "observed_agreement": 0.8,
+      "expected_agreement": 0.504622,
+      "note": "positive=support; partial/contradict/unrelated are negative",
+      "n": 150,
+      "task_name": "A_plus_D_binary_support",
+      "human_positive": 101,
+      "human_negative": 49,
+      "judge_positive": 77,
+      "judge_negative": 73,
+      "positive_negative_ratio": "101:49",
+      "confusion_matrix": {
+        "positive": {
+          "positive": 74,
+          "negative": 27
+        },
+        "negative": {
+          "positive": 3,
+          "negative": 46
+        }
+      }
+    },
+    "d_false_positive": {
+      "count": 8,
+      "n": 50,
+      "rate": 0.16
+    },
+    "d_false_positive_detail": {
+      "raw_sp": {
+        "count": 8,
+        "n": 50,
+        "rate": 0.16
+      },
+      "true_fp_human_neg": {
+        "count": 5,
+        "n": 47,
+        "rate": 0.106383
+      },
+      "true_fp_human_unrelated": {
+        "count": 5,
+        "n": 43,
+        "rate": 0.116279
+      },
+      "online_release_support_only": {
+        "count": 3,
+        "n": 49,
+        "rate": 0.061224
+      }
+    }
+  }
+}

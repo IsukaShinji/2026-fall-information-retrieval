@@ -1,0 +1,81 @@
+{
+  "query": "我的宿舍电费余额怎么查询？",
+  "status": "answered",
+  "reason": null,
+  "answer": "使用校园卡自助服务机，在“自助缴费”—“电费服务”中先完成房间绑定。[4] 绑定房间后选择“自助购电”，系统会自动识别并显示所绑定的楼栋、楼层、房间号及此宿舍剩余电量。[4]",
+  "claims": [
+    {
+      "claim_id": "c1",
+      "text": "使用校园卡自助服务机，在“自助缴费”—“电费服务”中先完成房间绑定。",
+      "citation_nums": [
+        4
+      ],
+      "supported": true,
+      "support_count": 1,
+      "decisions": [
+        {
+          "pair_id": "c1_n4",
+          "claim_id": "c1",
+          "citation": 4,
+          "label": "support",
+          "source": "judge"
+        }
+      ]
+    },
+    {
+      "claim_id": "c2",
+      "text": "绑定房间后选择“自助购电”，系统会自动识别并显示所绑定的楼栋、楼层、房间号及此宿舍剩余电量。",
+      "citation_nums": [
+        4
+      ],
+      "supported": true,
+      "support_count": 1,
+      "decisions": [
+        {
+          "pair_id": "c2_n4",
+          "claim_id": "c2",
+          "citation": 4,
+          "label": "support",
+          "source": "judge"
+        }
+      ]
+    }
+  ],
+  "citation_count": 2,
+  "support_count": 2,
+  "citation_support_rate": 1.0,
+  "judge_ms": 4512.231,
+  "citations": [
+    {
+      "n": 1,
+      "title": "电子虚拟校园卡使用指南-信息技术中心",
+      "sha1": "4d1e3e967765dd93ced06ed5a719a067180a8e32",
+      "pub_date": "2025-07-25"
+    },
+    {
+      "n": 2,
+      "title": "电子虚拟校园卡使用指南-信息技术中心",
+      "sha1": "4d1e3e967765dd93ced06ed5a719a067180a8e32",
+      "pub_date": "2025-07-25"
+    },
+    {
+      "n": 3,
+      "title": "使用校园卡自助服务设备-信息技术中心",
+      "sha1": "73de048e461b0b865b525aab943bdb70fd6323e0",
+      "pub_date": "2025-08-20"
+    },
+    {
+      "n": 4,
+      "title": "使用校园卡自助服务设备-信息技术中心",
+      "sha1": "73de048e461b0b865b525aab943bdb70fd6323e0",
+      "pub_date": "2025-08-20"
+    },
+    {
+      "n": 5,
+      "title": "毕业生宿舍自购电退电费 - 综合服务中心",
+      "sha1": "7e5a79d343d2cc403c39164b2756f301f3564971",
+      "pub_date": null
+    }
+  ],
+  "note": "H32-039 was labelled 超语料 in H32; corpus contains campus-card electricity-query instructions, so answering is evidence-based, not OOC hallucination."
+}

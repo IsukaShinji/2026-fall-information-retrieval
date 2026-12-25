@@ -1,0 +1,58 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, position: 'relative' }} notes={`节奏上我的原则是：先有能提交的版本，再谈优化。\n\n第十周就是今天，把问题、范围和评测口径定下来。第十一周做清单和一万页的小规模试验，主要测解析速度、分词速度和索引体积。第十二周上全量索引，同时把作业三的两个 run 做出来——这里我给自己划了条线，11 月 20 号之前必须有可提交的版本。\n\n第十三、十四周才是 RAG 的接口、引用映射和评测。之所以这么排，是因为一旦全量索引拖住，后面全部会塌；先把交付物锁住，剩下的都是替换而不是从零开始。`}>
+    <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 72, background: '#1E4FA8', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold' }}>里程碑：先冻结可交付版本</Text>
+        <Text style={{ fontSize: 16, color: '#C9D8F0' }}>09 · MILESTONES</Text>
+    </Box>
+    <Box style={{ position: 'absolute', left: 60, top: 104, width: 1160, height: 548, flexDirection: 'column' }}>
+        <Box style={{ flexDirection: 'row', gap: 14 }}>
+            <Box style={{ flex: 1, borderTop: '3px solid #1E4FA8', paddingTop: 14, flexDirection: 'column' }}>
+                <Text style={{ fontSize: 22, color: '#1E4FA8', fontWeight: 'bold' }}>W10</Text>
+                <Text style={{ fontSize: 20, color: '#1A2230', fontWeight: 'bold', marginTop: 6 }}>Proposal</Text>
+                <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.55, marginTop: 6 }}>冻结问题、范围与评测口径</Text>
+            </Box>
+            <Box style={{ flex: 1, borderTop: '3px solid #1E4FA8', paddingTop: 14, flexDirection: 'column' }}>
+                <Text style={{ fontSize: 22, color: '#1E4FA8', fontWeight: 'bold' }}>W11</Text>
+                <Text style={{ fontSize: 20, color: '#1A2230', fontWeight: 'bold', marginTop: 6 }}>清单 + Pilot</Text>
+                <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.55, marginTop: 6 }}>1 万页实测解析、分词、索引体积</Text>
+            </Box>
+            <Box style={{ flex: 1, borderTop: '3px solid #D9534F', paddingTop: 14, flexDirection: 'column' }}>
+                <Text style={{ fontSize: 22, color: '#D9534F', fontWeight: 'bold' }}>W12</Text>
+                <Text style={{ fontSize: 20, color: '#1A2230', fontWeight: 'bold', marginTop: 6 }}>全量 + 双 run</Text>
+                <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.55, marginTop: 6 }}>11/20 前冻结可提交版本</Text>
+            </Box>
+            <Box style={{ flex: 1, borderTop: '3px solid #1E4FA8', paddingTop: 14, flexDirection: 'column' }}>
+                <Text style={{ fontSize: 22, color: '#1E4FA8', fontWeight: 'bold' }}>W13</Text>
+                <Text style={{ fontSize: 20, color: '#1A2230', fontWeight: 'bold', marginTop: 6 }}>RAG 接口</Text>
+                <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.55, marginTop: 6 }}>引用映射与拒答策略</Text>
+            </Box>
+            <Box style={{ flex: 1, borderTop: '3px solid #1E4FA8', paddingTop: 14, flexDirection: 'column' }}>
+                <Text style={{ fontSize: 22, color: '#1E4FA8', fontWeight: 'bold' }}>W14</Text>
+                <Text style={{ fontSize: 20, color: '#1A2230', fontWeight: 'bold', marginTop: 6 }}>评测</Text>
+                <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.55, marginTop: 6 }}>自动评测 + 人工抽查 + 失败分析</Text>
+            </Box>
+            <Box style={{ flex: 1, borderTop: '3px solid #1E4FA8', paddingTop: 14, flexDirection: 'column' }}>
+                <Text style={{ fontSize: 22, color: '#1E4FA8', fontWeight: 'bold' }}>W15–16</Text>
+                <Text style={{ fontSize: 20, color: '#1A2230', fontWeight: 'bold', marginTop: 6 }}>展示与代码</Text>
+                <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.55, marginTop: 6 }}>课堂展示、代码整理与提交</Text>
+            </Box>
+        </Box>
+        <Box style={{ height: 1, background: '#D6DCE5', marginTop: 44 }} />
+        <Box style={{ flexDirection: 'row', gap: 32, marginTop: 26 }}>
+            <Box style={{ flex: 1, flexDirection: 'column' }}>
+                <Text style={{ fontSize: 18, color: '#8B97A8' }}>作业 3 提交</Text>
+                <Text style={{ fontSize: 22, color: '#1A2230', fontWeight: 'bold', marginTop: 6 }}>官方 12/03 · 内部 11/30 冻结</Text>
+            </Box>
+            <Box style={{ flex: 1, flexDirection: 'column' }}>
+                <Text style={{ fontSize: 18, color: '#8B97A8' }}>期末项目</Text>
+                <Text style={{ fontSize: 22, color: '#1A2230', fontWeight: 'bold', marginTop: 6 }}>W15–16 展示，第 16 周交代码</Text>
+            </Box>
+        </Box>
+        <Box style={{ marginTop: 34, background: '#E8EFF8', borderLeft: '4px solid #1E4FA8', padding: '18px 24px' }}>
+            <Text style={{ fontSize: 20, color: '#1E4FA8', lineHeight: 1.55 }}>如果 pilot 显示全量不可行，就把范围缩到 40 万高质量页面，而不是硬扛到截止日期。</Text>
+        </Box>
+    </Box>
+    <Box style={{ position: 'absolute', left: 60, top: 668, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#8B97A8' }}>增强校园搜索引擎 · 第 10 周 Proposal</Text>
+        <Text style={{ fontSize: 14, color: '#8B97A8' }}>10 / 11</Text>
+    </Box>
+</Slide>

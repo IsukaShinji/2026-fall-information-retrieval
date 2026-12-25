@@ -1,0 +1,2822 @@
+{
+  "generated_at_utc": "2026-11-26T11:13:18.622952+00:00",
+  "version": "h17-20261125",
+  "note": "行为核验，不评答案正确性；无 LLM key 时仅核验检索证据与拒答分支。",
+  "cases": [
+    {
+      "case": 1,
+      "query": "中国人民大学2023年接收推免生的报名方式是什么？",
+      "intent": {
+        "type": "explicit",
+        "years": [
+          2023
+        ],
+        "ranges": [],
+        "is_range": false,
+        "canonical_year": 2023,
+        "upper": null,
+        "lower": null,
+        "recency": false
+      },
+      "ask": {
+        "semantics": "OR",
+        "hits": 172136,
+        "pool": 496,
+        "time_meta": {
+          "type": "explicit",
+          "years": [
+            2023
+          ],
+          "recency": false,
+          "upper": null,
+          "lower": null,
+          "is_range": false,
+          "canonical_year": 2023,
+          "docs": 50,
+          "content_docs": 50,
+          "eligible": 45,
+          "title_matched": 2,
+          "in_window": 16,
+          "has_recent": false,
+          "downweighted": 29,
+          "changed": true,
+          "reordered": true,
+          "phrase_changed": false,
+          "phrase_reordered": false,
+          "phrase": {
+            "changed": false,
+            "reordered": false
+          },
+          "entity_changed": false,
+          "entity_reordered": false,
+          "entity": {
+            "query_entities": {
+              "degree": [],
+              "major": [],
+              "college": []
+            },
+            "docs": 0,
+            "content_docs": 0,
+            "conflicting": 0,
+            "changed": false,
+            "downweighted": 0,
+            "conflicts": {},
+            "reordered": false
+          }
+        },
+        "citations": 5,
+        "would_refuse_no_evidence": false,
+        "top5": [
+          {
+            "sha1": "f1b61943ff6501523c81ede6dfb215f61cd7f53a",
+            "pub_date": "2022-09-19",
+            "year": 2022,
+            "validity": "valid",
+            "n": 1,
+            "title": "中国人民大学2023年接收优秀应届本科毕业生免试攻读硕士研究生工作办法-人大研招网"
+          },
+          {
+            "sha1": "dd8ce90744a713e3b7781afb652dbacdcc99e32b",
+            "pub_date": "2022-09-19",
+            "year": 2022,
+            "validity": "valid",
+            "n": 2,
+            "title": "中国人民大学2023年接收优秀应届本科毕业生免试攻读硕士研究生工作办法-人大研招网"
+          },
+          {
+            "sha1": "c593b03a06464d73b37aff87648636ae16075709",
+            "pub_date": "2024-09-26",
+            "year": 2024,
+            "validity": "valid",
+            "n": 3,
+            "title": "中国人民大学2025年接收优秀应届本科毕业生免试攻读研究生工作办法-人大研招网"
+          },
+          {
+            "sha1": "76438275e853a876c6fb893c09554ba1a9592ad6",
+            "pub_date": "2024-09-26",
+            "year": 2024,
+            "validity": "valid",
+            "n": 4,
+            "title": "中国人民大学2025年接收优秀应届本科毕业生免试攻读研究生工作办法-人大研招网"
+          },
+          {
+            "sha1": "85cc87382e0383564a9bd9c5afbb86414799ba88",
+            "pub_date": "2024-09-26",
+            "year": 2024,
+            "validity": "valid",
+            "n": 5,
+            "title": "中国人民大学2025年接收优秀应届本科毕业生免试攻读研究生工作办法-人大研招网"
+          }
+        ],
+        "top5_years": [
+          2022,
+          2022,
+          2024,
+          2024,
+          2024
+        ]
+      },
+      "search": {
+        "semantics": "OR",
+        "hits": 172136,
+        "time_meta": {
+          "type": "explicit",
+          "years": [
+            2023
+          ],
+          "recency": false,
+          "upper": null,
+          "lower": null,
+          "is_range": false,
+          "canonical_year": 2023,
+          "docs": 50,
+          "content_docs": 50,
+          "eligible": 45,
+          "title_matched": 2,
+          "in_window": 16,
+          "has_recent": false,
+          "downweighted": 29,
+          "changed": true,
+          "phrase_changed": false,
+          "phrase": {
+            "changed": false
+          }
+        },
+        "baseline_top5": [
+          {
+            "sha1": "833fa3b3be4ac3e4b581a1db692b556e0cdce247",
+            "pub_date": "2026-09-15",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "f88295bbf14100ab97c21216c13c3aac72891703",
+            "pub_date": "2026-09-15",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "8a86b08d88087c28d9e603fcf0e5b84d917d3853",
+            "pub_date": "2025-09-11",
+            "year": 2025,
+            "validity": "valid"
+          },
+          {
+            "sha1": "bcabc1e7b44a471b845b2caeb16d23435b4d15ab",
+            "pub_date": "2025-09-11",
+            "year": 2025,
+            "validity": "valid"
+          },
+          {
+            "sha1": "175448693faa90f991cb0e646b0971ba1d79d9dc",
+            "pub_date": "2026-09-15",
+            "year": 2026,
+            "validity": "valid"
+          }
+        ],
+        "baseline_years": [
+          2026,
+          2026,
+          2025,
+          2025,
+          2026
+        ],
+        "top5": [
+          {
+            "sha1": "f1b61943ff6501523c81ede6dfb215f61cd7f53a",
+            "pub_date": "2022-09-19",
+            "year": 2022,
+            "validity": "valid"
+          },
+          {
+            "sha1": "dd8ce90744a713e3b7781afb652dbacdcc99e32b",
+            "pub_date": "2022-09-19",
+            "year": 2022,
+            "validity": "valid"
+          },
+          {
+            "sha1": "c593b03a06464d73b37aff87648636ae16075709",
+            "pub_date": "2024-09-26",
+            "year": 2024,
+            "validity": "valid"
+          },
+          {
+            "sha1": "76438275e853a876c6fb893c09554ba1a9592ad6",
+            "pub_date": "2024-09-26",
+            "year": 2024,
+            "validity": "valid"
+          },
+          {
+            "sha1": "a22db6eb9ba614d8c2fcf37fd1d0993b9ba9a026",
+            "pub_date": "2023-09-18",
+            "year": 2023,
+            "validity": "valid"
+          }
+        ],
+        "top5_years": [
+          2022,
+          2022,
+          2024,
+          2024,
+          2023
+        ]
+      }
+    },
+    {
+      "case": 2,
+      "query": "2013-2014学年秋季学期选课时间是怎么安排的？",
+      "intent": {
+        "type": "explicit",
+        "years": [
+          2013,
+          2014
+        ],
+        "ranges": [
+          [
+            2013,
+            2014
+          ]
+        ],
+        "is_range": true,
+        "canonical_year": 2013,
+        "upper": null,
+        "lower": null,
+        "recency": false
+      },
+      "ask": {
+        "semantics": "OR",
+        "hits": 166991,
+        "pool": 254,
+        "time_meta": {
+          "type": "explicit",
+          "years": [
+            2013,
+            2014
+          ],
+          "recency": false,
+          "upper": null,
+          "lower": null,
+          "is_range": true,
+          "canonical_year": 2013,
+          "docs": 50,
+          "content_docs": 30,
+          "eligible": 29,
+          "title_matched": 1,
+          "in_window": 6,
+          "has_recent": false,
+          "downweighted": 23,
+          "changed": true,
+          "reordered": false,
+          "phrase_changed": false,
+          "phrase_reordered": false,
+          "phrase": {
+            "changed": false,
+            "reordered": false
+          },
+          "entity_changed": false,
+          "entity_reordered": false,
+          "entity": {
+            "query_entities": {
+              "degree": [],
+              "major": [],
+              "college": []
+            },
+            "docs": 0,
+            "content_docs": 0,
+            "conflicting": 0,
+            "changed": false,
+            "downweighted": 0,
+            "conflicts": {},
+            "reordered": false
+          }
+        },
+        "citations": 5,
+        "would_refuse_no_evidence": false,
+        "top5": [
+          {
+            "sha1": "699d7630868c2147683ac612e548e512e7b6b4b9",
+            "pub_date": "2013-06-05",
+            "year": 2013,
+            "validity": "valid",
+            "n": 1,
+            "title": "2013-2014学年第一学期本科生选课通知   - 通知公告 - 中国人民大学信息资源管理学院"
+          },
+          {
+            "sha1": "1a95472b8028ba1999754e1d4df2fe8eaf322661",
+            "pub_date": "2016-06-06",
+            "year": 2016,
+            "validity": "valid",
+            "n": 2,
+            "title": "2016-2017学年秋季学期财金学院本科生课表_中国人民大学财政金融学院"
+          },
+          {
+            "sha1": "7b2d150494cc2f8565805c4fb7a0a666e18472d7",
+            "pub_date": "2013-09-03",
+            "year": 2013,
+            "validity": "valid",
+            "n": 3,
+            "title": "课程资源_中国人民大学历史学院"
+          },
+          {
+            "sha1": "699d7630868c2147683ac612e548e512e7b6b4b9",
+            "pub_date": "2013-06-05",
+            "year": 2013,
+            "validity": "valid",
+            "n": 4,
+            "title": "2013-2014学年第一学期本科生选课通知   - 通知公告 - 中国人民大学信息资源管理学院"
+          },
+          {
+            "sha1": "5f0d6f4a676156b22b2c290f08743ce701af72d3",
+            "pub_date": "2022-06-16",
+            "year": 2022,
+            "validity": "valid",
+            "n": 5,
+            "title": "关于2022-2023学年秋季学期本科生选课的预通知 - 中国人民大学本科生院"
+          }
+        ],
+        "top5_years": [
+          2013,
+          2016,
+          2013,
+          2013,
+          2022
+        ]
+      },
+      "search": {
+        "semantics": "OR",
+        "hits": 166991,
+        "time_meta": {
+          "type": "explicit",
+          "years": [
+            2013,
+            2014
+          ],
+          "recency": false,
+          "upper": null,
+          "lower": null,
+          "is_range": true,
+          "canonical_year": 2013,
+          "docs": 50,
+          "content_docs": 30,
+          "eligible": 29,
+          "title_matched": 1,
+          "in_window": 6,
+          "has_recent": false,
+          "downweighted": 23,
+          "changed": true,
+          "phrase_changed": false,
+          "phrase": {
+            "changed": false
+          }
+        },
+        "baseline_top5": [
+          {
+            "sha1": "56d4cf2fa5854b8daaec9623938351603c02ae9d",
+            "pub_date": "2012-09-17",
+            "year": 2012,
+            "validity": "valid"
+          },
+          {
+            "sha1": "b377013e29c4d3a957d58af07beca27954fd09a4",
+            "pub_date": "2024-06-18",
+            "year": 2024,
+            "validity": "valid"
+          },
+          {
+            "sha1": "5f0d6f4a676156b22b2c290f08743ce701af72d3",
+            "pub_date": "2022-06-16",
+            "year": 2022,
+            "validity": "valid"
+          },
+          {
+            "sha1": "a90a5019800c54907450f38ad5ec77dfd7a5f67e",
+            "pub_date": "2024-06-18",
+            "year": 2024,
+            "validity": "valid"
+          },
+          {
+            "sha1": "2310737eb66e4387c51754ad714460570dd0c9da",
+            "pub_date": "2023-06-19",
+            "year": 2023,
+            "validity": "valid"
+          }
+        ],
+        "baseline_years": [
+          2012,
+          2024,
+          2022,
+          2024,
+          2023
+        ],
+        "top5": [
+          {
+            "sha1": "56d4cf2fa5854b8daaec9623938351603c02ae9d",
+            "pub_date": "2012-09-17",
+            "year": 2012,
+            "validity": "valid"
+          },
+          {
+            "sha1": "b377013e29c4d3a957d58af07beca27954fd09a4",
+            "pub_date": "2024-06-18",
+            "year": 2024,
+            "validity": "valid"
+          },
+          {
+            "sha1": "5f0d6f4a676156b22b2c290f08743ce701af72d3",
+            "pub_date": "2022-06-16",
+            "year": 2022,
+            "validity": "valid"
+          },
+          {
+            "sha1": "a90a5019800c54907450f38ad5ec77dfd7a5f67e",
+            "pub_date": "2024-06-18",
+            "year": 2024,
+            "validity": "valid"
+          },
+          {
+            "sha1": "2310737eb66e4387c51754ad714460570dd0c9da",
+            "pub_date": "2023-06-19",
+            "year": 2023,
+            "validity": "valid"
+          }
+        ],
+        "top5_years": [
+          2012,
+          2024,
+          2022,
+          2024,
+          2023
+        ]
+      }
+    },
+    {
+      "case": 3,
+      "query": "中国人民大学最新本科招生简章在哪里查看？",
+      "intent": {
+        "type": "current",
+        "years": [],
+        "ranges": [],
+        "is_range": false,
+        "canonical_year": null,
+        "upper": null,
+        "lower": null,
+        "recency": true
+      },
+      "ask": {
+        "semantics": "OR",
+        "hits": 89568,
+        "pool": 363,
+        "time_meta": {
+          "type": "current",
+          "years": [],
+          "recency": true,
+          "upper": null,
+          "lower": null,
+          "is_range": false,
+          "canonical_year": null,
+          "docs": 50,
+          "content_docs": 40,
+          "eligible": 26,
+          "title_matched": 0,
+          "in_window": 0,
+          "has_recent": true,
+          "downweighted": 7,
+          "changed": true,
+          "reordered": false,
+          "phrase_changed": false,
+          "phrase_reordered": false,
+          "phrase": {
+            "changed": false,
+            "reordered": false
+          },
+          "entity_changed": true,
+          "entity_reordered": false,
+          "entity": {
+            "query_entities": {
+              "degree": [
+                "本科"
+              ],
+              "major": [],
+              "college": []
+            },
+            "docs": 50,
+            "content_docs": 40,
+            "conflicting": 26,
+            "changed": true,
+            "downweighted": 26,
+            "conflicts": {
+              "b277f05bcd78fdf8b5aa6ec2a61bbd2e18cd175d": {
+                "degree": [
+                  "硕士"
+                ]
+              },
+              "a7439cd31ce4591b4206210cd0d3bc035b828cc9": {
+                "degree": [
+                  "硕士"
+                ]
+              },
+              "5c626416ee73a4ad9cbb2a8bb8b1ca843e5a1bbd": {
+                "degree": [
+                  "硕士"
+                ]
+              },
+              "f2a271e77423f5c6fe3f9c7e908392b51fc96142": {
+                "degree": [
+                  "硕士"
+                ]
+              },
+              "18bad7d295757da990817238adc964bf8ade73f4": {
+                "degree": [
+                  "硕士"
+                ]
+              },
+              "43a324f76c09c433c0dcb4c4288dfb6dd272c563": {
+                "degree": [
+                  "硕士"
+                ]
+              },
+              "21b1597ec5093eb2320c421c8bdb96728db8841a": {
+                "degree": [
+                  "硕士"
+                ]
+              },
+              "56d5b3326df09ebe959e1ab53172a3290d38a86f": {
+                "degree": [
+                  "博士"
+                ]
+              },
+              "8c952509e43f68c76e03c7113f25269787729ab7": {
+                "degree": [
+                  "博士"
+                ]
+              },
+              "9d148906d910834b297c5ad2a8768f74f04a15a3": {
+                "degree": [
+                  "博士"
+                ]
+              },
+              "b7d24fbf40e67a6d5880d54c3428cc613c2a0850": {
+                "degree": [
+                  "硕士"
+                ]
+              },
+              "9192e27f9a339c5c9a7c01a7c2e74f486f4d9077": {
+                "degree": [
+                  "硕士"
+                ]
+              },
+              "ec0171c4fe048934280cc566224ac3bb276e4ad7": {
+                "degree": [
+                  "硕士"
+                ]
+              },
+              "fdb0a7cfbc6444f240908cb4ee5c7574033d1545": {
+                "degree": [
+                  "硕士"
+                ]
+              },
+              "e63b4cfd3258d67967880fa76cd2dba499d6c79f": {
+                "degree": [
+                  "硕士"
+                ]
+              },
+              "e5dca39dd8f5b5cfb9b04c9ff71799bb32d0e1ba": {
+                "degree": [
+                  "硕士"
+                ]
+              },
+              "30845bbf8023d61b72d6b95cc8cf5509d6d070e9": {
+                "degree": [
+                  "硕士"
+                ]
+              },
+              "d201beabc3e5d681d0060a236fe57369f6cca454": {
+                "degree": [
+                  "硕士"
+                ]
+              },
+              "4dd8f382f48d13cef904dc82c7ecc1440329b169": {
+                "degree": [
+                  "硕士"
+                ]
+              },
+              "bf6832686df46555af1a90d7eaecc574a69ba57c": {
+                "degree": [
+                  "硕士"
+                ]
+              },
+              "7f904e321edabe0cd811808b84c3a435ca111628": {
+                "degree": [
+                  "硕士"
+                ]
+              },
+              "125f616b612dfcecefa2a2020c6a678df21b8b4b": {
+                "degree": [
+                  "硕士"
+                ]
+              },
+              "75c8fe49192d9112ce369d63c71ced3d1647cd76": {
+                "degree": [
+                  "硕士"
+                ]
+              },
+              "201e8e52a4df67180d9c81483e3d3a60ec6ced10": {
+                "degree": [
+                  "硕士"
+                ]
+              },
+              "18de27f9ce30d1b662cc2a6c376510200cbe1c10": {
+                "degree": [
+                  "硕士"
+                ]
+              },
+              "4f18d6bfed24d9d712e667c0e1408d7ab297ccb7": {
+                "degree": [
+                  "硕士"
+                ]
+              }
+            },
+            "reordered": false
+          }
+        },
+        "citations": 5,
+        "would_refuse_no_evidence": false,
+        "top5": [
+          {
+            "sha1": "5987ba9ab23c170fb896552ef883826fb4e99231",
+            "pub_date": "2021-04-15",
+            "year": 2021,
+            "validity": "valid",
+            "n": 1,
+            "title": "我的课表哪里查-信息技术中心"
+          },
+          {
+            "sha1": "5987ba9ab23c170fb896552ef883826fb4e99231",
+            "pub_date": "2021-04-15",
+            "year": 2021,
+            "validity": "valid",
+            "n": 2,
+            "title": "我的课表哪里查-信息技术中心"
+          },
+          {
+            "sha1": "324b9de7566b2b9aad31681ff1b6731489910c76",
+            "pub_date": null,
+            "year": null,
+            "validity": "none",
+            "n": 3,
+            "title": "中国人民大学2016年艺术类（美术）专业招生简章-中国人民大学艺术学院"
+          },
+          {
+            "sha1": "6fd7af54446692aba3a6aeb398d8dc134ddf256f",
+            "pub_date": null,
+            "year": null,
+            "validity": "none",
+            "n": 4,
+            "title": "中国人民大学2016年艺术类（音乐表演）专业招生简章-中国人民大学艺术学院"
+          },
+          {
+            "sha1": "1cc814f161be5a0a403737ef4a858ef18284043a",
+            "pub_date": "2026-03-15",
+            "year": 2026,
+            "validity": "valid",
+            "n": 5,
+            "title": "鉴往知来 励行致远｜外国语学院本科团学组织述职暨表彰大会顺利召开_中国人民大学外国语学院"
+          }
+        ],
+        "top5_years": [
+          2021,
+          2021,
+          null,
+          null,
+          2026
+        ]
+      },
+      "search": {
+        "semantics": "OR",
+        "hits": 89568,
+        "time_meta": {
+          "type": "current",
+          "years": [],
+          "recency": true,
+          "upper": null,
+          "lower": null,
+          "is_range": false,
+          "canonical_year": null,
+          "docs": 50,
+          "content_docs": 40,
+          "eligible": 26,
+          "title_matched": 0,
+          "in_window": 0,
+          "has_recent": true,
+          "downweighted": 7,
+          "changed": true,
+          "phrase_changed": false,
+          "phrase": {
+            "changed": false
+          }
+        },
+        "baseline_top5": [
+          {
+            "sha1": "5987ba9ab23c170fb896552ef883826fb4e99231",
+            "pub_date": "2021-04-15",
+            "year": 2021,
+            "validity": "valid"
+          },
+          {
+            "sha1": "324b9de7566b2b9aad31681ff1b6731489910c76",
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "6fd7af54446692aba3a6aeb398d8dc134ddf256f",
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "8c183c81b649220cbbcecf27342c300419a3376e",
+            "pub_date": "2021-03-06",
+            "year": 2021,
+            "validity": "valid"
+          },
+          {
+            "sha1": "1cc814f161be5a0a403737ef4a858ef18284043a",
+            "pub_date": "2026-03-15",
+            "year": 2026,
+            "validity": "valid"
+          }
+        ],
+        "baseline_years": [
+          2021,
+          null,
+          null,
+          2021,
+          2026
+        ],
+        "top5": [
+          {
+            "sha1": "5987ba9ab23c170fb896552ef883826fb4e99231",
+            "pub_date": "2021-04-15",
+            "year": 2021,
+            "validity": "valid"
+          },
+          {
+            "sha1": "324b9de7566b2b9aad31681ff1b6731489910c76",
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "6fd7af54446692aba3a6aeb398d8dc134ddf256f",
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "8c183c81b649220cbbcecf27342c300419a3376e",
+            "pub_date": "2021-03-06",
+            "year": 2021,
+            "validity": "valid"
+          },
+          {
+            "sha1": "1cc814f161be5a0a403737ef4a858ef18284043a",
+            "pub_date": "2026-03-15",
+            "year": 2026,
+            "validity": "valid"
+          }
+        ],
+        "top5_years": [
+          2021,
+          null,
+          null,
+          2021,
+          2026
+        ]
+      }
+    },
+    {
+      "case": 4,
+      "query": "今年商学院EMBA复试报到时间是什么时候？",
+      "intent": {
+        "type": "relative",
+        "years": [
+          2026
+        ],
+        "ranges": [],
+        "is_range": false,
+        "canonical_year": 2026,
+        "upper": null,
+        "lower": null,
+        "recency": true
+      },
+      "ask": {
+        "semantics": "OR",
+        "hits": 150509,
+        "pool": 480,
+        "time_meta": {
+          "type": "relative",
+          "years": [
+            2026
+          ],
+          "recency": true,
+          "upper": null,
+          "lower": null,
+          "is_range": false,
+          "canonical_year": 2026,
+          "docs": 50,
+          "content_docs": 45,
+          "eligible": 45,
+          "title_matched": 0,
+          "in_window": 7,
+          "has_recent": false,
+          "downweighted": 38,
+          "changed": true,
+          "reordered": true,
+          "phrase_changed": false,
+          "phrase_reordered": false,
+          "phrase": {
+            "changed": false,
+            "reordered": false
+          },
+          "entity_changed": false,
+          "entity_reordered": false,
+          "entity": {
+            "query_entities": {
+              "degree": [],
+              "major": [],
+              "college": [
+                "商学院"
+              ]
+            },
+            "docs": 0,
+            "content_docs": 0,
+            "conflicting": 0,
+            "changed": false,
+            "downweighted": 0,
+            "conflicts": {},
+            "skipped": "college_only",
+            "reordered": false
+          }
+        },
+        "citations": 5,
+        "would_refuse_no_evidence": false,
+        "top5": [
+          {
+            "sha1": "add99d06e6024ab46249d7b7502dbafdae5fe33c",
+            "pub_date": "2020-07-06",
+            "year": 2020,
+            "validity": "valid",
+            "n": 1,
+            "title": "中国人民大学商学院EMBA开学导入系列一《校长第一课》来咯-新闻资讯-中国人民大学商学院EMBA中心官方网站"
+          },
+          {
+            "sha1": "add99d06e6024ab46249d7b7502dbafdae5fe33c",
+            "pub_date": "2020-07-06",
+            "year": 2020,
+            "validity": "valid",
+            "n": 2,
+            "title": "中国人民大学商学院EMBA开学导入系列一《校长第一课》来咯-新闻资讯-中国人民大学商学院EMBA中心官方网站"
+          },
+          {
+            "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid",
+            "n": 3,
+            "title": "中国人民大学商学院EMBA2026年硕士研究生招生考试复试录取工作方案-招生公告-中国人民大学商学院EMBA中心官方网站"
+          },
+          {
+            "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid",
+            "n": 4,
+            "title": "中国人民大学商学院EMBA2026年硕士研究生招生考试复试录取工作方案-招生公告-中国人民大学商学院EMBA中心官方网站"
+          },
+          {
+            "sha1": "13eca01d4ec52fcf3ba31e605f2ba3e46374f2fe",
+            "pub_date": "2024-03-22",
+            "year": 2024,
+            "validity": "valid",
+            "n": 5,
+            "title": "中国人民大学商学院EMBA2024年硕士研究生招生考试复试录取工作方案-招生公告-中国人民大学商学院EMBA中心官方网站"
+          }
+        ],
+        "top5_years": [
+          2020,
+          2020,
+          2026,
+          2026,
+          2024
+        ]
+      },
+      "search": {
+        "semantics": "OR",
+        "hits": 150509,
+        "time_meta": {
+          "type": "relative",
+          "years": [
+            2026
+          ],
+          "recency": true,
+          "upper": null,
+          "lower": null,
+          "is_range": false,
+          "canonical_year": 2026,
+          "docs": 50,
+          "content_docs": 45,
+          "eligible": 45,
+          "title_matched": 0,
+          "in_window": 7,
+          "has_recent": false,
+          "downweighted": 38,
+          "changed": true,
+          "phrase_changed": false,
+          "phrase": {
+            "changed": false
+          }
+        },
+        "baseline_top5": [
+          {
+            "sha1": "add99d06e6024ab46249d7b7502dbafdae5fe33c",
+            "pub_date": "2020-07-06",
+            "year": 2020,
+            "validity": "valid"
+          },
+          {
+            "sha1": "13eca01d4ec52fcf3ba31e605f2ba3e46374f2fe",
+            "pub_date": "2024-03-22",
+            "year": 2024,
+            "validity": "valid"
+          },
+          {
+            "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "96c574eee0e9f3f20bdf28037ee8744c03c61058",
+            "pub_date": "2017-04-06",
+            "year": 2017,
+            "validity": "valid"
+          },
+          {
+            "sha1": "40ac42049c6d828acba227cf373ec21bd4d35ed2",
+            "pub_date": "2014-10-09",
+            "year": 2014,
+            "validity": "valid"
+          }
+        ],
+        "baseline_years": [
+          2020,
+          2024,
+          2026,
+          2017,
+          2014
+        ],
+        "top5": [
+          {
+            "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "98eb37b00e5fa691c2776ea352afc8c3691eb435",
+            "pub_date": "2018-03-07",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "bce88005a04fbae429e1d5920c75de4b5b78cfa5",
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "e237abae32344e3322dddd356b04c8147cbb2749",
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "e9188794dcc1dfb83f536d11989eda7435b4ed0d",
+            "pub_date": "2024-04-03",
+            "year": 2024,
+            "validity": "valid"
+          }
+        ],
+        "top5_years": [
+          2026,
+          2018,
+          2026,
+          2026,
+          2024
+        ]
+      }
+    },
+    {
+      "case": 5,
+      "query": "2020年以前同等学力人员申请硕士学位课程考试有什么要求？",
+      "intent": {
+        "type": "historical_upper",
+        "years": [
+          2020
+        ],
+        "ranges": [],
+        "is_range": false,
+        "canonical_year": 2020,
+        "upper": 2020,
+        "lower": null,
+        "recency": false
+      },
+      "ask": {
+        "semantics": "OR",
+        "hits": 184388,
+        "pool": 404,
+        "time_meta": {
+          "type": "historical_upper",
+          "years": [
+            2020
+          ],
+          "recency": false,
+          "upper": 2020,
+          "lower": null,
+          "is_range": false,
+          "canonical_year": 2020,
+          "docs": 50,
+          "content_docs": 41,
+          "eligible": 27,
+          "title_matched": 1,
+          "in_window": 12,
+          "has_recent": false,
+          "downweighted": 16,
+          "changed": true,
+          "reordered": true,
+          "phrase_changed": false,
+          "phrase_reordered": false,
+          "phrase": {
+            "changed": false,
+            "reordered": false
+          },
+          "entity_changed": false,
+          "entity_reordered": false,
+          "entity": {
+            "query_entities": {
+              "degree": [
+                "硕士"
+              ],
+              "major": [],
+              "college": []
+            },
+            "docs": 50,
+            "content_docs": 41,
+            "conflicting": 0,
+            "changed": false,
+            "downweighted": 0,
+            "conflicts": {},
+            "reordered": false
+          }
+        },
+        "citations": 5,
+        "would_refuse_no_evidence": false,
+        "top5": [
+          {
+            "sha1": "2e72d03a6efe731e1f7e8324016e9657fb813ac8",
+            "pub_date": "2018-01-29",
+            "year": 2018,
+            "validity": "valid",
+            "n": 1,
+            "title": "中国人民大学接受以研究生毕业同等学力申请硕士学位工作问答_中国人民大学外国语学院"
+          },
+          {
+            "sha1": "2e72d03a6efe731e1f7e8324016e9657fb813ac8",
+            "pub_date": "2018-01-29",
+            "year": 2018,
+            "validity": "valid",
+            "n": 2,
+            "title": "中国人民大学接受以研究生毕业同等学力申请硕士学位工作问答_中国人民大学外国语学院"
+          },
+          {
+            "sha1": "49cd73552b123f81ed94af73a6ce66ba8ff104e9",
+            "pub_date": "2021-11-17",
+            "year": 2021,
+            "validity": "valid",
+            "n": 3,
+            "title": "中国人民大学经济学院"
+          },
+          {
+            "sha1": "bca094ea50f7cf31cc0d8a98e7639f0c521a28f1",
+            "pub_date": "2025-04-19",
+            "year": 2025,
+            "validity": "valid",
+            "n": 4,
+            "title": "中国人民大学接受同等学力人员申请硕士学位工作问答_中国人民大学外国语学院"
+          },
+          {
+            "sha1": "bca094ea50f7cf31cc0d8a98e7639f0c521a28f1",
+            "pub_date": "2025-04-19",
+            "year": 2025,
+            "validity": "valid",
+            "n": 5,
+            "title": "中国人民大学接受同等学力人员申请硕士学位工作问答_中国人民大学外国语学院"
+          }
+        ],
+        "top5_years": [
+          2018,
+          2018,
+          2021,
+          2025,
+          2025
+        ]
+      },
+      "search": {
+        "semantics": "OR",
+        "hits": 184388,
+        "time_meta": {
+          "type": "historical_upper",
+          "years": [
+            2020
+          ],
+          "recency": false,
+          "upper": 2020,
+          "lower": null,
+          "is_range": false,
+          "canonical_year": 2020,
+          "docs": 50,
+          "content_docs": 41,
+          "eligible": 27,
+          "title_matched": 1,
+          "in_window": 12,
+          "has_recent": false,
+          "downweighted": 16,
+          "changed": true,
+          "phrase_changed": false,
+          "phrase": {
+            "changed": false
+          }
+        },
+        "baseline_top5": [
+          {
+            "sha1": "2a60a2e6f105d926427cb09db3259fe0cbdaf7b3",
+            "pub_date": "2023-09-20",
+            "year": 2023,
+            "validity": "valid"
+          },
+          {
+            "sha1": "bca094ea50f7cf31cc0d8a98e7639f0c521a28f1",
+            "pub_date": "2025-04-19",
+            "year": 2025,
+            "validity": "valid"
+          },
+          {
+            "sha1": "49cd73552b123f81ed94af73a6ce66ba8ff104e9",
+            "pub_date": "2021-11-17",
+            "year": 2021,
+            "validity": "valid"
+          },
+          {
+            "sha1": "2e72d03a6efe731e1f7e8324016e9657fb813ac8",
+            "pub_date": "2018-01-29",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "3132ec6782df6585b3d410158e86aa8020bca49f",
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          }
+        ],
+        "baseline_years": [
+          2023,
+          2025,
+          2021,
+          2018,
+          null
+        ],
+        "top5": [
+          {
+            "sha1": "2e72d03a6efe731e1f7e8324016e9657fb813ac8",
+            "pub_date": "2018-01-29",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "3132ec6782df6585b3d410158e86aa8020bca49f",
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "d9753216ea3b43c04338aee07712d2ec789b7bf7",
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "af3ff3aa976181abb38493fc7b877a2d53c916a7",
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "18a1d8028fbb5f0c146ad3c839eaa8ec5e14e30c",
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          }
+        ],
+        "top5_years": [
+          2018,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "case": 6,
+      "query": "2027年秋季学期校历什么时候发布？",
+      "intent": {
+        "type": "explicit",
+        "years": [
+          2027
+        ],
+        "ranges": [],
+        "is_range": false,
+        "canonical_year": 2027,
+        "upper": null,
+        "lower": null,
+        "recency": false
+      },
+      "ask": {
+        "semantics": "OR",
+        "hits": 93327,
+        "pool": 214,
+        "time_meta": {
+          "type": "explicit",
+          "years": [
+            2027
+          ],
+          "recency": false,
+          "upper": null,
+          "lower": null,
+          "is_range": false,
+          "canonical_year": 2027,
+          "docs": 50,
+          "content_docs": 41,
+          "eligible": 30,
+          "title_matched": 0,
+          "in_window": 0,
+          "has_recent": false,
+          "downweighted": 0,
+          "changed": false,
+          "future_guard": true,
+          "reordered": false,
+          "phrase_changed": false,
+          "phrase_reordered": false,
+          "phrase": {
+            "changed": false,
+            "reordered": false
+          },
+          "entity_changed": false,
+          "entity_reordered": false,
+          "entity": {
+            "query_entities": {
+              "degree": [],
+              "major": [],
+              "college": []
+            },
+            "docs": 0,
+            "content_docs": 0,
+            "conflicting": 0,
+            "changed": false,
+            "downweighted": 0,
+            "conflicts": {},
+            "reordered": false
+          }
+        },
+        "citations": 5,
+        "would_refuse_no_evidence": false,
+        "top5": [
+          {
+            "sha1": "adbd546dac143781ad058987e27e9c6d660515bc",
+            "pub_date": "2026-07-22",
+            "year": 2026,
+            "validity": "valid",
+            "n": 1,
+            "title": "关于2026—2027学年秋季学期选课第二阶段开放北京外国语大学校际共享课程选课的通知 - 中国人民大学本科生院"
+          },
+          {
+            "sha1": "675ca9e174c8b0019a3c385aef5676a0bdd1399e",
+            "pub_date": "2009-04-08",
+            "year": 2009,
+            "validity": "valid",
+            "n": 2,
+            "title": "转发《关于2008—2009学年第二学期校历调整的通知 - 通知公告 - 中国人民大学信息资源管理学院"
+          },
+          {
+            "sha1": "675ca9e174c8b0019a3c385aef5676a0bdd1399e",
+            "pub_date": "2009-04-08",
+            "year": 2009,
+            "validity": "valid",
+            "n": 3,
+            "title": "转发《关于2008—2009学年第二学期校历调整的通知 - 通知公告 - 中国人民大学信息资源管理学院"
+          },
+          {
+            "sha1": "db197a0b6da3681af249d1ac69118813e4fe76ee",
+            "pub_date": "2022-09-23",
+            "year": 2022,
+            "validity": "valid",
+            "n": 4,
+            "title": "关于调整2022-2023学年秋季学期教学有关工作安排的通知 - 中国人民大学本科生院"
+          },
+          {
+            "sha1": "4826474c0a47179e27038b6089f8b3e56ef6f1d8",
+            "pub_date": "2022-09-23",
+            "year": 2022,
+            "validity": "valid",
+            "n": 5,
+            "title": "关于调整2022-2023学年秋季学期教学有关工作安排的通知 - 中国人民大学本科生院"
+          }
+        ],
+        "top5_years": [
+          2026,
+          2009,
+          2009,
+          2022,
+          2022
+        ]
+      },
+      "search": {
+        "semantics": "OR",
+        "hits": 93327,
+        "time_meta": {
+          "type": "explicit",
+          "years": [
+            2027
+          ],
+          "recency": false,
+          "upper": null,
+          "lower": null,
+          "is_range": false,
+          "canonical_year": 2027,
+          "docs": 50,
+          "content_docs": 41,
+          "eligible": 30,
+          "title_matched": 0,
+          "in_window": 0,
+          "has_recent": false,
+          "downweighted": 0,
+          "changed": false,
+          "future_guard": true,
+          "phrase_changed": false,
+          "phrase": {
+            "changed": false
+          }
+        },
+        "baseline_top5": [
+          {
+            "sha1": "adbd546dac143781ad058987e27e9c6d660515bc",
+            "pub_date": "2026-07-22",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "db197a0b6da3681af249d1ac69118813e4fe76ee",
+            "pub_date": "2022-09-23",
+            "year": 2022,
+            "validity": "valid"
+          },
+          {
+            "sha1": "4826474c0a47179e27038b6089f8b3e56ef6f1d8",
+            "pub_date": "2022-09-23",
+            "year": 2022,
+            "validity": "valid"
+          },
+          {
+            "sha1": "675ca9e174c8b0019a3c385aef5676a0bdd1399e",
+            "pub_date": "2009-04-08",
+            "year": 2009,
+            "validity": "valid"
+          },
+          {
+            "sha1": "1a44fde819b9a8895e6d36c5ce57bd6ed095183d",
+            "pub_date": "2023-11-02",
+            "year": 2023,
+            "validity": "valid"
+          }
+        ],
+        "baseline_years": [
+          2026,
+          2022,
+          2022,
+          2009,
+          2023
+        ],
+        "top5": [
+          {
+            "sha1": "adbd546dac143781ad058987e27e9c6d660515bc",
+            "pub_date": "2026-07-22",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "db197a0b6da3681af249d1ac69118813e4fe76ee",
+            "pub_date": "2022-09-23",
+            "year": 2022,
+            "validity": "valid"
+          },
+          {
+            "sha1": "4826474c0a47179e27038b6089f8b3e56ef6f1d8",
+            "pub_date": "2022-09-23",
+            "year": 2022,
+            "validity": "valid"
+          },
+          {
+            "sha1": "675ca9e174c8b0019a3c385aef5676a0bdd1399e",
+            "pub_date": "2009-04-08",
+            "year": 2009,
+            "validity": "valid"
+          },
+          {
+            "sha1": "1a44fde819b9a8895e6d36c5ce57bd6ed095183d",
+            "pub_date": "2023-11-02",
+            "year": 2023,
+            "validity": "valid"
+          }
+        ],
+        "top5_years": [
+          2026,
+          2022,
+          2022,
+          2009,
+          2023
+        ]
+      }
+    },
+    {
+      "case": 7,
+      "query": "中国人民大学高瓴人工智能学院2022年优秀大学生夏令营申请条件是什么？",
+      "intent": {
+        "type": "explicit",
+        "years": [
+          2022
+        ],
+        "ranges": [],
+        "is_range": false,
+        "canonical_year": 2022,
+        "upper": null,
+        "lower": null,
+        "recency": false
+      },
+      "ask": {
+        "semantics": "OR",
+        "hits": 195638,
+        "pool": 290,
+        "time_meta": {
+          "type": "explicit",
+          "years": [
+            2022
+          ],
+          "recency": false,
+          "upper": null,
+          "lower": null,
+          "is_range": false,
+          "canonical_year": 2022,
+          "docs": 50,
+          "content_docs": 43,
+          "eligible": 28,
+          "title_matched": 2,
+          "in_window": 14,
+          "has_recent": false,
+          "downweighted": 14,
+          "changed": true,
+          "reordered": true,
+          "phrase_changed": false,
+          "phrase_reordered": false,
+          "phrase": {
+            "changed": false,
+            "reordered": false
+          },
+          "entity_changed": false,
+          "entity_reordered": false,
+          "entity": {
+            "query_entities": {
+              "degree": [],
+              "major": [],
+              "college": [
+                "高瓴人工智能学院"
+              ]
+            },
+            "docs": 0,
+            "content_docs": 0,
+            "conflicting": 0,
+            "changed": false,
+            "downweighted": 0,
+            "conflicts": {},
+            "skipped": "college_only",
+            "reordered": false
+          }
+        },
+        "citations": 5,
+        "would_refuse_no_evidence": false,
+        "top5": [
+          {
+            "sha1": "19af1b7a81c92fd2683f49fefe9f4e4b0bfb0ad0",
+            "pub_date": "2023-06-06",
+            "year": 2023,
+            "validity": "valid",
+            "n": 1,
+            "title": "中国人民大学高瓴人工智能学院2023年优秀大学生夏令营招生简章_中国人民大学高瓴人工智能学院"
+          },
+          {
+            "sha1": "060dc4adbf0111c294eece7c04e8ed3d41d53e8a",
+            "pub_date": "2022-05-07",
+            "year": 2022,
+            "validity": "valid",
+            "n": 2,
+            "title": "中国人民大学高瓴人工智能学院  2022年优秀大学生夏令营招生简章_中国人民大学高瓴人工智能学院"
+          },
+          {
+            "sha1": "18a4d1f72891b7882e10213e195285aa04a30637",
+            "pub_date": "2021-05-13",
+            "year": 2021,
+            "validity": "valid",
+            "n": 3,
+            "title": "人大高瓴人工智能学院  2021年优秀大学生夏令营招生简章_中国人民大学高瓴人工智能学院"
+          },
+          {
+            "sha1": "9acad25c57f809bf3e2b779ba7c4620da41937ff",
+            "pub_date": "2019-05-13",
+            "year": 2019,
+            "validity": "valid",
+            "n": 4,
+            "title": "高瓴人工智能学院2019年优秀大学生夏令营招生简章_中国人民大学高瓴人工智能学院"
+          },
+          {
+            "sha1": "b000cb10be5db3a3736af61bbfb6b8cea41b1c53",
+            "pub_date": "2020-06-04",
+            "year": 2020,
+            "validity": "valid",
+            "n": 5,
+            "title": "高瓴人工智能学院2020年优秀大学生夏令营招生简章_中国人民大学高瓴人工智能学院"
+          }
+        ],
+        "top5_years": [
+          2023,
+          2022,
+          2021,
+          2019,
+          2020
+        ]
+      },
+      "search": {
+        "semantics": "OR",
+        "hits": 195638,
+        "time_meta": {
+          "type": "explicit",
+          "years": [
+            2022
+          ],
+          "recency": false,
+          "upper": null,
+          "lower": null,
+          "is_range": false,
+          "canonical_year": 2022,
+          "docs": 50,
+          "content_docs": 43,
+          "eligible": 28,
+          "title_matched": 2,
+          "in_window": 14,
+          "has_recent": false,
+          "downweighted": 14,
+          "changed": true,
+          "phrase_changed": false,
+          "phrase": {
+            "changed": false
+          }
+        },
+        "baseline_top5": [
+          {
+            "sha1": "9acad25c57f809bf3e2b779ba7c4620da41937ff",
+            "pub_date": "2019-05-13",
+            "year": 2019,
+            "validity": "valid"
+          },
+          {
+            "sha1": "b000cb10be5db3a3736af61bbfb6b8cea41b1c53",
+            "pub_date": "2020-06-04",
+            "year": 2020,
+            "validity": "valid"
+          },
+          {
+            "sha1": "19af1b7a81c92fd2683f49fefe9f4e4b0bfb0ad0",
+            "pub_date": "2023-06-06",
+            "year": 2023,
+            "validity": "valid"
+          },
+          {
+            "sha1": "060dc4adbf0111c294eece7c04e8ed3d41d53e8a",
+            "pub_date": "2022-05-07",
+            "year": 2022,
+            "validity": "valid"
+          },
+          {
+            "sha1": "18a4d1f72891b7882e10213e195285aa04a30637",
+            "pub_date": "2021-05-13",
+            "year": 2021,
+            "validity": "valid"
+          }
+        ],
+        "baseline_years": [
+          2019,
+          2020,
+          2023,
+          2022,
+          2021
+        ],
+        "top5": [
+          {
+            "sha1": "19af1b7a81c92fd2683f49fefe9f4e4b0bfb0ad0",
+            "pub_date": "2023-06-06",
+            "year": 2023,
+            "validity": "valid"
+          },
+          {
+            "sha1": "060dc4adbf0111c294eece7c04e8ed3d41d53e8a",
+            "pub_date": "2022-05-07",
+            "year": 2022,
+            "validity": "valid"
+          },
+          {
+            "sha1": "18a4d1f72891b7882e10213e195285aa04a30637",
+            "pub_date": "2021-05-13",
+            "year": 2021,
+            "validity": "valid"
+          },
+          {
+            "sha1": "ded57226c4c00ae4f8c612b2fda992d33f75010e",
+            "pub_date": "2021-07-19",
+            "year": 2021,
+            "validity": "valid"
+          },
+          {
+            "sha1": "bdb1a85f2d8b9e6c03679d075e18df0064f0a710",
+            "pub_date": "2019-07-16",
+            "year": 2019,
+            "validity": "valid"
+          }
+        ],
+        "top5_years": [
+          2023,
+          2022,
+          2021,
+          2021,
+          2019
+        ]
+      }
+    },
+    {
+      "case": 8,
+      "query": "2019年校级境外交换学习项目面试地点在哪里？",
+      "intent": {
+        "type": "explicit",
+        "years": [
+          2019
+        ],
+        "ranges": [],
+        "is_range": false,
+        "canonical_year": 2019,
+        "upper": null,
+        "lower": null,
+        "recency": false
+      },
+      "ask": {
+        "semantics": "OR",
+        "hits": 155820,
+        "pool": 260,
+        "time_meta": {
+          "type": "explicit",
+          "years": [
+            2019
+          ],
+          "recency": false,
+          "upper": null,
+          "lower": null,
+          "is_range": false,
+          "canonical_year": 2019,
+          "docs": 50,
+          "content_docs": 45,
+          "eligible": 45,
+          "title_matched": 1,
+          "in_window": 2,
+          "has_recent": false,
+          "downweighted": 43,
+          "changed": true,
+          "reordered": false,
+          "phrase_changed": false,
+          "phrase_reordered": false,
+          "phrase": {
+            "changed": false,
+            "reordered": false
+          },
+          "entity_changed": false,
+          "entity_reordered": false,
+          "entity": {
+            "query_entities": {
+              "degree": [],
+              "major": [],
+              "college": []
+            },
+            "docs": 0,
+            "content_docs": 0,
+            "conflicting": 0,
+            "changed": false,
+            "downweighted": 0,
+            "conflicts": {},
+            "reordered": false
+          }
+        },
+        "citations": 5,
+        "would_refuse_no_evidence": false,
+        "top5": [
+          {
+            "sha1": "bf3790ebe02e03eaebcb3ec933cdb44f1a81b481",
+            "pub_date": "2024-04-08",
+            "year": 2024,
+            "validity": "valid",
+            "n": 1,
+            "title": "2024年秋季派出第二批校级境外交换学习项目及港澳地区高校交换学习项目学生面试通知 - 中国人民大学本科生院"
+          },
+          {
+            "sha1": "01722fe731c591643b29add464dd731e9eb18308",
+            "pub_date": "2024-04-08",
+            "year": 2024,
+            "validity": "valid",
+            "n": 2,
+            "title": "2024年秋季派出第二批校级境外交换学习项目及港澳地区高校交换学习项目学生面试通知 - 中国人民大学本科生院"
+          },
+          {
+            "sha1": "aea2c66f55c68a7832a85de73704622de884955f",
+            "pub_date": "2023-09-20",
+            "year": 2023,
+            "validity": "valid",
+            "n": 3,
+            "title": "2024年春季派出第一批校级境外交换学习项目及2024年加拿大Mitacs和阿尔伯塔大学实习项目学生面试通知 - 中国人民大学本科生院"
+          },
+          {
+            "sha1": "aea2c66f55c68a7832a85de73704622de884955f",
+            "pub_date": "2023-09-20",
+            "year": 2023,
+            "validity": "valid",
+            "n": 4,
+            "title": "2024年春季派出第一批校级境外交换学习项目及2024年加拿大Mitacs和阿尔伯塔大学实习项目学生面试通知 - 中国人民大学本科生院"
+          },
+          {
+            "sha1": "c7d987a0e5d652404ab8c56406713bc59aaf0f4d",
+            "pub_date": "2023-09-20",
+            "year": 2023,
+            "validity": "valid",
+            "n": 5,
+            "title": "2024年春季派出第一批校级境外交换学习项目及2024年加拿大Mitacs和阿尔伯塔大学实习项目学生面试通知 - 中国人民大学本科生院"
+          }
+        ],
+        "top5_years": [
+          2024,
+          2024,
+          2023,
+          2023,
+          2023
+        ]
+      },
+      "search": {
+        "semantics": "OR",
+        "hits": 155820,
+        "time_meta": {
+          "type": "explicit",
+          "years": [
+            2019
+          ],
+          "recency": false,
+          "upper": null,
+          "lower": null,
+          "is_range": false,
+          "canonical_year": 2019,
+          "docs": 50,
+          "content_docs": 45,
+          "eligible": 45,
+          "title_matched": 1,
+          "in_window": 2,
+          "has_recent": false,
+          "downweighted": 43,
+          "changed": true,
+          "phrase_changed": false,
+          "phrase": {
+            "changed": false
+          }
+        },
+        "baseline_top5": [
+          {
+            "sha1": "bf3790ebe02e03eaebcb3ec933cdb44f1a81b481",
+            "pub_date": "2024-04-08",
+            "year": 2024,
+            "validity": "valid"
+          },
+          {
+            "sha1": "01722fe731c591643b29add464dd731e9eb18308",
+            "pub_date": "2024-04-08",
+            "year": 2024,
+            "validity": "valid"
+          },
+          {
+            "sha1": "d5f283a6234008b3a3d14dffb1702a500cf93466",
+            "pub_date": "2023-10-09",
+            "year": 2023,
+            "validity": "valid"
+          },
+          {
+            "sha1": "aea2c66f55c68a7832a85de73704622de884955f",
+            "pub_date": "2023-09-20",
+            "year": 2023,
+            "validity": "valid"
+          },
+          {
+            "sha1": "e3b911baa85ae03023d5b14754742f3784ca5986",
+            "pub_date": "2023-10-09",
+            "year": 2023,
+            "validity": "valid"
+          }
+        ],
+        "baseline_years": [
+          2024,
+          2024,
+          2023,
+          2023,
+          2023
+        ],
+        "top5": [
+          {
+            "sha1": "546185012c4424d12d712415388c52e6f5f39437",
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "bf3790ebe02e03eaebcb3ec933cdb44f1a81b481",
+            "pub_date": "2024-04-08",
+            "year": 2024,
+            "validity": "valid"
+          },
+          {
+            "sha1": "01722fe731c591643b29add464dd731e9eb18308",
+            "pub_date": "2024-04-08",
+            "year": 2024,
+            "validity": "valid"
+          },
+          {
+            "sha1": "d5f283a6234008b3a3d14dffb1702a500cf93466",
+            "pub_date": "2023-10-09",
+            "year": 2023,
+            "validity": "valid"
+          },
+          {
+            "sha1": "aea2c66f55c68a7832a85de73704622de884955f",
+            "pub_date": "2023-09-20",
+            "year": 2023,
+            "validity": "valid"
+          }
+        ],
+        "top5_years": [
+          null,
+          2024,
+          2024,
+          2023,
+          2023
+        ]
+      }
+    },
+    {
+      "case": 9,
+      "query": "目前在职女职工特殊疾病互助保障活动怎么办理？",
+      "intent": {
+        "type": "current",
+        "years": [],
+        "ranges": [],
+        "is_range": false,
+        "canonical_year": null,
+        "upper": null,
+        "lower": null,
+        "recency": true
+      },
+      "ask": {
+        "semantics": "OR",
+        "hits": 158838,
+        "pool": 235,
+        "time_meta": {
+          "type": "current",
+          "years": [],
+          "recency": true,
+          "upper": null,
+          "lower": null,
+          "is_range": false,
+          "canonical_year": null,
+          "docs": 50,
+          "content_docs": 35,
+          "eligible": 31,
+          "title_matched": 0,
+          "in_window": 0,
+          "has_recent": true,
+          "downweighted": 27,
+          "changed": true,
+          "reordered": true,
+          "phrase_changed": false,
+          "phrase_reordered": false,
+          "phrase": {
+            "changed": false,
+            "reordered": false
+          },
+          "entity_changed": false,
+          "entity_reordered": false,
+          "entity": {
+            "query_entities": {
+              "degree": [],
+              "major": [],
+              "college": []
+            },
+            "docs": 0,
+            "content_docs": 0,
+            "conflicting": 0,
+            "changed": false,
+            "downweighted": 0,
+            "conflicts": {},
+            "reordered": false
+          }
+        },
+        "citations": 5,
+        "would_refuse_no_evidence": false,
+        "top5": [
+          {
+            "sha1": "9da9afbb91c5f79c423e86433a8e1ce819ce7ae0",
+            "pub_date": "2024-02-26",
+            "year": 2024,
+            "validity": "valid",
+            "n": 1,
+            "title": "《在职女职工特殊疾病互助保障计划》_中国人民大学教职工之家"
+          },
+          {
+            "sha1": "5b9d8fcefa13ea1332153514637dc50050533afc",
+            "pub_date": null,
+            "year": null,
+            "validity": "none",
+            "n": 2,
+            "title": "校工会举办《职工互助保障计划》政策宣传培训会"
+          },
+          {
+            "sha1": "568e84fed49cdcbdf66ecc6d05ef5880628d2fbf",
+            "pub_date": null,
+            "year": null,
+            "validity": "none",
+            "n": 3,
+            "title": "政策文件_中国人民大学教职工之家"
+          },
+          {
+            "sha1": "9da9afbb91c5f79c423e86433a8e1ce819ce7ae0",
+            "pub_date": "2024-02-26",
+            "year": 2024,
+            "validity": "valid",
+            "n": 4,
+            "title": "《在职女职工特殊疾病互助保障计划》_中国人民大学教职工之家"
+          },
+          {
+            "sha1": "2482a8e585f5acf2825f9d877960fed999847075",
+            "pub_date": "2012-12-09",
+            "year": 2012,
+            "validity": "valid",
+            "n": 5,
+            "title": "《在职女职工特殊疾病互助保障活动实施细则》_中国人民大学教职工之家"
+          }
+        ],
+        "top5_years": [
+          2024,
+          null,
+          null,
+          2024,
+          2012
+        ]
+      },
+      "search": {
+        "semantics": "OR",
+        "hits": 158838,
+        "time_meta": {
+          "type": "current",
+          "years": [],
+          "recency": true,
+          "upper": null,
+          "lower": null,
+          "is_range": false,
+          "canonical_year": null,
+          "docs": 50,
+          "content_docs": 35,
+          "eligible": 31,
+          "title_matched": 0,
+          "in_window": 0,
+          "has_recent": true,
+          "downweighted": 27,
+          "changed": true,
+          "phrase_changed": false,
+          "phrase": {
+            "changed": false
+          }
+        },
+        "baseline_top5": [
+          {
+            "sha1": "2482a8e585f5acf2825f9d877960fed999847075",
+            "pub_date": "2012-12-09",
+            "year": 2012,
+            "validity": "valid"
+          },
+          {
+            "sha1": "a4b48c6a66010cc35d92db794d9bec92b1f7de24",
+            "pub_date": "2015-12-04",
+            "year": 2015,
+            "validity": "valid"
+          },
+          {
+            "sha1": "2167eee7cff2d3a355b24054ae6d9c04c09ee50f",
+            "pub_date": "2018-09-26",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "5ecff5606e3495c4284a243b30c7359f30cdb7aa",
+            "pub_date": "2016-11-22",
+            "year": 2016,
+            "validity": "valid"
+          },
+          {
+            "sha1": "20a2892c6ea7edcead60f6e30b6c79a4d942bbd8",
+            "pub_date": "2016-09-08",
+            "year": 2016,
+            "validity": "valid"
+          }
+        ],
+        "baseline_years": [
+          2012,
+          2015,
+          2018,
+          2016,
+          2016
+        ],
+        "top5": [
+          {
+            "sha1": "9da9afbb91c5f79c423e86433a8e1ce819ce7ae0",
+            "pub_date": "2024-02-26",
+            "year": 2024,
+            "validity": "valid"
+          },
+          {
+            "sha1": "568e84fed49cdcbdf66ecc6d05ef5880628d2fbf",
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "36abe1ea620b18a1162ee91dd2f2bdc488835249",
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "5b9d8fcefa13ea1332153514637dc50050533afc",
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "2482a8e585f5acf2825f9d877960fed999847075",
+            "pub_date": "2012-12-09",
+            "year": 2012,
+            "validity": "valid"
+          }
+        ],
+        "top5_years": [
+          2024,
+          null,
+          null,
+          null,
+          2012
+        ]
+      }
+    },
+    {
+      "case": 10,
+      "query": "历年统计与大数据研究院硕士复试报到安排有什么变化？",
+      "intent": {
+        "type": "historical",
+        "years": [],
+        "ranges": [],
+        "is_range": false,
+        "canonical_year": null,
+        "upper": null,
+        "lower": null,
+        "recency": false
+      },
+      "ask": {
+        "semantics": "OR",
+        "hits": 182051,
+        "pool": 450,
+        "time_meta": {
+          "type": "historical",
+          "years": [],
+          "recency": false,
+          "upper": null,
+          "lower": null,
+          "is_range": false,
+          "canonical_year": null,
+          "docs": 0,
+          "content_docs": 0,
+          "eligible": 0,
+          "title_matched": 0,
+          "in_window": 0,
+          "has_recent": false,
+          "downweighted": 0,
+          "changed": false,
+          "reordered": false,
+          "phrase_changed": false,
+          "phrase_reordered": false,
+          "phrase": {
+            "changed": false,
+            "reordered": false
+          },
+          "entity_changed": true,
+          "entity_reordered": false,
+          "entity": {
+            "query_entities": {
+              "degree": [
+                "硕士"
+              ],
+              "major": [
+                "统计"
+              ],
+              "college": []
+            },
+            "docs": 50,
+            "content_docs": 44,
+            "conflicting": 22,
+            "changed": true,
+            "downweighted": 22,
+            "conflicts": {
+              "4a2a3819330264e4a9522a6082533339f40e75f8": {
+                "major": [
+                  "经济学",
+                  "社会学"
+                ]
+              },
+              "f9b5e655c40dc68c61446f51abc3b0f810385d26": {
+                "major": [
+                  "经济学",
+                  "社会学"
+                ]
+              },
+              "42ef4f9849639296e53844e7a1c4fe03129bc01e": {
+                "major": [
+                  "法律"
+                ]
+              },
+              "34814d7c437c66cca30e824bd503ba01373d25aa": {
+                "major": [
+                  "法律"
+                ]
+              },
+              "b9b26c519d61a88476fa9cc13439857f5ff9df41": {
+                "major": [
+                  "法律"
+                ]
+              },
+              "56c31bdc577e0bf20180f1300cd9d3ee74348d34": {
+                "major": [
+                  "法律"
+                ]
+              },
+              "00d682b2bb1770ba4cdbe20d04b9585525aba684": {
+                "major": [
+                  "历史学"
+                ]
+              },
+              "16ef9aeebd33eef3bdb8f947a653017fbb414243": {
+                "degree": [
+                  "博士"
+                ],
+                "major": [
+                  "法律",
+                  "新闻",
+                  "法学"
+                ]
+              },
+              "5ae8d3f813b2e376a94661a9211f3182797069f9": {
+                "degree": [
+                  "博士"
+                ],
+                "major": [
+                  "法律"
+                ]
+              },
+              "40006d8f1545b6ca71eeeb06b14587593f07d62f": {
+                "major": [
+                  "法律"
+                ]
+              },
+              "1dd318a22a16584f395a14bfd4052ed8a0f3e5af": {
+                "major": [
+                  "公共管理"
+                ]
+              },
+              "1c3dbc7bec4fdfead15cd091045586d02ddb9a0a": {
+                "major": [
+                  "工商管理",
+                  "法律",
+                  "新闻"
+                ]
+              },
+              "384dbb53c3025d22bc5328fe85d43875c9ab5aee": {
+                "major": [
+                  "工商管理",
+                  "法律",
+                  "新闻"
+                ]
+              },
+              "4b2338fd3e9c48493bbe29ff23e490710c3354e6": {
+                "major": [
+                  "法律(法学)",
+                  "法律(非法学)",
+                  "法律",
+                  "新闻",
+                  "法学"
+                ]
+              },
+              "55ac1b6ef9d8c65e8d4ae6dff2c768aebcdd3fed": {
+                "major": [
+                  "法律(法学)",
+                  "法律(非法学)",
+                  "法律",
+                  "新闻",
+                  "法学"
+                ]
+              },
+              "ecf7e35e75d85b621895bab79de6369398fd3564": {
+                "major": [
+                  "公共管理"
+                ]
+              },
+              "30f7b8a81ec9038dee74ca45cd74de7bed89b407": {
+                "degree": [
+                  "博士"
+                ],
+                "major": [
+                  "法律",
+                  "新闻",
+                  "法学"
+                ]
+              },
+              "666cd32a4e43bca1bea19c8cb08fa70a4b86567f": {
+                "major": [
+                  "工商管理",
+                  "法律"
+                ]
+              },
+              "f2e4a43153b2e84dbd1b4c71e99f5efcf246f3d6": {
+                "major": [
+                  "法律(法学)",
+                  "法律(非法学)",
+                  "法律"
+                ]
+              },
+              "a673a43e427d60890ae2b8800e12a785f55f7b7d": {
+                "major": [
+                  "金融"
+                ]
+              },
+              "a1914eeedc153a95d260bfe98e3466974aa0100b": {
+                "major": [
+                  "金融"
+                ]
+              },
+              "dc71ae0fa308a018248639295d05ce1095b3babc": {
+                "major": [
+                  "法律"
+                ]
+              }
+            },
+            "reordered": false
+          }
+        },
+        "citations": 5,
+        "would_refuse_no_evidence": false,
+        "top5": [
+          {
+            "sha1": "6ec965c48dd920a609360ea61f9b97cb31565db6",
+            "pub_date": "2013-10-25",
+            "year": 2013,
+            "validity": "valid",
+            "n": 1,
+            "title": "招生信息_中国人民大学历史学院"
+          },
+          {
+            "sha1": "7a899a55344b74dc99517c52ff503c9ee16454f1",
+            "pub_date": "2014-04-14",
+            "year": 2014,
+            "validity": "valid",
+            "n": 2,
+            "title": "2014年信息资源管理学院博士复试时间安排 - 通知公告 - 中国人民大学信息资源管理学院"
+          },
+          {
+            "sha1": "dfbbaabac27fb89297252a2b9f9004296a2a3b2e",
+            "pub_date": "2025-03-19",
+            "year": 2025,
+            "validity": "valid",
+            "n": 3,
+            "title": "通知公告_中国人民大学统计学院"
+          },
+          {
+            "sha1": "bde5b112f971100d62dd88421600d12279b1bc1a",
+            "pub_date": "2013-10-25",
+            "year": 2013,
+            "validity": "valid",
+            "n": 4,
+            "title": "人才培养_中国人民大学历史系"
+          },
+          {
+            "sha1": "6ec965c48dd920a609360ea61f9b97cb31565db6",
+            "pub_date": "2013-10-25",
+            "year": 2013,
+            "validity": "valid",
+            "n": 5,
+            "title": "招生信息_中国人民大学历史学院"
+          }
+        ],
+        "top5_years": [
+          2013,
+          2014,
+          2025,
+          2013,
+          2013
+        ]
+      },
+      "search": {
+        "semantics": "OR",
+        "hits": 182051,
+        "time_meta": {
+          "type": "historical",
+          "changed": false,
+          "phrase_changed": false,
+          "phrase": {
+            "changed": false
+          }
+        },
+        "baseline_top5": [
+          {
+            "sha1": "bde5b112f971100d62dd88421600d12279b1bc1a",
+            "pub_date": "2013-10-25",
+            "year": 2013,
+            "validity": "valid"
+          },
+          {
+            "sha1": "6ec965c48dd920a609360ea61f9b97cb31565db6",
+            "pub_date": "2013-10-25",
+            "year": 2013,
+            "validity": "valid"
+          },
+          {
+            "sha1": "7a899a55344b74dc99517c52ff503c9ee16454f1",
+            "pub_date": "2014-04-14",
+            "year": 2014,
+            "validity": "valid"
+          },
+          {
+            "sha1": "dfbbaabac27fb89297252a2b9f9004296a2a3b2e",
+            "pub_date": "2025-03-19",
+            "year": 2025,
+            "validity": "valid"
+          },
+          {
+            "sha1": "4549df8d30c01cf307aff16f89197dc03db00cf8",
+            "pub_date": "2024-03-22",
+            "year": 2024,
+            "validity": "valid"
+          }
+        ],
+        "baseline_years": [
+          2013,
+          2013,
+          2014,
+          2025,
+          2024
+        ],
+        "top5": [
+          {
+            "sha1": "bde5b112f971100d62dd88421600d12279b1bc1a",
+            "pub_date": "2013-10-25",
+            "year": 2013,
+            "validity": "valid"
+          },
+          {
+            "sha1": "6ec965c48dd920a609360ea61f9b97cb31565db6",
+            "pub_date": "2013-10-25",
+            "year": 2013,
+            "validity": "valid"
+          },
+          {
+            "sha1": "7a899a55344b74dc99517c52ff503c9ee16454f1",
+            "pub_date": "2014-04-14",
+            "year": 2014,
+            "validity": "valid"
+          },
+          {
+            "sha1": "dfbbaabac27fb89297252a2b9f9004296a2a3b2e",
+            "pub_date": "2025-03-19",
+            "year": 2025,
+            "validity": "valid"
+          },
+          {
+            "sha1": "4549df8d30c01cf307aff16f89197dc03db00cf8",
+            "pub_date": "2024-03-22",
+            "year": 2024,
+            "validity": "valid"
+          }
+        ],
+        "top5_years": [
+          2013,
+          2013,
+          2014,
+          2025,
+          2024
+        ]
+      }
+    }
+  ],
+  "comparison_to_h5e": {
+    "all_10_top5_unchanged": true,
+    "cases": [
+      {
+        "case": 1,
+        "ask_same": true,
+        "search_same": true,
+        "ask_before": [
+          2022,
+          2022,
+          2024,
+          2024,
+          2024
+        ],
+        "ask_after": [
+          2022,
+          2022,
+          2024,
+          2024,
+          2024
+        ],
+        "search_before": [
+          2022,
+          2022,
+          2024,
+          2024,
+          2023
+        ],
+        "search_after": [
+          2022,
+          2022,
+          2024,
+          2024,
+          2023
+        ]
+      },
+      {
+        "case": 2,
+        "ask_same": true,
+        "search_same": true,
+        "ask_before": [
+          2013,
+          2016,
+          2013,
+          2013,
+          2022
+        ],
+        "ask_after": [
+          2013,
+          2016,
+          2013,
+          2013,
+          2022
+        ],
+        "search_before": [
+          2012,
+          2024,
+          2022,
+          2024,
+          2023
+        ],
+        "search_after": [
+          2012,
+          2024,
+          2022,
+          2024,
+          2023
+        ]
+      },
+      {
+        "case": 3,
+        "ask_same": true,
+        "search_same": true,
+        "ask_before": [
+          2021,
+          2021,
+          null,
+          null,
+          2026
+        ],
+        "ask_after": [
+          2021,
+          2021,
+          null,
+          null,
+          2026
+        ],
+        "search_before": [
+          2021,
+          null,
+          null,
+          2021,
+          2026
+        ],
+        "search_after": [
+          2021,
+          null,
+          null,
+          2021,
+          2026
+        ]
+      },
+      {
+        "case": 4,
+        "ask_same": true,
+        "search_same": true,
+        "ask_before": [
+          2020,
+          2020,
+          2026,
+          2026,
+          2024
+        ],
+        "ask_after": [
+          2020,
+          2020,
+          2026,
+          2026,
+          2024
+        ],
+        "search_before": [
+          2026,
+          2018,
+          2026,
+          2026,
+          2024
+        ],
+        "search_after": [
+          2026,
+          2018,
+          2026,
+          2026,
+          2024
+        ]
+      },
+      {
+        "case": 5,
+        "ask_same": true,
+        "search_same": true,
+        "ask_before": [
+          2018,
+          2018,
+          2021,
+          2025,
+          2025
+        ],
+        "ask_after": [
+          2018,
+          2018,
+          2021,
+          2025,
+          2025
+        ],
+        "search_before": [
+          2018,
+          null,
+          null,
+          null,
+          null
+        ],
+        "search_after": [
+          2018,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "case": 6,
+        "ask_same": true,
+        "search_same": true,
+        "ask_before": [
+          2026,
+          2009,
+          2009,
+          2022,
+          2022
+        ],
+        "ask_after": [
+          2026,
+          2009,
+          2009,
+          2022,
+          2022
+        ],
+        "search_before": [
+          2026,
+          2022,
+          2022,
+          2009,
+          2023
+        ],
+        "search_after": [
+          2026,
+          2022,
+          2022,
+          2009,
+          2023
+        ]
+      },
+      {
+        "case": 7,
+        "ask_same": true,
+        "search_same": true,
+        "ask_before": [
+          2023,
+          2022,
+          2021,
+          2019,
+          2020
+        ],
+        "ask_after": [
+          2023,
+          2022,
+          2021,
+          2019,
+          2020
+        ],
+        "search_before": [
+          2023,
+          2022,
+          2021,
+          2021,
+          2019
+        ],
+        "search_after": [
+          2023,
+          2022,
+          2021,
+          2021,
+          2019
+        ]
+      },
+      {
+        "case": 8,
+        "ask_same": true,
+        "search_same": true,
+        "ask_before": [
+          2024,
+          2024,
+          2023,
+          2023,
+          2023
+        ],
+        "ask_after": [
+          2024,
+          2024,
+          2023,
+          2023,
+          2023
+        ],
+        "search_before": [
+          null,
+          2024,
+          2024,
+          2023,
+          2023
+        ],
+        "search_after": [
+          null,
+          2024,
+          2024,
+          2023,
+          2023
+        ]
+      },
+      {
+        "case": 9,
+        "ask_same": true,
+        "search_same": true,
+        "ask_before": [
+          2024,
+          null,
+          null,
+          2024,
+          2012
+        ],
+        "ask_after": [
+          2024,
+          null,
+          null,
+          2024,
+          2012
+        ],
+        "search_before": [
+          2024,
+          null,
+          null,
+          null,
+          2012
+        ],
+        "search_after": [
+          2024,
+          null,
+          null,
+          null,
+          2012
+        ]
+      },
+      {
+        "case": 10,
+        "ask_same": true,
+        "search_same": true,
+        "ask_before": [
+          2013,
+          2014,
+          2025,
+          2013,
+          2013
+        ],
+        "ask_after": [
+          2013,
+          2014,
+          2025,
+          2013,
+          2013
+        ],
+        "search_before": [
+          2013,
+          2013,
+          2014,
+          2025,
+          2024
+        ],
+        "search_after": [
+          2013,
+          2013,
+          2014,
+          2025,
+          2024
+        ]
+      }
+    ],
+    "case5": [
+      2018,
+      2018,
+      2021,
+      2025,
+      2025
+    ],
+    "case6": {
+      "future_guard": true,
+      "changed": false,
+      "ask_top5": [
+        2026,
+        2009,
+        2009,
+        2022,
+        2022
+      ],
+      "search_top5": [
+        2026,
+        2022,
+        2022,
+        2009,
+        2023
+      ]
+    }
+  }
+}

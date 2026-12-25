@@ -1,0 +1,8 @@
+Windows interop unavailable in this WSL session:
+  powershell.exe -NoProfile -Command "Write-Output ok"
+  -> <3>WSL (3 - ) ERROR: UtilBindVsockAnyPort:307: socket failed 1
+  cmd.exe /c echo ok
+  -> <3>WSL (3 - ) ERROR: UtilBindVsockAnyPort:307: socket failed 1
+Result: headless Edge / CDP on 9222 cannot be launched; Edge 8-demo and three-state
+UI checks were not re-run in H13. Frontend hash is unchanged (6d8aa1d8...), and the
+archived H5h/H5i UI evidence remains applicable.

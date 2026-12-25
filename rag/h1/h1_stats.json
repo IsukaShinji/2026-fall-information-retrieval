@@ -1,0 +1,295 @@
+{
+  "rows": 544615,
+  "limit": 0,
+  "failures": 1,
+  "failure_rate": 1.8361594888131983e-06,
+  "failure_rows": [
+    {
+      "sha1": "59ce01b2e26c16de2dcd69b206d5ae6c31d789c6",
+      "url": "http://zzf.ruc.edu.cn/home/df",
+      "errors": [
+        "h0_5:RecursionError: maximum recursion depth exceeded"
+      ]
+    }
+  ],
+  "confidence_class": {
+    "high": 296030,
+    "none": 237961,
+    "medium": 9539,
+    "low": 1085
+  },
+  "confidence_class_rate": {
+    "high": 0.5435582934733711,
+    "none": 0.4369343481174775,
+    "medium": 0.0175151253637891,
+    "low": 0.00199223304536232
+  },
+  "high_rate": 0.5435582934733711,
+  "selected_confidence": {
+    "high": 296030,
+    "medium": 9539,
+    "low": 1085
+  },
+  "selected_priority": {
+    "P1": 132897,
+    "P8": 9539,
+    "P2": 140732,
+    "P6": 22071,
+    "P4": 290,
+    "P5": 330,
+    "P3": 795
+  },
+  "priority_hits": {
+    "P1": 248797,
+    "P8": 61652,
+    "P2": 148459,
+    "P6": 86086,
+    "P4": 514,
+    "P5": 575,
+    "P3": 912,
+    "P7": 10
+  },
+  "source_counts": {
+    "P1:pubdate": 119117,
+    "P8:body_near_title": 9539,
+    "P2:发布时间": 105523,
+    "P2:发布日期": 35130,
+    "P6:attr=dates": 2,
+    "P4:title_start": 290,
+    "P6:attr=date": 1145,
+    "P6:attr=time": 20229,
+    "P6:attr=ydate": 1,
+    "P5:time": 330,
+    "P6:attr=published": 50,
+    "P2:发表时间": 73,
+    "P6:attr=publish": 222,
+    "P1:dc.date": 13777,
+    "P6:attr=starttime": 5,
+    "P6:attr=timebox": 1,
+    "P6:attr=msodate": 4,
+    "P6:attr=publicationcontent": 2,
+    "P2:更新日期": 6,
+    "P3:url": 795,
+    "P6:attr=updatetime1": 174,
+    "P6:attr=pubtime": 4,
+    "P6:attr=pubs": 5,
+    "P1:publishdate": 3,
+    "P6:attr=time1": 159,
+    "P6:attr=conttime": 1,
+    "P6:attr=publishdate": 2,
+    "P6:attr=newstime": 4,
+    "P6:attr=paperdate": 1,
+    "P6:attr=activisendtimes": 60
+  },
+  "page_class": {
+    "content_page": 364288,
+    "list_page": 144696,
+    "shell": 10816,
+    "other": 24815
+  },
+  "page_class_high": {
+    "content_page": {
+      "n": 364288,
+      "high": 242329,
+      "high_rate": 0.66521268886156
+    },
+    "list_page": {
+      "n": 144696,
+      "high": 51804,
+      "high_rate": 0.3580195720683364
+    },
+    "other": {
+      "n": 24815,
+      "high": 1355,
+      "high_rate": 0.05460407011887971
+    },
+    "shell": {
+      "n": 10816,
+      "high": 542,
+      "high_rate": 0.05011094674556213
+    }
+  },
+  "dated": 306654,
+  "no_date": 237961,
+  "pre_2020": 164201,
+  "pre_2020_rate_dated": 0.5354601603109693,
+  "year_distribution": {
+    "2000": 485,
+    "2001": 604,
+    "2002": 503,
+    "2003": 889,
+    "2004": 1128,
+    "2005": 1072,
+    "2006": 1715,
+    "2007": 2601,
+    "2008": 3625,
+    "2009": 3862,
+    "2010": 4896,
+    "2011": 5127,
+    "2012": 15569,
+    "2013": 9258,
+    "2014": 11871,
+    "2015": 15759,
+    "2016": 20502,
+    "2017": 19633,
+    "2018": 21141,
+    "2019": 23961,
+    "2020": 23020,
+    "2021": 22731,
+    "2022": 22016,
+    "2023": 19074,
+    "2024": 19863,
+    "2025": 20900,
+    "2026": 14839,
+    "2027": 10
+  },
+  "precision_counts": {
+    "year": 0,
+    "month": 437,
+    "day": 306217
+  },
+  "conflict": 59565,
+  "conflict_rate": 0.10937083995115816,
+  "latest": {
+    "date": "2026-11-20",
+    "url": "https://peixun.ruc.edu.cn/index/index/project_cont/id/4368.html"
+  },
+  "extractor_version": "h0_5",
+  "priority_order": [
+    "P2",
+    "P1",
+    "P6",
+    "P7",
+    "P5",
+    "P8",
+    "P4",
+    "P3"
+  ],
+  "priority_note": "P7 未在任务给定优先级中，H1 作为 high 元数据置于 P6 后；实际命中数见 priority_hits。",
+  "compare_h0_random": {
+    "h0_random_high_rate": 0.4965,
+    "delta_pp": 4.705829347337115,
+    "attribution": "H1 与 H0 随机层差 >3pp；H1 在 content_page 上加入 P5–P8 扩抽，且全量页面分类分布不同于 H0 随机层，按此归因，不调整规则。"
+  },
+  "compare_h0_expanded": {
+    "h0_expanded_high_rate": 0.5635,
+    "delta_pp": -1.9941706526628855
+  },
+  "elapsed_sec": 1259.1913282871246,
+  "docs_per_s": 432.5117142768436,
+  "db_bytes": 186159104,
+  "quick_check": "ok",
+  "as_of": "2026-11-22",
+  "latest_any": {
+    "date": "2027-11-18",
+    "url": "https://zaizhiyan.rmbs.ruc.edu.cn/web/noticeinfo.php?nid=257"
+  },
+  "future_dates": {
+    "count": 13,
+    "rate": 2.387007335457158e-05,
+    "by_source": {
+      "P8:body_near_title": 5,
+      "P1:dc.date": 8
+    },
+    "by_year": {
+      "2026": 3,
+      "2027": 10
+    },
+    "rows": [
+      {
+        "sha1": "b13a7ebc3855183449aec5d968baeaeac5f8e58b",
+        "url": "https://zaizhiyan.rmbs.ruc.edu.cn/web/noticeinfo.php?nid=257",
+        "pub_date": "2027-11-18",
+        "confidence": "medium",
+        "source": "P8:body_near_title"
+      },
+      {
+        "sha1": "09e7042c99acee197cbde7f012415e59f8052c0f",
+        "url": "http://cjjc.ruc.edu.cn/EN/Y2023/V45/I4/116",
+        "pub_date": "2027-06-23",
+        "confidence": "high",
+        "source": "P1:dc.date"
+      },
+      {
+        "sha1": "3f02066644bb4eb07cab4ebe1d00f5f513d6cc90",
+        "url": "http://cjjc.ruc.edu.cn/EN/Y2023/V45/I4/138",
+        "pub_date": "2027-06-23",
+        "confidence": "high",
+        "source": "P1:dc.date"
+      },
+      {
+        "sha1": "85050bad3c269d5b46921edf059966e7aa425bc9",
+        "url": "http://cjjc.ruc.edu.cn/EN/Y2023/V45/I4/157",
+        "pub_date": "2027-06-23",
+        "confidence": "high",
+        "source": "P1:dc.date"
+      },
+      {
+        "sha1": "d45d8b074830ff42efd62a198f802f941002dcf1",
+        "url": "http://cjjc.ruc.edu.cn/EN/Y2023/V45/I4/25",
+        "pub_date": "2027-06-23",
+        "confidence": "high",
+        "source": "P1:dc.date"
+      },
+      {
+        "sha1": "edb6e71f9b6d71c4587f2e28178fc4d1a361bb73",
+        "url": "http://cjjc.ruc.edu.cn/EN/Y2023/V45/I4/50",
+        "pub_date": "2027-06-23",
+        "confidence": "high",
+        "source": "P1:dc.date"
+      },
+      {
+        "sha1": "22d253dba520c7d1cb0ea65810ce8ae58a8fad74",
+        "url": "http://cjjc.ruc.edu.cn/EN/Y2023/V45/I4/6",
+        "pub_date": "2027-06-23",
+        "confidence": "high",
+        "source": "P1:dc.date"
+      },
+      {
+        "sha1": "1bd7bca0203e3ea10e4ff84a53f693293b95c952",
+        "url": "http://cjjc.ruc.edu.cn/EN/Y2023/V45/I4/70",
+        "pub_date": "2027-06-23",
+        "confidence": "high",
+        "source": "P1:dc.date"
+      },
+      {
+        "sha1": "3711d1182bfd360a9cbfe5a18bd21ebd1c1420b9",
+        "url": "http://cjjc.ruc.edu.cn/EN/Y2023/V45/I4/91",
+        "pub_date": "2027-06-23",
+        "confidence": "high",
+        "source": "P1:dc.date"
+      },
+      {
+        "sha1": "029694f9b35ce9394f80f8f68d0356cb98e3d5bf",
+        "url": "https://libproxy.ruc.edu.cn/ermsClient/eresourceInfo.do?rid=707",
+        "pub_date": "2027-06-08",
+        "confidence": "medium",
+        "source": "P8:body_near_title"
+      },
+      {
+        "sha1": "baa71b9e26d29442e4b819432b4cf884a8225293",
+        "url": "https://libproxy.ruc.edu.cn/ermsClient/eresourceInfo.do?rid=307",
+        "pub_date": "2026-12-31",
+        "confidence": "medium",
+        "source": "P8:body_near_title"
+      },
+      {
+        "sha1": "7f75735ef60c14d062cbb6895f2b0917ef31dca1",
+        "url": "https://libproxy.ruc.edu.cn/ermsClient/eresourceInfo.do?rid=1163",
+        "pub_date": "2026-12-15",
+        "confidence": "medium",
+        "source": "P8:body_near_title"
+      },
+      {
+        "sha1": "dabbc62a3617e5fbb7a8d21f56ec61c7c44c8b24",
+        "url": "https://libproxy.ruc.edu.cn/ermsClient/eresourceInfo.do?rid=1173",
+        "pub_date": "2026-11-30",
+        "confidence": "medium",
+        "source": "P8:body_near_title"
+      }
+    ]
+  },
+  "high_wilson95_note": "H1 为普查，不适用抽样误差；已删除普查 Wilson 区间。",
+  "trusted_publish_upper_bound": "2026-10-23",
+  "latest_note": "2026-11-20 疑似事件日期；可信发布上界 ≤ 2026-10-23（抓取截止）。"
+}

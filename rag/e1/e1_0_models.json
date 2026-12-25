@@ -1,0 +1,25 @@
+{
+  "generated_at_utc": "2026-11-21T08:34:03.826041+00:00",
+  "env_presence": {
+    "RAG_LLM_API_KEY": true,
+    "RAG_LLM_BASE_URL": true,
+    "RAG_LLM_MODEL": true,
+    "RAG_LLM_JUDGE_MODEL": false
+  },
+  "base_url": "https://api.deepseek.com",
+  "current_model": "deepseek-flash",
+  "http_status": 200,
+  "models": [
+    "deepseek-flash",
+    "deepseek-v4-pro"
+  ],
+  "distinct_candidates": [
+    "deepseek-v4-pro"
+  ],
+  "suggested_judge_model": "deepseek-v4-pro",
+  "suggestion_reason": "prefers a reasoning-oriented model; verify provider independence before treating it as a cross-provider judge",
+  "single_model": false,
+  "judge_ready": true,
+  "probe_status": "ok",
+  "error": null
+}

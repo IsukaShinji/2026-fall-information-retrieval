@@ -1,0 +1,39 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, position: 'relative' }} notes={`这个项目不是从零开始。前面几次作业已经把最难的部分做完了：约七十四万个成功抓取的页面、近三千万条站内链接关系，以及一份覆盖九十九万个 URL 身份的全局 PageRank。\n\n作业三又给了确定的 753,315 条 URL 清单和一套 168 条查询，所以检索基线不必自己造题。\n\n这里我要主动交代一个口径：这 753,315 条里，实际能取到正文的是 738,195 页，其余一万四千多条要靠补抓表和别名表对齐，另有 342 条是死链或登录墙。这个数字后面会直接影响我的评测范围，所以先讲清楚。`}>
+    <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 72, background: '#1E4FA8', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold' }}>已有基础：不是从零开始</Text>
+        <Text style={{ fontSize: 16, color: '#C9D8F0' }}>03 · ASSETS</Text>
+    </Box>
+    <Box style={{ position: 'absolute', left: 60, top: 104, width: 1160, height: 548, flexDirection: 'column' }}>
+        <Box style={{ flexDirection: 'row', gap: 24 }}>
+            <Box style={{ flex: 1, flexDirection: 'column' }}>
+                <Text style={{ fontSize: 60, color: '#1E4FA8', fontWeight: 'bold', lineHeight: 1.1 }}>74 万</Text>
+                <Text style={{ fontSize: 18, color: '#4A5568', marginTop: 8 }}>成功抓取页面</Text>
+            </Box>
+            <Box style={{ flex: 1, flexDirection: 'column' }}>
+                <Text style={{ fontSize: 60, color: '#1E4FA8', fontWeight: 'bold', lineHeight: 1.1 }}>3000 万</Text>
+                <Text style={{ fontSize: 18, color: '#4A5568', marginTop: 8 }}>站内链接关系</Text>
+            </Box>
+            <Box style={{ flex: 1, flexDirection: 'column' }}>
+                <Text style={{ fontSize: 60, color: '#1E4FA8', fontWeight: 'bold', lineHeight: 1.1 }}>991,666</Text>
+                <Text style={{ fontSize: 18, color: '#4A5568', marginTop: 8 }}>PageRank 覆盖的 URL 身份</Text>
+            </Box>
+            <Box style={{ flex: 1, flexDirection: 'column' }}>
+                <Text style={{ fontSize: 60, color: '#1E4FA8', fontWeight: 'bold', lineHeight: 1.1 }}>168</Text>
+                <Text style={{ fontSize: 18, color: '#4A5568', marginTop: 8 }}>测试查询（42 人 × 4）</Text>
+            </Box>
+        </Box>
+        <Box style={{ height: 1, background: '#D6DCE5', marginTop: 40 }} />
+        <Text style={{ fontSize: 20, color: '#1A2230', fontWeight: 'bold', marginTop: 30 }}>数据口径（主动交代，后续评测以此为准）</Text>
+        <Box style={{ marginTop: 16, flexDirection: 'column', gap: 10 }}>
+            <Text style={{ fontSize: 20, color: '#4A5568', lineHeight: 1.6 }}>· 作业三给定 <span style={{ color: '#1A2230', fontWeight: 'bold' }}>753,315</span> 条 URL，覆盖率 <span style={{ color: '#1A2230', fontWeight: 'bold' }}>99.95%</span>（752,973 命中）</Text>
+            <Text style={{ fontSize: 20, color: '#4A5568', lineHeight: 1.6 }}>· 快照直接覆盖 <span style={{ color: '#1A2230', fontWeight: 'bold' }}>738,195</span> 页；约 <span style={{ color: '#D9534F', fontWeight: 'bold' }}>1.45 万</span> 条靠补抓/别名表对齐；<span style={{ color: '#1A2230', fontWeight: 'bold' }}>342</span> 条为死链或登录墙</Text>
+        </Box>
+        <Box style={{ marginTop: 30, background: '#E8EFF8', borderLeft: '4px solid #1E4FA8', padding: '16px 24px' }}>
+            <Text style={{ fontSize: 20, color: '#1E4FA8', lineHeight: 1.55 }}>创新点不是“又抓了一遍网页”，而是把已有语料接到 RAG 的证据链上。</Text>
+        </Box>
+    </Box>
+    <Box style={{ position: 'absolute', left: 60, top: 668, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#8B97A8' }}>增强校园搜索引擎 · 第 10 周 Proposal</Text>
+        <Text style={{ fontSize: 14, color: '#8B97A8' }}>04 / 11</Text>
+    </Box>
+</Slide>

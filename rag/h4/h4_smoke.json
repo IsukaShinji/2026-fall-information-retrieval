@@ -1,0 +1,566 @@
+{
+  "generated_at_utc": "2026-11-24T11:13:53.431951+00:00",
+  "base_url": "http://127.0.0.1:8765",
+  "env_presence": {
+    "RAG_LLM_API_KEY": "set",
+    "RAG_LLM_BASE_URL": "set",
+    "RAG_LLM_MODEL": "set",
+    "RAG_LLM_JUDGE_MODEL": "set"
+  },
+  "request_timeout_s": 150,
+  "health": {
+    "http_status": 200,
+    "body": {
+      "status": "ok",
+      "doc_count": 544615,
+      "index_path": "~/search3_work/full_index_v2/full_index_544615_simhash.sqlite",
+      "version": "h2-20261124",
+      "prompt_version": "v1"
+    },
+    "client_ms": 14.216,
+    "error": null
+  },
+  "items": [
+    {
+      "qid": "dev-001",
+      "query": "中国人民大学艺术学院东方女子学堂招生简章对申请者有哪些条件要求？",
+      "http_status": 200,
+      "client_error": null,
+      "h4": {
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "first_pub_date": null,
+        "claims": 3,
+        "generation_ms": 3262.116,
+        "judge_ms": 4789.689,
+        "total_ms": 9640.037,
+        "client_ms": 9642.079
+      },
+      "v1": {
+        "source": "E1b-v1",
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "first_pub_date": null,
+        "claims": 3,
+        "generation_ms": 2489.91,
+        "judge_ms": 3715.657,
+        "total_ms": 6882.997,
+        "client_ms": 6890.864,
+        "failure": null,
+        "failure_detail": null
+      },
+      "citation_date_fields_ok": true,
+      "citation_date_missing": [],
+      "date_fields": [
+        {
+          "pub_date": null,
+          "date_source": null,
+          "date_confidence": null,
+          "validity": "none"
+        },
+        {
+          "pub_date": null,
+          "date_source": null,
+          "date_confidence": null,
+          "validity": "none"
+        },
+        {
+          "pub_date": null,
+          "date_source": null,
+          "date_confidence": null,
+          "validity": "none"
+        },
+        {
+          "pub_date": null,
+          "date_source": null,
+          "date_confidence": null,
+          "validity": "none"
+        },
+        {
+          "pub_date": "2022-09-05",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        }
+      ],
+      "time_meta": null,
+      "time_intent": null,
+      "diff_vs_v1": {
+        "generation_ms": {
+          "v1": 2489.91,
+          "h4": 3262.116
+        },
+        "judge_ms": {
+          "v1": 3715.657,
+          "h4": 4789.689
+        },
+        "total_ms": {
+          "v1": 6882.997,
+          "h4": 9640.037
+        }
+      }
+    },
+    {
+      "qid": "dev-018",
+      "query": "以同等学力申请硕士学位，课程考试有什么要求？",
+      "http_status": 200,
+      "client_error": null,
+      "h4": {
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "first_pub_date": null,
+        "claims": 7,
+        "generation_ms": 5073.575,
+        "judge_ms": 9859.638,
+        "total_ms": 15302.335,
+        "client_ms": 15305.704
+      },
+      "v1": {
+        "source": "E1b-v1",
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "first_pub_date": null,
+        "claims": 8,
+        "generation_ms": 4686.537,
+        "judge_ms": 11496.576,
+        "total_ms": 16563.371,
+        "client_ms": 16566.426,
+        "failure": null,
+        "failure_detail": null
+      },
+      "citation_date_fields_ok": true,
+      "citation_date_missing": [],
+      "date_fields": [
+        {
+          "pub_date": null,
+          "date_source": null,
+          "date_confidence": null,
+          "validity": "none"
+        },
+        {
+          "pub_date": null,
+          "date_source": null,
+          "date_confidence": null,
+          "validity": "none"
+        },
+        {
+          "pub_date": "2018-01-29",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "pub_date": "2018-01-29",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "pub_date": null,
+          "date_source": null,
+          "date_confidence": null,
+          "validity": "none"
+        }
+      ],
+      "time_meta": null,
+      "time_intent": null,
+      "diff_vs_v1": {
+        "claims": {
+          "v1": 8,
+          "h4": 7
+        },
+        "generation_ms": {
+          "v1": 4686.537,
+          "h4": 5073.575
+        },
+        "judge_ms": {
+          "v1": 11496.576,
+          "h4": 9859.638
+        },
+        "total_ms": {
+          "v1": 16563.371,
+          "h4": 15302.335
+        }
+      }
+    },
+    {
+      "qid": "dev-004",
+      "query": "劳动人事学院2026年学术型硕士复试各专业分别什么时候报到？",
+      "http_status": 200,
+      "client_error": null,
+      "h4": {
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "first_pub_date": "2026-03-18",
+        "claims": 0,
+        "generation_ms": 989.735,
+        "judge_ms": 0.0,
+        "total_ms": 2352.441,
+        "client_ms": 2353.869
+      },
+      "v1": {
+        "source": "E1b-v1",
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "first_pub_date": null,
+        "claims": 0,
+        "generation_ms": 1206.338,
+        "judge_ms": 0.0,
+        "total_ms": 2460.425,
+        "client_ms": 2465.132,
+        "failure": "over_refusal",
+        "failure_detail": "generator_insufficient"
+      },
+      "citation_date_fields_ok": true,
+      "citation_date_missing": [],
+      "date_fields": [
+        {
+          "pub_date": "2026-03-18",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "pub_date": "2026-03-18",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "pub_date": "2026-03-18",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "pub_date": "2026-05-15",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "pub_date": "2024-03-22",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        }
+      ],
+      "time_meta": null,
+      "time_intent": null,
+      "diff_vs_v1": {
+        "generation_ms": {
+          "v1": 1206.338,
+          "h4": 989.735
+        },
+        "total_ms": {
+          "v1": 2460.425,
+          "h4": 2352.441
+        }
+      }
+    },
+    {
+      "qid": "dev-019",
+      "query": "2030年中国人民大学本科招生简章什么时候发布？",
+      "http_status": 200,
+      "client_error": null,
+      "h4": {
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "first_pub_date": "2018-09-01",
+        "claims": 0,
+        "generation_ms": 806.976,
+        "judge_ms": 0.0,
+        "total_ms": 1656.606,
+        "client_ms": 1657.837
+      },
+      "v1": {
+        "source": "E1b-v1",
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "first_pub_date": null,
+        "claims": 0,
+        "generation_ms": 770.016,
+        "judge_ms": 0.0,
+        "total_ms": 2060.253,
+        "client_ms": 2064.116,
+        "failure": null,
+        "failure_detail": null
+      },
+      "citation_date_fields_ok": true,
+      "citation_date_missing": [],
+      "date_fields": [
+        {
+          "pub_date": "2018-09-01",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "pub_date": "2022-08-29",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "pub_date": "2017-12-27",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "pub_date": "2022-08-29",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "pub_date": "2018-09-01",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        }
+      ],
+      "time_meta": null,
+      "time_intent": null,
+      "diff_vs_v1": {
+        "generation_ms": {
+          "v1": 770.016,
+          "h4": 806.976
+        },
+        "total_ms": {
+          "v1": 2060.253,
+          "h4": 1656.606
+        }
+      }
+    },
+    {
+      "qid": "test-007",
+      "query": "农业经济管理类专业教指委“本科教学质量与教学改革工程”项目的申报截止时间是什么时候？",
+      "http_status": 200,
+      "client_error": null,
+      "h4": {
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "first_pub_date": "2021-09-06",
+        "claims": 1,
+        "generation_ms": 1167.295,
+        "judge_ms": 2911.272,
+        "total_ms": 5715.891,
+        "client_ms": 5717.186
+      },
+      "v1": {
+        "source": "E2a-v1",
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "first_pub_date": null,
+        "claims": 1,
+        "generation_ms": 812.295,
+        "judge_ms": 2548.539,
+        "total_ms": 4422.307,
+        "client_ms": 4423.496,
+        "failure": null,
+        "failure_detail": null
+      },
+      "citation_date_fields_ok": true,
+      "citation_date_missing": [],
+      "date_fields": [
+        {
+          "pub_date": "2021-09-06",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "pub_date": "2021-09-06",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "pub_date": "2021-09-06",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "pub_date": "2014-09-19",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "pub_date": "2021-09-06",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        }
+      ],
+      "time_meta": null,
+      "time_intent": null,
+      "diff_vs_v1": {
+        "generation_ms": {
+          "v1": 812.295,
+          "h4": 1167.295
+        },
+        "judge_ms": {
+          "v1": 2548.539,
+          "h4": 2911.272
+        },
+        "total_ms": {
+          "v1": 4422.307,
+          "h4": 5715.891
+        }
+      }
+    },
+    {
+      "qid": "test-011",
+      "query": "2021-2022学年春季学期重修、补修等特殊类型选课的时间是怎么安排的？",
+      "http_status": 200,
+      "client_error": null,
+      "h4": {
+        "status": "degraded",
+        "reason": "verification_unavailable",
+        "citations": 5,
+        "first_pub_date": "2022-02-21",
+        "claims": 5,
+        "generation_ms": 3029.31,
+        "judge_ms": 60673.849,
+        "total_ms": 64836.408,
+        "client_ms": 64838.465
+      },
+      "v1": {
+        "source": "E2a-v1",
+        "status": "degraded",
+        "reason": null,
+        "citations": 0,
+        "first_pub_date": null,
+        "claims": 0,
+        "generation_ms": null,
+        "judge_ms": null,
+        "total_ms": null,
+        "client_ms": 60048.194,
+        "failure": "degraded",
+        "failure_detail": null
+      },
+      "citation_date_fields_ok": true,
+      "citation_date_missing": [],
+      "date_fields": [
+        {
+          "pub_date": "2022-02-21",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "pub_date": "2022-02-21",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "pub_date": "2023-02-20",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "pub_date": "2023-02-20",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "pub_date": "2023-02-20",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        }
+      ],
+      "time_meta": null,
+      "time_intent": null,
+      "diff_vs_v1": {
+        "reason": {
+          "v1": null,
+          "h4": "verification_unavailable"
+        },
+        "citations": {
+          "v1": 0,
+          "h4": 5
+        },
+        "claims": {
+          "v1": 0,
+          "h4": 5
+        },
+        "generation_ms": {
+          "v1": null,
+          "h4": 3029.31
+        },
+        "judge_ms": {
+          "v1": null,
+          "h4": 60673.849
+        },
+        "total_ms": {
+          "v1": null,
+          "h4": 64836.408
+        }
+      }
+    }
+  ],
+  "search": {
+    "http_status": 200,
+    "client_ms": 1436.864,
+    "error": null,
+    "took_ms": 1435.149,
+    "n": 10,
+    "date_fields_ok": true,
+    "date_missing": [],
+    "first_pub_date": "2021-09-06",
+    "query": "农业经济管理类专业教指委“本科教学质量与教学改革工程”项目的申报截止时间是什么时候？"
+  },
+  "badge_check": {
+    "method": "headless Edge --dump-dom, live ?mode=ask",
+    "status_text": "已回答 · 5 条证据 · 引用支持率 100%",
+    "year_labels": [
+      "2021 年",
+      "2021 年",
+      "2021 年",
+      "2014 年",
+      "2021 年"
+    ],
+    "stale_texts": [
+      "信息为 5 年前",
+      "信息为 5 年前",
+      "信息为 5 年前",
+      "信息为 12 年前",
+      "信息为 5 年前"
+    ],
+    "first_pub_date": "2021-09-06",
+    "first_badge_5_years": true,
+    "stale_5_count": 4,
+    "pass": true
+  },
+  "log_scan": {
+    "files": 15,
+    "bytes": 505861,
+    "secret_hits": [],
+    "pass": true
+  },
+  "rerun_commands": {
+    "env": "set -a; . ~/.config/rag_llm.env; set +a; for v in RAG_LLM_API_KEY RAG_LLM_BASE_URL RAG_LLM_MODEL RAG_LLM_JUDGE_MODEL; do [ -n \"${!v:-}\" ] && echo \"$v=set\" || echo \"$v=MISSING\"; done",
+    "serve": "bash rag/current/run.sh --port 8765",
+    "ask": "python3 rag/h4/h4_run.py --qid dev-001 --query '中国人民大学艺术学院东方女子学堂招生简章对申请者有哪些条件要求？'",
+    "search": "Q=$(python3 -c 'import urllib.parse; print(urllib.parse.quote(\"农业经济管理类专业教指委“本科教学质量与教学改革工程”项目的申报截止时间是什么时候？\"))'); curl -sS --max-time 30 \"http://127.0.0.1:8765/search?q=$Q&top=10\"",
+    "badge": "Q=$(python3 -c 'import urllib.parse; print(urllib.parse.quote(\"农业经济管理类专业教指委“本科教学质量与教学改革工程”项目的申报截止时间是什么时候？\"))'); timeout 60 '/mnt/c/Program Files (x86)/Microsoft/Edge/Application/msedge.exe' --headless=new --disable-gpu --no-first-run --dump-dom --virtual-time-budget=30000 \"http://127.0.0.1:8765/?mode=ask&q=$Q\"",
+    "hash": "sha256sum rag/current/server.py rag/current/static/index.html"
+  }
+}

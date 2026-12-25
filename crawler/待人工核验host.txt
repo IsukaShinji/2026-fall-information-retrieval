@@ -1,0 +1,69 @@
+未爬到的二级域名 —— 核验清单（已清盘，无需再看）
+更新：2026-09-29　数据：crawl.sqlite（done=710,323 / 625 主机）
+
+结论：213 个「有 URL 但 done=0」的二级域名**已全部实测完毕，0 个值得重抓**。
+      本文件从此只作留档；文末的 12 个入口 URL 保留给你偶尔想亲自点开时用。
+
+本次实测方法（重要）：校园域名解析出的 IPv6（2401:ec00:e001:410::141）在 WSL 里是**黑洞**
+（TCP 能连上但不回数据），必须 `curl -4` 强制 IPv4 才是真实结果。早先"时通时不通"
+的几条就是被这个假象误导的，现已全部复测。
+
+==========================================================================
+【排除依据】213 个，分 8 类
+==========================================================================
+  · 161 个  DNS 不解析 —— 域名已注销，公网无此主机。
+  ·   8 个  全站 404 —— 站点整体退役。
+           （rsc / chem / arc / bjads / capri / ethics / yjh / xinping）
+           · chem 的继任者 clr.ruc.edu.cn 我们**已抓到**（492 URL / 416 成功），无损失。
+  ·  10 个  https→http 死循环 —— https 端 301 指向 http，而 http 端无响应。
+           （cdblp / zx / bdai / edulaw / irmcase / irmlab / psyinfo / chinadb / ilab / old.zlzx）
+  ·   3 个  http→https 死循环 —— http 端 301 指向 https，而 https 端 0 字节卡死。
+           （bi / rwbj / bkbm）
+  ·   4 个  502 —— 网关活着、后端服务已下线。
+           （app / yjswb / iei / bjtyh）
+  ·   4 个  主机不可达 —— erm（解析到公网 116.211.138.210，443 拒连）、
+           kjyy.lib / summerschoolinfo（IPv4 下 0 字节超时）、ruc.edu.cn 裸域（connection refused）。
+  ·   3 个  需要登录 —— i.ruc.edu.cn（跳 CAS 登录）、elearning.rmbs、jcrbooking（403）。
+  ·   1 个  SPA 空壳 —— 返回 200 但页面是纯 JS，抓不到正文（标题"云书房"）：vstudy.ruc.edu.cn。
+
+  以上 194 个常规域名（161+8+10+3+4+4+3+1）。
+  另 19 个 *.libproxy.ruc.edu.cn 是图书馆代理会话子域，不是真实二级域名，早已排除。
+  194 + 19 = 213，与"done=0 的 host 数"完全对上。
+
+==========================================================================
+【留档】12 个已核实不可达的入口（按我们库里的 URL 数排序）
+==========================================================================
+  old.zlzx.ruc.edu.cn           60 个 URL   https 301 回 http，http 端超时
+  app.ruc.edu.cn                38 个 URL   502
+  yjswb.ruc.edu.cn               7 个 URL   502
+  ruc.edu.cn                     6 个 URL   裸域拒连
+  bi.ruc.edu.cn                  4 个 URL   http 301 -> https，https 端卡死
+  erm.ruc.edu.cn                 4 个 URL   公网 IP，443 拒连
+  iei.ruc.edu.cn                 3 个 URL   502
+  kjyy.lib.ruc.edu.cn            2 个 URL   IPv4 下超时
+  rwbj.ruc.edu.cn                2 个 URL   http 301 -> https，https 端卡死
+  bjtyh.ruc.edu.cn               1 个 URL   502
+  bkbm.ruc.edu.cn                1 个 URL   http 301 -> https，https 端卡死
+  summerschoolinfo.ruc.edu.cn    1 个 URL   IPv4 下超时
+  ------------------------------------------------------------------
+  合计 129 个 URL（占全库 946,336 个已发现 URL 的 0.014%）
+
+  TLS 细节佐证：old.zlzx 的 https 握手**成功**、拿到合法 *.ruc.edu.cn 证书，
+  然后 301 回 http —— 说明是校园侧中间盒 / SSL-VPN 网关在拦，不是服务器坏了。
+  这类站点需要登录校内 WebVPN 才可能打开，对公网爬虫等于不可达。
+
+==========================================================================
+【大结论】现行域名没有缺口
+==========================================================================
+  学校官网"组织机构"页（www.ruc.edu.cn/zuzhijigou.html）列出 105 个 ruc 域名，
+  我们库里 105 个**一个不缺**。
+  需要完整名单随时可查（一条 SQL 即可重建）：
+    select host,count(*),sum(state='done') from url group by host having sum(state='done')=0;
+  补充（2026-09-29 13:33，见 项目文档/全过程记录/04-第二轮深挖与爬虫收口.md §64）：又把全部 **238 个** done=0 的 host 用**校园 DNS
+  10.3.3.3** 复查了一遍 —— 135 个"能解析"里 **133 个是校园 DNS 的通配假地址**
+  （拿 `zzz-not-exist-12345.ruc.edu.cn` 对照即知），只剩 6 个真地址：
+  `cmst2`(403) / `icp`(跳 CAS 登录) / `lawtc` / `learning`(502) / `cmsb`(63 字节) / `eduroam`(WiFi 配置页)。
+  其中 `lawtc`/`aepx`/`rdsh`/`service`/`tdxl`/`xygl.peixun` 的 robots.txt 就是 `Disallow: /` ——
+  课程要求"遵循 robots.txt"，**这批主动不抓是对的，不算缺口**。
+
+详见 项目文档/全过程记录/04-第二轮深挖与爬虫收口.md §62 / §63 / §64。

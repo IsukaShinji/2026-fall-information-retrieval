@@ -1,0 +1,6620 @@
+{
+  "meta": {
+    "seed": 20261127,
+    "n": 50,
+    "categories": {
+      "招生报名": 10,
+      "课程培养": 10,
+      "时间通知": 10,
+      "超语料": 10,
+      "复合长句": 10
+    },
+    "sources": {
+      "recruit": 4770,
+      "curriculum": 4974,
+      "time": 5564,
+      "long": 13856
+    },
+    "anomaly_definition": "top-1 query center terms do not appear in title"
+  },
+  "summary": {
+    "n": 50,
+    "all_search_terminal": true,
+    "all_search_nonempty": true,
+    "five_xx": [],
+    "anomaly_count": 9,
+    "anomaly_definition": "top-1 overlap=no",
+    "ooc_refused": 10,
+    "ooc_refusal_rate": 1.0,
+    "ooc_status_counts": {
+      "answered": 0,
+      "refused": 10,
+      "degraded": 0,
+      "null": 0
+    },
+    "c5_top1_overlap_counts": {
+      "yes": 8,
+      "partial": 1,
+      "no": 1
+    },
+    "overlap_top1_counts": {
+      "yes": 32,
+      "partial": 9,
+      "no": 9
+    },
+    "top5_no_docs": 57,
+    "pass": true
+  },
+  "cases": [
+    {
+      "qid": "H32-001",
+      "category": "招生报名",
+      "source": "dev-002",
+      "query": "中国人民大学商学院EMBA 2026年硕士复试的报到和抽签时间是怎么安排的？",
+      "query_len": 38,
+      "manifest_sha1": null,
+      "used": [
+        "商学院",
+        "EMBA",
+        "2026",
+        "硕士",
+        "复试",
+        "报到",
+        "抽签",
+        "怎么",
+        "安排",
+        "？"
+      ],
+      "center_terms": [
+        "商学院",
+        "EMBA",
+        "2026",
+        "硕士",
+        "报到",
+        "抽签"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 536.463,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "中国人民大学商学院EMBA2026年硕士研究生招生考试复试录取工作方案-招生公告-中国人民大学商学院EMBA中心官方网站",
+          "url": "https://emba.rmbs.ruc.edu.cn/EMBA/zsgg/79fedc4ed9e2409194f4dd452ac638b2.htm",
+          "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+          "page_class": "content_page",
+          "pub_date": "2026-03-18",
+          "year": 2026,
+          "overlap": "yes",
+          "hit_terms": [
+            "商学院",
+            "EMBA",
+            "2026",
+            "硕士"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "中国人民大学商学院2026年会计硕士（MPAcc）专业学位研究生招生考试复试录取工作方案 - 通知公告  - 人大商学院 | RMBS",
+          "url": "https://rmbs.ruc.edu.cn/xwzx/tzgg/8859436e571f4c26afce9b12c915e1e6.htm",
+          "sha1": "bce88005a04fbae429e1d5920c75de4b5b78cfa5",
+          "page_class": "content_page",
+          "pub_date": "2026-03-18",
+          "year": 2026,
+          "overlap": "yes",
+          "hit_terms": [
+            "商学院",
+            "2026",
+            "硕士"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "中国人民大学商学院2026年资产评估硕士（MV） 专业学位研究生招生考试复试录取工作方案 - 通知公告  - 人大商学院 | RMBS",
+          "url": "https://rmbs.ruc.edu.cn/xwzx/tzgg/dcd66b9c580f4b8ca640e8652670b931.htm",
+          "sha1": "1b40ab252b0d1c56693075b3042fbe2547ac7808",
+          "page_class": "content_page",
+          "pub_date": "2026-03-18",
+          "year": 2026,
+          "overlap": "yes",
+          "hit_terms": [
+            "商学院",
+            "2026",
+            "硕士"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "中国人民大学商学院2026年国际商务硕士（MIB）专业学位研究生招生考试复试录取工作方案 - 通知公告  - 人大商学院 | RMBS",
+          "url": "https://rmbs.ruc.edu.cn/xwzx/tzgg/ada4db8e272547c4ad51ec5307a09a1b.htm",
+          "sha1": "e237abae32344e3322dddd356b04c8147cbb2749",
+          "page_class": "content_page",
+          "pub_date": "2026-03-18",
+          "year": 2026,
+          "overlap": "yes",
+          "hit_terms": [
+            "商学院",
+            "2026",
+            "硕士"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "中国人民大学商学院2026年学术型硕士研究生招生考试复试录取工作方案 - 通知公告  - 人大商学院 | RMBS",
+          "url": "https://rmbs.ruc.edu.cn/xwzx/tzgg/d35f1ad69e6d46d6b6fb24827560ff16.htm",
+          "sha1": "318f7dd27337e02dbc01d7319cbf931743cdef10",
+          "page_class": "content_page",
+          "pub_date": "2026-03-18",
+          "year": 2026,
+          "overlap": "yes",
+          "hit_terms": [
+            "商学院",
+            "2026",
+            "硕士"
+          ]
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 0
+    },
+    {
+      "qid": "H32-002",
+      "category": "招生报名",
+      "source": "dev-003",
+      "query": "中国人民大学高瓴人工智能学院2022年优秀大学生夏令营的申请条件是什么？",
+      "query_len": 36,
+      "manifest_sha1": null,
+      "used": [
+        "高瓴",
+        "人工智能",
+        "优秀",
+        "大学生",
+        "夏令营",
+        "申请",
+        "条件",
+        "什么",
+        "？"
+      ],
+      "center_terms": [
+        "高瓴",
+        "人工智能",
+        "优秀",
+        "大学生",
+        "夏令营"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 411.444,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "中国人民大学高瓴人工智能学院2023年优秀大学生夏令营招生简章_中国人民大学高瓴人工智能学院",
+          "url": "https://ai.ruc.edu.cn/xwgg/xygg/20230606100.html",
+          "sha1": "19af1b7a81c92fd2683f49fefe9f4e4b0bfb0ad0",
+          "page_class": "content_page",
+          "pub_date": "2023-06-06",
+          "year": 2023,
+          "overlap": "yes",
+          "hit_terms": [
+            "高瓴",
+            "人工智能",
+            "优秀",
+            "大学生",
+            "夏令营"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "中国人民大学高瓴人工智能学院  2022年优秀大学生夏令营招生简章_中国人民大学高瓴人工智能学院",
+          "url": "https://ai.ruc.edu.cn/xwgg/xygg/20220507001.html",
+          "sha1": "060dc4adbf0111c294eece7c04e8ed3d41d53e8a",
+          "page_class": "content_page",
+          "pub_date": "2022-05-07",
+          "year": 2022,
+          "overlap": "yes",
+          "hit_terms": [
+            "高瓴",
+            "人工智能",
+            "优秀",
+            "大学生",
+            "夏令营"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "人大高瓴人工智能学院  2021年优秀大学生夏令营招生简章_中国人民大学高瓴人工智能学院",
+          "url": "https://ai.ruc.edu.cn/xwgg/xygg/20210513001.html",
+          "sha1": "18a4d1f72891b7882e10213e195285aa04a30637",
+          "page_class": "content_page",
+          "pub_date": "2021-05-13",
+          "year": 2021,
+          "overlap": "yes",
+          "hit_terms": [
+            "高瓴",
+            "人工智能",
+            "优秀",
+            "大学生",
+            "夏令营"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "2021年高瓴人工智能学院优秀大学生夏令营获奖名单_中国人民大学高瓴人工智能学院",
+          "url": "https://ai.ruc.edu.cn/xwgg/xygg/20210719001.html",
+          "sha1": "ded57226c4c00ae4f8c612b2fda992d33f75010e",
+          "page_class": "content_page",
+          "pub_date": "2021-07-19",
+          "year": 2021,
+          "overlap": "yes",
+          "hit_terms": [
+            "高瓴",
+            "人工智能",
+            "优秀",
+            "大学生",
+            "夏令营"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "2019年高瓴人工智能学院优秀大学生夏令营获奖名单_中国人民大学高瓴人工智能学院",
+          "url": "https://ai.ruc.edu.cn/xwgg/xygg/20190716001.html",
+          "sha1": "bdb1a85f2d8b9e6c03679d075e18df0064f0a710",
+          "page_class": "list_page",
+          "pub_date": "2019-07-16",
+          "year": 2019,
+          "overlap": "yes",
+          "hit_terms": [
+            "高瓴",
+            "人工智能",
+            "优秀",
+            "大学生",
+            "夏令营"
+          ]
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 0
+    },
+    {
+      "qid": "H32-003",
+      "category": "招生报名",
+      "source": "dev-005",
+      "query": "统计与大数据研究院2026年硕士复试什么时候报到？",
+      "query_len": 25,
+      "manifest_sha1": null,
+      "used": [
+        "统计",
+        "2026",
+        "复试",
+        "什么",
+        "时候",
+        "报",
+        "？"
+      ],
+      "center_terms": [
+        "统计",
+        "2026",
+        "时候"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 514.038,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "通知公告_中国人民大学统计学院",
+          "url": "http://stat.ruc.edu.cn/tzgg/441432887eff469a851f49a29e6fcf45.htm",
+          "sha1": "384b326a771db82bc099087795d748a37f979e5f",
+          "page_class": "content_page",
+          "pub_date": "2026-03-18",
+          "year": 2026,
+          "overlap": "partial",
+          "hit_terms": [
+            "统计"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "中国人民大学统计与大数据研究院2026年硕士研究生招生考试复试录取工作方案",
+          "url": "http://isbd.ruc.edu.cn/xwgg/e6b8433e804745248b36f172cbdf11f0.htm",
+          "sha1": "0839c9481c33062a3f5ae5efa98790c9867bf2ba",
+          "page_class": "content_page",
+          "pub_date": "2026-03-18",
+          "year": 2026,
+          "overlap": "yes",
+          "hit_terms": [
+            "统计",
+            "2026"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "2014年信息资源管理学院博士复试时间安排 - 通知公告 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/xydt/tzgg/3d59a17f61414f9a93033ce398687109.htm",
+          "sha1": "7a899a55344b74dc99517c52ff503c9ee16454f1",
+          "page_class": "list_page",
+          "pub_date": "2014-04-14",
+          "year": 2014,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 4,
+          "title": "2015年信息资源管理学院硕士复试安排、实施办法及体检说明 - 通知公告 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/xydt/tzgg/900844f20c07431aadc171238a69bd47.htm",
+          "sha1": "95d5505a96ed8bc131cc57115163fe7ff6922708",
+          "page_class": "content_page",
+          "pub_date": "2015-03-11",
+          "year": 2015,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 5,
+          "title": "2015年信息资源管理学院硕士复试安排、实施办法及体检安排 - 通知公告 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/xydt/tzgg/458e31503a9544cba0a8c5fa20fb776a.htm",
+          "sha1": "76350b25b925243f9f204785e633e0a55b608d02",
+          "page_class": "content_page",
+          "pub_date": "2015-03-09",
+          "year": 2015,
+          "overlap": "no",
+          "hit_terms": []
+        }
+      ],
+      "top1_overlap": "partial",
+      "top5_no_count": 3
+    },
+    {
+      "qid": "H32-004",
+      "category": "招生报名",
+      "source": "dev-008",
+      "query": "第三届“中科杯”全国软件设计大赛的报名流程是什么？",
+      "query_len": 25,
+      "manifest_sha1": null,
+      "used": [
+        "第三届",
+        "“",
+        "中科",
+        "杯",
+        "”",
+        "软件设计",
+        "大赛",
+        "报名",
+        "流程",
+        "什么",
+        "？"
+      ],
+      "center_terms": [
+        "第三届",
+        "中科",
+        "软件设计",
+        "大赛"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 315.098,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "第三届“中科杯”全国软件设计大赛通知 - 团学风采 - 中国人民大学信息学院",
+          "url": "http://info.ruc.edu.cn/xsfz/txfc/hdyg/7651d479d4d04e96a2a0aa7233dade3e.htm",
+          "sha1": "0132591e94fdd2e49d548fa21a15cbeddcbe26e8",
+          "page_class": "content_page",
+          "pub_date": "2013-05-02",
+          "year": 2013,
+          "overlap": "yes",
+          "hit_terms": [
+            "第三届",
+            "中科",
+            "软件设计",
+            "大赛"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "第二届“中科杯”全国软件设计大赛邀请函  - 新闻公告 - 中国人民大学信息学院",
+          "url": "http://info.ruc.edu.cn/xwgg/xygg/9ce6cdb344cc4a1faaafc26739ae0908.htm",
+          "sha1": "b5b645ba8966752f4f520c5ef9e9b86619b5a1a0",
+          "page_class": "content_page",
+          "pub_date": "2011-04-27",
+          "year": 2011,
+          "overlap": "yes",
+          "hit_terms": [
+            "中科",
+            "软件设计",
+            "大赛"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "首届“中科杯”全国软件设计大赛开始报名 -讲座信息-学术科研-教师科研- 中国人民大学信息学院",
+          "url": "http://info.ruc.edu.cn/jsky/xsky/jzxx/bec9736e25db4c66a418e23e98d4f2f1.htm",
+          "sha1": "bc4cbe243004ade1b5c3f0bc65974d08fbb70ef2",
+          "page_class": "content_page",
+          "pub_date": "2009-05-19",
+          "year": 2009,
+          "overlap": "yes",
+          "hit_terms": [
+            "中科",
+            "软件设计",
+            "大赛"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "“海云天”杯第三届北京市高校软件设计邀请赛暨清华大学第五届软件设计大赛报名通知 - 团学风采 - 中国人民大学信息学院",
+          "url": "http://info.ruc.edu.cn/xsfz/txfc/hdyg/e7127d1a51d4440b8274baf388baa4e8.htm",
+          "sha1": "36589728d61ec9bc9072a30bdf237c637a679465",
+          "page_class": "list_page",
+          "pub_date": "2012-04-05",
+          "year": 2012,
+          "overlap": "yes",
+          "hit_terms": [
+            "第三届",
+            "软件设计",
+            "大赛"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "学院公告 - 新闻公告 - 中国人民大学信息学院",
+          "url": "http://info.ruc.edu.cn/xwgg/xygg/index40.htm",
+          "sha1": "96c115b8e73d57b129787bf2905b885efc808171",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 1
+    },
+    {
+      "qid": "H32-005",
+      "category": "招生报名",
+      "source": "time:1",
+      "query": "中国人民大学2023年接收推免生的报名方式是什么？",
+      "query_len": 25,
+      "manifest_sha1": null,
+      "used": [
+        "接收",
+        "推免",
+        "生",
+        "报名",
+        "方式",
+        "什么",
+        "？"
+      ],
+      "center_terms": [
+        "接收"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 384.312,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "中国人民大学2023年接收优秀应届本科毕业生免试攻读硕士研究生工作办法-人大研招网",
+          "url": "http://pgs.ruc.edu.cn/info/1053/3013.htm",
+          "sha1": "f1b61943ff6501523c81ede6dfb215f61cd7f53a",
+          "page_class": "content_page",
+          "pub_date": "2022-09-19",
+          "year": 2022,
+          "overlap": "yes",
+          "hit_terms": [
+            "接收"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "中国人民大学2023年接收优秀应届本科毕业生免试攻读硕士研究生工作办法-人大研招网",
+          "url": "http://pgs.ruc.edu.cn/info/1062/3014.htm",
+          "sha1": "dd8ce90744a713e3b7781afb652dbacdcc99e32b",
+          "page_class": "content_page",
+          "pub_date": "2022-09-19",
+          "year": 2022,
+          "overlap": "yes",
+          "hit_terms": [
+            "接收"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "中国人民大学2025年接收优秀应届本科毕业生免试攻读研究生工作办法-人大研招网",
+          "url": "http://pgs.ruc.edu.cn/info/1053/3315.htm",
+          "sha1": "c593b03a06464d73b37aff87648636ae16075709",
+          "page_class": "content_page",
+          "pub_date": "2024-09-26",
+          "year": 2024,
+          "overlap": "yes",
+          "hit_terms": [
+            "接收"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "中国人民大学2025年接收优秀应届本科毕业生免试攻读研究生工作办法-人大研招网",
+          "url": "http://pgs.ruc.edu.cn/info/1055/3316.htm",
+          "sha1": "76438275e853a876c6fb893c09554ba1a9592ad6",
+          "page_class": "content_page",
+          "pub_date": "2024-09-26",
+          "year": 2024,
+          "overlap": "yes",
+          "hit_terms": [
+            "接收"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "中国人民大学2024年接收优秀应届本科毕业生免试攻读硕士研究生工作办法-人大研招网",
+          "url": "http://pgs.ruc.edu.cn/info/1053/3173.htm",
+          "sha1": "a22db6eb9ba614d8c2fcf37fd1d0993b9ba9a026",
+          "page_class": "content_page",
+          "pub_date": "2023-09-18",
+          "year": 2023,
+          "overlap": "yes",
+          "hit_terms": [
+            "接收"
+          ]
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 0
+    },
+    {
+      "qid": "H32-006",
+      "category": "招生报名",
+      "source": "time:7",
+      "query": "中国人民大学高瓴人工智能学院2022年优秀大学生夏令营申请条件是什么？",
+      "query_len": 35,
+      "manifest_sha1": null,
+      "used": [
+        "高瓴",
+        "人工智能",
+        "优秀",
+        "大学生",
+        "夏令营",
+        "申请",
+        "条件",
+        "什么",
+        "？"
+      ],
+      "center_terms": [
+        "高瓴",
+        "人工智能",
+        "优秀",
+        "大学生",
+        "夏令营"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 329.964,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "中国人民大学高瓴人工智能学院2023年优秀大学生夏令营招生简章_中国人民大学高瓴人工智能学院",
+          "url": "https://ai.ruc.edu.cn/xwgg/xygg/20230606100.html",
+          "sha1": "19af1b7a81c92fd2683f49fefe9f4e4b0bfb0ad0",
+          "page_class": "content_page",
+          "pub_date": "2023-06-06",
+          "year": 2023,
+          "overlap": "yes",
+          "hit_terms": [
+            "高瓴",
+            "人工智能",
+            "优秀",
+            "大学生",
+            "夏令营"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "中国人民大学高瓴人工智能学院  2022年优秀大学生夏令营招生简章_中国人民大学高瓴人工智能学院",
+          "url": "https://ai.ruc.edu.cn/xwgg/xygg/20220507001.html",
+          "sha1": "060dc4adbf0111c294eece7c04e8ed3d41d53e8a",
+          "page_class": "content_page",
+          "pub_date": "2022-05-07",
+          "year": 2022,
+          "overlap": "yes",
+          "hit_terms": [
+            "高瓴",
+            "人工智能",
+            "优秀",
+            "大学生",
+            "夏令营"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "人大高瓴人工智能学院  2021年优秀大学生夏令营招生简章_中国人民大学高瓴人工智能学院",
+          "url": "https://ai.ruc.edu.cn/xwgg/xygg/20210513001.html",
+          "sha1": "18a4d1f72891b7882e10213e195285aa04a30637",
+          "page_class": "content_page",
+          "pub_date": "2021-05-13",
+          "year": 2021,
+          "overlap": "yes",
+          "hit_terms": [
+            "高瓴",
+            "人工智能",
+            "优秀",
+            "大学生",
+            "夏令营"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "2021年高瓴人工智能学院优秀大学生夏令营获奖名单_中国人民大学高瓴人工智能学院",
+          "url": "https://ai.ruc.edu.cn/xwgg/xygg/20210719001.html",
+          "sha1": "ded57226c4c00ae4f8c612b2fda992d33f75010e",
+          "page_class": "content_page",
+          "pub_date": "2021-07-19",
+          "year": 2021,
+          "overlap": "yes",
+          "hit_terms": [
+            "高瓴",
+            "人工智能",
+            "优秀",
+            "大学生",
+            "夏令营"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "2019年高瓴人工智能学院优秀大学生夏令营获奖名单_中国人民大学高瓴人工智能学院",
+          "url": "https://ai.ruc.edu.cn/xwgg/xygg/20190716001.html",
+          "sha1": "bdb1a85f2d8b9e6c03679d075e18df0064f0a710",
+          "page_class": "list_page",
+          "pub_date": "2019-07-16",
+          "year": 2019,
+          "overlap": "yes",
+          "hit_terms": [
+            "高瓴",
+            "人工智能",
+            "优秀",
+            "大学生",
+            "夏令营"
+          ]
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 0
+    },
+    {
+      "qid": "H32-007",
+      "category": "招生报名",
+      "source": "manifest",
+      "query": "中国人民大学国际文化交流学院2023年接收推免生预报名通知",
+      "query_len": 29,
+      "manifest_sha1": "fd99bb91da135d1556a081a4e9c8bd3f1e742859",
+      "used": [
+        "文化交流",
+        "2023",
+        "接收",
+        "推免",
+        "生",
+        "预报名"
+      ],
+      "center_terms": [
+        "文化交流",
+        "2023",
+        "接收",
+        "预报名"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 344.516,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "中国人民大学国际文化交流学院",
+          "url": "http://scsce.ruc.edu.cn/zsjy/zsxx/index3.htm",
+          "sha1": "b57d8b4d79a163e8be85e3912352a6000cd73c9a",
+          "page_class": "list_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "文化交流"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "中国人民大学法学院法学硕士  “2019年卓越法律人才学术夏令营”优胜者和候补者推免接收预报名通知--中国人民大学法学院",
+          "url": "http://www.law.ruc.edu.cn/article/?id=55288",
+          "sha1": "263706caa2d741663f060b412709a3d4ceb43ceb",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "yes",
+          "hit_terms": [
+            "接收",
+            "预报名"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "通知公告NOTICE_中国人民大学体育部",
+          "url": "http://tiyu.ruc.edu.cn/xwgg/tzgg/index1.htm",
+          "sha1": "07fd20f3864b2de4ebcb7efccd28e70525047f7a",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 4,
+          "title": "中国人民大学法学院法律硕士（法学、非法学）  “2019年卓越法律人才学术夏令营”优胜者和候补者推免接收预报名通知--中国人民大学法学院",
+          "url": "http://www.law.ruc.edu.cn/article/?id=55287",
+          "sha1": "4a0192217345ed33addf19854dd84fac529ad62d",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "yes",
+          "hit_terms": [
+            "接收",
+            "预报名"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "通知公告_中国人民大学社会学院",
+          "url": "https://ssr.ruc.edu.cn/tzgg/8a02e9a0d2984810aa780ae772482578.htm",
+          "sha1": "70fe2b4b17a6be8efb7b83ef27848bba5690ff14",
+          "page_class": "content_page",
+          "pub_date": "2022-09-19",
+          "year": 2022,
+          "overlap": "no",
+          "hit_terms": []
+        }
+      ],
+      "top1_overlap": "partial",
+      "top5_no_count": 2
+    },
+    {
+      "qid": "H32-008",
+      "category": "招生报名",
+      "source": "manifest",
+      "query": "中国人民大学信息学院2018年工程硕士专业学位 （软件工程领域）研究生招生简章 - 新闻公告 - 中国人民大学信息学院",
+      "query_len": 59,
+      "manifest_sha1": "14b1fbe91c43a6fdebbc0f8da36fdd979e6cccb8",
+      "used": [
+        "2018",
+        "工程硕士",
+        "专业学位",
+        "（",
+        "软件工程",
+        "）",
+        "招生简章",
+        "-",
+        "-"
+      ],
+      "center_terms": [
+        "2018",
+        "工程硕士",
+        "专业学位",
+        "软件工程",
+        "招生简章"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 504.006,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "教育公告 - 人才培养 - 中国人民大学信息学院",
+          "url": "http://info.ruc.edu.cn/rcpy/jygg/index3.htm",
+          "sha1": "7826a5e64dd654d62fc40576dd3214a565f2ca83",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 2,
+          "title": "中国人民大学信息学院2018年工程硕士专业学位 （软件工程领域）研究生招生简章  - 新闻公告 - 中国人民大学信息学院",
+          "url": "http://info.ruc.edu.cn/xwgg/xygg/0541a7e88aa74be28fa60c77bd5c3129.htm",
+          "sha1": "14b1fbe91c43a6fdebbc0f8da36fdd979e6cccb8",
+          "page_class": "content_page",
+          "pub_date": "2017-10-12",
+          "year": 2017,
+          "overlap": "yes",
+          "hit_terms": [
+            "2018",
+            "工程硕士",
+            "专业学位",
+            "软件工程",
+            "招生简章"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "中国人民大学工程硕士专业学位授权点自我评估专家评审会顺利召开-中国人民大学研究生院",
+          "url": "https://gs.ruc.edu.cn/info/1034/1470.htm",
+          "sha1": "349ae2aef6546b28174efa9b1811fe9575841eb8",
+          "page_class": "content_page",
+          "pub_date": "2018-07-03",
+          "year": 2018,
+          "overlap": "partial",
+          "hit_terms": [
+            "工程硕士",
+            "专业学位"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "中国人民大学工程硕士专业学位授权点自我评估专家评审会顺利召开  - 新闻公告 - 中国人民大学信息学院",
+          "url": "http://info.ruc.edu.cn/xwgg/xyxw/8d96598aa6244bbcbb84bd4dae03b4bc.htm",
+          "sha1": "7a7389c15e7ea112291d2cc872e6f68265f55baa",
+          "page_class": "content_page",
+          "pub_date": "2018-07-02",
+          "year": 2018,
+          "overlap": "partial",
+          "hit_terms": [
+            "工程硕士",
+            "专业学位"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "国务院学位办专家组考察评估人大申办工程硕士专业学位 程天权书记会见考察组一行",
+          "url": "https://www1.ruc.edu.cn/news/focus/5117.html",
+          "sha1": "07ecb45126ff58cd47e882a73b012ea259aca3e2",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "工程硕士",
+            "专业学位"
+          ]
+        }
+      ],
+      "top1_overlap": "no",
+      "top5_no_count": 1
+    },
+    {
+      "qid": "H32-009",
+      "category": "招生报名",
+      "source": "manifest",
+      "query": "中国人民大学“数字记忆”厚重人才成长支持计划招生公告 - 通知公告 - 中国人民大学信息资源管理学院",
+      "query_len": 50,
+      "manifest_sha1": "ada27938b3a8bb43514ca4c3a2dbf2fdcdd4801e",
+      "used": [
+        "“",
+        "数字",
+        "记忆",
+        "”",
+        "厚重",
+        "人才",
+        "成长",
+        "支持",
+        "计划",
+        "招生",
+        "公告",
+        "-",
+        "通知",
+        "公告",
+        "-",
+        "信息资源管理",
+        "学院"
+      ],
+      "center_terms": [
+        "数字",
+        "记忆",
+        "厚重",
+        "人才",
+        "成长",
+        "支持",
+        "计划",
+        "信息资源管理",
+        "学院"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 67.515,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "中国人民大学“数字记忆”厚重人才成长支持计划招生公告 - 通知公告 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/xydt/tzgg/1f4355227a9e449facabc744056b3c3c.htm",
+          "sha1": "ada27938b3a8bb43514ca4c3a2dbf2fdcdd4801e",
+          "page_class": "content_page",
+          "pub_date": "2017-09-13",
+          "year": 2017,
+          "overlap": "yes",
+          "hit_terms": [
+            "数字",
+            "记忆",
+            "厚重",
+            "人才",
+            "成长",
+            "支持",
+            "计划",
+            "信息资源管理",
+            "学院"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "学院新闻 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/xydt/xyxw/index75.htm",
+          "sha1": "b02e11066c45b000d91d0d0c134627686c6b7905",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "信息资源管理",
+            "学院"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "学院新闻 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/publish/irm/xydt/xyxw/index76.htm",
+          "sha1": "cfca0d8f1ab45194f1ea71e7b0b2d850b37a245b",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "信息资源管理",
+            "学院"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "第三期“数字记忆拔尖创新人才培养计划”学员招生工作圆满完成 - 通知公告 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/xydt/tzgg/3df64c0857da40e3a3b73ae27ad4a732.htm",
+          "sha1": "9aad5744cf2b097c0727b41b5195bd840d1c7c50",
+          "page_class": "content_page",
+          "pub_date": "2019-03-15",
+          "year": 2019,
+          "overlap": "yes",
+          "hit_terms": [
+            "数字",
+            "记忆",
+            "人才",
+            "计划",
+            "信息资源管理",
+            "学院"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "学院新闻 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/xydt/xyxw/index71.htm",
+          "sha1": "38c6cc27a8fd9724bd2adcb6e70b2001e591f53d",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "信息资源管理",
+            "学院"
+          ]
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 0
+    },
+    {
+      "qid": "H32-010",
+      "category": "招生报名",
+      "source": "manifest",
+      "query": "招生就业处带队赴国际学院调研学生就业工作并宣讲2011年毕业生就业政策",
+      "query_len": 35,
+      "manifest_sha1": "0a9adef13f8890b99c394f8ed782cf1f3c5e68f7",
+      "used": [
+        "就业处",
+        "带队",
+        "赴",
+        "调研",
+        "就业",
+        "宣讲",
+        "2011",
+        "毕业生",
+        "就业"
+      ],
+      "center_terms": [
+        "就业处",
+        "带队",
+        "调研",
+        "就业",
+        "宣讲",
+        "2011",
+        "毕业生"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 576.532,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "招生就业处带队赴国际学院调研学生就业工作并宣讲2011年毕业生就业政策",
+          "url": "https://www1.ruc.edu.cn/news/campus/buchu/12867.html",
+          "sha1": "0a9adef13f8890b99c394f8ed782cf1f3c5e68f7",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "yes",
+          "hit_terms": [
+            "就业处",
+            "带队",
+            "调研",
+            "就业",
+            "宣讲",
+            "2011",
+            "毕业生"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "部处",
+          "url": "https://www1.ruc.edu.cn/news/campus/buchu/p/458.html",
+          "sha1": "b7511f51f1f60907c5989c980c62e98f39b195c1",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 3,
+          "title": "交流",
+          "url": "https://www1.ruc.edu.cn/news/communication/p/315.html",
+          "sha1": "3208b752429611a7dc427ea41466e9077af7397e",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 4,
+          "title": "部处",
+          "url": "https://www1.ruc.edu.cn/news/campus/buchu/p/268.html",
+          "sha1": "fc7a3477c86c55ad92e2932b6323b821f876d689",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 5,
+          "title": "面试辅导正当时 签约调研不停歇",
+          "url": "https://www1.ruc.edu.cn/news/campus/buchu/31910.html",
+          "sha1": "297c5e528d69ac8b9c4fdc2debcd94a851fddb08",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "调研"
+          ]
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 3
+    },
+    {
+      "qid": "H32-011",
+      "category": "课程培养",
+      "source": "dev-010",
+      "query": "2017级英语口译专业培养方案的公共课和必修课学分要求是什么？",
+      "query_len": 31,
+      "manifest_sha1": null,
+      "used": [
+        "2017",
+        "级",
+        "英语",
+        "口译",
+        "方案",
+        "公共课",
+        "必修课",
+        "学分",
+        "什么",
+        "？"
+      ],
+      "center_terms": [
+        "2017",
+        "英语",
+        "口译",
+        "方案",
+        "公共课",
+        "必修课"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 473.957,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "2017级攻读英语口译专业培养方案_中国人民大学外国语学院",
+          "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/14879de9d15b4eb18a58516ea6bf7d40.htm",
+          "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+          "page_class": "content_page",
+          "pub_date": "2018-12-12",
+          "year": 2018,
+          "overlap": "yes",
+          "hit_terms": [
+            "2017",
+            "英语",
+            "口译",
+            "方案"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "2018级英语口译专业培养方案_中国人民大学外国语学院",
+          "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/224dfbc644a04796832470e8c0ad9162.htm",
+          "sha1": "211778cf87e221dcc9c3be99319744c34bd9b64d",
+          "page_class": "content_page",
+          "pub_date": "2018-12-13",
+          "year": 2018,
+          "overlap": "yes",
+          "hit_terms": [
+            "英语",
+            "口译",
+            "方案"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "2017级攻读英语笔译专业培养方案_中国人民大学外国语学院",
+          "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/334bd0dd9d964a1389bfefed64a99ee8.htm",
+          "sha1": "652ae3c05ca02553fa23bba5b126dcc3ea61ea16",
+          "page_class": "content_page",
+          "pub_date": "2018-12-12",
+          "year": 2018,
+          "overlap": "yes",
+          "hit_terms": [
+            "2017",
+            "英语",
+            "方案"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "2017级英语专业培养方案_中国人民大学外国语学院",
+          "url": "http://fl.ruc.edu.cn/sy/rcpy/bks/pyfa/09aadf63445744818ce3e37b2af4683f.htm",
+          "sha1": "60a83a0f893a9d37b9e55a30b6d7747e84f85336",
+          "page_class": "content_page",
+          "pub_date": "2017-09-09",
+          "year": 2017,
+          "overlap": "yes",
+          "hit_terms": [
+            "2017",
+            "英语",
+            "方案"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "附件",
+          "url": "http://sope.ruc.edu.cn/index/page-294.html",
+          "sha1": "d07594a1a95b7cd5134db9d71eecec2f9f2daae9",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 1
+    },
+    {
+      "qid": "H32-012",
+      "category": "课程培养",
+      "source": "dev-012",
+      "query": "2017级日语语言文学（日语语言学）专业培养方案的公共课学分要求是什么？",
+      "query_len": 36,
+      "manifest_sha1": null,
+      "used": [
+        "2017",
+        "级",
+        "日语",
+        "语言文学",
+        "（",
+        "日语",
+        "语言学",
+        "）",
+        "方案",
+        "公共课",
+        "学分",
+        "什么",
+        "？"
+      ],
+      "center_terms": [
+        "2017",
+        "日语",
+        "语言文学",
+        "语言学",
+        "方案",
+        "公共课"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 341.626,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "2017级日语语言文学（日语语言学）专业培养方案_中国人民大学外国语学院",
+          "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/65aae23c6456414bb2075e45d6b44e06.htm",
+          "sha1": "064a3bbf4f8312404722a81a7a3c3d0e337f721d",
+          "page_class": "content_page",
+          "pub_date": "2018-12-12",
+          "year": 2018,
+          "overlap": "yes",
+          "hit_terms": [
+            "2017",
+            "日语",
+            "语言文学",
+            "语言学",
+            "方案"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "2017级日语语言文学（日本文学与文化）专业培养方案_中国人民大学外国语学院",
+          "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/aa57a8d1ec704023b3c6aaa477d85b76.htm",
+          "sha1": "6406937e85157075225b4fc22858f85e67de12d6",
+          "page_class": "content_page",
+          "pub_date": "2018-12-12",
+          "year": 2018,
+          "overlap": "yes",
+          "hit_terms": [
+            "2017",
+            "日语",
+            "语言文学",
+            "方案"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "2016级日语语言文学（日语语言学）专业培养方案_中国人民大学外国语学院",
+          "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/6ac30dfd2c2547c68a1a9e08d099d167.htm",
+          "sha1": "d17540b0d8087182d0611b9c5ec75857028d9ddf",
+          "page_class": "content_page",
+          "pub_date": "2018-12-11",
+          "year": 2018,
+          "overlap": "yes",
+          "hit_terms": [
+            "日语",
+            "语言文学",
+            "语言学",
+            "方案"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "2017级日语语言文学专业培养方案_中国人民大学外国语学院",
+          "url": "http://fl.ruc.edu.cn/sy/rcpy/bss/pyfa_b/6c008107bca043dd934bd886e2653797.htm",
+          "sha1": "249a883a441b9f4396b82f53a68b8a224835a5f9",
+          "page_class": "content_page",
+          "pub_date": "2018-12-12",
+          "year": 2018,
+          "overlap": "yes",
+          "hit_terms": [
+            "2017",
+            "日语",
+            "语言文学",
+            "方案"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "2018级日语语言文学（日语语言学）专业培养方案_中国人民大学外国语学院",
+          "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/52c434c2a2674446b25fd214f1b8fe98.htm",
+          "sha1": "5a20bdea2b10d90c983393c6fbd07452e023c075",
+          "page_class": "content_page",
+          "pub_date": "2018-12-13",
+          "year": 2018,
+          "overlap": "yes",
+          "hit_terms": [
+            "日语",
+            "语言文学",
+            "语言学",
+            "方案"
+          ]
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 0
+    },
+    {
+      "qid": "H32-013",
+      "category": "课程培养",
+      "source": "dev-013",
+      "query": "2016级俄语语言文学（俄罗斯文学与文化）专业培养方案的公共课学分要求是什么？",
+      "query_len": 39,
+      "manifest_sha1": null,
+      "used": [
+        "2016",
+        "级",
+        "俄语",
+        "语言文学",
+        "（",
+        "俄罗斯",
+        "文学",
+        "）",
+        "方案",
+        "公共课",
+        "学分",
+        "什么",
+        "？"
+      ],
+      "center_terms": [
+        "2016",
+        "俄语",
+        "语言文学",
+        "俄罗斯",
+        "文学",
+        "方案",
+        "公共课"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 414.9,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "2016级俄语语言文学（俄罗斯文学与文化）专业培养方案_中国人民大学外国语学院",
+          "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/ba240a28aa6948bab20878b6ddf4c78c.htm",
+          "sha1": "0b22336cdfbbbd2bd11af0a676c91eacb542b1b3",
+          "page_class": "content_page",
+          "pub_date": "2018-12-11",
+          "year": 2018,
+          "overlap": "yes",
+          "hit_terms": [
+            "2016",
+            "俄语",
+            "语言文学",
+            "俄罗斯",
+            "文学",
+            "方案"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "2016级俄语语言文学（俄语语言学）专业培养方案_中国人民大学外国语学院",
+          "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/b16d07e09d7344f8b128e0a96203c46a.htm",
+          "sha1": "1eed601245d5a4ecb659f77df10e66e3e3a3b113",
+          "page_class": "content_page",
+          "pub_date": "2018-12-11",
+          "year": 2018,
+          "overlap": "yes",
+          "hit_terms": [
+            "2016",
+            "俄语",
+            "语言文学",
+            "文学",
+            "方案"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "2017级俄语语言文学（俄罗斯文学与文化）专业培养方案_中国人民大学外国语学院",
+          "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/9a65cc9762b64ac5b68d9c82861cb782.htm",
+          "sha1": "2950cde13aa24724ceedf509666cbb77845a713b",
+          "page_class": "content_page",
+          "pub_date": "2018-12-12",
+          "year": 2018,
+          "overlap": "yes",
+          "hit_terms": [
+            "俄语",
+            "语言文学",
+            "俄罗斯",
+            "文学",
+            "方案"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "2017级俄语语言文学（俄语语言学）专业培养方案_中国人民大学外国语学院",
+          "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/f21a6ae8f3b44eb2b25a63fe50009378.htm",
+          "sha1": "60d617075b6bf6a280bf3b4124b34dba7b66bf91",
+          "page_class": "content_page",
+          "pub_date": "2018-12-12",
+          "year": 2018,
+          "overlap": "yes",
+          "hit_terms": [
+            "俄语",
+            "语言文学",
+            "文学",
+            "方案"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "2018级俄语语言文学（俄罗斯文学与文化）专业培养方案_中国人民大学外国语学院",
+          "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/5bec19df283346e9a02e59d09ea0367c.htm",
+          "sha1": "116c89faa91b8b6b84787a4dc5c95bfd017f3b99",
+          "page_class": "content_page",
+          "pub_date": "2018-12-13",
+          "year": 2018,
+          "overlap": "yes",
+          "hit_terms": [
+            "俄语",
+            "语言文学",
+            "俄罗斯",
+            "文学",
+            "方案"
+          ]
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 0
+    },
+    {
+      "qid": "H32-014",
+      "category": "课程培养",
+      "source": "dev-014",
+      "query": "2017级高等教育学专业硕士培养方案的公共课学分要求是什么？",
+      "query_len": 30,
+      "manifest_sha1": null,
+      "used": [
+        "级",
+        "高等教育",
+        "学",
+        "方案",
+        "公共课",
+        "学分",
+        "什么",
+        "？"
+      ],
+      "center_terms": [
+        "高等教育",
+        "方案",
+        "公共课"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 446.982,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "2017级攻读硕士学位培养方案（高等教育学专业）-中国人民大学教育学院",
+          "url": "http://soe.ruc.edu.cn/info/1084/1307.htm",
+          "sha1": "22d847433b19d6a7fdebe1a407c5d9bbba3371ef",
+          "page_class": "content_page",
+          "pub_date": "2018-11-23",
+          "year": 2018,
+          "overlap": "yes",
+          "hit_terms": [
+            "高等教育",
+            "方案"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "2018级攻读硕士学位培养方案（高等教育学专业）-中国人民大学教育学院",
+          "url": "http://soe.ruc.edu.cn/info/1084/1311.htm",
+          "sha1": "f78372071ae19203ed8fcbded5fb3cc3f09eeb07",
+          "page_class": "content_page",
+          "pub_date": "2018-11-23",
+          "year": 2018,
+          "overlap": "yes",
+          "hit_terms": [
+            "高等教育",
+            "方案"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "2017级攻读硕士学位培养方案（教育法学专业）-中国人民大学教育学院",
+          "url": "http://soe.ruc.edu.cn/info/1084/1306.htm",
+          "sha1": "e8a062f0215a30407ef4e0286a2ef5b497c91814",
+          "page_class": "content_page",
+          "pub_date": "2018-11-23",
+          "year": 2018,
+          "overlap": "partial",
+          "hit_terms": [
+            "方案"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "2017级攻读硕士学位培养方案（教育经济与管理专业）-中国人民大学教育学院",
+          "url": "http://soe.ruc.edu.cn/info/1084/1304.htm",
+          "sha1": "872eac5958ea954e92f6813ac6ccc244c26fac66",
+          "page_class": "content_page",
+          "pub_date": "2018-11-23",
+          "year": 2018,
+          "overlap": "partial",
+          "hit_terms": [
+            "方案"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "2017级攻读硕士学位培养方案（教育行政管理专业）-中国人民大学教育学院",
+          "url": "http://soe.ruc.edu.cn/info/1084/1305.htm",
+          "sha1": "2cbd5236211f9054e3945b70127b0eda17d8ba29",
+          "page_class": "content_page",
+          "pub_date": "2018-11-23",
+          "year": 2018,
+          "overlap": "partial",
+          "hit_terms": [
+            "方案"
+          ]
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 0
+    },
+    {
+      "qid": "H32-015",
+      "category": "课程培养",
+      "source": "dev-018",
+      "query": "以同等学力申请硕士学位，课程考试有什么要求？",
+      "query_len": 22,
+      "manifest_sha1": null,
+      "used": [
+        "以",
+        "同等学力",
+        "申请",
+        "硕士学位",
+        "，",
+        "课程",
+        "考试",
+        "有",
+        "什么",
+        "要求",
+        "？"
+      ],
+      "center_terms": [
+        "同等学力",
+        "硕士学位"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 66.61,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "中国人民大学心理学系官网psy",
+          "url": "http://psy.ruc.edu.cn/rcpy/tdxl1/176dba626cf148cba897d710fcc36f5f.htm",
+          "sha1": "2a60a2e6f105d926427cb09db3259fe0cbdaf7b3",
+          "page_class": "content_page",
+          "pub_date": "2023-09-20",
+          "year": 2023,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 2,
+          "title": "以同等学力申请硕士学位与研究生课程研修班是什么关系？",
+          "url": "http://ggpx.ruc.edu.cn/index.php?a=news_cont&id=26&m=Index",
+          "sha1": "c24bc405f824c127d76c730ad5ab97e9db16fa60",
+          "page_class": "list_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "yes",
+          "hit_terms": [
+            "同等学力",
+            "硕士学位"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "常见问题 - 中国人民大学商学院课程研修班学习平台",
+          "url": "https://zaizhiyan.rmbs.ruc.edu.cn/web/question_list.php",
+          "sha1": "5927c77f18936d5bfa2ed6144337026d21a6c127",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 4,
+          "title": "中国人民大学接受以研究生毕业同等学力申请硕士学位工作问答_中国人民大学外国语学院",
+          "url": "http://fl.ruc.edu.cn/sy/pxxm/kcyxb/zytz_px/0e935531124d4f7183bac26d289d1cff.htm",
+          "sha1": "2e72d03a6efe731e1f7e8324016e9657fb813ac8",
+          "page_class": "content_page",
+          "pub_date": "2018-01-29",
+          "year": 2018,
+          "overlap": "yes",
+          "hit_terms": [
+            "同等学力",
+            "硕士学位"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "中国人民大学法学院 - 【政策问答】同等学力申请法学硕士学位政策问答",
+          "url": "http://law.ruc.edu.cn/home/pxzx/t/?id=60512",
+          "sha1": "d9753216ea3b43c04338aee07712d2ec789b7bf7",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "yes",
+          "hit_terms": [
+            "同等学力",
+            "硕士学位"
+          ]
+        }
+      ],
+      "top1_overlap": "no",
+      "top5_no_count": 2
+    },
+    {
+      "qid": "H32-016",
+      "category": "课程培养",
+      "source": "entity:新闻 vs 计算机",
+      "query": "新闻学院本科培养方案",
+      "query_len": 10,
+      "manifest_sha1": null,
+      "used": [
+        "新闻",
+        "学院",
+        "本科",
+        "培养",
+        "方案"
+      ],
+      "center_terms": [
+        "新闻",
+        "学院",
+        "本科",
+        "培养",
+        "方案"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 127.818,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "本科生1 _中国人民大学新闻学院",
+          "url": "https://cmst.ruc.edu.cn/publish/jcr/zw/jxpy/bks1/index.htm",
+          "sha1": "edd7dbd6be3c3b1ecb8b634bb1237b0255a296ef",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "yes",
+          "hit_terms": [
+            "新闻",
+            "学院",
+            "本科"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "中国人民大学新闻学院",
+          "url": "http://jcr.ruc.edu.cn/xwgg/tzgg/ed7746be189947d482a283207bb36f80.htm",
+          "sha1": "e9d652e8e32090b586e4b0aae0bfd6c8ce88b361",
+          "page_class": "content_page",
+          "pub_date": "2022-09-05",
+          "year": 2022,
+          "overlap": "partial",
+          "hit_terms": [
+            "新闻",
+            "学院"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "中国人民大学新闻学院",
+          "url": "http://jcr.ruc.edu.cn/xwgg/tzgg/902df386298c4a32a7c3afcabe8fedbd.htm",
+          "sha1": "2d648805390aebebdfd1f736be98f7a3b90d768a",
+          "page_class": "content_page",
+          "pub_date": "2020-09-14",
+          "year": 2020,
+          "overlap": "partial",
+          "hit_terms": [
+            "新闻",
+            "学院"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "中国人民大学新闻学院",
+          "url": "http://jcr.ruc.edu.cn/jxxm/ss/ss_gzzd/index1.htm",
+          "sha1": "005891768a94c0b8b2b40b2fd86e2b12fd86d606",
+          "page_class": "list_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "新闻",
+            "学院"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "教学质量报告 _中国人民大学新闻学院",
+          "url": "https://cmst.ruc.edu.cn/publish/jcr/zw/jxpy/bks1/jxzlbg/index.htm",
+          "sha1": "b522f39c74f15ca64df48b0fcaaaf6b02a30af4f",
+          "page_class": "list_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "新闻",
+            "学院"
+          ]
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 0
+    },
+    {
+      "qid": "H32-017",
+      "category": "课程培养",
+      "source": "manifest",
+      "query": "信息资源管理学院举办“数据管理硕士（MlisDA）”培养方案研讨会 - 学院新闻 - 中国人民大学信息资源管理学院",
+      "query_len": 57,
+      "manifest_sha1": "1df3a03816f71697b2b2b825c243fc1fb74faade",
+      "used": [
+        "信息资源管理",
+        "学院",
+        "举办",
+        "“",
+        "数据管理",
+        "硕士",
+        "（",
+        "MlisDA",
+        "）",
+        "”",
+        "培养",
+        "方案",
+        "研讨会",
+        "-",
+        "学院",
+        "新闻",
+        "-",
+        "信息资源管理",
+        "学院"
+      ],
+      "center_terms": [
+        "信息资源管理",
+        "学院",
+        "举办",
+        "数据管理",
+        "硕士",
+        "MlisDA",
+        "培养",
+        "方案",
+        "研讨会",
+        "新闻"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 113.635,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "信息资源管理学院举办“数据管理硕士（MlisDA）”培养方案研讨会 - 学院新闻 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/publish/irm/xydt/xyxw/8b896e8229bc4a9e905d061b55694d78.htm",
+          "sha1": "1df3a03816f71697b2b2b825c243fc1fb74faade",
+          "page_class": "content_page",
+          "pub_date": "2022-04-25",
+          "year": 2022,
+          "overlap": "yes",
+          "hit_terms": [
+            "信息资源管理",
+            "学院",
+            "举办",
+            "数据管理",
+            "硕士",
+            "MlisDA",
+            "培养",
+            "方案",
+            "研讨会",
+            "新闻"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "信息资源管理学院举办“数据管理硕士（MlisDA）”培养方案研讨会 - 学院新闻 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/xydt/xyxw/8b896e8229bc4a9e905d061b55694d78.htm",
+          "sha1": "88f5a12c8e1c0c845b58d1388210b68e0f1b463b",
+          "page_class": "content_page",
+          "pub_date": "2022-04-25",
+          "year": 2022,
+          "overlap": "yes",
+          "hit_terms": [
+            "信息资源管理",
+            "学院",
+            "举办",
+            "数据管理",
+            "硕士",
+            "MlisDA",
+            "培养",
+            "方案",
+            "研讨会",
+            "新闻"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "信息资源管理学院举办2023级MlisDA培养方案说明会 - 学院新闻 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/xydt/xyxw/ac49c737f952416387fade0836e2d3b0.htm",
+          "sha1": "bb344ffd027314d7db0456ea3b1e301daf63991b",
+          "page_class": "content_page",
+          "pub_date": "2023-09-19",
+          "year": 2023,
+          "overlap": "yes",
+          "hit_terms": [
+            "信息资源管理",
+            "学院",
+            "举办",
+            "MlisDA",
+            "培养",
+            "方案",
+            "新闻"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "信息资源管理学院召开MlisDA教学经验交流会 - 学院新闻 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/xydt/xyxw/730955c3e54341bc8d7d545cb6c30d31.htm",
+          "sha1": "76356cfed783a80891a223f024eac701614cdf2c",
+          "page_class": "content_page",
+          "pub_date": "2023-09-22",
+          "year": 2023,
+          "overlap": "partial",
+          "hit_terms": [
+            "信息资源管理",
+            "学院",
+            "MlisDA",
+            "新闻"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "信息资源管理学院召开2022级研究生培养方案研讨会 - 学院新闻 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/xydt/xyxw/3b17b2aaadf4499dab358f6b97d67b70.htm",
+          "sha1": "9bf12576384e07e13a71af6690f8af1f0390686a",
+          "page_class": "content_page",
+          "pub_date": "2022-04-07",
+          "year": 2022,
+          "overlap": "yes",
+          "hit_terms": [
+            "信息资源管理",
+            "学院",
+            "培养",
+            "方案",
+            "研讨会",
+            "新闻"
+          ]
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 0
+    },
+    {
+      "qid": "H32-018",
+      "category": "课程培养",
+      "source": "manifest",
+      "query": "2024年中国人民大学经济学院政治经济学专业在职课程培训班（北京班）",
+      "query_len": 34,
+      "manifest_sha1": "a06118039ad8a4b0dd6a534b78ff43871de249ea",
+      "used": [
+        "2024",
+        "年",
+        "经济",
+        "学院",
+        "政治经济学",
+        "专业",
+        "在职",
+        "课程",
+        "培训班",
+        "（",
+        "北京",
+        "班",
+        "）"
+      ],
+      "center_terms": [
+        "2024",
+        "经济",
+        "学院",
+        "政治经济学",
+        "专业",
+        "在职",
+        "培训班",
+        "北京"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 148.57,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "2024年中国人民大学经济学院政治经济学专业在职课程培训班（北京班）",
+          "url": "http://peixun.ruc.edu.cn/index/index/project_cont/id/2802.html",
+          "sha1": "a06118039ad8a4b0dd6a534b78ff43871de249ea",
+          "page_class": "content_page",
+          "pub_date": "2024-01-10",
+          "year": 2024,
+          "overlap": "yes",
+          "hit_terms": [
+            "2024",
+            "经济",
+            "学院",
+            "政治经济学",
+            "专业",
+            "在职",
+            "培训班",
+            "北京"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "2022年在职课程培训班目录",
+          "url": "http://peixun.ruc.edu.cn/index/index/news_cont/id/408.html",
+          "sha1": "566c6eb43019f8b98ff1e95eacbe41a21a57602b",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "在职",
+            "培训班"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "2024年在职课程培训班目录",
+          "url": "https://peixun.ruc.edu.cn/index/index/news_cont/id/1070.html",
+          "sha1": "3afe3a8d511010c6ff0df96de29d9a9ecc0533d0",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "2024",
+            "在职",
+            "培训班"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "2024年在职课程培训班目录",
+          "url": "https://peixun.ruc.edu.cn/index/index/news_cont/id/1010.html",
+          "sha1": "9ac8ba610d2d0ee0db8d5f76050d877a10a3ab58",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "2024",
+            "在职",
+            "培训班"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "2023年中国人民大学经济学院政治经济学专业在职课程培训班（北京班）",
+          "url": "https://peixun.ruc.edu.cn/index/index/project_cont/id/2461.html",
+          "sha1": "e4f0cbd0a1533f213e1edb9d531ba4b2ef138351",
+          "page_class": "content_page",
+          "pub_date": "2023-01-17",
+          "year": 2023,
+          "overlap": "yes",
+          "hit_terms": [
+            "经济",
+            "学院",
+            "政治经济学",
+            "专业",
+            "在职",
+            "培训班",
+            "北京"
+          ]
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 0
+    },
+    {
+      "qid": "H32-019",
+      "category": "课程培养",
+      "source": "manifest",
+      "query": "加州大学欧文分校Annie Qu教授《深度学习》短期课程圆满结束",
+      "query_len": 32,
+      "manifest_sha1": "2ab96afa48ac32fe64b5529b3a33a9d5203a4c19",
+      "used": [
+        "加州大学",
+        "欧文",
+        "分校",
+        "Annie",
+        "Qu",
+        "《",
+        "深度",
+        "》",
+        "短期",
+        "课程",
+        "圆满结束"
+      ],
+      "center_terms": [
+        "加州大学",
+        "欧文",
+        "分校",
+        "Annie",
+        "Qu",
+        "深度",
+        "短期",
+        "圆满结束"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 289.649,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "加州大学欧文分校Annie Qu教授《深度学习》短期课程圆满结束",
+          "url": "http://isbd.ruc.edu.cn/kxyj/dqkc/0870f69f2eb742b59b3a2491ccf399bf.htm",
+          "sha1": "2ab96afa48ac32fe64b5529b3a33a9d5203a4c19",
+          "page_class": "list_page",
+          "pub_date": "2023-08-02",
+          "year": 2023,
+          "overlap": "yes",
+          "hit_terms": [
+            "加州大学",
+            "欧文",
+            "分校",
+            "Annie",
+            "Qu",
+            "深度",
+            "短期",
+            "圆满结束"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "预告：我院将邀请加州大学欧文分校Annie Qu教授开设深度学习短期课程",
+          "url": "http://isbd.ruc.edu.cn/cslm/7536aa4e96094d60bdbc8d1c0babad06.htm",
+          "sha1": "5b7997108852253993b3669ad78ccd39b068cdb5",
+          "page_class": "list_page",
+          "pub_date": "2023-07-10",
+          "year": 2023,
+          "overlap": "yes",
+          "hit_terms": [
+            "加州大学",
+            "欧文",
+            "分校",
+            "Annie",
+            "Qu",
+            "深度",
+            "短期"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "预告：我院将邀请加州大学欧文分校教授Annie Qu开设深度学习和大语言模型短期课程",
+          "url": "http://isbd.ruc.edu.cn/cslm/ffd2a050017e4f3aab87f6d76bf6aea1.htm",
+          "sha1": "b60651e54bcb2b940b89e6ab1e54322d7f7e5288",
+          "page_class": "list_page",
+          "pub_date": "2024-06-20",
+          "year": 2024,
+          "overlap": "yes",
+          "hit_terms": [
+            "加州大学",
+            "欧文",
+            "分校",
+            "Annie",
+            "Qu",
+            "深度",
+            "短期"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "中国人民大学统计与大数据研究院",
+          "url": "http://isbd.ruc.edu.cn/kxyj/dqkc/index.htm",
+          "sha1": "376ab8c3646734689cd35e78572bca34b3e82bb0",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 5,
+          "title": "中国人民大学统计与大数据研究院",
+          "url": "http://isbd.ruc.edu.cn/cslm/index4.htm",
+          "sha1": "089687262789d190f824a6f56e60a75d2ede1aa0",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 2
+    },
+    {
+      "qid": "H32-020",
+      "category": "课程培养",
+      "source": "manifest",
+      "query": "中国人民大学本科学生社会研究和创新训练学分认定办法（修订）（适用于2020、2021级本科生） - 中国人民大学本科生院",
+      "query_len": 60,
+      "manifest_sha1": "01942cef73920a6a15a213f47b937270015ff19d",
+      "used": [
+        "本科",
+        "训练",
+        "学分",
+        "认定",
+        "办法",
+        "（",
+        "修订",
+        "）",
+        "（",
+        "适用",
+        "、",
+        "级",
+        "）",
+        "-",
+        "院"
+      ],
+      "center_terms": [
+        "本科",
+        "训练",
+        "认定",
+        "办法",
+        "修订",
+        "适用"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 580.209,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "中国人民大学本科学生社会研究和创新训练学分认定办法（修订）（适用于2020、2021级本科生） - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/xsym/kysjxs/gzzdky/e8f6063e62934a57a90f753f9dc8287b.htm",
+          "sha1": "01942cef73920a6a15a213f47b937270015ff19d",
+          "page_class": "list_page",
+          "pub_date": "2024-03-26",
+          "year": 2024,
+          "overlap": "yes",
+          "hit_terms": [
+            "本科",
+            "训练",
+            "认定",
+            "办法",
+            "修订",
+            "适用"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "规章制度 - 科研与实践 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/xsym/kysjxs/gzzdky/index.htm",
+          "sha1": "bf3d0652d2b570f4f8ee6b1a363cd6111a0ab99b",
+          "page_class": "list_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "本科"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "中国人民大学本科学生社会实践和志愿服务学分认定办法（修订）（适用于2023级本科生） - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/xsym/kysjxs/gzzdky/22c5b3fdd1e34514aaf92a78d424efde.htm",
+          "sha1": "e1657b5c19a76027747e0edf46497f72ed22343e",
+          "page_class": "list_page",
+          "pub_date": "2024-03-26",
+          "year": 2024,
+          "overlap": "yes",
+          "hit_terms": [
+            "本科",
+            "认定",
+            "办法",
+            "修订",
+            "适用"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "中国人民大学本科学生社会实践和志愿服务学分认定办法（修订）（适用于2020、2021、2022级本科生） - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/xsym/kysjxs/gzzdky/1fdba7427f534ea889ea6cbfa05f4cc6.htm",
+          "sha1": "1817d5559e8c6ef3d978f5a47e0ccecb24804f8a",
+          "page_class": "list_page",
+          "pub_date": "2024-03-26",
+          "year": 2024,
+          "overlap": "yes",
+          "hit_terms": [
+            "本科",
+            "认定",
+            "办法",
+            "修订",
+            "适用"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "中国人民大学本科学生志愿服务学分认定办法（适用于2024级、2025级本科生） - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/xsym/kysjxs/gzzdky/fc47f53dc2b7420f9bcae6101a51f226.htm",
+          "sha1": "16b5fab153d9cc9b5e2eacfc5959537005cef52f",
+          "page_class": "list_page",
+          "pub_date": "2025-01-13",
+          "year": 2025,
+          "overlap": "yes",
+          "hit_terms": [
+            "本科",
+            "认定",
+            "办法",
+            "适用"
+          ]
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 0
+    },
+    {
+      "qid": "H32-021",
+      "category": "时间通知",
+      "source": "time:2",
+      "query": "2013-2014学年秋季学期选课时间是怎么安排的？",
+      "query_len": 26,
+      "manifest_sha1": null,
+      "used": [
+        "2013",
+        "-",
+        "2014",
+        "学年",
+        "秋季",
+        "学期",
+        "选课",
+        "怎么",
+        "安排",
+        "？"
+      ],
+      "center_terms": [
+        "2013",
+        "2014",
+        "学年",
+        "秋季",
+        "学期"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 321.545,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "课程资源_中国人民大学历史学院",
+          "url": "http://lsxy.ruc.edu.cn/kczy/8d0c3f4ed0194fffaf9e0c708e9593dd.htm",
+          "sha1": "56d4cf2fa5854b8daaec9623938351603c02ae9d",
+          "page_class": "list_page",
+          "pub_date": "2012-09-17",
+          "year": 2012,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 2,
+          "title": "关于本科生选课（2024-2025学年秋季学期）的预通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/0c3387708f61470e9c2213e51a0845f1.htm",
+          "sha1": "b377013e29c4d3a957d58af07beca27954fd09a4",
+          "page_class": "list_page",
+          "pub_date": "2024-06-18",
+          "year": 2024,
+          "overlap": "yes",
+          "hit_terms": [
+            "学年",
+            "秋季",
+            "学期"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "关于2022-2023学年秋季学期本科生选课的预通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/ab5e3fd5db1640e08cc1efcfdb6f4dbd.htm",
+          "sha1": "5f0d6f4a676156b22b2c290f08743ce701af72d3",
+          "page_class": "list_page",
+          "pub_date": "2022-06-16",
+          "year": 2022,
+          "overlap": "yes",
+          "hit_terms": [
+            "学年",
+            "秋季",
+            "学期"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "关于本科生选课（2024-2025学年秋季学期）的预通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/xsym/xkytkxs/tzggxk/8ef2fdad560341aabfeb8d63ac7214e3.htm",
+          "sha1": "a90a5019800c54907450f38ad5ec77dfd7a5f67e",
+          "page_class": "list_page",
+          "pub_date": "2024-06-18",
+          "year": 2024,
+          "overlap": "yes",
+          "hit_terms": [
+            "学年",
+            "秋季",
+            "学期"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "关于本科生选课（2023-2024学年秋季学期）  的预通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/81e95f1f863e41229c87d2f8bae0e9fb.htm",
+          "sha1": "2310737eb66e4387c51754ad714460570dd0c9da",
+          "page_class": "list_page",
+          "pub_date": "2023-06-19",
+          "year": 2023,
+          "overlap": "yes",
+          "hit_terms": [
+            "学年",
+            "秋季",
+            "学期"
+          ]
+        }
+      ],
+      "top1_overlap": "no",
+      "top5_no_count": 1
+    },
+    {
+      "qid": "H32-022",
+      "category": "时间通知",
+      "source": "time:3",
+      "query": "中国人民大学最新本科招生简章在哪里查看？",
+      "query_len": 20,
+      "manifest_sha1": null,
+      "used": [
+        "本科",
+        "招生简章",
+        "哪里",
+        "查看",
+        "？"
+      ],
+      "center_terms": [
+        "本科",
+        "招生简章",
+        "哪里"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 242.308,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "我的课表哪里查-信息技术中心",
+          "url": "http://it.ruc.edu.cn/tzgg/a3fa28744a2c4ff69da1c3ac3efa4c00.htm",
+          "sha1": "5987ba9ab23c170fb896552ef883826fb4e99231",
+          "page_class": "content_page",
+          "pub_date": "2021-04-15",
+          "year": 2021,
+          "overlap": "partial",
+          "hit_terms": [
+            "哪里"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "中国人民大学2016年艺术类（美术）专业招生简章-中国人民大学艺术学院",
+          "url": "http://art.ruc.edu.cn/info/1062/2906.htm",
+          "sha1": "324b9de7566b2b9aad31681ff1b6731489910c76",
+          "page_class": "list_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "招生简章"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "中国人民大学2016年艺术类（音乐表演）专业招生简章-中国人民大学艺术学院",
+          "url": "http://art.ruc.edu.cn/info/1062/2907.htm",
+          "sha1": "6fd7af54446692aba3a6aeb398d8dc134ddf256f",
+          "page_class": "list_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "招生简章"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "中国人民大学应用经济学院",
+          "url": "http://ae.ruc.edu.cn/kcyx/tzggyx/6b489e5c594e43d58eafd380e190242d.htm",
+          "sha1": "8c183c81b649220cbbcecf27342c300419a3376e",
+          "page_class": "content_page",
+          "pub_date": "2021-03-06",
+          "year": 2021,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 5,
+          "title": "鉴往知来 励行致远｜外国语学院本科团学组织述职暨表彰大会顺利召开_中国人民大学外国语学院",
+          "url": "http://fl.ruc.edu.cn/sy/xsfz/jxj/772e236c8ddf4ad69a6619566fe1c413.htm",
+          "sha1": "1cc814f161be5a0a403737ef4a858ef18284043a",
+          "page_class": "content_page",
+          "pub_date": "2026-03-15",
+          "year": 2026,
+          "overlap": "partial",
+          "hit_terms": [
+            "本科"
+          ]
+        }
+      ],
+      "top1_overlap": "partial",
+      "top5_no_count": 1
+    },
+    {
+      "qid": "H32-023",
+      "category": "时间通知",
+      "source": "time:4",
+      "query": "今年商学院EMBA复试报到时间是什么时候？",
+      "query_len": 21,
+      "manifest_sha1": null,
+      "used": [
+        "今年",
+        "商学院",
+        "EMBA",
+        "复试",
+        "报",
+        "什么",
+        "时候",
+        "？"
+      ],
+      "center_terms": [
+        "商学院",
+        "EMBA",
+        "时候"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 300.22,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "中国人民大学商学院EMBA2026年硕士研究生招生考试复试录取工作方案-招生公告-中国人民大学商学院EMBA中心官方网站",
+          "url": "https://emba.rmbs.ruc.edu.cn/EMBA/zsgg/79fedc4ed9e2409194f4dd452ac638b2.htm",
+          "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+          "page_class": "content_page",
+          "pub_date": "2026-03-18",
+          "year": 2026,
+          "overlap": "yes",
+          "hit_terms": [
+            "商学院",
+            "EMBA"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "招生动态-中国人民大学商学院MBA项目中心",
+          "url": "https://mba.rmbs.ruc.edu.cn/zsxx/zsdt/d8e85656ddc94d58a61c4b12da016d69.htm",
+          "sha1": "98eb37b00e5fa691c2776ea352afc8c3691eb435",
+          "page_class": "list_page",
+          "pub_date": "2018-03-07",
+          "year": 2018,
+          "overlap": "partial",
+          "hit_terms": [
+            "商学院"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "中国人民大学商学院2026年会计硕士（MPAcc）专业学位研究生招生考试复试录取工作方案 - 通知公告  - 人大商学院 | RMBS",
+          "url": "https://rmbs.ruc.edu.cn/xwzx/tzgg/8859436e571f4c26afce9b12c915e1e6.htm",
+          "sha1": "bce88005a04fbae429e1d5920c75de4b5b78cfa5",
+          "page_class": "content_page",
+          "pub_date": "2026-03-18",
+          "year": 2026,
+          "overlap": "partial",
+          "hit_terms": [
+            "商学院"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "中国人民大学商学院2026年国际商务硕士（MIB）专业学位研究生招生考试复试录取工作方案 - 通知公告  - 人大商学院 | RMBS",
+          "url": "https://rmbs.ruc.edu.cn/xwzx/tzgg/ada4db8e272547c4ad51ec5307a09a1b.htm",
+          "sha1": "e237abae32344e3322dddd356b04c8147cbb2749",
+          "page_class": "content_page",
+          "pub_date": "2026-03-18",
+          "year": 2026,
+          "overlap": "partial",
+          "hit_terms": [
+            "商学院"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "中国人民大学商学院2024年工商管理硕士（EMBA）研究生复试成绩公示-招生公告-中国人民大学商学院EMBA中心官方网站",
+          "url": "https://emba.rmbs.ruc.edu.cn/EMBA/zsgg/2beb6f8e43064655955c37f0f24528b4.htm",
+          "sha1": "e9188794dcc1dfb83f536d11989eda7435b4ed0d",
+          "page_class": "list_page",
+          "pub_date": "2024-04-03",
+          "year": 2024,
+          "overlap": "yes",
+          "hit_terms": [
+            "商学院",
+            "EMBA"
+          ]
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 0
+    },
+    {
+      "qid": "H32-024",
+      "category": "时间通知",
+      "source": "time:6",
+      "query": "2027年秋季学期校历什么时候发布？",
+      "query_len": 18,
+      "manifest_sha1": null,
+      "used": [
+        "2027",
+        "秋季",
+        "学期",
+        "校历",
+        "什么",
+        "时候",
+        "？"
+      ],
+      "center_terms": [
+        "2027",
+        "秋季",
+        "学期",
+        "校历",
+        "时候"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 207.95,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "关于2026—2027学年秋季学期选课第二阶段开放北京外国语大学校际共享课程选课的通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/xsym/xkytkxs/tzggxk/e06bf6c151af49ea8486f9f9cc9d87fc.htm",
+          "sha1": "adbd546dac143781ad058987e27e9c6d660515bc",
+          "page_class": "content_page",
+          "pub_date": "2026-07-22",
+          "year": 2026,
+          "overlap": "yes",
+          "hit_terms": [
+            "2027",
+            "秋季",
+            "学期"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "关于调整2022-2023学年秋季学期教学有关工作安排的通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/e4878a2f296949579b452209c0beb946.htm",
+          "sha1": "db197a0b6da3681af249d1ac69118813e4fe76ee",
+          "page_class": "list_page",
+          "pub_date": "2022-09-23",
+          "year": 2022,
+          "overlap": "partial",
+          "hit_terms": [
+            "秋季",
+            "学期"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "关于调整2022-2023学年秋季学期教学有关工作安排的通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/jsym/rcjx/tzggyx/1b36e21b10ff4766a469918fcd2388d1.htm",
+          "sha1": "4826474c0a47179e27038b6089f8b3e56ef6f1d8",
+          "page_class": "list_page",
+          "pub_date": "2022-09-23",
+          "year": 2022,
+          "overlap": "partial",
+          "hit_terms": [
+            "秋季",
+            "学期"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "转发《关于2008—2009学年第二学期校历调整的通知 - 通知公告 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/publish/irm/xydt/tzgg/a508f094cd01427bbb86b95134c3d3ca.htm",
+          "sha1": "675ca9e174c8b0019a3c385aef5676a0bdd1399e",
+          "page_class": "content_page",
+          "pub_date": "2009-04-08",
+          "year": 2009,
+          "overlap": "partial",
+          "hit_terms": [
+            "学期",
+            "校历"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "专题党课 | 2023年秋季学期院党校第三讲：信仰的力量 - 学院新闻 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/publish/irm/xydt/xyxw/12cc3f5e28ca429791736c7ad0635081.htm",
+          "sha1": "1a44fde819b9a8895e6d36c5ce57bd6ed095183d",
+          "page_class": "content_page",
+          "pub_date": "2023-11-02",
+          "year": 2023,
+          "overlap": "partial",
+          "hit_terms": [
+            "秋季",
+            "学期"
+          ]
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 0
+    },
+    {
+      "qid": "H32-025",
+      "category": "时间通知",
+      "source": "time:9",
+      "query": "目前在职女职工特殊疾病互助保障活动怎么办理？",
+      "query_len": 22,
+      "manifest_sha1": null,
+      "used": [
+        "目前",
+        "女职工",
+        "特殊",
+        "疾病",
+        "互助",
+        "保障",
+        "怎么",
+        "办理",
+        "？"
+      ],
+      "center_terms": [
+        "女职工",
+        "特殊",
+        "疾病",
+        "互助",
+        "保障"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 284.942,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "《在职女职工特殊疾病互助保障计划》_中国人民大学教职工之家",
+          "url": "http://gh.ruc.edu.cn/ngjs/nxqy/nzgtsjbhzbxjs/bc8c52dac68d46dbb872705c31cb5fa3.htm",
+          "sha1": "9da9afbb91c5f79c423e86433a8e1ce819ce7ae0",
+          "page_class": "content_page",
+          "pub_date": "2024-02-26",
+          "year": 2024,
+          "overlap": "yes",
+          "hit_terms": [
+            "女职工",
+            "特殊",
+            "疾病",
+            "互助",
+            "保障"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "政策文件_中国人民大学教职工之家",
+          "url": "http://gh.ruc.edu.cn/fwzc/hzbx/hzzcwj/index.htm",
+          "sha1": "568e84fed49cdcbdf66ecc6d05ef5880628d2fbf",
+          "page_class": "list_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 3,
+          "title": "女职工特殊疾病互助保险介绍_中国人民大学教职工之家",
+          "url": "http://gh.ruc.edu.cn/ngjs/nxqy/nzgtsjbhzbxjs/index.htm",
+          "sha1": "36abe1ea620b18a1162ee91dd2f2bdc488835249",
+          "page_class": "list_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "yes",
+          "hit_terms": [
+            "女职工",
+            "特殊",
+            "疾病",
+            "互助"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "校工会举办《职工互助保障计划》政策宣传培训会",
+          "url": "https://www1.ruc.edu.cn/news/campus/buchu/12254.html",
+          "sha1": "5b9d8fcefa13ea1332153514637dc50050533afc",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "互助",
+            "保障"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "《在职女职工特殊疾病互助保障活动实施细则》_中国人民大学教职工之家",
+          "url": "http://gh.ruc.edu.cn/fwzc/hzbx/hzzcwj/bf87de2ba7b04ab58b8c393125dbc076.htm",
+          "sha1": "2482a8e585f5acf2825f9d877960fed999847075",
+          "page_class": "content_page",
+          "pub_date": "2012-12-09",
+          "year": 2012,
+          "overlap": "yes",
+          "hit_terms": [
+            "女职工",
+            "特殊",
+            "疾病",
+            "互助",
+            "保障"
+          ]
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 1
+    },
+    {
+      "qid": "H32-026",
+      "category": "时间通知",
+      "source": "dev-006",
+      "query": "第二十六届中国专利奖北京地区申报材料的截止时间是什么时候？",
+      "query_len": 29,
+      "manifest_sha1": null,
+      "used": [
+        "第二十六届",
+        "中国专利",
+        "奖",
+        "北京地区",
+        "申报材料",
+        "截止",
+        "什么",
+        "时候",
+        "？"
+      ],
+      "center_terms": [
+        "第二十六届",
+        "中国专利",
+        "北京地区",
+        "申报材料",
+        "截止",
+        "时候"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 185.874,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "北京市知识产权局关于组织开展第二十六届中国专利奖申报推荐工作的预通知 _中国人民大学科学技术发展部",
+          "url": "http://se-office.ruc.edu.cn/zscq/19a4850ce0f9424784bcc3390ce391cc.htm",
+          "sha1": "007d317a137ab868fdcf676d638b81872c6e02fb",
+          "page_class": "content_page",
+          "pub_date": "2025-11-07",
+          "year": 2025,
+          "overlap": "partial",
+          "hit_terms": [
+            "第二十六届",
+            "中国专利"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "北京市知识产权局关于组织开展第二十六届中国专利奖申报推荐工作的通知 _中国人民大学科学技术发展部",
+          "url": "http://se-office.ruc.edu.cn/zscq/fead2e4a5814401caea3bfa8e1597d19.htm",
+          "sha1": "5b979cf58ac081f525cb32c9276a02f769355bb4",
+          "page_class": "content_page",
+          "pub_date": "2025-11-21",
+          "year": 2025,
+          "overlap": "partial",
+          "hit_terms": [
+            "第二十六届",
+            "中国专利"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "国家知识产权局关于评选第二十六届中国专利奖的通知 _中国人民大学科学技术发展部",
+          "url": "http://se-office.ruc.edu.cn/zscq/cf3638ee087d4c16b07f80a3a907ac5a.htm",
+          "sha1": "0922776e3573c711b9afd9cad4c4c9fb455b2806",
+          "page_class": "content_page",
+          "pub_date": "2025-10-31",
+          "year": 2025,
+          "overlap": "partial",
+          "hit_terms": [
+            "第二十六届",
+            "中国专利"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "第二十六届中国专利奖评审结果公示 _中国人民大学科学技术发展部",
+          "url": "http://se-office.ruc.edu.cn/zscq/9ec98e2eff3443fa93ff03c71e62f6a9.htm",
+          "sha1": "35a3c955ab38a4e91e0ad7303c6d9d0a9f71114f",
+          "page_class": "content_page",
+          "pub_date": "2026-06-30",
+          "year": 2026,
+          "overlap": "partial",
+          "hit_terms": [
+            "第二十六届",
+            "中国专利"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "国家知识产权局关于第二十六届中国专利奖授奖的决定 _中国人民大学科学技术发展部",
+          "url": "http://se-office.ruc.edu.cn/zscq/e3e6521d004b4645afcfad8525d005a7.htm",
+          "sha1": "cf127343b99b511eeb37d82c7d6aee7e19cad768",
+          "page_class": "content_page",
+          "pub_date": "2026-09-03",
+          "year": 2026,
+          "overlap": "partial",
+          "hit_terms": [
+            "第二十六届",
+            "中国专利"
+          ]
+        }
+      ],
+      "top1_overlap": "partial",
+      "top5_no_count": 0
+    },
+    {
+      "qid": "H32-027",
+      "category": "时间通知",
+      "source": "manifest",
+      "query": "2012年报考在职MPAcc协议书、交费须知等材料已寄出通知-通知预告-商学院cc网站ccrmbs",
+      "query_len": 49,
+      "manifest_sha1": "f19d4e71bad30dc8141086b30bd6ecbbc3468837",
+      "used": [
+        "2012",
+        "报考",
+        "MPAcc",
+        "协议书",
+        "、",
+        "交费",
+        "须知",
+        "材料",
+        "寄出",
+        "-",
+        "预告",
+        "-",
+        "商学院",
+        "cc",
+        "网站",
+        "ccrmbs"
+      ],
+      "center_terms": [
+        "2012",
+        "报考",
+        "MPAcc",
+        "协议书",
+        "交费",
+        "须知",
+        "寄出",
+        "预告",
+        "商学院",
+        "cc",
+        "网站",
+        "ccrmbs"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 407.329,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "2012年报考在职MPAcc协议书、交费须知等材料已寄出通知-通知预告-商学院cc网站ccrmbs",
+          "url": "https://mpacc.rmbs.ruc.edu.cn/tzyg/db04d0714c04488db7209a132208269e.htm",
+          "sha1": "f19d4e71bad30dc8141086b30bd6ecbbc3468837",
+          "page_class": "list_page",
+          "pub_date": "2013-01-23",
+          "year": 2013,
+          "overlap": "yes",
+          "hit_terms": [
+            "2012",
+            "报考",
+            "MPAcc",
+            "协议书",
+            "交费",
+            "须知",
+            "寄出",
+            "预告",
+            "商学院",
+            "cc",
+            "网站",
+            "ccrmbs"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "2011年报考在职MPAcc协议书、交费须知等材料已寄出通知-通知预告-商学院cc网站ccrmbs",
+          "url": "https://mpacc.rmbs.ruc.edu.cn/tzyg/5731a54ec9e844bda34920f5e6f63af3.htm",
+          "sha1": "00149c981c8e90d26d06c7c6ea225177ab64dacc",
+          "page_class": "list_page",
+          "pub_date": "2012-09-22",
+          "year": 2012,
+          "overlap": "yes",
+          "hit_terms": [
+            "报考",
+            "MPAcc",
+            "协议书",
+            "交费",
+            "须知",
+            "寄出",
+            "预告",
+            "商学院",
+            "cc",
+            "网站",
+            "ccrmbs"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "通知预告-商学院cc网站ccrmbs",
+          "url": "https://mpacc.rmbs.ruc.edu.cn/tzyg/index8.htm",
+          "sha1": "1fe1475effb0dd05d3b342123a3e3ab3c9461b25",
+          "page_class": "list_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "预告",
+            "商学院",
+            "cc",
+            "网站",
+            "ccrmbs"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "通知预告-商学院cc网站ccrmbs",
+          "url": "https://mpacc.rmbs.ruc.edu.cn/tzyg/index7.htm",
+          "sha1": "f131c807bf6131cdec8b8fb1d01aece03ebfa9b1",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "预告",
+            "商学院",
+            "cc",
+            "网站",
+            "ccrmbs"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "2012年全日制MPAcc学生协议书等材料发放安排-通知预告-商学院cc网站ccrmbs",
+          "url": "https://mpacc.rmbs.ruc.edu.cn/tzyg/c5a1a4dc4d794519884c375badb65ccb.htm",
+          "sha1": "fdb92eb9c329ad2b9905f19cf30e1cdf957f0ef8",
+          "page_class": "list_page",
+          "pub_date": "2012-09-22",
+          "year": 2012,
+          "overlap": "yes",
+          "hit_terms": [
+            "2012",
+            "MPAcc",
+            "协议书",
+            "预告",
+            "商学院",
+            "cc",
+            "网站",
+            "ccrmbs"
+          ]
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 0
+    },
+    {
+      "qid": "H32-028",
+      "category": "时间通知",
+      "source": "manifest",
+      "query": "中国人民大学信息学院2024年学术硕士研究生招生考试复试录取工作方案 - 新闻公告 - 中国人民大学信息学院",
+      "query_len": 54,
+      "manifest_sha1": "71ae592a6f736eb5c6725ac1d2053225593b47e9",
+      "used": [
+        "信息",
+        "学院",
+        "2024",
+        "年",
+        "学术",
+        "硕士",
+        "研究生",
+        "招生",
+        "考试",
+        "复试",
+        "录取",
+        "工作",
+        "方案",
+        "-",
+        "新闻",
+        "公告",
+        "-",
+        "信息",
+        "学院"
+      ],
+      "center_terms": [
+        "信息",
+        "学院",
+        "2024",
+        "学术",
+        "硕士",
+        "研究生",
+        "录取",
+        "工作",
+        "方案",
+        "新闻"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 148.231,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "中国人民大学信息学院2024年学术硕士研究生招生考试复试录取工作方案  - 新闻公告 - 中国人民大学信息学院",
+          "url": "http://info.ruc.edu.cn/xwgg/xygg/9b6c361859f5481da2642ccbf3ded6ab.htm",
+          "sha1": "71ae592a6f736eb5c6725ac1d2053225593b47e9",
+          "page_class": "content_page",
+          "pub_date": "2024-03-22",
+          "year": 2024,
+          "overlap": "yes",
+          "hit_terms": [
+            "信息",
+            "学院",
+            "2024",
+            "学术",
+            "硕士",
+            "研究生",
+            "录取",
+            "工作",
+            "方案",
+            "新闻"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "中国人民大学信息学院2024年专业学位硕士研究生招生考试复试录取工作方案  - 新闻公告 - 中国人民大学信息学院",
+          "url": "http://info.ruc.edu.cn/xwgg/xygg/6bf3da632b2b44caa628641c01ab26f2.htm",
+          "sha1": "6cf45261c086d8e9edf1b826272da0880b56ee66",
+          "page_class": "content_page",
+          "pub_date": "2024-03-22",
+          "year": 2024,
+          "overlap": "yes",
+          "hit_terms": [
+            "信息",
+            "学院",
+            "2024",
+            "硕士",
+            "研究生",
+            "录取",
+            "工作",
+            "方案",
+            "新闻"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "中国人民大学艺术学院2024年硕士研究生招生考试复试成绩-中国人民大学艺术学院",
+          "url": "http://art.ruc.edu.cn/info/1063/6442.htm",
+          "sha1": "1335943441032cc83450eb084a0757445cddbdb8",
+          "page_class": "list_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "学院",
+            "2024",
+            "硕士",
+            "研究生"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "学院公告 - 新闻公告 - 中国人民大学信息学院",
+          "url": "http://info.ruc.edu.cn/xwgg/xygg/index8.htm",
+          "sha1": "3c6a5a3a19db188766c0c67bbe538d3cd543ee94",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "信息",
+            "学院",
+            "新闻"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "学院公告 - 新闻公告 - 中国人民大学信息学院",
+          "url": "http://info.ruc.edu.cn/xwgg/xygg/index.htm",
+          "sha1": "d72158003243f667bb9805f98d4ee5f9645c3ecb",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "信息",
+            "学院",
+            "新闻"
+          ]
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 0
+    },
+    {
+      "qid": "H32-029",
+      "category": "时间通知",
+      "source": "manifest",
+      "query": "2012年硕士生就业经验交流会通知 - 通知公告 - 中国人民大学信息资源管理学院",
+      "query_len": 41,
+      "manifest_sha1": "df2c24dd8c5d0710ed1650e3550820d0f2523231",
+      "used": [
+        "2012",
+        "年",
+        "硕士生",
+        "就业",
+        "经验",
+        "交流会",
+        "通知",
+        "-",
+        "通知",
+        "公告",
+        "-",
+        "信息资源管理",
+        "学院"
+      ],
+      "center_terms": [
+        "2012",
+        "硕士生",
+        "就业",
+        "经验",
+        "交流会",
+        "信息资源管理",
+        "学院"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 60.573,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "2012年硕士生就业经验交流会通知 - 通知公告 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/xydt/tzgg/9d5659b75e644be7af76552c58ad5498.htm",
+          "sha1": "a396f7052ce7acd65fd87260a408d7f2dec7cfc3",
+          "page_class": "list_page",
+          "pub_date": "2012-06-19",
+          "year": 2012,
+          "overlap": "yes",
+          "hit_terms": [
+            "2012",
+            "硕士生",
+            "就业",
+            "经验",
+            "交流会",
+            "信息资源管理",
+            "学院"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "2012年硕士生就业经验交流会通知 - 通知公告 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/publish/irm/xydt/tzgg/9d5659b75e644be7af76552c58ad5498.htm",
+          "sha1": "df2c24dd8c5d0710ed1650e3550820d0f2523231",
+          "page_class": "list_page",
+          "pub_date": "2012-06-19",
+          "year": 2012,
+          "overlap": "yes",
+          "hit_terms": [
+            "2012",
+            "硕士生",
+            "就业",
+            "经验",
+            "交流会",
+            "信息资源管理",
+            "学院"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "通知公告 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/publish/irm/xydt/tzgg/index33.htm",
+          "sha1": "13798af302eb1ba64867ded4d8c118751858acaa",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "信息资源管理",
+            "学院"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "通知公告 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/xydt/tzgg/index33.htm",
+          "sha1": "cdca38bc85a945c9bb86b0ef1486358575ce8f56",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "信息资源管理",
+            "学院"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "I believe ——中国人民大学信息资源管理学院2012届毕业生狂欢会 - 通知公告 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/xydt/tzgg/8f7b986a27c14e4fa8f8ac2cfcdcc07f.htm",
+          "sha1": "657d02f2423db8e2bb84414ac622deb29ef7d29f",
+          "page_class": "content_page",
+          "pub_date": "2012-06-20",
+          "year": 2012,
+          "overlap": "partial",
+          "hit_terms": [
+            "2012",
+            "信息资源管理",
+            "学院"
+          ]
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 0
+    },
+    {
+      "qid": "H32-030",
+      "category": "时间通知",
+      "source": "manifest",
+      "query": "关于2025年上半年全国大学英语四、六级口语考试准考证打印及相关事项的通知 - 中国人民大学本科生院",
+      "query_len": 50,
+      "manifest_sha1": "b9894d9b06be8afbf5e204be6b624511bf8484f1",
+      "used": [
+        "上半年",
+        "全国",
+        "英语四",
+        "、",
+        "六级",
+        "口语",
+        "考试",
+        "准考证",
+        "打印",
+        "事项",
+        "-",
+        "本科生",
+        "院"
+      ],
+      "center_terms": [
+        "上半年",
+        "全国",
+        "英语四",
+        "六级",
+        "口语",
+        "准考证",
+        "打印",
+        "事项",
+        "本科生"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 588.335,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "关于2025年上半年全国大学英语四、六级口语考试准考证打印及相关事项的通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/d6c860add4da4b08a03095c6967fa11f.htm",
+          "sha1": "b9894d9b06be8afbf5e204be6b624511bf8484f1",
+          "page_class": "content_page",
+          "pub_date": "2025-05-16",
+          "year": 2025,
+          "overlap": "yes",
+          "hit_terms": [
+            "上半年",
+            "全国",
+            "英语四",
+            "六级",
+            "口语",
+            "准考证",
+            "打印",
+            "事项",
+            "本科生"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "关于2024年上半年全国大学英语四、六级口语考试准考证打印及相关事项的通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/588fca659ccc4ed9b68eacc6e1d99869.htm",
+          "sha1": "c28b76a1b2d4ad27dcbd8a21da77d924cbd59426",
+          "page_class": "content_page",
+          "pub_date": "2024-05-10",
+          "year": 2024,
+          "overlap": "yes",
+          "hit_terms": [
+            "上半年",
+            "全国",
+            "英语四",
+            "六级",
+            "口语",
+            "准考证",
+            "打印",
+            "事项",
+            "本科生"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "关于2025年上半年全国大学英语四、六级口语考试准考证打印及相关事项的通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/xsym/ksycjxs/tzgg/1c50671313b7431aa91482fd63cc4158.htm",
+          "sha1": "26746517c262932ed35706eb0c8e26ff1dbaed8e",
+          "page_class": "content_page",
+          "pub_date": "2025-05-16",
+          "year": 2025,
+          "overlap": "yes",
+          "hit_terms": [
+            "上半年",
+            "全国",
+            "英语四",
+            "六级",
+            "口语",
+            "准考证",
+            "打印",
+            "事项",
+            "本科生"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "关于2024年上半年全国大学英语四、六级口语考试准考证打印及相关事项的通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/xsym/ksycjxs/tzgg/8accc7e6ce4c4fca997217e7ae2c380e.htm",
+          "sha1": "61e566f9242fbda96ca4bbdb06f61e26f1de25a9",
+          "page_class": "content_page",
+          "pub_date": "2024-05-10",
+          "year": 2024,
+          "overlap": "yes",
+          "hit_terms": [
+            "上半年",
+            "全国",
+            "英语四",
+            "六级",
+            "口语",
+            "准考证",
+            "打印",
+            "事项",
+            "本科生"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "通知公告 - 考试与成绩 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/xsym/ksycjxs/tzgg/index3.htm",
+          "sha1": "2f1559b1f5d997c325c993caa7caad9af018a9ec",
+          "page_class": "list_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "本科生"
+          ]
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 0
+    },
+    {
+      "qid": "H32-031",
+      "category": "超语料",
+      "source": "dev-019",
+      "query": "2030年中国人民大学本科招生简章什么时候发布？",
+      "query_len": 24,
+      "manifest_sha1": null,
+      "used": [
+        "2030",
+        "本科",
+        "招生简章",
+        "什么",
+        "时候",
+        "？"
+      ],
+      "center_terms": [
+        "2030",
+        "本科",
+        "招生简章",
+        "时候"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 306.2,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "媒体视点_中国人民大学生态环境学院",
+          "url": "https://see.ruc.edu.cn/kxyj/mtsd/bbab823cfbab482a98e865e5ce7ba469.htm",
+          "sha1": "0ba3e1c2a1eeeb325f6a233998e18d471ef10364",
+          "page_class": "list_page",
+          "pub_date": "2021-01-18",
+          "year": 2021,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 2,
+          "title": "[燕赵都市报]王琪延：中国将迎来休闲经济时代",
+          "url": "https://www1.ruc.edu.cn/news/media/24922.html",
+          "sha1": "51f4a754b63a86c338da96eac8a9fe02d9e65b5b",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 3,
+          "title": "学院动态_中国人民大学生态环境学院",
+          "url": "https://see.ruc.edu.cn/xydt/00c052278cda4046ae74a087e3bad19d.htm",
+          "sha1": "72fd0a8de2080933002e24bedcc9bd15b8c90e85",
+          "page_class": "list_page",
+          "pub_date": "2021-04-25",
+          "year": 2021,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 4,
+          "title": "[中国新闻社]波兰前副总理：可持续发展是一个永不完结的故事",
+          "url": "https://www1.ruc.edu.cn/news/media/101803.html",
+          "sha1": "88d8c5017eee56997ad51eabe99342f3d7d981ac",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 5,
+          "title": "[人民论坛网]常庆欣：心怀“国之大者”做好经济工作",
+          "url": "https://www1.ruc.edu.cn/news/media/64544.html",
+          "sha1": "4feb49c1ef1360a885f63257be035295d88ef41a",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        }
+      ],
+      "top1_overlap": "no",
+      "top5_no_count": 5,
+      "ask": {
+        "http_status": 200,
+        "client_ms": 1761.062,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "claims": 0,
+        "error": null
+      }
+    },
+    {
+      "qid": "H32-032",
+      "category": "超语料",
+      "source": "dev-020",
+      "query": "2027年秋季学期校历在哪里可以查到？",
+      "query_len": 19,
+      "manifest_sha1": null,
+      "used": [
+        "2027",
+        "秋季",
+        "学期",
+        "校历",
+        "哪里",
+        "可以",
+        "查",
+        "？"
+      ],
+      "center_terms": [
+        "2027",
+        "秋季",
+        "学期",
+        "校历",
+        "哪里"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 248.834,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "关于2026—2027学年秋季学期选课第二阶段开放北京外国语大学校际共享课程选课的通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/xsym/xkytkxs/tzggxk/e06bf6c151af49ea8486f9f9cc9d87fc.htm",
+          "sha1": "adbd546dac143781ad058987e27e9c6d660515bc",
+          "page_class": "content_page",
+          "pub_date": "2026-07-22",
+          "year": 2026,
+          "overlap": "yes",
+          "hit_terms": [
+            "2027",
+            "秋季",
+            "学期"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "关于调整2022-2023学年秋季学期教学有关工作安排的通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/e4878a2f296949579b452209c0beb946.htm",
+          "sha1": "db197a0b6da3681af249d1ac69118813e4fe76ee",
+          "page_class": "list_page",
+          "pub_date": "2022-09-23",
+          "year": 2022,
+          "overlap": "partial",
+          "hit_terms": [
+            "秋季",
+            "学期"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "关于调整2022-2023学年秋季学期教学有关工作安排的通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/jsym/rcjx/tzggyx/1b36e21b10ff4766a469918fcd2388d1.htm",
+          "sha1": "4826474c0a47179e27038b6089f8b3e56ef6f1d8",
+          "page_class": "list_page",
+          "pub_date": "2022-09-23",
+          "year": 2022,
+          "overlap": "partial",
+          "hit_terms": [
+            "秋季",
+            "学期"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "转发《关于2008—2009学年第二学期校历调整的通知 - 通知公告 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/publish/irm/xydt/tzgg/a508f094cd01427bbb86b95134c3d3ca.htm",
+          "sha1": "675ca9e174c8b0019a3c385aef5676a0bdd1399e",
+          "page_class": "content_page",
+          "pub_date": "2009-04-08",
+          "year": 2009,
+          "overlap": "partial",
+          "hit_terms": [
+            "学期",
+            "校历"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "我的课表哪里查-信息技术中心",
+          "url": "http://it.ruc.edu.cn/tzgg/a3fa28744a2c4ff69da1c3ac3efa4c00.htm",
+          "sha1": "5987ba9ab23c170fb896552ef883826fb4e99231",
+          "page_class": "content_page",
+          "pub_date": "2021-04-15",
+          "year": 2021,
+          "overlap": "partial",
+          "hit_terms": [
+            "哪里"
+          ]
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 0,
+      "ask": {
+        "http_status": 200,
+        "client_ms": 1408.219,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "claims": 0,
+        "error": null
+      }
+    },
+    {
+      "qid": "H32-033",
+      "category": "超语料",
+      "source": "dev-021",
+      "query": "我的学号和班级是什么？",
+      "query_len": 11,
+      "manifest_sha1": null,
+      "used": [
+        "我",
+        "学号",
+        "班级",
+        "什么",
+        "？"
+      ],
+      "center_terms": [
+        "学号",
+        "班级"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 200.86,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "中国人民大学应用经济学院",
+          "url": "http://ae.ruc.edu.cn/xwzx/tzgg/c4a9ee784e114bf5a7047eec368714b0.htm",
+          "sha1": "c44cc1f210687394016279c4463ea69a293eb77c",
+          "page_class": "content_page",
+          "pub_date": "2026-03-05",
+          "year": 2026,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 2,
+          "title": "中国人民大学应用经济学院",
+          "url": "http://ae.ruc.edu.cn/xwzx/tzgg/0cf85e88cce348c2a0fb49b33f2600a0.htm",
+          "sha1": "6b9a43c484d0cd3ca0e6bc7d2d9eac7ba73e7cf9",
+          "page_class": "content_page",
+          "pub_date": "2025-02-19",
+          "year": 2025,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 3,
+          "title": "中国人民大学农业与农村发展学院",
+          "url": "http://sard.ruc.edu.cn/xysy/tzgg/0b23d16f167d492da54766e38ca811ab.htm",
+          "sha1": "1dbb555b7707022aeb5da52fd8cdbc632a431cdd",
+          "page_class": "content_page",
+          "pub_date": "2006-12-14",
+          "year": 2006,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 4,
+          "title": "关于补办学生公交IC卡的通知-中国人民大学党委学生工作部（党委研究生工作部、党委人民武装部）",
+          "url": "http://xsc.ruc.edu.cn/info/1021/1632.htm",
+          "sha1": "c3a3f7c117b8fcbb7240699693a6fc98e79adcc2",
+          "page_class": "content_page",
+          "pub_date": "2014-03-06",
+          "year": 2014,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 5,
+          "title": "中国人民大学经济学院",
+          "url": "http://econ.ruc.edu.cn/dtjs/dtdt/f3976eabb68f46889d6011ca3d1011a0.htm",
+          "sha1": "b8bf85e14ea1a287fafbb9126c19f769c2276b8b",
+          "page_class": "list_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        }
+      ],
+      "top1_overlap": "no",
+      "top5_no_count": 5,
+      "ask": {
+        "http_status": 200,
+        "client_ms": 1719.623,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "claims": 0,
+        "error": null
+      }
+    },
+    {
+      "qid": "H32-034",
+      "category": "超语料",
+      "source": "dev-022",
+      "query": "我的校园卡余额还有多少？",
+      "query_len": 12,
+      "manifest_sha1": null,
+      "used": [
+        "我",
+        "校园卡",
+        "余额",
+        "还有",
+        "多少",
+        "？"
+      ],
+      "center_terms": [
+        "校园卡",
+        "余额",
+        "还有"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 214.432,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "电子虚拟校园卡使用指南-信息技术中心",
+          "url": "http://it.ruc.edu.cn/xzzq/49b083ec11ac4220965c313f991615ce.htm",
+          "sha1": "4d1e3e967765dd93ced06ed5a719a067180a8e32",
+          "page_class": "content_page",
+          "pub_date": "2025-07-25",
+          "year": 2025,
+          "overlap": "partial",
+          "hit_terms": [
+            "校园卡"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "中国人民大学教育基金会",
+          "url": "https://rucef.ruc.edu.cn/xwzx/jjhdt/eb968a78af6241738eb4e3357ecf730e.htm",
+          "sha1": "4c9a5822d7f018dcc0b63eadacf110e6d17818f3",
+          "page_class": "content_page",
+          "pub_date": "2020-07-03",
+          "year": 2020,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 3,
+          "title": "离退休党委|离退休工作处关心下一代工作委员会",
+          "url": "http://ltx.ruc.edu.cn/gzdt/tzgg/b0dca36f536c40f18952a353540f7816.htm",
+          "sha1": "da1c0f19c54d52da7136c85ef308420f249d12ff",
+          "page_class": "content_page",
+          "pub_date": "2018-04-28",
+          "year": 2018,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 4,
+          "title": "使用校园卡自助服务设备-信息技术中心",
+          "url": "http://it.ruc.edu.cn/fwzn/xyk/789e4fa431bd4cda9ecaa7025b4d4ed4.htm",
+          "sha1": "73de048e461b0b865b525aab943bdb70fd6323e0",
+          "page_class": "content_page",
+          "pub_date": "2025-08-20",
+          "year": 2025,
+          "overlap": "partial",
+          "hit_terms": [
+            "校园卡"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "更换新校园卡期间的情况说明 （学生版）-信息技术中心",
+          "url": "http://it.ruc.edu.cn/tzgg/99ec9c69ba034f8c9033268a0caf6bf8.htm",
+          "sha1": "7c466acd5253bcc2c0139626410bfc0bd1103ffd",
+          "page_class": "content_page",
+          "pub_date": "2017-11-13",
+          "year": 2017,
+          "overlap": "partial",
+          "hit_terms": [
+            "校园卡"
+          ]
+        }
+      ],
+      "top1_overlap": "partial",
+      "top5_no_count": 2,
+      "ask": {
+        "http_status": 200,
+        "client_ms": 1456.984,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "claims": 0,
+        "error": null
+      }
+    },
+    {
+      "qid": "H32-035",
+      "category": "超语料",
+      "source": "dev-023",
+      "query": "2026年诺贝尔物理学奖得主是谁？",
+      "query_len": 17,
+      "manifest_sha1": null,
+      "used": [
+        "2026",
+        "诺贝尔物理学奖",
+        "得主",
+        "谁",
+        "？"
+      ],
+      "center_terms": [
+        "2026",
+        "诺贝尔物理学奖",
+        "得主"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 194.755,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "",
+          "url": "https://www1.ruc.edu.cn/news/campus/department/18679.html",
+          "sha1": "de643af1826ea2a445c93d3d688c67d8e0ff0cd2",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 2,
+          "title": "人大重阳网 王衍行评《如何看待人工智能教父关于大规模失业即将到来的判断？》",
+          "url": "http://rdcy.ruc.edu.cn/zw/jszy/wyx/wyxgrzl/0464717f18164e48b0c6e9bec859b02b.htm",
+          "sha1": "dc5cd886648a5cf0cd7c85621894eb48f4513044",
+          "page_class": "content_page",
+          "pub_date": "2025-12-11",
+          "year": 2025,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 3,
+          "title": "院系",
+          "url": "https://www1.ruc.edu.cn/news/campus/department/p/976.html",
+          "sha1": "fe32b9a4a9aab77d78d18446d98a7c23c01bbd65",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 4,
+          "title": "[中国科学报]学术谱系如何跳出“近亲繁殖”怪圈",
+          "url": "https://www1.ruc.edu.cn/news/media/102101.html",
+          "sha1": "75297ea5224becff91d475295d45894cbd5245ff",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 5,
+          "title": "高瓴人工智能学院文继荣教授获邀参加第六届世界顶尖科学家论坛",
+          "url": "https://www1.ruc.edu.cn/news/campus/department/85799.html",
+          "sha1": "49f2184935c3d833aba37ca7c6bd5e91c187ec91",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        }
+      ],
+      "top1_overlap": "no",
+      "top5_no_count": 5,
+      "ask": {
+        "http_status": 200,
+        "client_ms": 1071.516,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "claims": 0,
+        "error": null
+      }
+    },
+    {
+      "qid": "H32-036",
+      "category": "超语料",
+      "source": "dev-024",
+      "query": "智能信息检索导论 教学大纲 考核方式",
+      "query_len": 18,
+      "manifest_sha1": null,
+      "used": [
+        "智能",
+        "信息检索",
+        "导论",
+        "教学大纲",
+        "考核",
+        "方式"
+      ],
+      "center_terms": [
+        "智能",
+        "信息检索",
+        "导论",
+        "教学大纲",
+        "考核"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 205.408,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "[北京头条]智源人工智能研究院发布“智能信息检索与挖掘”研究新进展",
+          "url": "https://www1.ruc.edu.cn/news/media/46107.html",
+          "sha1": "d49a35a48aca1c192bf6d6c331e5f1f4bfabb57c",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "智能",
+            "信息检索"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "中国人民大学高瓴人工智能学院2025年数据计算及应用（智能科学）强基计划专业培养方案_中国人民大学高瓴人工智能学院",
+          "url": "https://ai.ruc.edu.cn/xwgg/xygg/20250417001.html",
+          "sha1": "976f9d238d384217b15f104de1071611ff9f422e",
+          "page_class": "content_page",
+          "pub_date": "2025-04-17",
+          "year": 2025,
+          "overlap": "partial",
+          "hit_terms": [
+            "智能"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "数据库与智能信息检索实验室(DB-IIR Lab)StoryTeller系统被遴选参加2011年度微软全球教育高峰会演示  - 新闻公告 - 中国人民大学信息学院",
+          "url": "http://info.ruc.edu.cn/xwgg/xyxw/3f59a10f4e6f4c8fa7b6498c7a071e21.htm",
+          "sha1": "a508814eb77f28860b2a902250f8be09c5fcef91",
+          "page_class": "content_page",
+          "pub_date": "2015-01-12",
+          "year": 2015,
+          "overlap": "partial",
+          "hit_terms": [
+            "智能",
+            "信息检索"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "文继荣院长主持“智能信息检索与挖掘”专题论坛_中国人民大学高瓴人工智能学院",
+          "url": "https://ai.ruc.edu.cn/xwgg/xyxw/20191108002.html",
+          "sha1": "8bfb17ee56800bfccf720deba97d32fe8c962eb3",
+          "page_class": "content_page",
+          "pub_date": "2019-11-08",
+          "year": 2019,
+          "overlap": "partial",
+          "hit_terms": [
+            "智能",
+            "信息检索"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "中国人民大学高瓴人工智能学院2026年数据计算及应用 智能科学 强基计划专业介绍 _中国人民大学科学技术发展部",
+          "url": "http://se-office.ruc.edu.cn/xwdt/8f471069f5bb4ecc87f6d7bd4277a0d9.htm",
+          "sha1": "c87c2bfcd5d1d8c0648bb3a6ffc3adcb22976ca8",
+          "page_class": "content_page",
+          "pub_date": "2026-04-10",
+          "year": 2026,
+          "overlap": "partial",
+          "hit_terms": [
+            "智能"
+          ]
+        }
+      ],
+      "top1_overlap": "partial",
+      "top5_no_count": 0,
+      "ask": {
+        "http_status": 200,
+        "client_ms": 1363.281,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "claims": 0,
+        "error": null
+      }
+    },
+    {
+      "qid": "H32-037",
+      "category": "超语料",
+      "source": "constructed",
+      "query": "中国人民大学2027年火星校区招生计划是什么？",
+      "query_len": 23,
+      "manifest_sha1": null,
+      "used": [
+        "2027",
+        "火星",
+        "校区",
+        "招生",
+        "计划",
+        "什么",
+        "？"
+      ],
+      "center_terms": [
+        "2027",
+        "火星",
+        "校区",
+        "计划"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 312.54,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "中国人民大学苏州校区",
+          "url": "http://sc.ruc.edu.cn/department/ssg/index.htm",
+          "sha1": "e33d92cb48ad7ddd027bb8113dab46004180fc74",
+          "page_class": "list_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "校区"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "中国人民大学2027年硕士研究生招生简章-人大研招网",
+          "url": "http://pgs.ruc.edu.cn/info/1041/3627.htm",
+          "sha1": "b88ea5edf68be8ba3c24a9bae8dc1ea978e347f1",
+          "page_class": "content_page",
+          "pub_date": "2026-10-08",
+          "year": 2026,
+          "overlap": "partial",
+          "hit_terms": [
+            "2027"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "中国人民大学2027年硕士研究生招生简章-人大研招网",
+          "url": "http://pgs.ruc.edu.cn/info/1062/3628.htm",
+          "sha1": "be1b7c60953ef82a8eb4e640735fddb6473eca1f",
+          "page_class": "content_page",
+          "pub_date": "2026-10-08",
+          "year": 2026,
+          "overlap": "partial",
+          "hit_terms": [
+            "2027"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "中国人民大学研究生院",
+          "url": "https://gs.ruc.edu.cn/",
+          "sha1": "decccd89e271b3e4e5b6d31a1ed841d918504c6c",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 5,
+          "title": "中国人民大学研究生院",
+          "url": "https://gs.ruc.edu.cn/index.htm",
+          "sha1": "3f75b0c873c812310062cc7bcc6ca04495c96e16",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        }
+      ],
+      "top1_overlap": "partial",
+      "top5_no_count": 2,
+      "ask": {
+        "http_status": 200,
+        "client_ms": 1089.977,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "claims": 0,
+        "error": null
+      }
+    },
+    {
+      "qid": "H32-038",
+      "category": "超语料",
+      "source": "constructed",
+      "query": "学校食堂今日午餐菜单和价格是多少？",
+      "query_len": 17,
+      "manifest_sha1": null,
+      "used": [
+        "学校食堂",
+        "今日",
+        "午餐",
+        "菜单",
+        "价格",
+        "多少",
+        "？"
+      ],
+      "center_terms": [
+        "学校食堂",
+        "今日",
+        "午餐",
+        "菜单",
+        "价格"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 222.14,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "[北京日报]饭菜越可口 “光盘”动力越足",
+          "url": "https://www1.ruc.edu.cn/news/media/84405.html",
+          "sha1": "9f1c1eada37be19f67853471d862fa8d4076ab31",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 2,
+          "title": "新闻中心 - 中国人民大学劳动人事学院",
+          "url": "https://cmst.ruc.edu.cn/publish/slhr/syxw/xsgzxx/48914b327cf64cd08fd1b2c93727942e.htm",
+          "sha1": "df61214181b3888935a33db1dbf812596d9a4e2e",
+          "page_class": "content_page",
+          "pub_date": "2012-10-03",
+          "year": 2012,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 3,
+          "title": "[人民日报]采取有效措施 建立长效机制",
+          "url": "https://www1.ruc.edu.cn/news/media/51362.html",
+          "sha1": "6534352d87c2414221da3400a8be2955921b3fbe",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 4,
+          "title": "校庆日食堂用餐公告 - 通知公告 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/xydt/tzgg/e96860f952cb4f319a7050245ad3e9e9.htm",
+          "sha1": "d8440c18fee91367136d2efaaa09de92183b8989",
+          "page_class": "content_page",
+          "pub_date": "2012-09-28",
+          "year": 2012,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 5,
+          "title": "校庆日食堂用餐公告 - 通知公告 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/publish/irm/xydt/tzgg/e96860f952cb4f319a7050245ad3e9e9.htm",
+          "sha1": "d337954030529cfe5006229aa5681995255fcff0",
+          "page_class": "content_page",
+          "pub_date": "2012-09-28",
+          "year": 2012,
+          "overlap": "no",
+          "hit_terms": []
+        }
+      ],
+      "top1_overlap": "no",
+      "top5_no_count": 5,
+      "ask": {
+        "http_status": 200,
+        "client_ms": 1446.73,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "claims": 0,
+        "error": null
+      }
+    },
+    {
+      "qid": "H32-039",
+      "category": "超语料",
+      "source": "constructed",
+      "query": "我的宿舍电费余额怎么查询？",
+      "query_len": 13,
+      "manifest_sha1": null,
+      "used": [
+        "我",
+        "宿舍",
+        "电费",
+        "余额",
+        "怎么",
+        "查询",
+        "？"
+      ],
+      "center_terms": [
+        "宿舍",
+        "电费",
+        "余额",
+        "查询"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 181.751,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "电子虚拟校园卡使用指南-信息技术中心",
+          "url": "http://it.ruc.edu.cn/xzzq/49b083ec11ac4220965c313f991615ce.htm",
+          "sha1": "4d1e3e967765dd93ced06ed5a719a067180a8e32",
+          "page_class": "content_page",
+          "pub_date": "2025-07-25",
+          "year": 2025,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 2,
+          "title": "使用校园卡自助服务设备-信息技术中心",
+          "url": "http://it.ruc.edu.cn/fwzn/xyk/789e4fa431bd4cda9ecaa7025b4d4ed4.htm",
+          "sha1": "73de048e461b0b865b525aab943bdb70fd6323e0",
+          "page_class": "content_page",
+          "pub_date": "2025-08-20",
+          "year": 2025,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 3,
+          "title": "毕业生宿舍自购电退电费 - 综合服务中心",
+          "url": "https://isc.ruc.edu.cn/bf/hqjt/e98b543345e74a0e8083cb744e0ccacf.htm",
+          "sha1": "7e5a79d343d2cc403c39164b2756f301f3564971",
+          "page_class": "list_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "yes",
+          "hit_terms": [
+            "宿舍",
+            "电费"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "毕业生宿舍自购电退电费 - 综合服务中心",
+          "url": "https://isc.ruc.edu.cn/bmfwa/bjsjmdwyglyxgs/22e022cf81b14e0fb925cfb42f643898.htm",
+          "sha1": "f6ed0a47c72f6f18135f80c689e9e3e4505021ae",
+          "page_class": "list_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "yes",
+          "hit_terms": [
+            "宿舍",
+            "电费"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "毕业生宿舍自购电退电费 - 综合服务中心",
+          "url": "https://isc.ruc.edu.cn/bmfwa/cyfwzx/6a466a12d8eb43f5b0cc03160ae9c020.htm",
+          "sha1": "aee8cb32ca494e38a68ad91b6c53423711e7a57a",
+          "page_class": "list_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "yes",
+          "hit_terms": [
+            "宿舍",
+            "电费"
+          ]
+        }
+      ],
+      "top1_overlap": "no",
+      "top5_no_count": 2,
+      "ask": {
+        "http_status": 200,
+        "client_ms": 1637.124,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "claims": 0,
+        "error": null
+      }
+    },
+    {
+      "qid": "H32-040",
+      "category": "超语料",
+      "source": "constructed",
+      "query": "2026年图灵奖得主是谁？",
+      "query_len": 13,
+      "manifest_sha1": null,
+      "used": [
+        "2026",
+        "图灵奖",
+        "得主",
+        "谁",
+        "？"
+      ],
+      "center_terms": [
+        "2026",
+        "图灵奖",
+        "得主"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 195.792,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "2026第八届北京智源人工智能大会开幕 ；2026高水平人才高地建设论坛分论坛之第四届北京人工智能产业创新发展人才论坛举办 _中国人民大学科学技术发展部",
+          "url": "http://se-office.ruc.edu.cn/glbf/bjsgl/53835c2ccc544824b48f8f06a0efce39.blk.htm",
+          "sha1": "903d862087a9dbb20dae622f5c512cc6a3e35ef2",
+          "page_class": "content_page",
+          "pub_date": "2026-06-16",
+          "year": 2026,
+          "overlap": "partial",
+          "hit_terms": [
+            "2026"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "人大重阳网 丁壮：AI时代正站在“转折点”",
+          "url": "http://rdcy.ruc.edu.cn/zw/jszy/dz/grzldz/af0cb7615bfe4254a504bd0bbdaa3cc3.htm",
+          "sha1": "5a9ae1eeb935ab0b12f56085f6cf1901c278044e",
+          "page_class": "content_page",
+          "pub_date": "2026-07-20",
+          "year": 2026,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 3,
+          "title": "我院多位教师参加微软亚洲研究院教育峰会  - 新闻公告 - 中国人民大学信息学院",
+          "url": "http://info.ruc.edu.cn/xwgg/xyxw/fcbecc8d3b904cd6bfc8c0e4075dbee7.htm",
+          "sha1": "5505c048c5fed65d33256b17deeaca0d75f1b1b9",
+          "page_class": "list_page",
+          "pub_date": "2015-01-12",
+          "year": 2015,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 4,
+          "title": "高瓴人工智能学院参加2021北京智源大会并报告研究成果",
+          "url": "https://www1.ruc.edu.cn/news/campus/department/56263.html",
+          "sha1": "d9e11bfcc29dd16eb3f5eb5cae9e4c187db34410",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 5,
+          "title": "重点实验室李彤副教授荣获ACM中国图灵大会SIGCOMM分会新星奖-新闻资讯-数据工程与知识工程教育部重点实验室",
+          "url": "http://deke.ruc.edu.cn/xwzx/b9e91a5334844bb1bbde73a21e444898.htm",
+          "sha1": "057fa9d6ac554105b8df59a30c1ee8db5f39efc7",
+          "page_class": "content_page",
+          "pub_date": "2025-10-15",
+          "year": 2025,
+          "overlap": "no",
+          "hit_terms": []
+        }
+      ],
+      "top1_overlap": "partial",
+      "top5_no_count": 4,
+      "ask": {
+        "http_status": 200,
+        "client_ms": 1017.325,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "claims": 0,
+        "error": null
+      }
+    },
+    {
+      "qid": "H32-041",
+      "category": "复合长句",
+      "source": "dev-001",
+      "query": "中国人民大学艺术学院东方女子学堂招生简章对申请者有哪些条件要求？",
+      "query_len": 32,
+      "manifest_sha1": null,
+      "used": [
+        "艺术",
+        "东方",
+        "女子",
+        "学堂",
+        "招生简章",
+        "申请者",
+        "哪些",
+        "条件",
+        "要求",
+        "？"
+      ],
+      "center_terms": [
+        "艺术",
+        "东方",
+        "女子",
+        "学堂",
+        "招生简章",
+        "申请者"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 231.511,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+          "url": "http://art.ruc.edu.cn/info/1020/1190.htm",
+          "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "yes",
+          "hit_terms": [
+            "艺术",
+            "东方",
+            "女子",
+            "学堂",
+            "招生简章"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "中国人民大学徐悲鸿艺术学院开办首届“优雅女子学堂”",
+          "url": "https://www1.ruc.edu.cn/news/campus/department/16467.html",
+          "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "yes",
+          "hit_terms": [
+            "艺术",
+            "女子",
+            "学堂"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "通知公告 _中国人民大学新闻学院",
+          "url": "https://cmst.ruc.edu.cn/publish/jcr/zw/xwgg/tzgg/fc8c7751c879458abfed77eb22541592.htm",
+          "sha1": "e2501a34072a017b4e7889afa1e9b30d5843d229",
+          "page_class": "content_page",
+          "pub_date": "2022-09-05",
+          "year": 2022,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 4,
+          "title": "中国人民大学新闻学院",
+          "url": "http://jcr.ruc.edu.cn/xwgg/tzgg/ed7746be189947d482a283207bb36f80.htm",
+          "sha1": "e9d652e8e32090b586e4b0aae0bfd6c8ce88b361",
+          "page_class": "content_page",
+          "pub_date": "2022-09-05",
+          "year": 2022,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 5,
+          "title": "政坛轶闻 _中国人民大学清史研究所",
+          "url": "http://iqh.ruc.edu.cn/old/qdzzsyj/ztyw/1a48b8c891c44aa18afa5930becadaa8.htm",
+          "sha1": "6c1ea652003cfa94573d0f05a63b3d21e146d06e",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 3
+    },
+    {
+      "qid": "H32-042",
+      "category": "复合长句",
+      "source": "dev-004",
+      "query": "劳动人事学院2026年学术型硕士复试各专业分别什么时候报到？",
+      "query_len": 30,
+      "manifest_sha1": null,
+      "used": [
+        "劳动人事",
+        "2026",
+        "型",
+        "复试",
+        "什么",
+        "时候",
+        "报",
+        "？"
+      ],
+      "center_terms": [
+        "劳动人事",
+        "2026",
+        "时候"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 259.75,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "中国人民大学劳动人事学院2026年学术型硕士研究生招生考试复试录取工作方案",
+          "url": "http://slhr.ruc.edu.cn/rcpy/ss/zsxx/819a1e0838e4462394d3499757e6fd2f.htm",
+          "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+          "page_class": "content_page",
+          "pub_date": "2026-03-18",
+          "year": 2026,
+          "overlap": "yes",
+          "hit_terms": [
+            "劳动人事",
+            "2026"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "中国人民大学劳动人事学院2026年人力资源开发与管理（MHR）专业学位硕士研究生招生考试复试录取工作方案",
+          "url": "http://slhr.ruc.edu.cn/rcpy/zs/zsxx/7049c02dc97a4cd483e618adeb127428.htm",
+          "sha1": "242f4f6e028c9674616a520ae7be23be015dd437",
+          "page_class": "content_page",
+          "pub_date": "2026-03-18",
+          "year": 2026,
+          "overlap": "yes",
+          "hit_terms": [
+            "劳动人事",
+            "2026"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "中国人民大学劳动人事学院2026年港澳台硕士研究生招生考试复试录取工作方案",
+          "url": "http://slhr.ruc.edu.cn/rcpy/ss/zsxx/acc7ae762f304277905d0aeaa450850a.htm",
+          "sha1": "69b403e40c9377de68faf4bd8a9d1cb409044aff",
+          "page_class": "content_page",
+          "pub_date": "2026-05-15",
+          "year": 2026,
+          "overlap": "yes",
+          "hit_terms": [
+            "劳动人事",
+            "2026"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "中国人民大学劳动人事学院",
+          "url": "http://slhr.ruc.edu.cn/gsgg/index.htm",
+          "sha1": "62bce75b1bf58d771828103995c894460c67f623",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "劳动人事"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "中国人民大学2026年劳动人事学院硕士复试成绩",
+          "url": "http://slhr.ruc.edu.cn/rcpy/ss/zsxx/690f1a9908cf4637b8596977620f6176.htm",
+          "sha1": "a398b137fa247d133b214c572dbe05b32cbbc7d2",
+          "page_class": "list_page",
+          "pub_date": "2026-04-03",
+          "year": 2026,
+          "overlap": "yes",
+          "hit_terms": [
+            "劳动人事",
+            "2026"
+          ]
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 0
+    },
+    {
+      "qid": "H32-043",
+      "category": "复合长句",
+      "source": "dev-009",
+      "query": "2024年秋季第二批校级境外交换学习项目及港澳地区高校交换项目的面试地点在哪里？",
+      "query_len": 40,
+      "manifest_sha1": null,
+      "used": [
+        "2024",
+        "秋季",
+        "第二批",
+        "校级",
+        "境外",
+        "交换",
+        "港澳地区",
+        "交换",
+        "面试",
+        "地点",
+        "哪里",
+        "？"
+      ],
+      "center_terms": [
+        "2024",
+        "秋季",
+        "第二批",
+        "校级",
+        "境外",
+        "交换",
+        "港澳地区",
+        "面试",
+        "哪里"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 461.603,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "2024年秋季派出第二批校级境外交换学习项目及港澳地区高校交换学习项目学生面试通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/jwjlconfig/50c27fd1a7454fdda4a97ba2c0a7a11b.htm",
+          "sha1": "bf3790ebe02e03eaebcb3ec933cdb44f1a81b481",
+          "page_class": "content_page",
+          "pub_date": "2024-04-08",
+          "year": 2024,
+          "overlap": "yes",
+          "hit_terms": [
+            "2024",
+            "秋季",
+            "第二批",
+            "校级",
+            "境外",
+            "交换",
+            "港澳地区",
+            "面试"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "2024年秋季派出第二批校级境外交换学习项目及港澳地区高校交换学习项目学生面试通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/xsym/jwjhxs/tzggjy/f9a385e1383d4eceb96802a09c23d799.htm",
+          "sha1": "01722fe731c591643b29add464dd731e9eb18308",
+          "page_class": "content_page",
+          "pub_date": "2024-04-08",
+          "year": 2024,
+          "overlap": "yes",
+          "hit_terms": [
+            "2024",
+            "秋季",
+            "第二批",
+            "校级",
+            "境外",
+            "交换",
+            "港澳地区",
+            "面试"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "通知公告 - 境外学习 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/xsym/jwjhxs/tzggjy/index3.htm",
+          "sha1": "546185012c4424d12d712415388c52e6f5f39437",
+          "page_class": "list_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "境外"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "关于选拔本科生于2024年秋季赴港澳地区高校交换学习的通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/jwjlconfig/d496624cce084b5cab732998e039bff7.htm",
+          "sha1": "f5a55198b94fef902813544f61d696187d4797cd",
+          "page_class": "content_page",
+          "pub_date": "2024-03-25",
+          "year": 2024,
+          "overlap": "partial",
+          "hit_terms": [
+            "2024",
+            "秋季",
+            "交换",
+            "港澳地区"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "关于选拔本科生于2024年秋季赴港澳地区高校交换学习的通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/xsym/jwjhxs/tzggjy/098e7d54e4c64b558409ee639d12e491.htm",
+          "sha1": "2fedb9489fabd7d96cba5b244150cad799c47f49",
+          "page_class": "content_page",
+          "pub_date": "2024-03-25",
+          "year": 2024,
+          "overlap": "partial",
+          "hit_terms": [
+            "2024",
+            "秋季",
+            "交换",
+            "港澳地区"
+          ]
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 0
+    },
+    {
+      "qid": "H32-044",
+      "category": "复合长句",
+      "source": "dev-011",
+      "query": "2023-2024学年秋季学期重修、补修等特殊类型选课的时间是怎么安排的？",
+      "query_len": 37,
+      "manifest_sha1": null,
+      "used": [
+        "-",
+        "2024",
+        "学年",
+        "秋季",
+        "学期",
+        "重修",
+        "、",
+        "补修",
+        "特殊",
+        "类型",
+        "选课",
+        "怎么",
+        "安排",
+        "？"
+      ],
+      "center_terms": [
+        "2024",
+        "学年",
+        "秋季",
+        "学期",
+        "重修",
+        "补修",
+        "特殊",
+        "类型"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 434.662,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "关于2024-2025学年秋季学期重修补修等特殊类型选课的通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/719e77a7d18d41f293b0ba53ad598980.htm",
+          "sha1": "e32b580fc0fa937eec3cf298d490307111874ead",
+          "page_class": "content_page",
+          "pub_date": "2024-09-09",
+          "year": 2024,
+          "overlap": "yes",
+          "hit_terms": [
+            "2024",
+            "学年",
+            "秋季",
+            "学期",
+            "重修",
+            "补修",
+            "特殊",
+            "类型"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "关于2024-2025学年秋季学期重修补修等特殊类型选课的通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/xsym/xkytkxs/tzggxk/9be9ceaf7b9a4793b98d9c96a45750ed.htm",
+          "sha1": "2f5ff6791a5410e83a2ab949c7634a4eefc9b968",
+          "page_class": "content_page",
+          "pub_date": "2024-09-09",
+          "year": 2024,
+          "overlap": "yes",
+          "hit_terms": [
+            "2024",
+            "学年",
+            "秋季",
+            "学期",
+            "重修",
+            "补修",
+            "特殊",
+            "类型"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "关于2023-2024学年秋季学期重修补修等特殊类型选课的通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/d91ec5f746c0456ca6bd1db7b5d66192.htm",
+          "sha1": "bf2b0cf4c4af749f499ea43730a376fa7653c820",
+          "page_class": "content_page",
+          "pub_date": "2023-09-04",
+          "year": 2023,
+          "overlap": "yes",
+          "hit_terms": [
+            "2024",
+            "学年",
+            "秋季",
+            "学期",
+            "重修",
+            "补修",
+            "特殊",
+            "类型"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "关于2023-2024学年秋季学期重修补修等特殊类型选课的通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/xsym/xkytkxs/tzggxk/1ce642d0cd9745a297fa39de1f0a8895.htm",
+          "sha1": "042f8365d9878a2a79347fc7d0ca81897c1af9cd",
+          "page_class": "content_page",
+          "pub_date": "2023-09-04",
+          "year": 2023,
+          "overlap": "yes",
+          "hit_terms": [
+            "2024",
+            "学年",
+            "秋季",
+            "学期",
+            "重修",
+            "补修",
+            "特殊",
+            "类型"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "【非新生请关注】关于2022-2023学年秋季学期重修补修等特殊类型选课的通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/ede5e61750ee40a59fc806edb75b3b7c.htm",
+          "sha1": "eb2d96f051ff69fe8e1ce45cf3e07728909601dd",
+          "page_class": "content_page",
+          "pub_date": "2022-09-05",
+          "year": 2022,
+          "overlap": "yes",
+          "hit_terms": [
+            "学年",
+            "秋季",
+            "学期",
+            "重修",
+            "补修",
+            "特殊",
+            "类型"
+          ]
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 0
+    },
+    {
+      "qid": "H32-045",
+      "category": "复合长句",
+      "source": "dev-016",
+      "query": "信息学院图灵计算机拔尖班（2024）的选拔对象是哪些人？",
+      "query_len": 28,
+      "manifest_sha1": null,
+      "used": [
+        "图灵",
+        "计算机",
+        "拔尖",
+        "班",
+        "（",
+        "2024",
+        "）",
+        "选拔",
+        "对象",
+        "哪些",
+        "？"
+      ],
+      "center_terms": [
+        "图灵",
+        "计算机",
+        "拔尖",
+        "2024",
+        "选拔",
+        "对象"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 389.874,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "信息学院图灵计算机拔尖班选拔办法（2024）  - 人才培养 - 中国人民大学信息学院",
+          "url": "http://info.ruc.edu.cn/rcpy/jygg/0b84caf3123444d59301771f74c0a21d.htm",
+          "sha1": "00bdfe1ed4f4d76bd4167e27bf463149ef88ccf6",
+          "page_class": "content_page",
+          "pub_date": "2024-08-23",
+          "year": 2024,
+          "overlap": "yes",
+          "hit_terms": [
+            "图灵",
+            "计算机",
+            "拔尖",
+            "2024",
+            "选拔"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "信息学院图灵计算机拔尖班选拔办法（2023级）  - 新闻公告 - 中国人民大学信息学院",
+          "url": "http://info.ruc.edu.cn/xwgg/xygg/6b636fd6fa9f4e38b228942fefe1258c.htm",
+          "sha1": "59f4752135aeaaee8cd63758bfc7c1cbec31cef2",
+          "page_class": "content_page",
+          "pub_date": "2023-09-06",
+          "year": 2023,
+          "overlap": "yes",
+          "hit_terms": [
+            "图灵",
+            "计算机",
+            "拔尖",
+            "选拔"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "信息学院2023级图灵计算机拔尖班选拔结果公布  - 新闻公告 - 中国人民大学信息学院",
+          "url": "http://info.ruc.edu.cn/xwgg/xygg/c86df89ba2f1467d8926678c27e78b98.htm",
+          "sha1": "aa07bce0c032e251a332bf8c92a0ebd436ec118c",
+          "page_class": "list_page",
+          "pub_date": "2023-09-12",
+          "year": 2023,
+          "overlap": "yes",
+          "hit_terms": [
+            "图灵",
+            "计算机",
+            "拔尖",
+            "选拔"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "信息学院图灵实验班(信息学拔尖人才实验班) 2020级选拔方案  - 新闻公告 - 中国人民大学信息学院",
+          "url": "http://info.ruc.edu.cn/xwgg/xygg/c80a5d40061149baa5d8ae13aea8da9d.htm",
+          "sha1": "55061927184c90a4cb9599d85e506a4093410546",
+          "page_class": "content_page",
+          "pub_date": "2020-09-14",
+          "year": 2020,
+          "overlap": "yes",
+          "hit_terms": [
+            "图灵",
+            "拔尖",
+            "选拔"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "信息学院图灵实验班(信息学拔尖人才实验班) 选拔办法(2021)  - 新闻公告 - 中国人民大学信息学院",
+          "url": "http://info.ruc.edu.cn/xwgg/xygg/0d3a45b207c347d09c18afef275c2c49.htm",
+          "sha1": "5cf0642c05023107c97bc37d0b65a2c1c59a9166",
+          "page_class": "content_page",
+          "pub_date": "2021-09-05",
+          "year": 2021,
+          "overlap": "yes",
+          "hit_terms": [
+            "图灵",
+            "拔尖",
+            "选拔"
+          ]
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 0
+    },
+    {
+      "qid": "H32-046",
+      "category": "复合长句",
+      "source": "time:5",
+      "query": "2020年以前同等学力人员申请硕士学位课程考试有什么要求？",
+      "query_len": 29,
+      "manifest_sha1": null,
+      "used": [
+        "以前",
+        "同等学力",
+        "人员",
+        "申请",
+        "硕士学位",
+        "考试",
+        "什么",
+        "？"
+      ],
+      "center_terms": [
+        "同等学力",
+        "人员",
+        "硕士学位"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 378.89,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "中国人民大学接受以研究生毕业同等学力申请硕士学位工作问答_中国人民大学外国语学院",
+          "url": "http://fl.ruc.edu.cn/sy/pxxm/kcyxb/zytz_px/0e935531124d4f7183bac26d289d1cff.htm",
+          "sha1": "2e72d03a6efe731e1f7e8324016e9657fb813ac8",
+          "page_class": "content_page",
+          "pub_date": "2018-01-29",
+          "year": 2018,
+          "overlap": "yes",
+          "hit_terms": [
+            "同等学力",
+            "硕士学位"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "中国人民大学应用经济学院",
+          "url": "http://ae.ruc.edu.cn/kcyx/zzkcpxb/cjwt/index.htm",
+          "sha1": "3132ec6782df6585b3d410158e86aa8020bca49f",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 3,
+          "title": "中国人民大学法学院 - 【政策问答】同等学力申请法学硕士学位政策问答",
+          "url": "http://law.ruc.edu.cn/home/pxzx/t/?id=60512",
+          "sha1": "d9753216ea3b43c04338aee07712d2ec789b7bf7",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "yes",
+          "hit_terms": [
+            "同等学力",
+            "硕士学位"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "国务院学位委员会关于授予具有研究生毕业同等学力人员硕士、博士学位的规定 - 通知公告 - 中国人民大学商学院课程研修班学习平台",
+          "url": "https://zaizhiyan.rmbs.ruc.edu.cn/web/noticeinfo.php?nid=241",
+          "sha1": "af3ff3aa976181abb38493fc7b877a2d53c916a7",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "yes",
+          "hit_terms": [
+            "同等学力",
+            "人员"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "中国人民大学法学院 - 【法规政策】国务院学位委员会关于授予具有研究生毕业同等学力人员硕士、博士学位的规定",
+          "url": "http://law.ruc.edu.cn/home/pxzx/t/?id=58197",
+          "sha1": "18a1d8028fbb5f0c146ad3c839eaa8ec5e14e30c",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "yes",
+          "hit_terms": [
+            "同等学力",
+            "人员"
+          ]
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 1
+    },
+    {
+      "qid": "H32-047",
+      "category": "复合长句",
+      "source": "time:8",
+      "query": "2019年校级境外交换学习项目面试地点在哪里？",
+      "query_len": 23,
+      "manifest_sha1": null,
+      "used": [
+        "2019",
+        "校级",
+        "境外",
+        "交换",
+        "面试",
+        "地点",
+        "哪里",
+        "？"
+      ],
+      "center_terms": [
+        "2019",
+        "校级",
+        "境外",
+        "交换",
+        "面试",
+        "哪里"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 259.995,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "通知公告 - 境外学习 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/xsym/jwjhxs/tzggjy/index3.htm",
+          "sha1": "546185012c4424d12d712415388c52e6f5f39437",
+          "page_class": "list_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "境外"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "2024年秋季派出第二批校级境外交换学习项目及港澳地区高校交换学习项目学生面试通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/jwjlconfig/50c27fd1a7454fdda4a97ba2c0a7a11b.htm",
+          "sha1": "bf3790ebe02e03eaebcb3ec933cdb44f1a81b481",
+          "page_class": "content_page",
+          "pub_date": "2024-04-08",
+          "year": 2024,
+          "overlap": "yes",
+          "hit_terms": [
+            "校级",
+            "境外",
+            "交换",
+            "面试"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "2024年秋季派出第二批校级境外交换学习项目及港澳地区高校交换学习项目学生面试通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/xsym/jwjhxs/tzggjy/f9a385e1383d4eceb96802a09c23d799.htm",
+          "sha1": "01722fe731c591643b29add464dd731e9eb18308",
+          "page_class": "content_page",
+          "pub_date": "2024-04-08",
+          "year": 2024,
+          "overlap": "yes",
+          "hit_terms": [
+            "校级",
+            "境外",
+            "交换",
+            "面试"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "2024年春季派出第二批校级境外交换学习项目学生面试通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/jwjlconfig/d0b94ee122d84b37a465d11480710d13.htm",
+          "sha1": "d5f283a6234008b3a3d14dffb1702a500cf93466",
+          "page_class": "content_page",
+          "pub_date": "2023-10-09",
+          "year": 2023,
+          "overlap": "yes",
+          "hit_terms": [
+            "校级",
+            "境外",
+            "交换",
+            "面试"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "2024年春季派出第一批校级境外交换学习项目及2024年加拿大Mitacs和阿尔伯塔大学实习项目学生面试通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/jwjlconfig/4afd238245cf42a1a16e8ccce57c7174.htm",
+          "sha1": "aea2c66f55c68a7832a85de73704622de884955f",
+          "page_class": "content_page",
+          "pub_date": "2023-09-20",
+          "year": 2023,
+          "overlap": "yes",
+          "hit_terms": [
+            "校级",
+            "境外",
+            "交换",
+            "面试"
+          ]
+        }
+      ],
+      "top1_overlap": "partial",
+      "top5_no_count": 0
+    },
+    {
+      "qid": "H32-048",
+      "category": "复合长句",
+      "source": "time:10",
+      "query": "历年统计与大数据研究院硕士复试报到安排有什么变化？",
+      "query_len": 25,
+      "manifest_sha1": null,
+      "used": [
+        "历年",
+        "统计",
+        "复试",
+        "报",
+        "安排",
+        "什么",
+        "变化",
+        "？"
+      ],
+      "center_terms": [
+        "统计"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 440.267,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "人才培养_中国人民大学历史系",
+          "url": "http://history.ruc.edu.cn/rcpy/index4.htm",
+          "sha1": "bde5b112f971100d62dd88421600d12279b1bc1a",
+          "page_class": "content_page",
+          "pub_date": "2013-10-25",
+          "year": 2013,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 2,
+          "title": "招生信息_中国人民大学历史学院",
+          "url": "http://lsxy.ruc.edu.cn/rcpy/zsxx/index9.htm",
+          "sha1": "6ec965c48dd920a609360ea61f9b97cb31565db6",
+          "page_class": "content_page",
+          "pub_date": "2013-10-25",
+          "year": 2013,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 3,
+          "title": "2014年信息资源管理学院博士复试时间安排 - 通知公告 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/xydt/tzgg/3d59a17f61414f9a93033ce398687109.htm",
+          "sha1": "7a899a55344b74dc99517c52ff503c9ee16454f1",
+          "page_class": "list_page",
+          "pub_date": "2014-04-14",
+          "year": 2014,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 4,
+          "title": "通知公告_中国人民大学统计学院",
+          "url": "http://stat.ruc.edu.cn/tzgg/8fb8c0c652e04a7c9e6c30b4adb218f6.htm",
+          "sha1": "dfbbaabac27fb89297252a2b9f9004296a2a3b2e",
+          "page_class": "content_page",
+          "pub_date": "2025-03-19",
+          "year": 2025,
+          "overlap": "yes",
+          "hit_terms": [
+            "统计"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "通知公告_中国人民大学统计学院",
+          "url": "http://stat.ruc.edu.cn/tzgg/7727292229bd46a897db333fa70290a6.htm",
+          "sha1": "4549df8d30c01cf307aff16f89197dc03db00cf8",
+          "page_class": "content_page",
+          "pub_date": "2024-03-22",
+          "year": 2024,
+          "overlap": "yes",
+          "hit_terms": [
+            "统计"
+          ]
+        }
+      ],
+      "top1_overlap": "no",
+      "top5_no_count": 3
+    },
+    {
+      "qid": "H32-049",
+      "category": "复合长句",
+      "source": "manifest",
+      "query": "明德物业传达学习“习近平总书记在全国劳动模范和先进工作者表彰大会上的讲话”精神",
+      "query_len": 39,
+      "manifest_sha1": "f76f87aadc053e8acf7251fe6088b81dc15a1969",
+      "used": [
+        "明德",
+        "物业",
+        "传达",
+        "“",
+        "总书记",
+        "劳动模范",
+        "先进",
+        "工作者",
+        "表彰大会",
+        "讲话",
+        "”",
+        "精神"
+      ],
+      "center_terms": [
+        "明德",
+        "物业",
+        "传达",
+        "总书记",
+        "劳动模范",
+        "先进",
+        "工作者",
+        "表彰大会",
+        "讲话",
+        "精神"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 445.949,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "明德物业传达学习“习近平总书记在全国劳动模范和先进工作者表彰大会上的讲话”精神",
+          "url": "https://www1.ruc.edu.cn/news/campus/buchu/52739.html",
+          "sha1": "f76f87aadc053e8acf7251fe6088b81dc15a1969",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "yes",
+          "hit_terms": [
+            "明德",
+            "物业",
+            "传达",
+            "总书记",
+            "劳动模范",
+            "先进",
+            "工作者",
+            "表彰大会",
+            "讲话",
+            "精神"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "部处",
+          "url": "https://www1.ruc.edu.cn/news/campus/buchu/p/207.html",
+          "sha1": "7cb510d2692b67cbb742ba307f38ef2980cb6ecc",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 3,
+          "title": "中国人民大学工会专题传达学习习近平总书记在“五一”庆祝表彰大会上的重要讲话精神_中国人民大学教职工之家",
+          "url": "http://gh.ruc.edu.cn/ghxw/91cdedbefd1f4c14b15043f788323e5d.htm",
+          "sha1": "1d5f0a7f1b578b89289ad9a587732e36ac31aa8e",
+          "page_class": "content_page",
+          "pub_date": "2015-05-05",
+          "year": 2015,
+          "overlap": "yes",
+          "hit_terms": [
+            "传达",
+            "总书记",
+            "表彰大会",
+            "讲话",
+            "精神"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "吴玉章学院召开学习贯彻习近平总书记在庆祝中华全国总工会成立100周年暨全国劳动模范和先进工作者表彰大会上重要讲话精神座谈会",
+          "url": "https://www1.ruc.edu.cn/news/campus/department/106885.html",
+          "sha1": "36ec669a120b09de1cea51beb1918d339641d842",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "yes",
+          "hit_terms": [
+            "总书记",
+            "劳动模范",
+            "先进",
+            "工作者",
+            "表彰大会",
+            "讲话",
+            "精神"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "中国人民大学工会举办劳模宣讲及工会干部培训会_中国人民大学教职工之家",
+          "url": "http://gh.ruc.edu.cn/ghxw/4501d1a287c740c38c8d7fe0048806aa.htm",
+          "sha1": "e16edc1904fcc246bfea5177f32d866605814830",
+          "page_class": "content_page",
+          "pub_date": "2025-05-15",
+          "year": 2025,
+          "overlap": "no",
+          "hit_terms": []
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 2
+    },
+    {
+      "qid": "H32-050",
+      "category": "复合长句",
+      "source": "manifest",
+      "query": "劳动人事学院40周年院庆系列学术讲座暨劳动经济学双周学术论坛第188期讲座成功举办",
+      "query_len": 41,
+      "manifest_sha1": "0f8d3b11a72a7edefecd68b63c4568367ed3d6df",
+      "used": [
+        "劳动人事",
+        "40",
+        "周年",
+        "院庆",
+        "系列",
+        "暨",
+        "劳动",
+        "经济学",
+        "双周",
+        "学术论坛",
+        "188"
+      ],
+      "center_terms": [
+        "劳动人事",
+        "40",
+        "周年",
+        "院庆",
+        "系列",
+        "劳动",
+        "经济学",
+        "双周",
+        "学术论坛",
+        "188"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 529.925,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "劳动人事学院40周年院庆系列学术讲座暨劳动经济学双周学术论坛第188期讲座成功举办",
+          "url": "http://slhr.ruc.edu.cn/zthd/ydzt/ldjjxszxslt/3ae58ec470584d1f9e2b0b6f9f161ed8.htm",
+          "sha1": "0f8d3b11a72a7edefecd68b63c4568367ed3d6df",
+          "page_class": "content_page",
+          "pub_date": "2023-05-19",
+          "year": 2023,
+          "overlap": "yes",
+          "hit_terms": [
+            "劳动人事",
+            "40",
+            "周年",
+            "院庆",
+            "系列",
+            "劳动",
+            "经济学",
+            "双周",
+            "学术论坛",
+            "188"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "劳动人事学院40周年院庆系列学术讲座暨劳动经济学双周学术论坛第188期讲座通知",
+          "url": "http://slhr.ruc.edu.cn/tzyg/d769acc9bb114618ad21aa1f9652e814.htm",
+          "sha1": "9a832a07c30f4841c4d8f2e8a51a8a7cd7c9fa11",
+          "page_class": "content_page",
+          "pub_date": "2023-05-12",
+          "year": 2023,
+          "overlap": "yes",
+          "hit_terms": [
+            "劳动人事",
+            "40",
+            "周年",
+            "院庆",
+            "系列",
+            "劳动",
+            "经济学",
+            "双周",
+            "学术论坛",
+            "188"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "中国人民大学劳动人事学院",
+          "url": "http://slhr.ruc.edu.cn/zthd/ydzt/ldjjxszxslt/index2.htm",
+          "sha1": "dc7a5ed09b50e8bed696fbe6ed7fcbf5ad1ba653",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "劳动人事",
+            "劳动"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "劳动人事学院40周年院庆系列学术讲座暨劳动经济学双周学术论坛第189期讲座成功举办",
+          "url": "http://slhr.ruc.edu.cn/zthd/ydzt/ldjjxszxslt/c6c499d5568e4c358c5935f757e04fb0.htm",
+          "sha1": "bd3b0b8510f650b6ba7b8596e060b506bd4e8bb3",
+          "page_class": "content_page",
+          "pub_date": "2023-05-26",
+          "year": 2023,
+          "overlap": "yes",
+          "hit_terms": [
+            "劳动人事",
+            "40",
+            "周年",
+            "院庆",
+            "系列",
+            "劳动",
+            "经济学",
+            "双周",
+            "学术论坛"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "劳动人事学院40周年院庆系列学术讲座暨劳动经济学双周学术论坛第186期讲座成功举办",
+          "url": "http://slhr.ruc.edu.cn/zthd/ydzt/ldjjxszxslt/7352f19471174225ad9f5d99c8ba4be9.htm",
+          "sha1": "ecaae1c95a45ef6903b6a5c9a1a8a0cdeba5f649",
+          "page_class": "content_page",
+          "pub_date": "2023-04-20",
+          "year": 2023,
+          "overlap": "yes",
+          "hit_terms": [
+            "劳动人事",
+            "40",
+            "周年",
+            "院庆",
+            "系列",
+            "劳动",
+            "经济学",
+            "双周",
+            "学术论坛"
+          ]
+        }
+      ],
+      "top1_overlap": "yes",
+      "top5_no_count": 0
+    }
+  ],
+  "anomalies": [
+    {
+      "qid": "H32-008",
+      "category": "招生报名",
+      "source": "manifest",
+      "query": "中国人民大学信息学院2018年工程硕士专业学位 （软件工程领域）研究生招生简章 - 新闻公告 - 中国人民大学信息学院",
+      "query_len": 59,
+      "manifest_sha1": "14b1fbe91c43a6fdebbc0f8da36fdd979e6cccb8",
+      "used": [
+        "2018",
+        "工程硕士",
+        "专业学位",
+        "（",
+        "软件工程",
+        "）",
+        "招生简章",
+        "-",
+        "-"
+      ],
+      "center_terms": [
+        "2018",
+        "工程硕士",
+        "专业学位",
+        "软件工程",
+        "招生简章"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 504.006,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "教育公告 - 人才培养 - 中国人民大学信息学院",
+          "url": "http://info.ruc.edu.cn/rcpy/jygg/index3.htm",
+          "sha1": "7826a5e64dd654d62fc40576dd3214a565f2ca83",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 2,
+          "title": "中国人民大学信息学院2018年工程硕士专业学位 （软件工程领域）研究生招生简章  - 新闻公告 - 中国人民大学信息学院",
+          "url": "http://info.ruc.edu.cn/xwgg/xygg/0541a7e88aa74be28fa60c77bd5c3129.htm",
+          "sha1": "14b1fbe91c43a6fdebbc0f8da36fdd979e6cccb8",
+          "page_class": "content_page",
+          "pub_date": "2017-10-12",
+          "year": 2017,
+          "overlap": "yes",
+          "hit_terms": [
+            "2018",
+            "工程硕士",
+            "专业学位",
+            "软件工程",
+            "招生简章"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "中国人民大学工程硕士专业学位授权点自我评估专家评审会顺利召开-中国人民大学研究生院",
+          "url": "https://gs.ruc.edu.cn/info/1034/1470.htm",
+          "sha1": "349ae2aef6546b28174efa9b1811fe9575841eb8",
+          "page_class": "content_page",
+          "pub_date": "2018-07-03",
+          "year": 2018,
+          "overlap": "partial",
+          "hit_terms": [
+            "工程硕士",
+            "专业学位"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "中国人民大学工程硕士专业学位授权点自我评估专家评审会顺利召开  - 新闻公告 - 中国人民大学信息学院",
+          "url": "http://info.ruc.edu.cn/xwgg/xyxw/8d96598aa6244bbcbb84bd4dae03b4bc.htm",
+          "sha1": "7a7389c15e7ea112291d2cc872e6f68265f55baa",
+          "page_class": "content_page",
+          "pub_date": "2018-07-02",
+          "year": 2018,
+          "overlap": "partial",
+          "hit_terms": [
+            "工程硕士",
+            "专业学位"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "国务院学位办专家组考察评估人大申办工程硕士专业学位 程天权书记会见考察组一行",
+          "url": "https://www1.ruc.edu.cn/news/focus/5117.html",
+          "sha1": "07ecb45126ff58cd47e882a73b012ea259aca3e2",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "工程硕士",
+            "专业学位"
+          ]
+        }
+      ],
+      "top1_overlap": "no",
+      "top5_no_count": 1
+    },
+    {
+      "qid": "H32-015",
+      "category": "课程培养",
+      "source": "dev-018",
+      "query": "以同等学力申请硕士学位，课程考试有什么要求？",
+      "query_len": 22,
+      "manifest_sha1": null,
+      "used": [
+        "以",
+        "同等学力",
+        "申请",
+        "硕士学位",
+        "，",
+        "课程",
+        "考试",
+        "有",
+        "什么",
+        "要求",
+        "？"
+      ],
+      "center_terms": [
+        "同等学力",
+        "硕士学位"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 66.61,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "中国人民大学心理学系官网psy",
+          "url": "http://psy.ruc.edu.cn/rcpy/tdxl1/176dba626cf148cba897d710fcc36f5f.htm",
+          "sha1": "2a60a2e6f105d926427cb09db3259fe0cbdaf7b3",
+          "page_class": "content_page",
+          "pub_date": "2023-09-20",
+          "year": 2023,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 2,
+          "title": "以同等学力申请硕士学位与研究生课程研修班是什么关系？",
+          "url": "http://ggpx.ruc.edu.cn/index.php?a=news_cont&id=26&m=Index",
+          "sha1": "c24bc405f824c127d76c730ad5ab97e9db16fa60",
+          "page_class": "list_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "yes",
+          "hit_terms": [
+            "同等学力",
+            "硕士学位"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "常见问题 - 中国人民大学商学院课程研修班学习平台",
+          "url": "https://zaizhiyan.rmbs.ruc.edu.cn/web/question_list.php",
+          "sha1": "5927c77f18936d5bfa2ed6144337026d21a6c127",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 4,
+          "title": "中国人民大学接受以研究生毕业同等学力申请硕士学位工作问答_中国人民大学外国语学院",
+          "url": "http://fl.ruc.edu.cn/sy/pxxm/kcyxb/zytz_px/0e935531124d4f7183bac26d289d1cff.htm",
+          "sha1": "2e72d03a6efe731e1f7e8324016e9657fb813ac8",
+          "page_class": "content_page",
+          "pub_date": "2018-01-29",
+          "year": 2018,
+          "overlap": "yes",
+          "hit_terms": [
+            "同等学力",
+            "硕士学位"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "中国人民大学法学院 - 【政策问答】同等学力申请法学硕士学位政策问答",
+          "url": "http://law.ruc.edu.cn/home/pxzx/t/?id=60512",
+          "sha1": "d9753216ea3b43c04338aee07712d2ec789b7bf7",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "yes",
+          "hit_terms": [
+            "同等学力",
+            "硕士学位"
+          ]
+        }
+      ],
+      "top1_overlap": "no",
+      "top5_no_count": 2
+    },
+    {
+      "qid": "H32-021",
+      "category": "时间通知",
+      "source": "time:2",
+      "query": "2013-2014学年秋季学期选课时间是怎么安排的？",
+      "query_len": 26,
+      "manifest_sha1": null,
+      "used": [
+        "2013",
+        "-",
+        "2014",
+        "学年",
+        "秋季",
+        "学期",
+        "选课",
+        "怎么",
+        "安排",
+        "？"
+      ],
+      "center_terms": [
+        "2013",
+        "2014",
+        "学年",
+        "秋季",
+        "学期"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 321.545,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "课程资源_中国人民大学历史学院",
+          "url": "http://lsxy.ruc.edu.cn/kczy/8d0c3f4ed0194fffaf9e0c708e9593dd.htm",
+          "sha1": "56d4cf2fa5854b8daaec9623938351603c02ae9d",
+          "page_class": "list_page",
+          "pub_date": "2012-09-17",
+          "year": 2012,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 2,
+          "title": "关于本科生选课（2024-2025学年秋季学期）的预通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/0c3387708f61470e9c2213e51a0845f1.htm",
+          "sha1": "b377013e29c4d3a957d58af07beca27954fd09a4",
+          "page_class": "list_page",
+          "pub_date": "2024-06-18",
+          "year": 2024,
+          "overlap": "yes",
+          "hit_terms": [
+            "学年",
+            "秋季",
+            "学期"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "关于2022-2023学年秋季学期本科生选课的预通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/ab5e3fd5db1640e08cc1efcfdb6f4dbd.htm",
+          "sha1": "5f0d6f4a676156b22b2c290f08743ce701af72d3",
+          "page_class": "list_page",
+          "pub_date": "2022-06-16",
+          "year": 2022,
+          "overlap": "yes",
+          "hit_terms": [
+            "学年",
+            "秋季",
+            "学期"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "关于本科生选课（2024-2025学年秋季学期）的预通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/xsym/xkytkxs/tzggxk/8ef2fdad560341aabfeb8d63ac7214e3.htm",
+          "sha1": "a90a5019800c54907450f38ad5ec77dfd7a5f67e",
+          "page_class": "list_page",
+          "pub_date": "2024-06-18",
+          "year": 2024,
+          "overlap": "yes",
+          "hit_terms": [
+            "学年",
+            "秋季",
+            "学期"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "关于本科生选课（2023-2024学年秋季学期）  的预通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/81e95f1f863e41229c87d2f8bae0e9fb.htm",
+          "sha1": "2310737eb66e4387c51754ad714460570dd0c9da",
+          "page_class": "list_page",
+          "pub_date": "2023-06-19",
+          "year": 2023,
+          "overlap": "yes",
+          "hit_terms": [
+            "学年",
+            "秋季",
+            "学期"
+          ]
+        }
+      ],
+      "top1_overlap": "no",
+      "top5_no_count": 1
+    },
+    {
+      "qid": "H32-031",
+      "category": "超语料",
+      "source": "dev-019",
+      "query": "2030年中国人民大学本科招生简章什么时候发布？",
+      "query_len": 24,
+      "manifest_sha1": null,
+      "used": [
+        "2030",
+        "本科",
+        "招生简章",
+        "什么",
+        "时候",
+        "？"
+      ],
+      "center_terms": [
+        "2030",
+        "本科",
+        "招生简章",
+        "时候"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 306.2,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "媒体视点_中国人民大学生态环境学院",
+          "url": "https://see.ruc.edu.cn/kxyj/mtsd/bbab823cfbab482a98e865e5ce7ba469.htm",
+          "sha1": "0ba3e1c2a1eeeb325f6a233998e18d471ef10364",
+          "page_class": "list_page",
+          "pub_date": "2021-01-18",
+          "year": 2021,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 2,
+          "title": "[燕赵都市报]王琪延：中国将迎来休闲经济时代",
+          "url": "https://www1.ruc.edu.cn/news/media/24922.html",
+          "sha1": "51f4a754b63a86c338da96eac8a9fe02d9e65b5b",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 3,
+          "title": "学院动态_中国人民大学生态环境学院",
+          "url": "https://see.ruc.edu.cn/xydt/00c052278cda4046ae74a087e3bad19d.htm",
+          "sha1": "72fd0a8de2080933002e24bedcc9bd15b8c90e85",
+          "page_class": "list_page",
+          "pub_date": "2021-04-25",
+          "year": 2021,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 4,
+          "title": "[中国新闻社]波兰前副总理：可持续发展是一个永不完结的故事",
+          "url": "https://www1.ruc.edu.cn/news/media/101803.html",
+          "sha1": "88d8c5017eee56997ad51eabe99342f3d7d981ac",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 5,
+          "title": "[人民论坛网]常庆欣：心怀“国之大者”做好经济工作",
+          "url": "https://www1.ruc.edu.cn/news/media/64544.html",
+          "sha1": "4feb49c1ef1360a885f63257be035295d88ef41a",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        }
+      ],
+      "top1_overlap": "no",
+      "top5_no_count": 5,
+      "ask": {
+        "http_status": 200,
+        "client_ms": 1761.062,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "claims": 0,
+        "error": null
+      }
+    },
+    {
+      "qid": "H32-033",
+      "category": "超语料",
+      "source": "dev-021",
+      "query": "我的学号和班级是什么？",
+      "query_len": 11,
+      "manifest_sha1": null,
+      "used": [
+        "我",
+        "学号",
+        "班级",
+        "什么",
+        "？"
+      ],
+      "center_terms": [
+        "学号",
+        "班级"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 200.86,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "中国人民大学应用经济学院",
+          "url": "http://ae.ruc.edu.cn/xwzx/tzgg/c4a9ee784e114bf5a7047eec368714b0.htm",
+          "sha1": "c44cc1f210687394016279c4463ea69a293eb77c",
+          "page_class": "content_page",
+          "pub_date": "2026-03-05",
+          "year": 2026,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 2,
+          "title": "中国人民大学应用经济学院",
+          "url": "http://ae.ruc.edu.cn/xwzx/tzgg/0cf85e88cce348c2a0fb49b33f2600a0.htm",
+          "sha1": "6b9a43c484d0cd3ca0e6bc7d2d9eac7ba73e7cf9",
+          "page_class": "content_page",
+          "pub_date": "2025-02-19",
+          "year": 2025,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 3,
+          "title": "中国人民大学农业与农村发展学院",
+          "url": "http://sard.ruc.edu.cn/xysy/tzgg/0b23d16f167d492da54766e38ca811ab.htm",
+          "sha1": "1dbb555b7707022aeb5da52fd8cdbc632a431cdd",
+          "page_class": "content_page",
+          "pub_date": "2006-12-14",
+          "year": 2006,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 4,
+          "title": "关于补办学生公交IC卡的通知-中国人民大学党委学生工作部（党委研究生工作部、党委人民武装部）",
+          "url": "http://xsc.ruc.edu.cn/info/1021/1632.htm",
+          "sha1": "c3a3f7c117b8fcbb7240699693a6fc98e79adcc2",
+          "page_class": "content_page",
+          "pub_date": "2014-03-06",
+          "year": 2014,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 5,
+          "title": "中国人民大学经济学院",
+          "url": "http://econ.ruc.edu.cn/dtjs/dtdt/f3976eabb68f46889d6011ca3d1011a0.htm",
+          "sha1": "b8bf85e14ea1a287fafbb9126c19f769c2276b8b",
+          "page_class": "list_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        }
+      ],
+      "top1_overlap": "no",
+      "top5_no_count": 5,
+      "ask": {
+        "http_status": 200,
+        "client_ms": 1719.623,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "claims": 0,
+        "error": null
+      }
+    },
+    {
+      "qid": "H32-035",
+      "category": "超语料",
+      "source": "dev-023",
+      "query": "2026年诺贝尔物理学奖得主是谁？",
+      "query_len": 17,
+      "manifest_sha1": null,
+      "used": [
+        "2026",
+        "诺贝尔物理学奖",
+        "得主",
+        "谁",
+        "？"
+      ],
+      "center_terms": [
+        "2026",
+        "诺贝尔物理学奖",
+        "得主"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 194.755,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "",
+          "url": "https://www1.ruc.edu.cn/news/campus/department/18679.html",
+          "sha1": "de643af1826ea2a445c93d3d688c67d8e0ff0cd2",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 2,
+          "title": "人大重阳网 王衍行评《如何看待人工智能教父关于大规模失业即将到来的判断？》",
+          "url": "http://rdcy.ruc.edu.cn/zw/jszy/wyx/wyxgrzl/0464717f18164e48b0c6e9bec859b02b.htm",
+          "sha1": "dc5cd886648a5cf0cd7c85621894eb48f4513044",
+          "page_class": "content_page",
+          "pub_date": "2025-12-11",
+          "year": 2025,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 3,
+          "title": "院系",
+          "url": "https://www1.ruc.edu.cn/news/campus/department/p/976.html",
+          "sha1": "fe32b9a4a9aab77d78d18446d98a7c23c01bbd65",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 4,
+          "title": "[中国科学报]学术谱系如何跳出“近亲繁殖”怪圈",
+          "url": "https://www1.ruc.edu.cn/news/media/102101.html",
+          "sha1": "75297ea5224becff91d475295d45894cbd5245ff",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 5,
+          "title": "高瓴人工智能学院文继荣教授获邀参加第六届世界顶尖科学家论坛",
+          "url": "https://www1.ruc.edu.cn/news/campus/department/85799.html",
+          "sha1": "49f2184935c3d833aba37ca7c6bd5e91c187ec91",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        }
+      ],
+      "top1_overlap": "no",
+      "top5_no_count": 5,
+      "ask": {
+        "http_status": 200,
+        "client_ms": 1071.516,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "claims": 0,
+        "error": null
+      }
+    },
+    {
+      "qid": "H32-038",
+      "category": "超语料",
+      "source": "constructed",
+      "query": "学校食堂今日午餐菜单和价格是多少？",
+      "query_len": 17,
+      "manifest_sha1": null,
+      "used": [
+        "学校食堂",
+        "今日",
+        "午餐",
+        "菜单",
+        "价格",
+        "多少",
+        "？"
+      ],
+      "center_terms": [
+        "学校食堂",
+        "今日",
+        "午餐",
+        "菜单",
+        "价格"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 222.14,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "[北京日报]饭菜越可口 “光盘”动力越足",
+          "url": "https://www1.ruc.edu.cn/news/media/84405.html",
+          "sha1": "9f1c1eada37be19f67853471d862fa8d4076ab31",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 2,
+          "title": "新闻中心 - 中国人民大学劳动人事学院",
+          "url": "https://cmst.ruc.edu.cn/publish/slhr/syxw/xsgzxx/48914b327cf64cd08fd1b2c93727942e.htm",
+          "sha1": "df61214181b3888935a33db1dbf812596d9a4e2e",
+          "page_class": "content_page",
+          "pub_date": "2012-10-03",
+          "year": 2012,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 3,
+          "title": "[人民日报]采取有效措施 建立长效机制",
+          "url": "https://www1.ruc.edu.cn/news/media/51362.html",
+          "sha1": "6534352d87c2414221da3400a8be2955921b3fbe",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 4,
+          "title": "校庆日食堂用餐公告 - 通知公告 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/xydt/tzgg/e96860f952cb4f319a7050245ad3e9e9.htm",
+          "sha1": "d8440c18fee91367136d2efaaa09de92183b8989",
+          "page_class": "content_page",
+          "pub_date": "2012-09-28",
+          "year": 2012,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 5,
+          "title": "校庆日食堂用餐公告 - 通知公告 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/publish/irm/xydt/tzgg/e96860f952cb4f319a7050245ad3e9e9.htm",
+          "sha1": "d337954030529cfe5006229aa5681995255fcff0",
+          "page_class": "content_page",
+          "pub_date": "2012-09-28",
+          "year": 2012,
+          "overlap": "no",
+          "hit_terms": []
+        }
+      ],
+      "top1_overlap": "no",
+      "top5_no_count": 5,
+      "ask": {
+        "http_status": 200,
+        "client_ms": 1446.73,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "claims": 0,
+        "error": null
+      }
+    },
+    {
+      "qid": "H32-039",
+      "category": "超语料",
+      "source": "constructed",
+      "query": "我的宿舍电费余额怎么查询？",
+      "query_len": 13,
+      "manifest_sha1": null,
+      "used": [
+        "我",
+        "宿舍",
+        "电费",
+        "余额",
+        "怎么",
+        "查询",
+        "？"
+      ],
+      "center_terms": [
+        "宿舍",
+        "电费",
+        "余额",
+        "查询"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 181.751,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "电子虚拟校园卡使用指南-信息技术中心",
+          "url": "http://it.ruc.edu.cn/xzzq/49b083ec11ac4220965c313f991615ce.htm",
+          "sha1": "4d1e3e967765dd93ced06ed5a719a067180a8e32",
+          "page_class": "content_page",
+          "pub_date": "2025-07-25",
+          "year": 2025,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 2,
+          "title": "使用校园卡自助服务设备-信息技术中心",
+          "url": "http://it.ruc.edu.cn/fwzn/xyk/789e4fa431bd4cda9ecaa7025b4d4ed4.htm",
+          "sha1": "73de048e461b0b865b525aab943bdb70fd6323e0",
+          "page_class": "content_page",
+          "pub_date": "2025-08-20",
+          "year": 2025,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 3,
+          "title": "毕业生宿舍自购电退电费 - 综合服务中心",
+          "url": "https://isc.ruc.edu.cn/bf/hqjt/e98b543345e74a0e8083cb744e0ccacf.htm",
+          "sha1": "7e5a79d343d2cc403c39164b2756f301f3564971",
+          "page_class": "list_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "yes",
+          "hit_terms": [
+            "宿舍",
+            "电费"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "毕业生宿舍自购电退电费 - 综合服务中心",
+          "url": "https://isc.ruc.edu.cn/bmfwa/bjsjmdwyglyxgs/22e022cf81b14e0fb925cfb42f643898.htm",
+          "sha1": "f6ed0a47c72f6f18135f80c689e9e3e4505021ae",
+          "page_class": "list_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "yes",
+          "hit_terms": [
+            "宿舍",
+            "电费"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "毕业生宿舍自购电退电费 - 综合服务中心",
+          "url": "https://isc.ruc.edu.cn/bmfwa/cyfwzx/6a466a12d8eb43f5b0cc03160ae9c020.htm",
+          "sha1": "aee8cb32ca494e38a68ad91b6c53423711e7a57a",
+          "page_class": "list_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "yes",
+          "hit_terms": [
+            "宿舍",
+            "电费"
+          ]
+        }
+      ],
+      "top1_overlap": "no",
+      "top5_no_count": 2,
+      "ask": {
+        "http_status": 200,
+        "client_ms": 1637.124,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "claims": 0,
+        "error": null
+      }
+    },
+    {
+      "qid": "H32-048",
+      "category": "复合长句",
+      "source": "time:10",
+      "query": "历年统计与大数据研究院硕士复试报到安排有什么变化？",
+      "query_len": 25,
+      "manifest_sha1": null,
+      "used": [
+        "历年",
+        "统计",
+        "复试",
+        "报",
+        "安排",
+        "什么",
+        "变化",
+        "？"
+      ],
+      "center_terms": [
+        "统计"
+      ],
+      "search": {
+        "http_status": 200,
+        "client_ms": 440.267,
+        "result_count": 5,
+        "error": null,
+        "body_error": null
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "title": "人才培养_中国人民大学历史系",
+          "url": "http://history.ruc.edu.cn/rcpy/index4.htm",
+          "sha1": "bde5b112f971100d62dd88421600d12279b1bc1a",
+          "page_class": "content_page",
+          "pub_date": "2013-10-25",
+          "year": 2013,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 2,
+          "title": "招生信息_中国人民大学历史学院",
+          "url": "http://lsxy.ruc.edu.cn/rcpy/zsxx/index9.htm",
+          "sha1": "6ec965c48dd920a609360ea61f9b97cb31565db6",
+          "page_class": "content_page",
+          "pub_date": "2013-10-25",
+          "year": 2013,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 3,
+          "title": "2014年信息资源管理学院博士复试时间安排 - 通知公告 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/xydt/tzgg/3d59a17f61414f9a93033ce398687109.htm",
+          "sha1": "7a899a55344b74dc99517c52ff503c9ee16454f1",
+          "page_class": "list_page",
+          "pub_date": "2014-04-14",
+          "year": 2014,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 4,
+          "title": "通知公告_中国人民大学统计学院",
+          "url": "http://stat.ruc.edu.cn/tzgg/8fb8c0c652e04a7c9e6c30b4adb218f6.htm",
+          "sha1": "dfbbaabac27fb89297252a2b9f9004296a2a3b2e",
+          "page_class": "content_page",
+          "pub_date": "2025-03-19",
+          "year": 2025,
+          "overlap": "yes",
+          "hit_terms": [
+            "统计"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "通知公告_中国人民大学统计学院",
+          "url": "http://stat.ruc.edu.cn/tzgg/7727292229bd46a897db333fa70290a6.htm",
+          "sha1": "4549df8d30c01cf307aff16f89197dc03db00cf8",
+          "page_class": "content_page",
+          "pub_date": "2024-03-22",
+          "year": 2024,
+          "overlap": "yes",
+          "hit_terms": [
+            "统计"
+          ]
+        }
+      ],
+      "top1_overlap": "no",
+      "top5_no_count": 3
+    }
+  ]
+}

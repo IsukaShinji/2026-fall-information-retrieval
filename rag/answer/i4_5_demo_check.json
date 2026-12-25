@@ -1,0 +1,48 @@
+{
+  "started_at": "2026-11-30T18:33:38+0800",
+  "finished_at": "2026-11-30T18:33:58+0800",
+  "script": "rag/answer/i4_ui/run_demo.sh",
+  "startup_ms": 4395,
+  "startup_le_10s": true,
+  "stdout": [
+    "演示地址：http://127.0.0.1:8767/",
+    "启动到可访问：4395 ms",
+    "停止：kill 13"
+  ],
+  "queries": {
+    "attachment": "高礼研究院金融科技双学位实验班2024年招生简章",
+    "highlight": "劳动人事学院2026年学术型硕士复试各专业分别什么时候报到？",
+    "progress": "中国人民大学高瓴人工智能学院2022年优秀大学生夏令营的申请条件是什么？"
+  },
+  "responses": {
+    "attachment": {
+      "http_status": 200,
+      "elapsed_ms": 348.978,
+      "result_count": 10,
+      "attachment_pages": [
+        {
+          "sha1": "1a9a70907da3c4cdf8be406d3515f7de1bab2a29",
+          "count": 1,
+          "first_title": "附：2024年中国人民大学高礼研究院金融科技辅修双学位实验班培养方案"
+        }
+      ]
+    },
+    "highlight": {
+      "http_status": 200,
+      "elapsed_ms": 5118.363,
+      "response_status": "refused",
+      "citation_count": 5,
+      "took_ms": 5116.792
+    },
+    "progress": {
+      "http_status": 200,
+      "elapsed_ms": 10071.336,
+      "response_status": "answered",
+      "citation_count": 5,
+      "took_ms": 10069.718
+    }
+  },
+  "all_http_200": true,
+  "attachment_nonempty": true,
+  "pass": true
+}

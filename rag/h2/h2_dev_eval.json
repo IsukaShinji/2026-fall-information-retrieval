@@ -1,0 +1,2140 @@
+{
+  "generated_at_utc": "2026-11-24T10:49:28.539095+00:00",
+  "version": "h2-20261124",
+  "time_as_of": "2026-10-23",
+  "time_factor": 0.8,
+  "time_candidates": 50,
+  "c1_frozen": {
+    "all18": {
+      "n": 18,
+      "hit_any": 14,
+      "hit_all": 11,
+      "mrr": 0.4861
+    },
+    "doc17": {
+      "n": 17,
+      "hit_any": 14,
+      "hit_all": 11,
+      "mrr": 0.5147
+    }
+  },
+  "baseline": {
+    "all18": {
+      "n": 18,
+      "hit_any": 14,
+      "hit_all": 11,
+      "mrr": 0.4861,
+      "fail_qids": [
+        "dev-004",
+        "dev-011",
+        "dev-013",
+        "dev-018"
+      ]
+    },
+    "doc17": {
+      "n": 17,
+      "hit_any": 14,
+      "hit_all": 11,
+      "mrr": 0.5147,
+      "fail_qids": [
+        "dev-004",
+        "dev-011",
+        "dev-013"
+      ]
+    },
+    "c1_hit14": {
+      "n": 14,
+      "hit_any": 14,
+      "hit_all": 11,
+      "mrr": 0.625,
+      "fail_qids": []
+    }
+  },
+  "h2": {
+    "all18": {
+      "n": 18,
+      "hit_any": 14,
+      "hit_all": 11,
+      "mrr": 0.5,
+      "fail_qids": [
+        "dev-004",
+        "dev-011",
+        "dev-013",
+        "dev-018"
+      ]
+    },
+    "doc17": {
+      "n": 17,
+      "hit_any": 14,
+      "hit_all": 11,
+      "mrr": 0.5294,
+      "fail_qids": [
+        "dev-004",
+        "dev-011",
+        "dev-013"
+      ]
+    },
+    "c1_hit14": {
+      "n": 14,
+      "hit_any": 14,
+      "hit_all": 11,
+      "mrr": 0.6429,
+      "fail_qids": []
+    }
+  },
+  "changed_qids": [
+    "dev-002",
+    "dev-003",
+    "dev-004",
+    "dev-005",
+    "dev-007",
+    "dev-009",
+    "dev-011",
+    "dev-015"
+  ],
+  "reordered_qids": [
+    "dev-003",
+    "dev-004"
+  ],
+  "per_query": [
+    {
+      "qid": "dev-001",
+      "query": "中国人民大学艺术学院东方女子学堂招生简章对申请者有哪些条件要求？",
+      "doc_rank": 1,
+      "semantics": "OR",
+      "hits": 176628,
+      "pool": 527,
+      "intent": {
+        "type": "none",
+        "years": [],
+        "recency": false
+      },
+      "time_meta": {
+        "type": "none",
+        "years": [],
+        "recency": false,
+        "docs": 0,
+        "content_docs": 0,
+        "eligible": 0,
+        "title_matched": 0,
+        "in_window": 0,
+        "has_recent": false,
+        "downweighted": 0,
+        "changed": false
+      },
+      "baseline": {
+        "hit_any": true,
+        "hit_all": true,
+        "mrr": 1.0,
+        "top5": [
+          {
+            "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+            "para_id": 40916,
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+            "para_id": 40915,
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+            "para_id": 3050807,
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+            "para_id": 3050805,
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "e2501a34072a017b4e7889afa1e9b30d5843d229",
+            "para_id": 2752882,
+            "pub_date": "2022-09-05",
+            "year": 2022,
+            "validity": "valid"
+          }
+        ]
+      },
+      "h2": {
+        "hit_any": true,
+        "hit_all": true,
+        "mrr": 1.0,
+        "top5": [
+          {
+            "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+            "para_id": 40916,
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+            "para_id": 40915,
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+            "para_id": 3050807,
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+            "para_id": 3050805,
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "e2501a34072a017b4e7889afa1e9b30d5843d229",
+            "para_id": 2752882,
+            "pub_date": "2022-09-05",
+            "year": 2022,
+            "validity": "valid"
+          }
+        ]
+      },
+      "order_changed": false
+    },
+    {
+      "qid": "dev-002",
+      "query": "中国人民大学商学院EMBA 2026年硕士复试的报到和抽签时间是怎么安排的？",
+      "doc_rank": 1,
+      "semantics": "OR",
+      "hits": 190349,
+      "pool": 643,
+      "intent": {
+        "type": "explicit",
+        "years": [
+          2026
+        ],
+        "recency": false
+      },
+      "time_meta": {
+        "type": "explicit",
+        "years": [
+          2026
+        ],
+        "recency": false,
+        "docs": 50,
+        "content_docs": 50,
+        "eligible": 45,
+        "title_matched": 17,
+        "in_window": 37,
+        "has_recent": false,
+        "downweighted": 12,
+        "changed": true
+      },
+      "baseline": {
+        "hit_any": true,
+        "hit_all": true,
+        "mrr": 1.0,
+        "top5": [
+          {
+            "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+            "para_id": 2785481,
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "1b40ab252b0d1c56693075b3042fbe2547ac7808",
+            "para_id": 3779524,
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+            "para_id": 2785484,
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "bce88005a04fbae429e1d5920c75de4b5b78cfa5",
+            "para_id": 3778559,
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "1b40ab252b0d1c56693075b3042fbe2547ac7808",
+            "para_id": 3779526,
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid"
+          }
+        ]
+      },
+      "h2": {
+        "hit_any": true,
+        "hit_all": true,
+        "mrr": 1.0,
+        "top5": [
+          {
+            "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+            "para_id": 2785481,
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "1b40ab252b0d1c56693075b3042fbe2547ac7808",
+            "para_id": 3779524,
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+            "para_id": 2785484,
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "bce88005a04fbae429e1d5920c75de4b5b78cfa5",
+            "para_id": 3778559,
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "1b40ab252b0d1c56693075b3042fbe2547ac7808",
+            "para_id": 3779526,
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid"
+          }
+        ]
+      },
+      "order_changed": false
+    },
+    {
+      "qid": "dev-003",
+      "query": "中国人民大学高瓴人工智能学院2022年优秀大学生夏令营的申请条件是什么？",
+      "doc_rank": 4,
+      "semantics": "OR",
+      "hits": 195638,
+      "pool": 290,
+      "intent": {
+        "type": "explicit",
+        "years": [
+          2022
+        ],
+        "recency": false
+      },
+      "time_meta": {
+        "type": "explicit",
+        "years": [
+          2022
+        ],
+        "recency": false,
+        "docs": 50,
+        "content_docs": 43,
+        "eligible": 28,
+        "title_matched": 2,
+        "in_window": 14,
+        "has_recent": false,
+        "downweighted": 14,
+        "changed": true
+      },
+      "baseline": {
+        "hit_any": true,
+        "hit_all": true,
+        "mrr": 0.25,
+        "top5": [
+          {
+            "sha1": "9acad25c57f809bf3e2b779ba7c4620da41937ff",
+            "para_id": 2714814,
+            "pub_date": "2019-05-13",
+            "year": 2019,
+            "validity": "valid"
+          },
+          {
+            "sha1": "b000cb10be5db3a3736af61bbfb6b8cea41b1c53",
+            "para_id": 2714955,
+            "pub_date": "2020-06-04",
+            "year": 2020,
+            "validity": "valid"
+          },
+          {
+            "sha1": "19af1b7a81c92fd2683f49fefe9f4e4b0bfb0ad0",
+            "para_id": 2715307,
+            "pub_date": "2023-06-06",
+            "year": 2023,
+            "validity": "valid"
+          },
+          {
+            "sha1": "060dc4adbf0111c294eece7c04e8ed3d41d53e8a",
+            "para_id": 2715235,
+            "pub_date": "2022-05-07",
+            "year": 2022,
+            "validity": "valid"
+          },
+          {
+            "sha1": "18a4d1f72891b7882e10213e195285aa04a30637",
+            "para_id": 2715091,
+            "pub_date": "2021-05-13",
+            "year": 2021,
+            "validity": "valid"
+          }
+        ]
+      },
+      "h2": {
+        "hit_any": true,
+        "hit_all": true,
+        "mrr": 0.5,
+        "top5": [
+          {
+            "sha1": "19af1b7a81c92fd2683f49fefe9f4e4b0bfb0ad0",
+            "para_id": 2715307,
+            "pub_date": "2023-06-06",
+            "year": 2023,
+            "validity": "valid"
+          },
+          {
+            "sha1": "060dc4adbf0111c294eece7c04e8ed3d41d53e8a",
+            "para_id": 2715235,
+            "pub_date": "2022-05-07",
+            "year": 2022,
+            "validity": "valid"
+          },
+          {
+            "sha1": "18a4d1f72891b7882e10213e195285aa04a30637",
+            "para_id": 2715091,
+            "pub_date": "2021-05-13",
+            "year": 2021,
+            "validity": "valid"
+          },
+          {
+            "sha1": "9acad25c57f809bf3e2b779ba7c4620da41937ff",
+            "para_id": 2714814,
+            "pub_date": "2019-05-13",
+            "year": 2019,
+            "validity": "valid"
+          },
+          {
+            "sha1": "b000cb10be5db3a3736af61bbfb6b8cea41b1c53",
+            "para_id": 2714955,
+            "pub_date": "2020-06-04",
+            "year": 2020,
+            "validity": "valid"
+          }
+        ]
+      },
+      "order_changed": true
+    },
+    {
+      "qid": "dev-004",
+      "query": "劳动人事学院2026年学术型硕士复试各专业分别什么时候报到？",
+      "doc_rank": 1,
+      "semantics": "OR",
+      "hits": 179285,
+      "pool": 489,
+      "intent": {
+        "type": "explicit",
+        "years": [
+          2026
+        ],
+        "recency": false
+      },
+      "time_meta": {
+        "type": "explicit",
+        "years": [
+          2026
+        ],
+        "recency": false,
+        "docs": 50,
+        "content_docs": 43,
+        "eligible": 38,
+        "title_matched": 12,
+        "in_window": 25,
+        "has_recent": false,
+        "downweighted": 13,
+        "changed": true
+      },
+      "baseline": {
+        "hit_any": false,
+        "hit_all": false,
+        "mrr": 0.0,
+        "top5": [
+          {
+            "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+            "para_id": 2056202,
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+            "para_id": 2056201,
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "2b8acbe79fc2a14bcdf0398e29f14927cbb754f0",
+            "para_id": 2056342,
+            "pub_date": "2024-03-22",
+            "year": 2024,
+            "validity": "valid"
+          },
+          {
+            "sha1": "242f4f6e028c9674616a520ae7be23be015dd437",
+            "para_id": 2056611,
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "69b403e40c9377de68faf4bd8a9d1cb409044aff",
+            "para_id": 2056324,
+            "pub_date": "2026-05-15",
+            "year": 2026,
+            "validity": "valid"
+          }
+        ]
+      },
+      "h2": {
+        "hit_any": false,
+        "hit_all": false,
+        "mrr": 0.0,
+        "top5": [
+          {
+            "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+            "para_id": 2056202,
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+            "para_id": 2056201,
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "242f4f6e028c9674616a520ae7be23be015dd437",
+            "para_id": 2056611,
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "69b403e40c9377de68faf4bd8a9d1cb409044aff",
+            "para_id": 2056324,
+            "pub_date": "2026-05-15",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "2b8acbe79fc2a14bcdf0398e29f14927cbb754f0",
+            "para_id": 2056342,
+            "pub_date": "2024-03-22",
+            "year": 2024,
+            "validity": "valid"
+          }
+        ]
+      },
+      "order_changed": true
+    },
+    {
+      "qid": "dev-005",
+      "query": "统计与大数据研究院2026年硕士复试什么时候报到？",
+      "doc_rank": 2,
+      "semantics": "OR",
+      "hits": 169800,
+      "pool": 595,
+      "intent": {
+        "type": "explicit",
+        "years": [
+          2026
+        ],
+        "recency": false
+      },
+      "time_meta": {
+        "type": "explicit",
+        "years": [
+          2026
+        ],
+        "recency": false,
+        "docs": 50,
+        "content_docs": 43,
+        "eligible": 38,
+        "title_matched": 15,
+        "in_window": 31,
+        "has_recent": false,
+        "downweighted": 10,
+        "changed": true
+      },
+      "baseline": {
+        "hit_any": true,
+        "hit_all": true,
+        "mrr": 0.5,
+        "top5": [
+          {
+            "sha1": "384b326a771db82bc099087795d748a37f979e5f",
+            "para_id": 2378294,
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "0839c9481c33062a3f5ae5efa98790c9867bf2ba",
+            "para_id": 567895,
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "384b326a771db82bc099087795d748a37f979e5f",
+            "para_id": 2378289,
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "0839c9481c33062a3f5ae5efa98790c9867bf2ba",
+            "para_id": 567900,
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "7a899a55344b74dc99517c52ff503c9ee16454f1",
+            "para_id": 2911695,
+            "pub_date": "2014-04-14",
+            "year": 2014,
+            "validity": "valid"
+          }
+        ]
+      },
+      "h2": {
+        "hit_any": true,
+        "hit_all": true,
+        "mrr": 0.5,
+        "top5": [
+          {
+            "sha1": "384b326a771db82bc099087795d748a37f979e5f",
+            "para_id": 2378294,
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "0839c9481c33062a3f5ae5efa98790c9867bf2ba",
+            "para_id": 567895,
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "384b326a771db82bc099087795d748a37f979e5f",
+            "para_id": 2378289,
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "0839c9481c33062a3f5ae5efa98790c9867bf2ba",
+            "para_id": 567900,
+            "pub_date": "2026-03-18",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "7a899a55344b74dc99517c52ff503c9ee16454f1",
+            "para_id": 2911695,
+            "pub_date": "2014-04-14",
+            "year": 2014,
+            "validity": "valid"
+          }
+        ]
+      },
+      "order_changed": false
+    },
+    {
+      "qid": "dev-006",
+      "query": "第二十六届中国专利奖北京地区申报材料的截止时间是什么时候？",
+      "doc_rank": 1,
+      "semantics": "OR",
+      "hits": 96115,
+      "pool": 260,
+      "intent": {
+        "type": "none",
+        "years": [],
+        "recency": false
+      },
+      "time_meta": {
+        "type": "none",
+        "years": [],
+        "recency": false,
+        "docs": 0,
+        "content_docs": 0,
+        "eligible": 0,
+        "title_matched": 0,
+        "in_window": 0,
+        "has_recent": false,
+        "downweighted": 0,
+        "changed": false
+      },
+      "baseline": {
+        "hit_any": true,
+        "hit_all": true,
+        "mrr": 1.0,
+        "top5": [
+          {
+            "sha1": "007d317a137ab868fdcf676d638b81872c6e02fb",
+            "para_id": 1968041,
+            "pub_date": "2025-11-07",
+            "year": 2025,
+            "validity": "valid"
+          },
+          {
+            "sha1": "5b979cf58ac081f525cb32c9276a02f769355bb4",
+            "para_id": 1970387,
+            "pub_date": "2025-11-21",
+            "year": 2025,
+            "validity": "valid"
+          },
+          {
+            "sha1": "5b979cf58ac081f525cb32c9276a02f769355bb4",
+            "para_id": 1970388,
+            "pub_date": "2025-11-21",
+            "year": 2025,
+            "validity": "valid"
+          },
+          {
+            "sha1": "007d317a137ab868fdcf676d638b81872c6e02fb",
+            "para_id": 1968034,
+            "pub_date": "2025-11-07",
+            "year": 2025,
+            "validity": "valid"
+          },
+          {
+            "sha1": "0922776e3573c711b9afd9cad4c4c9fb455b2806",
+            "para_id": 1969787,
+            "pub_date": "2025-10-31",
+            "year": 2025,
+            "validity": "valid"
+          }
+        ]
+      },
+      "h2": {
+        "hit_any": true,
+        "hit_all": true,
+        "mrr": 1.0,
+        "top5": [
+          {
+            "sha1": "007d317a137ab868fdcf676d638b81872c6e02fb",
+            "para_id": 1968041,
+            "pub_date": "2025-11-07",
+            "year": 2025,
+            "validity": "valid"
+          },
+          {
+            "sha1": "5b979cf58ac081f525cb32c9276a02f769355bb4",
+            "para_id": 1970387,
+            "pub_date": "2025-11-21",
+            "year": 2025,
+            "validity": "valid"
+          },
+          {
+            "sha1": "5b979cf58ac081f525cb32c9276a02f769355bb4",
+            "para_id": 1970388,
+            "pub_date": "2025-11-21",
+            "year": 2025,
+            "validity": "valid"
+          },
+          {
+            "sha1": "007d317a137ab868fdcf676d638b81872c6e02fb",
+            "para_id": 1968034,
+            "pub_date": "2025-11-07",
+            "year": 2025,
+            "validity": "valid"
+          },
+          {
+            "sha1": "0922776e3573c711b9afd9cad4c4c9fb455b2806",
+            "para_id": 1969787,
+            "pub_date": "2025-10-31",
+            "year": 2025,
+            "validity": "valid"
+          }
+        ]
+      },
+      "order_changed": false
+    },
+    {
+      "qid": "dev-007",
+      "query": "2025-2026学年秋季学期同等学力人员申请硕士学位题库课程考试的考点监督举报电话是多少？",
+      "doc_rank": 2,
+      "semantics": "OR",
+      "hits": 169834,
+      "pool": 219,
+      "intent": {
+        "type": "explicit",
+        "years": [
+          2025,
+          2026
+        ],
+        "recency": false
+      },
+      "time_meta": {
+        "type": "explicit",
+        "years": [
+          2025,
+          2026
+        ],
+        "recency": false,
+        "docs": 50,
+        "content_docs": 48,
+        "eligible": 28,
+        "title_matched": 16,
+        "in_window": 29,
+        "has_recent": false,
+        "downweighted": 3,
+        "changed": true
+      },
+      "baseline": {
+        "hit_any": true,
+        "hit_all": false,
+        "mrr": 0.5,
+        "top5": [
+          {
+            "sha1": "1ae4c05954de647ee267310d974c0f9dd0331531",
+            "para_id": 411936,
+            "pub_date": "2025-10-16",
+            "year": 2025,
+            "validity": "valid"
+          },
+          {
+            "sha1": "00bd8ea62afc666c37fde970729014edc8bd75e0",
+            "para_id": 343115,
+            "pub_date": "2025-10-15",
+            "year": 2025,
+            "validity": "valid"
+          },
+          {
+            "sha1": "25c8d0928552e2c964765adc43eb73a04716120f",
+            "para_id": 343128,
+            "pub_date": "2026-03-23",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "6cd5e22c2ed69836ea77dfff96e629fcc6042f20",
+            "para_id": 2903111,
+            "pub_date": "2026-03-23",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "00bd8ea62afc666c37fde970729014edc8bd75e0",
+            "para_id": 343116,
+            "pub_date": "2025-10-15",
+            "year": 2025,
+            "validity": "valid"
+          }
+        ]
+      },
+      "h2": {
+        "hit_any": true,
+        "hit_all": false,
+        "mrr": 0.5,
+        "top5": [
+          {
+            "sha1": "1ae4c05954de647ee267310d974c0f9dd0331531",
+            "para_id": 411936,
+            "pub_date": "2025-10-16",
+            "year": 2025,
+            "validity": "valid"
+          },
+          {
+            "sha1": "00bd8ea62afc666c37fde970729014edc8bd75e0",
+            "para_id": 343115,
+            "pub_date": "2025-10-15",
+            "year": 2025,
+            "validity": "valid"
+          },
+          {
+            "sha1": "25c8d0928552e2c964765adc43eb73a04716120f",
+            "para_id": 343128,
+            "pub_date": "2026-03-23",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "6cd5e22c2ed69836ea77dfff96e629fcc6042f20",
+            "para_id": 2903111,
+            "pub_date": "2026-03-23",
+            "year": 2026,
+            "validity": "valid"
+          },
+          {
+            "sha1": "00bd8ea62afc666c37fde970729014edc8bd75e0",
+            "para_id": 343116,
+            "pub_date": "2025-10-15",
+            "year": 2025,
+            "validity": "valid"
+          }
+        ]
+      },
+      "order_changed": false
+    },
+    {
+      "qid": "dev-008",
+      "query": "第三届“中科杯”全国软件设计大赛的报名流程是什么？",
+      "doc_rank": 1,
+      "semantics": "OR",
+      "hits": 188143,
+      "pool": 267,
+      "intent": {
+        "type": "none",
+        "years": [],
+        "recency": false
+      },
+      "time_meta": {
+        "type": "none",
+        "years": [],
+        "recency": false,
+        "docs": 0,
+        "content_docs": 0,
+        "eligible": 0,
+        "title_matched": 0,
+        "in_window": 0,
+        "has_recent": false,
+        "downweighted": 0,
+        "changed": false
+      },
+      "baseline": {
+        "hit_any": true,
+        "hit_all": true,
+        "mrr": 1.0,
+        "top5": [
+          {
+            "sha1": "0132591e94fdd2e49d548fa21a15cbeddcbe26e8",
+            "para_id": 412929,
+            "pub_date": "2013-05-02",
+            "year": 2013,
+            "validity": "valid"
+          },
+          {
+            "sha1": "b5b645ba8966752f4f520c5ef9e9b86619b5a1a0",
+            "para_id": 419193,
+            "pub_date": "2011-04-27",
+            "year": 2011,
+            "validity": "valid"
+          },
+          {
+            "sha1": "0132591e94fdd2e49d548fa21a15cbeddcbe26e8",
+            "para_id": 412931,
+            "pub_date": "2013-05-02",
+            "year": 2013,
+            "validity": "valid"
+          },
+          {
+            "sha1": "bc4cbe243004ade1b5c3f0bc65974d08fbb70ef2",
+            "para_id": 409740,
+            "pub_date": "2009-05-19",
+            "year": 2009,
+            "validity": "valid"
+          },
+          {
+            "sha1": "b5b645ba8966752f4f520c5ef9e9b86619b5a1a0",
+            "para_id": 419192,
+            "pub_date": "2011-04-27",
+            "year": 2011,
+            "validity": "valid"
+          }
+        ]
+      },
+      "h2": {
+        "hit_any": true,
+        "hit_all": true,
+        "mrr": 1.0,
+        "top5": [
+          {
+            "sha1": "0132591e94fdd2e49d548fa21a15cbeddcbe26e8",
+            "para_id": 412929,
+            "pub_date": "2013-05-02",
+            "year": 2013,
+            "validity": "valid"
+          },
+          {
+            "sha1": "b5b645ba8966752f4f520c5ef9e9b86619b5a1a0",
+            "para_id": 419193,
+            "pub_date": "2011-04-27",
+            "year": 2011,
+            "validity": "valid"
+          },
+          {
+            "sha1": "0132591e94fdd2e49d548fa21a15cbeddcbe26e8",
+            "para_id": 412931,
+            "pub_date": "2013-05-02",
+            "year": 2013,
+            "validity": "valid"
+          },
+          {
+            "sha1": "bc4cbe243004ade1b5c3f0bc65974d08fbb70ef2",
+            "para_id": 409740,
+            "pub_date": "2009-05-19",
+            "year": 2009,
+            "validity": "valid"
+          },
+          {
+            "sha1": "b5b645ba8966752f4f520c5ef9e9b86619b5a1a0",
+            "para_id": 419192,
+            "pub_date": "2011-04-27",
+            "year": 2011,
+            "validity": "valid"
+          }
+        ]
+      },
+      "order_changed": false
+    },
+    {
+      "qid": "dev-009",
+      "query": "2024年秋季第二批校级境外交换学习项目及港澳地区高校交换项目的面试地点在哪里？",
+      "doc_rank": 2,
+      "semantics": "OR",
+      "hits": 154606,
+      "pool": 237,
+      "intent": {
+        "type": "explicit",
+        "years": [
+          2024
+        ],
+        "recency": false
+      },
+      "time_meta": {
+        "type": "explicit",
+        "years": [
+          2024
+        ],
+        "recency": false,
+        "docs": 50,
+        "content_docs": 46,
+        "eligible": 46,
+        "title_matched": 17,
+        "in_window": 38,
+        "has_recent": false,
+        "downweighted": 8,
+        "changed": true
+      },
+      "baseline": {
+        "hit_any": true,
+        "hit_all": false,
+        "mrr": 0.5,
+        "top5": [
+          {
+            "sha1": "bf3790ebe02e03eaebcb3ec933cdb44f1a81b481",
+            "para_id": 614496,
+            "pub_date": "2024-04-08",
+            "year": 2024,
+            "validity": "valid"
+          },
+          {
+            "sha1": "01722fe731c591643b29add464dd731e9eb18308",
+            "para_id": 619052,
+            "pub_date": "2024-04-08",
+            "year": 2024,
+            "validity": "valid"
+          },
+          {
+            "sha1": "bf3790ebe02e03eaebcb3ec933cdb44f1a81b481",
+            "para_id": 614498,
+            "pub_date": "2024-04-08",
+            "year": 2024,
+            "validity": "valid"
+          },
+          {
+            "sha1": "01722fe731c591643b29add464dd731e9eb18308",
+            "para_id": 619054,
+            "pub_date": "2024-04-08",
+            "year": 2024,
+            "validity": "valid"
+          },
+          {
+            "sha1": "d5f283a6234008b3a3d14dffb1702a500cf93466",
+            "para_id": 614698,
+            "pub_date": "2023-10-09",
+            "year": 2023,
+            "validity": "valid"
+          }
+        ]
+      },
+      "h2": {
+        "hit_any": true,
+        "hit_all": false,
+        "mrr": 0.5,
+        "top5": [
+          {
+            "sha1": "bf3790ebe02e03eaebcb3ec933cdb44f1a81b481",
+            "para_id": 614496,
+            "pub_date": "2024-04-08",
+            "year": 2024,
+            "validity": "valid"
+          },
+          {
+            "sha1": "01722fe731c591643b29add464dd731e9eb18308",
+            "para_id": 619052,
+            "pub_date": "2024-04-08",
+            "year": 2024,
+            "validity": "valid"
+          },
+          {
+            "sha1": "bf3790ebe02e03eaebcb3ec933cdb44f1a81b481",
+            "para_id": 614498,
+            "pub_date": "2024-04-08",
+            "year": 2024,
+            "validity": "valid"
+          },
+          {
+            "sha1": "01722fe731c591643b29add464dd731e9eb18308",
+            "para_id": 619054,
+            "pub_date": "2024-04-08",
+            "year": 2024,
+            "validity": "valid"
+          },
+          {
+            "sha1": "d5f283a6234008b3a3d14dffb1702a500cf93466",
+            "para_id": 614698,
+            "pub_date": "2023-10-09",
+            "year": 2023,
+            "validity": "valid"
+          }
+        ]
+      },
+      "order_changed": false
+    },
+    {
+      "qid": "dev-010",
+      "query": "2017级英语口译专业培养方案的公共课和必修课学分要求是什么？",
+      "doc_rank": 1,
+      "semantics": "OR",
+      "hits": 185752,
+      "pool": 610,
+      "intent": {
+        "type": "none",
+        "years": [],
+        "recency": false
+      },
+      "time_meta": {
+        "type": "none",
+        "years": [],
+        "recency": false,
+        "docs": 0,
+        "content_docs": 0,
+        "eligible": 0,
+        "title_matched": 0,
+        "in_window": 0,
+        "has_recent": false,
+        "downweighted": 0,
+        "changed": false
+      },
+      "baseline": {
+        "hit_any": true,
+        "hit_all": true,
+        "mrr": 0.5,
+        "top5": [
+          {
+            "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+            "para_id": 303736,
+            "pub_date": "2018-12-12",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+            "para_id": 303739,
+            "pub_date": "2018-12-12",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "211778cf87e221dcc9c3be99319744c34bd9b64d",
+            "para_id": 303766,
+            "pub_date": "2018-12-13",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "211778cf87e221dcc9c3be99319744c34bd9b64d",
+            "para_id": 303769,
+            "pub_date": "2018-12-13",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "652ae3c05ca02553fa23bba5b126dcc3ea61ea16",
+            "para_id": 303785,
+            "pub_date": "2018-12-12",
+            "year": 2018,
+            "validity": "valid"
+          }
+        ]
+      },
+      "h2": {
+        "hit_any": true,
+        "hit_all": true,
+        "mrr": 0.5,
+        "top5": [
+          {
+            "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+            "para_id": 303736,
+            "pub_date": "2018-12-12",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+            "para_id": 303739,
+            "pub_date": "2018-12-12",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "211778cf87e221dcc9c3be99319744c34bd9b64d",
+            "para_id": 303766,
+            "pub_date": "2018-12-13",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "211778cf87e221dcc9c3be99319744c34bd9b64d",
+            "para_id": 303769,
+            "pub_date": "2018-12-13",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "652ae3c05ca02553fa23bba5b126dcc3ea61ea16",
+            "para_id": 303785,
+            "pub_date": "2018-12-12",
+            "year": 2018,
+            "validity": "valid"
+          }
+        ]
+      },
+      "order_changed": false
+    },
+    {
+      "qid": "dev-011",
+      "query": "2023-2024学年秋季学期重修、补修等特殊类型选课的时间是怎么安排的？",
+      "doc_rank": 4,
+      "semantics": "OR",
+      "hits": 179544,
+      "pool": 423,
+      "intent": {
+        "type": "explicit",
+        "years": [
+          2023,
+          2024
+        ],
+        "recency": false
+      },
+      "time_meta": {
+        "type": "explicit",
+        "years": [
+          2023,
+          2024
+        ],
+        "recency": false,
+        "docs": 50,
+        "content_docs": 37,
+        "eligible": 36,
+        "title_matched": 24,
+        "in_window": 29,
+        "has_recent": false,
+        "downweighted": 7,
+        "changed": true
+      },
+      "baseline": {
+        "hit_any": false,
+        "hit_all": false,
+        "mrr": 0.0,
+        "top5": [
+          {
+            "sha1": "e32b580fc0fa937eec3cf298d490307111874ead",
+            "para_id": 617739,
+            "pub_date": "2024-09-09",
+            "year": 2024,
+            "validity": "valid"
+          },
+          {
+            "sha1": "2f5ff6791a5410e83a2ab949c7634a4eefc9b968",
+            "para_id": 619820,
+            "pub_date": "2024-09-09",
+            "year": 2024,
+            "validity": "valid"
+          },
+          {
+            "sha1": "bf2b0cf4c4af749f499ea43730a376fa7653c820",
+            "para_id": 618045,
+            "pub_date": "2023-09-04",
+            "year": 2023,
+            "validity": "valid"
+          },
+          {
+            "sha1": "042f8365d9878a2a79347fc7d0ca81897c1af9cd",
+            "para_id": 619598,
+            "pub_date": "2023-09-04",
+            "year": 2023,
+            "validity": "valid"
+          },
+          {
+            "sha1": "e32b580fc0fa937eec3cf298d490307111874ead",
+            "para_id": 617740,
+            "pub_date": "2024-09-09",
+            "year": 2024,
+            "validity": "valid"
+          }
+        ]
+      },
+      "h2": {
+        "hit_any": false,
+        "hit_all": false,
+        "mrr": 0.0,
+        "top5": [
+          {
+            "sha1": "e32b580fc0fa937eec3cf298d490307111874ead",
+            "para_id": 617739,
+            "pub_date": "2024-09-09",
+            "year": 2024,
+            "validity": "valid"
+          },
+          {
+            "sha1": "2f5ff6791a5410e83a2ab949c7634a4eefc9b968",
+            "para_id": 619820,
+            "pub_date": "2024-09-09",
+            "year": 2024,
+            "validity": "valid"
+          },
+          {
+            "sha1": "bf2b0cf4c4af749f499ea43730a376fa7653c820",
+            "para_id": 618045,
+            "pub_date": "2023-09-04",
+            "year": 2023,
+            "validity": "valid"
+          },
+          {
+            "sha1": "042f8365d9878a2a79347fc7d0ca81897c1af9cd",
+            "para_id": 619598,
+            "pub_date": "2023-09-04",
+            "year": 2023,
+            "validity": "valid"
+          },
+          {
+            "sha1": "e32b580fc0fa937eec3cf298d490307111874ead",
+            "para_id": 617740,
+            "pub_date": "2024-09-09",
+            "year": 2024,
+            "validity": "valid"
+          }
+        ]
+      },
+      "order_changed": false
+    },
+    {
+      "qid": "dev-012",
+      "query": "2017级日语语言文学（日语语言学）专业培养方案的公共课学分要求是什么？",
+      "doc_rank": 1,
+      "semantics": "OR",
+      "hits": 181007,
+      "pool": 447,
+      "intent": {
+        "type": "none",
+        "years": [],
+        "recency": false
+      },
+      "time_meta": {
+        "type": "none",
+        "years": [],
+        "recency": false,
+        "docs": 0,
+        "content_docs": 0,
+        "eligible": 0,
+        "title_matched": 0,
+        "in_window": 0,
+        "has_recent": false,
+        "downweighted": 0,
+        "changed": false
+      },
+      "baseline": {
+        "hit_any": true,
+        "hit_all": true,
+        "mrr": 0.5,
+        "top5": [
+          {
+            "sha1": "064a3bbf4f8312404722a81a7a3c3d0e337f721d",
+            "para_id": 303841,
+            "pub_date": "2018-12-12",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "064a3bbf4f8312404722a81a7a3c3d0e337f721d",
+            "para_id": 303844,
+            "pub_date": "2018-12-12",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "6406937e85157075225b4fc22858f85e67de12d6",
+            "para_id": 303937,
+            "pub_date": "2018-12-12",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "6406937e85157075225b4fc22858f85e67de12d6",
+            "para_id": 303933,
+            "pub_date": "2018-12-12",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "249a883a441b9f4396b82f53a68b8a224835a5f9",
+            "para_id": 303304,
+            "pub_date": "2018-12-12",
+            "year": 2018,
+            "validity": "valid"
+          }
+        ]
+      },
+      "h2": {
+        "hit_any": true,
+        "hit_all": true,
+        "mrr": 0.5,
+        "top5": [
+          {
+            "sha1": "064a3bbf4f8312404722a81a7a3c3d0e337f721d",
+            "para_id": 303841,
+            "pub_date": "2018-12-12",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "064a3bbf4f8312404722a81a7a3c3d0e337f721d",
+            "para_id": 303844,
+            "pub_date": "2018-12-12",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "6406937e85157075225b4fc22858f85e67de12d6",
+            "para_id": 303937,
+            "pub_date": "2018-12-12",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "6406937e85157075225b4fc22858f85e67de12d6",
+            "para_id": 303933,
+            "pub_date": "2018-12-12",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "249a883a441b9f4396b82f53a68b8a224835a5f9",
+            "para_id": 303304,
+            "pub_date": "2018-12-12",
+            "year": 2018,
+            "validity": "valid"
+          }
+        ]
+      },
+      "order_changed": false
+    },
+    {
+      "qid": "dev-013",
+      "query": "2016级俄语语言文学（俄罗斯文学与文化）专业培养方案的公共课学分要求是什么？",
+      "doc_rank": 1,
+      "semantics": "OR",
+      "hits": 199518,
+      "pool": 455,
+      "intent": {
+        "type": "none",
+        "years": [],
+        "recency": false
+      },
+      "time_meta": {
+        "type": "none",
+        "years": [],
+        "recency": false,
+        "docs": 0,
+        "content_docs": 0,
+        "eligible": 0,
+        "title_matched": 0,
+        "in_window": 0,
+        "has_recent": false,
+        "downweighted": 0,
+        "changed": false
+      },
+      "baseline": {
+        "hit_any": false,
+        "hit_all": false,
+        "mrr": 0.0,
+        "top5": [
+          {
+            "sha1": "0b22336cdfbbbd2bd11af0a676c91eacb542b1b3",
+            "para_id": 303981,
+            "pub_date": "2018-12-11",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "0b22336cdfbbbd2bd11af0a676c91eacb542b1b3",
+            "para_id": 303983,
+            "pub_date": "2018-12-11",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "1eed601245d5a4ecb659f77df10e66e3e3a3b113",
+            "para_id": 303945,
+            "pub_date": "2018-12-11",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "1eed601245d5a4ecb659f77df10e66e3e3a3b113",
+            "para_id": 303944,
+            "pub_date": "2018-12-11",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "2950cde13aa24724ceedf509666cbb77845a713b",
+            "para_id": 303926,
+            "pub_date": "2018-12-12",
+            "year": 2018,
+            "validity": "valid"
+          }
+        ]
+      },
+      "h2": {
+        "hit_any": false,
+        "hit_all": false,
+        "mrr": 0.0,
+        "top5": [
+          {
+            "sha1": "0b22336cdfbbbd2bd11af0a676c91eacb542b1b3",
+            "para_id": 303981,
+            "pub_date": "2018-12-11",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "0b22336cdfbbbd2bd11af0a676c91eacb542b1b3",
+            "para_id": 303983,
+            "pub_date": "2018-12-11",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "1eed601245d5a4ecb659f77df10e66e3e3a3b113",
+            "para_id": 303945,
+            "pub_date": "2018-12-11",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "1eed601245d5a4ecb659f77df10e66e3e3a3b113",
+            "para_id": 303944,
+            "pub_date": "2018-12-11",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "2950cde13aa24724ceedf509666cbb77845a713b",
+            "para_id": 303926,
+            "pub_date": "2018-12-12",
+            "year": 2018,
+            "validity": "valid"
+          }
+        ]
+      },
+      "order_changed": false
+    },
+    {
+      "qid": "dev-014",
+      "query": "2017级高等教育学专业硕士培养方案的公共课学分要求是什么？",
+      "doc_rank": 1,
+      "semantics": "OR",
+      "hits": 179299,
+      "pool": 652,
+      "intent": {
+        "type": "none",
+        "years": [],
+        "recency": false
+      },
+      "time_meta": {
+        "type": "none",
+        "years": [],
+        "recency": false,
+        "docs": 0,
+        "content_docs": 0,
+        "eligible": 0,
+        "title_matched": 0,
+        "in_window": 0,
+        "has_recent": false,
+        "downweighted": 0,
+        "changed": false
+      },
+      "baseline": {
+        "hit_any": true,
+        "hit_all": true,
+        "mrr": 0.25,
+        "top5": [
+          {
+            "sha1": "22d847433b19d6a7fdebe1a407c5d9bbba3371ef",
+            "para_id": 2331865,
+            "pub_date": "2018-11-23",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "f78372071ae19203ed8fcbded5fb3cc3f09eeb07",
+            "para_id": 2331950,
+            "pub_date": "2018-11-23",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "462a506f8235b1f1e6319461c2d01f5aa402debe",
+            "para_id": 2332107,
+            "pub_date": "2018-11-23",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "22d847433b19d6a7fdebe1a407c5d9bbba3371ef",
+            "para_id": 2331862,
+            "pub_date": "2018-11-23",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "462a506f8235b1f1e6319461c2d01f5aa402debe",
+            "para_id": 2332108,
+            "pub_date": "2018-11-23",
+            "year": 2018,
+            "validity": "valid"
+          }
+        ]
+      },
+      "h2": {
+        "hit_any": true,
+        "hit_all": true,
+        "mrr": 0.25,
+        "top5": [
+          {
+            "sha1": "22d847433b19d6a7fdebe1a407c5d9bbba3371ef",
+            "para_id": 2331865,
+            "pub_date": "2018-11-23",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "f78372071ae19203ed8fcbded5fb3cc3f09eeb07",
+            "para_id": 2331950,
+            "pub_date": "2018-11-23",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "462a506f8235b1f1e6319461c2d01f5aa402debe",
+            "para_id": 2332107,
+            "pub_date": "2018-11-23",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "22d847433b19d6a7fdebe1a407c5d9bbba3371ef",
+            "para_id": 2331862,
+            "pub_date": "2018-11-23",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "462a506f8235b1f1e6319461c2d01f5aa402debe",
+            "para_id": 2332108,
+            "pub_date": "2018-11-23",
+            "year": 2018,
+            "validity": "valid"
+          }
+        ]
+      },
+      "order_changed": false
+    },
+    {
+      "qid": "dev-015",
+      "query": "艺术学院2025年接收推免生的报名方式是什么？",
+      "doc_rank": 5,
+      "semantics": "OR",
+      "hits": 185633,
+      "pool": 384,
+      "intent": {
+        "type": "explicit",
+        "years": [
+          2025
+        ],
+        "recency": false
+      },
+      "time_meta": {
+        "type": "explicit",
+        "years": [
+          2025
+        ],
+        "recency": false,
+        "docs": 50,
+        "content_docs": 47,
+        "eligible": 31,
+        "title_matched": 5,
+        "in_window": 13,
+        "has_recent": false,
+        "downweighted": 19,
+        "changed": true
+      },
+      "baseline": {
+        "hit_any": true,
+        "hit_all": true,
+        "mrr": 0.25,
+        "top5": [
+          {
+            "sha1": "40b84a26bb04a4294937f02400f95fd80d75629b",
+            "para_id": 40757,
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "696f6f4db349c4c9a2376edd6c98fed6c275bdb6",
+            "para_id": 41649,
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "ad5cb21cd649a3a9984c0f7c071018241ae0b71c",
+            "para_id": 44006,
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "00458669b7411c854b9016261c186b14a7d0248e",
+            "para_id": 44291,
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "ad5cb21cd649a3a9984c0f7c071018241ae0b71c",
+            "para_id": 44007,
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          }
+        ]
+      },
+      "h2": {
+        "hit_any": true,
+        "hit_all": true,
+        "mrr": 0.25,
+        "top5": [
+          {
+            "sha1": "40b84a26bb04a4294937f02400f95fd80d75629b",
+            "para_id": 40757,
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "696f6f4db349c4c9a2376edd6c98fed6c275bdb6",
+            "para_id": 41649,
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "ad5cb21cd649a3a9984c0f7c071018241ae0b71c",
+            "para_id": 44006,
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "00458669b7411c854b9016261c186b14a7d0248e",
+            "para_id": 44291,
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "ad5cb21cd649a3a9984c0f7c071018241ae0b71c",
+            "para_id": 44007,
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          }
+        ]
+      },
+      "order_changed": false
+    },
+    {
+      "qid": "dev-016",
+      "query": "信息学院图灵计算机拔尖班（2024）的选拔对象是哪些人？",
+      "doc_rank": 1,
+      "semantics": "OR",
+      "hits": 153880,
+      "pool": 292,
+      "intent": {
+        "type": "none",
+        "years": [],
+        "recency": false
+      },
+      "time_meta": {
+        "type": "none",
+        "years": [],
+        "recency": false,
+        "docs": 0,
+        "content_docs": 0,
+        "eligible": 0,
+        "title_matched": 0,
+        "in_window": 0,
+        "has_recent": false,
+        "downweighted": 0,
+        "changed": false
+      },
+      "baseline": {
+        "hit_any": true,
+        "hit_all": true,
+        "mrr": 1.0,
+        "top5": [
+          {
+            "sha1": "00bdfe1ed4f4d76bd4167e27bf463149ef88ccf6",
+            "para_id": 410696,
+            "pub_date": "2024-08-23",
+            "year": 2024,
+            "validity": "valid"
+          },
+          {
+            "sha1": "00bdfe1ed4f4d76bd4167e27bf463149ef88ccf6",
+            "para_id": 410693,
+            "pub_date": "2024-08-23",
+            "year": 2024,
+            "validity": "valid"
+          },
+          {
+            "sha1": "59f4752135aeaaee8cd63758bfc7c1cbec31cef2",
+            "para_id": 418269,
+            "pub_date": "2023-09-06",
+            "year": 2023,
+            "validity": "valid"
+          },
+          {
+            "sha1": "59f4752135aeaaee8cd63758bfc7c1cbec31cef2",
+            "para_id": 418266,
+            "pub_date": "2023-09-06",
+            "year": 2023,
+            "validity": "valid"
+          },
+          {
+            "sha1": "d68cb8d107a70a0f141b50cc2344b981d5278699",
+            "para_id": 411324,
+            "pub_date": "2024-08-23",
+            "year": 2024,
+            "validity": "valid"
+          }
+        ]
+      },
+      "h2": {
+        "hit_any": true,
+        "hit_all": true,
+        "mrr": 1.0,
+        "top5": [
+          {
+            "sha1": "00bdfe1ed4f4d76bd4167e27bf463149ef88ccf6",
+            "para_id": 410696,
+            "pub_date": "2024-08-23",
+            "year": 2024,
+            "validity": "valid"
+          },
+          {
+            "sha1": "00bdfe1ed4f4d76bd4167e27bf463149ef88ccf6",
+            "para_id": 410693,
+            "pub_date": "2024-08-23",
+            "year": 2024,
+            "validity": "valid"
+          },
+          {
+            "sha1": "59f4752135aeaaee8cd63758bfc7c1cbec31cef2",
+            "para_id": 418269,
+            "pub_date": "2023-09-06",
+            "year": 2023,
+            "validity": "valid"
+          },
+          {
+            "sha1": "59f4752135aeaaee8cd63758bfc7c1cbec31cef2",
+            "para_id": 418266,
+            "pub_date": "2023-09-06",
+            "year": 2023,
+            "validity": "valid"
+          },
+          {
+            "sha1": "d68cb8d107a70a0f141b50cc2344b981d5278699",
+            "para_id": 411324,
+            "pub_date": "2024-08-23",
+            "year": 2024,
+            "validity": "valid"
+          }
+        ]
+      },
+      "order_changed": false
+    },
+    {
+      "qid": "dev-017",
+      "query": "在职女职工特殊疾病互助保障活动怎么办理？",
+      "doc_rank": 1,
+      "semantics": "OR",
+      "hits": 179152,
+      "pool": 268,
+      "intent": {
+        "type": "none",
+        "years": [],
+        "recency": false
+      },
+      "time_meta": {
+        "type": "none",
+        "years": [],
+        "recency": false,
+        "docs": 0,
+        "content_docs": 0,
+        "eligible": 0,
+        "title_matched": 0,
+        "in_window": 0,
+        "has_recent": false,
+        "downweighted": 0,
+        "changed": false
+      },
+      "baseline": {
+        "hit_any": true,
+        "hit_all": false,
+        "mrr": 0.5,
+        "top5": [
+          {
+            "sha1": "2482a8e585f5acf2825f9d877960fed999847075",
+            "para_id": 332572,
+            "pub_date": "2012-12-09",
+            "year": 2012,
+            "validity": "valid"
+          },
+          {
+            "sha1": "2482a8e585f5acf2825f9d877960fed999847075",
+            "para_id": 332573,
+            "pub_date": "2012-12-09",
+            "year": 2012,
+            "validity": "valid"
+          },
+          {
+            "sha1": "2167eee7cff2d3a355b24054ae6d9c04c09ee50f",
+            "para_id": 338527,
+            "pub_date": "2018-09-26",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "20a2892c6ea7edcead60f6e30b6c79a4d942bbd8",
+            "para_id": 339998,
+            "pub_date": "2016-09-08",
+            "year": 2016,
+            "validity": "valid"
+          },
+          {
+            "sha1": "02768a8c3404fe8eba179259e6bae899ce571851",
+            "para_id": 339522,
+            "pub_date": "2015-09-10",
+            "year": 2015,
+            "validity": "valid"
+          }
+        ]
+      },
+      "h2": {
+        "hit_any": true,
+        "hit_all": false,
+        "mrr": 0.5,
+        "top5": [
+          {
+            "sha1": "2482a8e585f5acf2825f9d877960fed999847075",
+            "para_id": 332572,
+            "pub_date": "2012-12-09",
+            "year": 2012,
+            "validity": "valid"
+          },
+          {
+            "sha1": "2482a8e585f5acf2825f9d877960fed999847075",
+            "para_id": 332573,
+            "pub_date": "2012-12-09",
+            "year": 2012,
+            "validity": "valid"
+          },
+          {
+            "sha1": "2167eee7cff2d3a355b24054ae6d9c04c09ee50f",
+            "para_id": 338527,
+            "pub_date": "2018-09-26",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "20a2892c6ea7edcead60f6e30b6c79a4d942bbd8",
+            "para_id": 339998,
+            "pub_date": "2016-09-08",
+            "year": 2016,
+            "validity": "valid"
+          },
+          {
+            "sha1": "02768a8c3404fe8eba179259e6bae899ce571851",
+            "para_id": 339522,
+            "pub_date": "2015-09-10",
+            "year": 2015,
+            "validity": "valid"
+          }
+        ]
+      },
+      "order_changed": false
+    },
+    {
+      "qid": "dev-018",
+      "query": "以同等学力申请硕士学位，课程考试有什么要求？",
+      "doc_rank": null,
+      "semantics": "AND",
+      "hits": 21,
+      "pool": 378,
+      "intent": {
+        "type": "none",
+        "years": [],
+        "recency": false
+      },
+      "time_meta": {
+        "type": "none",
+        "years": [],
+        "recency": false,
+        "docs": 0,
+        "content_docs": 0,
+        "eligible": 0,
+        "title_matched": 0,
+        "in_window": 0,
+        "has_recent": false,
+        "downweighted": 0,
+        "changed": false
+      },
+      "baseline": {
+        "hit_any": false,
+        "hit_all": false,
+        "mrr": 0.0,
+        "top5": [
+          {
+            "sha1": "c24bc405f824c127d76c730ad5ab97e9db16fa60",
+            "para_id": 330883,
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "d9753216ea3b43c04338aee07712d2ec789b7bf7",
+            "para_id": 766896,
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "2e72d03a6efe731e1f7e8324016e9657fb813ac8",
+            "para_id": 302520,
+            "pub_date": "2018-01-29",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "2e72d03a6efe731e1f7e8324016e9657fb813ac8",
+            "para_id": 302528,
+            "pub_date": "2018-01-29",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "5927c77f18936d5bfa2ed6144337026d21a6c127",
+            "para_id": 3820858,
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          }
+        ]
+      },
+      "h2": {
+        "hit_any": false,
+        "hit_all": false,
+        "mrr": 0.0,
+        "top5": [
+          {
+            "sha1": "c24bc405f824c127d76c730ad5ab97e9db16fa60",
+            "para_id": 330883,
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "d9753216ea3b43c04338aee07712d2ec789b7bf7",
+            "para_id": 766896,
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          },
+          {
+            "sha1": "2e72d03a6efe731e1f7e8324016e9657fb813ac8",
+            "para_id": 302520,
+            "pub_date": "2018-01-29",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "2e72d03a6efe731e1f7e8324016e9657fb813ac8",
+            "para_id": 302528,
+            "pub_date": "2018-01-29",
+            "year": 2018,
+            "validity": "valid"
+          },
+          {
+            "sha1": "5927c77f18936d5bfa2ed6144337026d21a6c127",
+            "para_id": 3820858,
+            "pub_date": null,
+            "year": null,
+            "validity": "none"
+          }
+        ]
+      },
+      "order_changed": false
+    }
+  ],
+  "gate": {
+    "baseline_reproduced": true,
+    "h2_hit_any_doc17_ge_14": true,
+    "pass": true
+  }
+}

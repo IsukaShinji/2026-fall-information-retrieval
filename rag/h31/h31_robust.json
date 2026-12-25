@@ -1,0 +1,917 @@
+{
+  "base": "http://127.0.0.1:8765",
+  "generated_at": "2026-11-26T21:45:00+0800",
+  "n": 20,
+  "cases": [
+    {
+      "id": "space",
+      "category": "带空格",
+      "query": "中国人民大学 招生 简章",
+      "query_len": 12,
+      "plan": {
+        "original": [
+          "中国人民大学",
+          "招生",
+          "简章"
+        ],
+        "used": [
+          "招生",
+          "简章"
+        ],
+        "expression": "\"招生\" \"简章\"",
+        "semantics": "AND",
+        "hits": ">=10"
+      },
+      "search": {
+        "http_status": 200,
+        "client_ms": 62.941,
+        "result_count": 5,
+        "error": null,
+        "body_status": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      },
+      "ask": {
+        "http_status": 200,
+        "client_ms": 19605.277,
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "claims": 8,
+        "error": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      }
+    },
+    {
+      "id": "fullwidth_space",
+      "category": "全角空格",
+      "query": "中国人民大学　招生",
+      "query_len": 9,
+      "plan": {
+        "original": [
+          "中国人民大学",
+          "招生"
+        ],
+        "used": [
+          "招生"
+        ],
+        "expression": "\"招生\"",
+        "semantics": "AND",
+        "hits": ">=10"
+      },
+      "search": {
+        "http_status": 200,
+        "client_ms": 143.19,
+        "result_count": 5,
+        "error": null,
+        "body_status": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      },
+      "ask": {
+        "http_status": 200,
+        "client_ms": 38826.876,
+        "status": "degraded",
+        "reason": "verification_unavailable",
+        "citations": 5,
+        "claims": 11,
+        "error": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      }
+    },
+    {
+      "id": "double_quote",
+      "category": "全角双引号",
+      "query": "“双引号”测试",
+      "query_len": 7,
+      "plan": {
+        "original": [
+          "“",
+          "双引号",
+          "”",
+          "测试"
+        ],
+        "used": [
+          "“",
+          "双引号",
+          "”",
+          "测试"
+        ],
+        "expression": "\"“\" OR \"双引号\" OR \"”\" OR \"测试\"",
+        "semantics": "OR",
+        "hits": 7203
+      },
+      "search": {
+        "http_status": 200,
+        "client_ms": 30.057,
+        "result_count": 5,
+        "error": null,
+        "body_status": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      },
+      "ask": {
+        "http_status": 200,
+        "client_ms": 13465.272,
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "claims": 4,
+        "error": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      }
+    },
+    {
+      "id": "single_quote",
+      "category": "全角单引号",
+      "query": "‘单引号’",
+      "query_len": 5,
+      "plan": {
+        "original": [
+          "‘",
+          "单引号",
+          "’"
+        ],
+        "used": [
+          "‘",
+          "单引号",
+          "’"
+        ],
+        "expression": "\"‘\" OR \"单引号\" OR \"’\"",
+        "semantics": "OR",
+        "hits": 3
+      },
+      "search": {
+        "http_status": 200,
+        "client_ms": 7.063,
+        "result_count": 3,
+        "error": null,
+        "body_status": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      },
+      "ask": {
+        "http_status": 200,
+        "client_ms": 8065.823,
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "claims": 2,
+        "error": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      }
+    },
+    {
+      "id": "newline",
+      "category": "换行",
+      "query": "招生\n简章",
+      "query_len": 5,
+      "plan": {
+        "original": [
+          "招生",
+          "简章"
+        ],
+        "used": [
+          "招生",
+          "简章"
+        ],
+        "expression": "\"招生\" \"简章\"",
+        "semantics": "AND",
+        "hits": ">=10"
+      },
+      "search": {
+        "http_status": 200,
+        "client_ms": 17.598,
+        "result_count": 5,
+        "error": null,
+        "body_status": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      },
+      "ask": {
+        "http_status": 200,
+        "client_ms": 33947.228,
+        "status": "degraded",
+        "reason": "verification_unavailable",
+        "citations": 5,
+        "claims": 5,
+        "error": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      }
+    },
+    {
+      "id": "tab",
+      "category": "制表符",
+      "query": "招生\t简章",
+      "query_len": 5,
+      "plan": {
+        "original": [
+          "招生",
+          "简章"
+        ],
+        "used": [
+          "招生",
+          "简章"
+        ],
+        "expression": "\"招生\" \"简章\"",
+        "semantics": "AND",
+        "hits": ">=10"
+      },
+      "search": {
+        "http_status": 200,
+        "client_ms": 14.744,
+        "result_count": 5,
+        "error": null,
+        "body_status": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      },
+      "ask": {
+        "http_status": 200,
+        "client_ms": 18734.156,
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "claims": 5,
+        "error": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      }
+    },
+    {
+      "id": "long_100",
+      "category": "超长 100 字",
+      "query": "中国人民大学招生简章中国人民大学招生简章中国人民大学招生简章中国人民大学招生简章中国人民大学招生简章中国人民大学招生简章中国人民大学招生简章中国人民大学招生简章中国人民大学招生简章中国人民大学招生简章",
+      "query_len": 100,
+      "plan": {
+        "original": [
+          "中国人民大学",
+          "招生简章",
+          "中国人民大学",
+          "招生简章",
+          "中国人民大学",
+          "招生简章",
+          "中国人民大学",
+          "招生简章",
+          "中国人民大学",
+          "招生简章",
+          "中国人民大学",
+          "招生简章",
+          "中国人民大学",
+          "招生简章",
+          "中国人民大学",
+          "招生简章",
+          "中国人民大学",
+          "招生简章",
+          "中国人民大学",
+          "招生简章"
+        ],
+        "used": [
+          "招生简章",
+          "招生简章",
+          "招生简章",
+          "招生简章",
+          "招生简章",
+          "招生简章",
+          "招生简章",
+          "招生简章",
+          "招生简章",
+          "招生简章"
+        ],
+        "expression": "\"招生简章\" \"招生简章\" \"招生简章\" \"招生简章\" \"招生简章\" \"招生简章\" \"招生简章\" \"招生简章\" \"招生简章\" \"招生简章\"",
+        "semantics": "AND",
+        "hits": ">=10"
+      },
+      "search": {
+        "http_status": 200,
+        "client_ms": 273.683,
+        "result_count": 5,
+        "error": null,
+        "body_status": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      },
+      "ask": {
+        "http_status": 200,
+        "client_ms": 37741.926,
+        "status": "degraded",
+        "reason": "verification_unavailable",
+        "citations": 5,
+        "claims": 3,
+        "error": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      }
+    },
+    {
+      "id": "short",
+      "category": "超短",
+      "query": "招生",
+      "query_len": 2,
+      "plan": {
+        "original": [
+          "招生"
+        ],
+        "used": [
+          "招生"
+        ],
+        "expression": "\"招生\"",
+        "semantics": "AND",
+        "hits": ">=10"
+      },
+      "search": {
+        "http_status": 200,
+        "client_ms": 245.288,
+        "result_count": 5,
+        "error": null,
+        "body_status": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      },
+      "ask": {
+        "http_status": 200,
+        "client_ms": 15735.959,
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "claims": 5,
+        "error": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      }
+    },
+    {
+      "id": "digits",
+      "category": "纯数字",
+      "query": "2026",
+      "query_len": 4,
+      "plan": {
+        "original": [
+          "2026"
+        ],
+        "used": [
+          "2026"
+        ],
+        "expression": "\"2026\"",
+        "semantics": "AND",
+        "hits": ">=10"
+      },
+      "search": {
+        "http_status": 200,
+        "client_ms": 191.158,
+        "result_count": 5,
+        "error": null,
+        "body_status": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      },
+      "ask": {
+        "http_status": 200,
+        "client_ms": 1000.06,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "claims": 0,
+        "error": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      }
+    },
+    {
+      "id": "english",
+      "category": "纯英文",
+      "query": "RAG",
+      "query_len": 3,
+      "plan": {
+        "original": [
+          "RAG"
+        ],
+        "used": [
+          "RAG"
+        ],
+        "expression": "\"RAG\"",
+        "semantics": "AND",
+        "hits": ">=10"
+      },
+      "search": {
+        "http_status": 200,
+        "client_ms": 25.401,
+        "result_count": 5,
+        "error": null,
+        "body_status": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      },
+      "ask": {
+        "http_status": 200,
+        "client_ms": 3748.002,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "claims": 0,
+        "error": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      }
+    },
+    {
+      "id": "mixed",
+      "category": "中英混合",
+      "query": "RAG和LLM的区别",
+      "query_len": 10,
+      "plan": {
+        "original": [
+          "RAG",
+          "和",
+          "LLM",
+          "的",
+          "区别"
+        ],
+        "used": [
+          "RAG",
+          "LLM",
+          "区别"
+        ],
+        "expression": "\"RAG\" OR \"LLM\" OR \"区别\"",
+        "semantics": "OR",
+        "hits": 16180
+      },
+      "search": {
+        "http_status": 200,
+        "client_ms": 171.758,
+        "result_count": 5,
+        "error": null,
+        "body_status": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      },
+      "ask": {
+        "http_status": 200,
+        "client_ms": 27157.453,
+        "status": "refused",
+        "reason": "unsupported_claim",
+        "citations": 5,
+        "claims": 4,
+        "error": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      }
+    },
+    {
+      "id": "bang",
+      "category": "特殊符号",
+      "query": "!!!",
+      "query_len": 3,
+      "plan": {
+        "original": [
+          "!",
+          "!",
+          "!"
+        ],
+        "used": [],
+        "expression": "",
+        "semantics": "EMPTY",
+        "hits": 0
+      },
+      "search": {
+        "http_status": 400,
+        "client_ms": 2.142,
+        "result_count": 0,
+        "error": null,
+        "body_status": null,
+        "body_error": {
+          "code": "bad_request",
+          "message": "查询无有效词项"
+        },
+        "is_5xx": false,
+        "crashed": false
+      },
+      "ask": {
+        "http_status": 400,
+        "client_ms": 1.269,
+        "status": null,
+        "reason": null,
+        "citations": 0,
+        "claims": 0,
+        "error": null,
+        "body_error": {
+          "code": "bad_request",
+          "message": "查询无有效词项"
+        },
+        "is_5xx": false,
+        "crashed": false
+      }
+    },
+    {
+      "id": "question",
+      "category": "特殊符号",
+      "query": "???",
+      "query_len": 3,
+      "plan": {
+        "original": [
+          "?",
+          "?",
+          "?"
+        ],
+        "used": [],
+        "expression": "",
+        "semantics": "EMPTY",
+        "hits": 0
+      },
+      "search": {
+        "http_status": 400,
+        "client_ms": 1.428,
+        "result_count": 0,
+        "error": null,
+        "body_status": null,
+        "body_error": {
+          "code": "bad_request",
+          "message": "查询无有效词项"
+        },
+        "is_5xx": false,
+        "crashed": false
+      },
+      "ask": {
+        "http_status": 400,
+        "client_ms": 1.246,
+        "status": null,
+        "reason": null,
+        "citations": 0,
+        "claims": 0,
+        "error": null,
+        "body_error": {
+          "code": "bad_request",
+          "message": "查询无有效词项"
+        },
+        "is_5xx": false,
+        "crashed": false
+      }
+    },
+    {
+      "id": "underscore",
+      "category": "特殊符号",
+      "query": "___",
+      "query_len": 3,
+      "plan": {
+        "original": [
+          "___"
+        ],
+        "used": [],
+        "expression": "",
+        "semantics": "EMPTY",
+        "hits": 0
+      },
+      "search": {
+        "http_status": 400,
+        "client_ms": 1.58,
+        "result_count": 0,
+        "error": null,
+        "body_status": null,
+        "body_error": {
+          "code": "bad_request",
+          "message": "查询无有效词项"
+        },
+        "is_5xx": false,
+        "crashed": false
+      },
+      "ask": {
+        "http_status": 400,
+        "client_ms": 1.113,
+        "status": null,
+        "reason": null,
+        "citations": 0,
+        "claims": 0,
+        "error": null,
+        "body_error": {
+          "code": "bad_request",
+          "message": "查询无有效词项"
+        },
+        "is_5xx": false,
+        "crashed": false
+      }
+    },
+    {
+      "id": "dash",
+      "category": "特殊符号",
+      "query": "——",
+      "query_len": 2,
+      "plan": {
+        "original": [
+          "—",
+          "—"
+        ],
+        "used": [],
+        "expression": "",
+        "semantics": "EMPTY",
+        "hits": 0
+      },
+      "search": {
+        "http_status": 400,
+        "client_ms": 1.628,
+        "result_count": 0,
+        "error": null,
+        "body_status": null,
+        "body_error": {
+          "code": "bad_request",
+          "message": "查询无有效词项"
+        },
+        "is_5xx": false,
+        "crashed": false
+      },
+      "ask": {
+        "http_status": 400,
+        "client_ms": 1.197,
+        "status": null,
+        "reason": null,
+        "citations": 0,
+        "claims": 0,
+        "error": null,
+        "body_error": {
+          "code": "bad_request",
+          "message": "查询无有效词项"
+        },
+        "is_5xx": false,
+        "crashed": false
+      }
+    },
+    {
+      "id": "ellipsis",
+      "category": "特殊符号",
+      "query": "……",
+      "query_len": 2,
+      "plan": {
+        "original": [
+          "…",
+          "…"
+        ],
+        "used": [],
+        "expression": "",
+        "semantics": "EMPTY",
+        "hits": 0
+      },
+      "search": {
+        "http_status": 400,
+        "client_ms": 1.712,
+        "result_count": 0,
+        "error": null,
+        "body_status": null,
+        "body_error": {
+          "code": "bad_request",
+          "message": "查询无有效词项"
+        },
+        "is_5xx": false,
+        "crashed": false
+      },
+      "ask": {
+        "http_status": 400,
+        "client_ms": 1.347,
+        "status": null,
+        "reason": null,
+        "citations": 0,
+        "claims": 0,
+        "error": null,
+        "body_error": {
+          "code": "bad_request",
+          "message": "查询无有效词项"
+        },
+        "is_5xx": false,
+        "crashed": false
+      }
+    },
+    {
+      "id": "url",
+      "category": "URL",
+      "query": "https://www.ruc.edu.cn",
+      "query_len": 22,
+      "plan": {
+        "original": [
+          "https",
+          ":",
+          "/",
+          "/",
+          "www",
+          ".",
+          "ruc",
+          ".",
+          "edu",
+          ".",
+          "cn"
+        ],
+        "used": [
+          "https",
+          ":",
+          "/",
+          "/",
+          "www",
+          ".",
+          "ruc",
+          ".",
+          "edu",
+          ".",
+          "cn"
+        ],
+        "expression": "\"https\" \":\" \"/\" \"/\" \"www\" \".\" \"ruc\" \".\" \"edu\" \".\" \"cn\"",
+        "semantics": "AND",
+        "hits": ">=10"
+      },
+      "search": {
+        "http_status": 200,
+        "client_ms": 150.989,
+        "result_count": 5,
+        "error": null,
+        "body_status": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      },
+      "ask": {
+        "http_status": 200,
+        "client_ms": 2089.963,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "claims": 0,
+        "error": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      }
+    },
+    {
+      "id": "email",
+      "category": "邮箱",
+      "query": "test@ruc.edu.cn",
+      "query_len": 15,
+      "plan": {
+        "original": [
+          "test",
+          "@",
+          "ruc",
+          ".",
+          "edu",
+          ".",
+          "cn"
+        ],
+        "used": [
+          "test",
+          "@",
+          "ruc",
+          ".",
+          "edu",
+          ".",
+          "cn"
+        ],
+        "expression": "\"test\" \"@\" \"ruc\" \".\" \"edu\" \".\" \"cn\"",
+        "semantics": "AND",
+        "hits": ">=10"
+      },
+      "search": {
+        "http_status": 200,
+        "client_ms": 103.022,
+        "result_count": 5,
+        "error": null,
+        "body_status": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      },
+      "ask": {
+        "http_status": 200,
+        "client_ms": 1809.37,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "claims": 0,
+        "error": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      }
+    },
+    {
+      "id": "emoji",
+      "category": "emoji",
+      "query": "招生😀",
+      "query_len": 3,
+      "plan": {
+        "original": [
+          "招生",
+          "😀"
+        ],
+        "used": [
+          "招生",
+          "😀"
+        ],
+        "expression": "\"招生\" \"😀\"",
+        "semantics": "AND",
+        "hits": ">=10"
+      },
+      "search": {
+        "http_status": 200,
+        "client_ms": 75.917,
+        "result_count": 5,
+        "error": null,
+        "body_status": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      },
+      "ask": {
+        "http_status": 200,
+        "client_ms": 1781.682,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "claims": 0,
+        "error": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      }
+    },
+    {
+      "id": "long_digits",
+      "category": "超长数字串",
+      "query": "12345678901234567890",
+      "query_len": 20,
+      "plan": {
+        "original": [
+          "12345678901234567890"
+        ],
+        "used": [
+          "12345678901234567890"
+        ],
+        "expression": "\"12345678901234567890\"",
+        "semantics": "OR",
+        "hits": 0
+      },
+      "search": {
+        "http_status": 200,
+        "client_ms": 7.434,
+        "result_count": 0,
+        "error": null,
+        "body_status": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      },
+      "ask": {
+        "http_status": 200,
+        "client_ms": 12.281,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 0,
+        "claims": 0,
+        "error": null,
+        "body_error": null,
+        "is_5xx": false,
+        "crashed": false
+      }
+    }
+  ],
+  "summary": {
+    "all_have_terminal": true,
+    "five_xx": [],
+    "crashed": [],
+    "bad_400": [],
+    "space_quote_fail": [],
+    "search_200": 15,
+    "ask_200": 15,
+    "search_400": 5,
+    "ask_400": 5,
+    "ask_status_counts": {
+      "answered": 5,
+      "degraded": 3,
+      "refused": 7,
+      "None": 5
+    },
+    "pass": true
+  }
+}

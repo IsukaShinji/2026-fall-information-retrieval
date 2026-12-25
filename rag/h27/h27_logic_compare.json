@@ -1,0 +1,2194 @@
+{
+  "meta": {
+    "mode": "read-only",
+    "baseline": "server.fast_query",
+    "parser": "independent regex + jieba",
+    "cases": 8
+  },
+  "cases": [
+    {
+      "query": "推免和统考的报名方式",
+      "parse": {
+        "normalized_query": "推免的报名方式和统考的报名方式",
+        "shared_suffix": "的报名方式",
+        "branches": [
+          [
+            "推免的报名方式",
+            "统考的报名方式"
+          ]
+        ],
+        "and_branches": [
+          [
+            "推免",
+            "统考的报名方式"
+          ]
+        ],
+        "terms": [
+          "推免",
+          "统考",
+          "报名",
+          "方式"
+        ],
+        "and_expr": "\"推免\" AND \"统考\" AND \"报名\" AND \"方式\"",
+        "or_expr": "(\"推免\" AND \"报名\" AND \"方式\" AND \"统考\" AND \"报名\" AND \"方式\")",
+        "and_segments": 2,
+        "or_segments": 1
+      },
+      "modes": {
+        "current": {
+          "semantics": "AND",
+          "expr": "\"推免\" \"和\" \"统考\" \"的\" \"报名\" \"方式\"",
+          "used": [
+            "推免",
+            "和",
+            "统考",
+            "的",
+            "报名",
+            "方式"
+          ],
+          "hits": 102,
+          "top10": [
+            {
+              "rank": 1,
+              "sha1": "a89f883cdf46433decac1cb12ace2d2beadb3418",
+              "url": "http://pgs.ruc.edu.cn/info/1062/3186.htm",
+              "title": "中国人民大学2024年硕士研究生全国统考报考常见问题答疑-人大研招网",
+              "score": 26.035449
+            },
+            {
+              "rank": 2,
+              "sha1": "82b4790b070cb03d6af0b456b6915d18effa2f0f",
+              "url": "http://pgs.ruc.edu.cn/info/1042/3185.htm",
+              "title": "中国人民大学2024年硕士研究生全国统考报考常见问题答疑-人大研招网",
+              "score": 26.029556
+            },
+            {
+              "rank": 3,
+              "sha1": "ab74641de9a5eebf7801d4313ada6be44a4ee549",
+              "url": "http://pgs.ruc.edu.cn/info/1062/3028.htm",
+              "title": "中国人民大学2023年硕士研究生全国统考报考常见问题答疑-人大研招网",
+              "score": 25.933374
+            },
+            {
+              "rank": 4,
+              "sha1": "2d876b70a11ab3a61ddf6fc33813a93208b52872",
+              "url": "http://pgs.ruc.edu.cn/info/1042/3027.htm",
+              "title": "中国人民大学2023年硕士研究生全国统考报考常见问题答疑-人大研招网",
+              "score": 25.927952
+            },
+            {
+              "rank": 5,
+              "sha1": "7985e35ea9e41b835c401ea5e027a3c502572c82",
+              "url": "http://law.ruc.edu.cn/home/zs/1/?pid=1",
+              "title": "中国人民大学法学院 - 招生 - 法学硕士",
+              "score": 23.064031
+            },
+            {
+              "rank": 6,
+              "sha1": "c77dcf5cf04c4d6489853274b13ab1757b8cdee1",
+              "url": "http://tiyu.ruc.edu.cn/xwgg/tzgg/852aedef31a54a99b72438d517e7a3ae.htm",
+              "title": "通知公告NOTICE_中国人民大学体育部",
+              "score": 22.81554
+            },
+            {
+              "rank": 7,
+              "sha1": "bb86b31d252d67d50542f6f6a1ff8143d2d34feb",
+              "url": "http://tiyu.ruc.edu.cn/xwgg/tzgg/fdd5d570e91b43d4ac44d42fa1e37721.htm",
+              "title": "通知公告NOTICE_中国人民大学体育部",
+              "score": 22.74951
+            },
+            {
+              "rank": 8,
+              "sha1": "913054023dac63af8d3312714bad0155b9f80bd4",
+              "url": "http://www.phys.ruc.edu.cn/info/1101/1253.htm",
+              "title": "2019年中国人民大学物理系接收推荐免试研究生工作办法-中国人民大学物理学院",
+              "score": 20.662664
+            },
+            {
+              "rank": 9,
+              "sha1": "2c47e25de0cf51b0bb9b2e3aa504aee893c3b26b",
+              "url": "http://wenxueyuan.ruc.edu.cn/xwgg/gg/c5a84e718cc14206a279ea6605ef4be8.htm",
+              "title": "中国人民大学文学院",
+              "score": 20.507276
+            },
+            {
+              "rank": 10,
+              "sha1": "14b1fbe91c43a6fdebbc0f8da36fdd979e6cccb8",
+              "url": "http://info.ruc.edu.cn/xwgg/xygg/0541a7e88aa74be28fa60c77bd5c3129.htm",
+              "title": "中国人民大学信息学院2018年工程硕士专业学位 （软件工程领域）研究生招生简章  - 新闻公告 - 中国人民大学信息学院",
+              "score": 20.229749
+            }
+          ],
+          "gold_rank": null
+        },
+        "explicit_and": {
+          "expr": "\"推免\" AND \"统考\" AND \"报名\" AND \"方式\"",
+          "hits": 102,
+          "top10": [
+            {
+              "rank": 1,
+              "sha1": "a89f883cdf46433decac1cb12ace2d2beadb3418",
+              "url": "http://pgs.ruc.edu.cn/info/1062/3186.htm",
+              "title": "中国人民大学2024年硕士研究生全国统考报考常见问题答疑-人大研招网",
+              "score": 26.035445
+            },
+            {
+              "rank": 2,
+              "sha1": "82b4790b070cb03d6af0b456b6915d18effa2f0f",
+              "url": "http://pgs.ruc.edu.cn/info/1042/3185.htm",
+              "title": "中国人民大学2024年硕士研究生全国统考报考常见问题答疑-人大研招网",
+              "score": 26.029552
+            },
+            {
+              "rank": 3,
+              "sha1": "ab74641de9a5eebf7801d4313ada6be44a4ee549",
+              "url": "http://pgs.ruc.edu.cn/info/1062/3028.htm",
+              "title": "中国人民大学2023年硕士研究生全国统考报考常见问题答疑-人大研招网",
+              "score": 25.933369
+            },
+            {
+              "rank": 4,
+              "sha1": "2d876b70a11ab3a61ddf6fc33813a93208b52872",
+              "url": "http://pgs.ruc.edu.cn/info/1042/3027.htm",
+              "title": "中国人民大学2023年硕士研究生全国统考报考常见问题答疑-人大研招网",
+              "score": 25.927948
+            },
+            {
+              "rank": 5,
+              "sha1": "7985e35ea9e41b835c401ea5e027a3c502572c82",
+              "url": "http://law.ruc.edu.cn/home/zs/1/?pid=1",
+              "title": "中国人民大学法学院 - 招生 - 法学硕士",
+              "score": 23.064028
+            },
+            {
+              "rank": 6,
+              "sha1": "c77dcf5cf04c4d6489853274b13ab1757b8cdee1",
+              "url": "http://tiyu.ruc.edu.cn/xwgg/tzgg/852aedef31a54a99b72438d517e7a3ae.htm",
+              "title": "通知公告NOTICE_中国人民大学体育部",
+              "score": 22.815536
+            },
+            {
+              "rank": 7,
+              "sha1": "bb86b31d252d67d50542f6f6a1ff8143d2d34feb",
+              "url": "http://tiyu.ruc.edu.cn/xwgg/tzgg/fdd5d570e91b43d4ac44d42fa1e37721.htm",
+              "title": "通知公告NOTICE_中国人民大学体育部",
+              "score": 22.749506
+            },
+            {
+              "rank": 8,
+              "sha1": "913054023dac63af8d3312714bad0155b9f80bd4",
+              "url": "http://www.phys.ruc.edu.cn/info/1101/1253.htm",
+              "title": "2019年中国人民大学物理系接收推荐免试研究生工作办法-中国人民大学物理学院",
+              "score": 20.66266
+            },
+            {
+              "rank": 9,
+              "sha1": "2c47e25de0cf51b0bb9b2e3aa504aee893c3b26b",
+              "url": "http://wenxueyuan.ruc.edu.cn/xwgg/gg/c5a84e718cc14206a279ea6605ef4be8.htm",
+              "title": "中国人民大学文学院",
+              "score": 20.507272
+            },
+            {
+              "rank": 10,
+              "sha1": "14b1fbe91c43a6fdebbc0f8da36fdd979e6cccb8",
+              "url": "http://info.ruc.edu.cn/xwgg/xygg/0541a7e88aa74be28fa60c77bd5c3129.htm",
+              "title": "中国人民大学信息学院2018年工程硕士专业学位 （软件工程领域）研究生招生简章  - 新闻公告 - 中国人民大学信息学院",
+              "score": 20.229745
+            }
+          ],
+          "gold_rank": null
+        },
+        "explicit_or": {
+          "expr": "(\"推免\" AND \"报名\" AND \"方式\" AND \"统考\" AND \"报名\" AND \"方式\")",
+          "hits": 102,
+          "top10": [
+            {
+              "rank": 1,
+              "sha1": "82b4790b070cb03d6af0b456b6915d18effa2f0f",
+              "url": "http://pgs.ruc.edu.cn/info/1042/3185.htm",
+              "title": "中国人民大学2024年硕士研究生全国统考报考常见问题答疑-人大研招网",
+              "score": 33.68768
+            },
+            {
+              "rank": 2,
+              "sha1": "a89f883cdf46433decac1cb12ace2d2beadb3418",
+              "url": "http://pgs.ruc.edu.cn/info/1062/3186.htm",
+              "title": "中国人民大学2024年硕士研究生全国统考报考常见问题答疑-人大研招网",
+              "score": 33.6815
+            },
+            {
+              "rank": 3,
+              "sha1": "2d876b70a11ab3a61ddf6fc33813a93208b52872",
+              "url": "http://pgs.ruc.edu.cn/info/1042/3027.htm",
+              "title": "中国人民大学2023年硕士研究生全国统考报考常见问题答疑-人大研招网",
+              "score": 33.569338
+            },
+            {
+              "rank": 4,
+              "sha1": "ab74641de9a5eebf7801d4313ada6be44a4ee549",
+              "url": "http://pgs.ruc.edu.cn/info/1062/3028.htm",
+              "title": "中国人民大学2023年硕士研究生全国统考报考常见问题答疑-人大研招网",
+              "score": 33.56238
+            },
+            {
+              "rank": 5,
+              "sha1": "c77dcf5cf04c4d6489853274b13ab1757b8cdee1",
+              "url": "http://tiyu.ruc.edu.cn/xwgg/tzgg/852aedef31a54a99b72438d517e7a3ae.htm",
+              "title": "通知公告NOTICE_中国人民大学体育部",
+              "score": 29.446488
+            },
+            {
+              "rank": 6,
+              "sha1": "bb86b31d252d67d50542f6f6a1ff8143d2d34feb",
+              "url": "http://tiyu.ruc.edu.cn/xwgg/tzgg/fdd5d570e91b43d4ac44d42fa1e37721.htm",
+              "title": "通知公告NOTICE_中国人民大学体育部",
+              "score": 29.410679
+            },
+            {
+              "rank": 7,
+              "sha1": "7985e35ea9e41b835c401ea5e027a3c502572c82",
+              "url": "http://law.ruc.edu.cn/home/zs/1/?pid=1",
+              "title": "中国人民大学法学院 - 招生 - 法学硕士",
+              "score": 28.990002
+            },
+            {
+              "rank": 8,
+              "sha1": "2c47e25de0cf51b0bb9b2e3aa504aee893c3b26b",
+              "url": "http://wenxueyuan.ruc.edu.cn/xwgg/gg/c5a84e718cc14206a279ea6605ef4be8.htm",
+              "title": "中国人民大学文学院",
+              "score": 28.288956
+            },
+            {
+              "rank": 9,
+              "sha1": "14b1fbe91c43a6fdebbc0f8da36fdd979e6cccb8",
+              "url": "http://info.ruc.edu.cn/xwgg/xygg/0541a7e88aa74be28fa60c77bd5c3129.htm",
+              "title": "中国人民大学信息学院2018年工程硕士专业学位 （软件工程领域）研究生招生简章  - 新闻公告 - 中国人民大学信息学院",
+              "score": 27.944737
+            },
+            {
+              "rank": 10,
+              "sha1": "9b2ce9bb83b8760e9a6b6ff21adddce9191eef39",
+              "url": "https://irm.ruc.edu.cn/xydt/tzgg/ed2f3734c25c4b45ac127949cfcd52af.htm",
+              "title": "中国人民大学信息资源管理学院2016年图书情报专业学位研究生招生简章 - 通知公告 - 中国人民大学信息资源管理学院",
+              "score": 27.654518
+            }
+          ],
+          "gold_rank": null
+        }
+      },
+      "dev_qid": null
+    },
+    {
+      "query": "口译或笔译的培养方案",
+      "parse": {
+        "normalized_query": "口译的培养方案或笔译的培养方案",
+        "shared_suffix": "的培养方案",
+        "branches": [
+          [
+            "口译的培养方案"
+          ],
+          [
+            "笔译的培养方案"
+          ]
+        ],
+        "and_branches": [
+          [
+            "口译"
+          ],
+          [
+            "笔译的培养方案"
+          ]
+        ],
+        "terms": [
+          "口译",
+          "笔译",
+          "培养",
+          "方案"
+        ],
+        "and_expr": "\"口译\" AND \"笔译\" AND \"培养\" AND \"方案\"",
+        "or_expr": "(\"口译\" AND \"培养\" AND \"方案\") OR (\"笔译\" AND \"培养\" AND \"方案\")",
+        "and_segments": 2,
+        "or_segments": 2
+      },
+      "modes": {
+        "current": {
+          "semantics": "AND",
+          "expr": "\"口译\" \"或\" \"笔译\" \"的\" \"培养\" \"方案\"",
+          "used": [
+            "口译",
+            "或",
+            "笔译",
+            "的",
+            "培养",
+            "方案"
+          ],
+          "hits": 72,
+          "top10": [
+            {
+              "rank": 1,
+              "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+              "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/14879de9d15b4eb18a58516ea6bf7d40.htm",
+              "title": "2017级攻读英语口译专业培养方案_中国人民大学外国语学院",
+              "score": 34.104116
+            },
+            {
+              "rank": 2,
+              "sha1": "211778cf87e221dcc9c3be99319744c34bd9b64d",
+              "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/224dfbc644a04796832470e8c0ad9162.htm",
+              "title": "2018级英语口译专业培养方案_中国人民大学外国语学院",
+              "score": 33.49056
+            },
+            {
+              "rank": 3,
+              "sha1": "652ae3c05ca02553fa23bba5b126dcc3ea61ea16",
+              "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/334bd0dd9d964a1389bfefed64a99ee8.htm",
+              "title": "2017级攻读英语笔译专业培养方案_中国人民大学外国语学院",
+              "score": 32.633769
+            },
+            {
+              "rank": 4,
+              "sha1": "22934ad6f6828859d253149525f8ce08e44056fa",
+              "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/b98e2416fc08438ba3967e76b705bd81.htm",
+              "title": "2018级英语笔译专业培养方案_中国人民大学外国语学院",
+              "score": 31.956524
+            },
+            {
+              "rank": 5,
+              "sha1": "b91a0fc32a297bc75a296c04fdbdac711fd657d7",
+              "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/tzgg_s/dca9768f45694f1da4c06687f15264a9.htm",
+              "title": "中国人民大学外国语学院2016年翻译硕士专业学位研究生招生简章_中国人民大学外国语学院",
+              "score": 31.234376
+            },
+            {
+              "rank": 6,
+              "sha1": "9b6c3fbe01261389790205d542f996f4fa0ce8b4",
+              "url": "http://fl.ruc.edu.cn/sy/xwtz/xwdt_s/39bc2845d9254b10b6e9c2004c6162d9.htm",
+              "title": "结合专业学党史特色活动 外国语学院举办“译百年党史，忆百年征程”中共党史多语种翻译大赛活动_中国人民大学外国语学院",
+              "score": 31.012598
+            },
+            {
+              "rank": 7,
+              "sha1": "50f4806708b16447d3c12608d75213668677008d",
+              "url": "http://fl.ruc.edu.cn/sy/zsxx/sss_zs/f18cb85491e44331a102956b9df81cf4.htm",
+              "title": "中国人民大学外国语学院2025年翻译硕士专业学位研究生招生简章_中国人民大学外国语学院",
+              "score": 29.344482
+            },
+            {
+              "rank": 8,
+              "sha1": "ad7d4fe5a92b64155e5d90e4fd5d52aa17e6c849",
+              "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/tzgg_s/19a84f080fa6437d987119f324fdc37f.htm",
+              "title": "中国人民大学外国语学院2017年翻译硕士专业学位研究生招生简章_中国人民大学外国语学院",
+              "score": 29.318477
+            },
+            {
+              "rank": 9,
+              "sha1": "269ca41d0aee8adf5d072e5f02c7f0cbce7d604a",
+              "url": "http://fl.ruc.edu.cn/sy/xwtz/xwdt_s/994b55f7226243569b62274586eab127.htm",
+              "title": "2023“外研社•国才杯”“理解当代中国”全国大学生外语能力大赛英语组中国人民大学校赛备赛通知_中国人民大学外国语学院",
+              "score": 29.107315
+            },
+            {
+              "rank": 10,
+              "sha1": "7b0b3e9b68b006c6e229c552a9b5c41e729c7cb5",
+              "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/b36910ee42a6473693627543c2f19768.htm",
+              "title": "2016级英语语言文学（翻译理论与实践）专业培养方案_中国人民大学外国语学院",
+              "score": 29.062756
+            }
+          ],
+          "gold_rank": null
+        },
+        "explicit_and": {
+          "expr": "\"口译\" AND \"笔译\" AND \"培养\" AND \"方案\"",
+          "hits": 138,
+          "top10": [
+            {
+              "rank": 1,
+              "sha1": "c1799f4a4849df247df23af4f5c05c692c63c6e7",
+              "url": "http://fl.ruc.edu.cn/sy/xwtz/tzgg_s/dcc91ad279504fa19b7c6cbaf226757e.htm",
+              "title": "中国人民大学外国语学院2024年硕士研究生招生考试复试名单_中国人民大学外国语学院",
+              "score": 33.756929
+            },
+            {
+              "rank": 2,
+              "sha1": "dff61b8ff95ebe0e951d2cd2d85d6fb867a37eb6",
+              "url": "http://fl.ruc.edu.cn/sy/xwtz/tzgg_s/615d9fc122b748cdad39891bd79067fe.htm",
+              "title": "中国人民大学外国语学院2026年硕士研究生招生考试复试名单_中国人民大学外国语学院",
+              "score": 33.680038
+            },
+            {
+              "rank": 3,
+              "sha1": "a0c22ea2f3661a3e24b5dd6e0d61757856ea642c",
+              "url": "http://fl.ruc.edu.cn/sy/kxyj/kydt/fcbfc0718a3441749ce6c29fd3b62c0b.htm",
+              "title": "黄媛媛老师出席北语第八届国际口笔译大赛_中国人民大学外国语学院",
+              "score": 33.543481
+            },
+            {
+              "rank": 4,
+              "sha1": "213abc4931626639802eabba024cecf8160d25e3",
+              "url": "http://fl.ruc.edu.cn/sy/xwtz/tzgg_s/0d72426d7a47495ebc0868f5e96e6bf0.htm",
+              "title": "中国人民大学外国语学院2025年全国优秀大学生“词与世界·Word & World”研学营优秀营员名单_中国人民大学外国语学院",
+              "score": 33.285522
+            },
+            {
+              "rank": 5,
+              "sha1": "da3ee0374cd726ca31ca9b692b490c1b11832fcf",
+              "url": "http://fl.ruc.edu.cn/sy/xwtz/xwdt_s/e95b5db34f414469aff4bf6ca4ab72ed.htm",
+              "title": "外国语学院师生参加第八届翻译认知研究国际研讨会_中国人民大学外国语学院",
+              "score": 32.790755
+            },
+            {
+              "rank": 6,
+              "sha1": "4d664b8b002aa3e388e45a9279dfd9a2aa04718d",
+              "url": "http://fl.ruc.edu.cn/sy/xwtz/xwdt_s/e62946784ec84db59f722bd993439238.htm",
+              "title": "我院教师赴澳门参加第十届翻译认知研究国际研讨会_中国人民大学外国语学院",
+              "score": 32.751344
+            },
+            {
+              "rank": 7,
+              "sha1": "b293cc685a875ca8ae15683775ba1e724b271e8f",
+              "url": "http://fl.ruc.edu.cn/sy/xwtz/tzgg_s/ed17566db856484992a7b22c06ec56f6.htm",
+              "title": "中国人民大学外国语学院2024年硕士研究生招生考试复试结果_中国人民大学外国语学院",
+              "score": 32.746595
+            },
+            {
+              "rank": 8,
+              "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+              "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/14879de9d15b4eb18a58516ea6bf7d40.htm",
+              "title": "2017级攻读英语口译专业培养方案_中国人民大学外国语学院",
+              "score": 32.634835
+            },
+            {
+              "rank": 9,
+              "sha1": "9f509a8ac4b3ab8ec52db16f074602e5a5ed3b21",
+              "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/xwdt_s/603a53a2e3a04612b4a0ca04b2689fa2.htm",
+              "title": "喜报|我院2021级翻译硕士研究生向俊璋、刘璐、陈怡宁在2022年“CATTI杯”全国翻译大赛中斩获佳绩_中国人民大学外国语学院",
+              "score": 32.235122
+            },
+            {
+              "rank": 10,
+              "sha1": "211778cf87e221dcc9c3be99319744c34bd9b64d",
+              "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/224dfbc644a04796832470e8c0ad9162.htm",
+              "title": "2018级英语口译专业培养方案_中国人民大学外国语学院",
+              "score": 32.103757
+            }
+          ],
+          "gold_rank": null
+        },
+        "explicit_or": {
+          "expr": "(\"口译\" AND \"培养\" AND \"方案\") OR (\"笔译\" AND \"培养\" AND \"方案\")",
+          "hits": 380,
+          "top10": [
+            {
+              "rank": 1,
+              "sha1": "a0c22ea2f3661a3e24b5dd6e0d61757856ea642c",
+              "url": "http://fl.ruc.edu.cn/sy/kxyj/kydt/fcbfc0718a3441749ce6c29fd3b62c0b.htm",
+              "title": "黄媛媛老师出席北语第八届国际口笔译大赛_中国人民大学外国语学院",
+              "score": 39.861982
+            },
+            {
+              "rank": 2,
+              "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+              "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/14879de9d15b4eb18a58516ea6bf7d40.htm",
+              "title": "2017级攻读英语口译专业培养方案_中国人民大学外国语学院",
+              "score": 39.837848
+            },
+            {
+              "rank": 3,
+              "sha1": "dff61b8ff95ebe0e951d2cd2d85d6fb867a37eb6",
+              "url": "http://fl.ruc.edu.cn/sy/xwtz/tzgg_s/615d9fc122b748cdad39891bd79067fe.htm",
+              "title": "中国人民大学外国语学院2026年硕士研究生招生考试复试名单_中国人民大学外国语学院",
+              "score": 39.401935
+            },
+            {
+              "rank": 4,
+              "sha1": "c1799f4a4849df247df23af4f5c05c692c63c6e7",
+              "url": "http://fl.ruc.edu.cn/sy/xwtz/tzgg_s/dcc91ad279504fa19b7c6cbaf226757e.htm",
+              "title": "中国人民大学外国语学院2024年硕士研究生招生考试复试名单_中国人民大学外国语学院",
+              "score": 39.359708
+            },
+            {
+              "rank": 5,
+              "sha1": "4d664b8b002aa3e388e45a9279dfd9a2aa04718d",
+              "url": "http://fl.ruc.edu.cn/sy/xwtz/xwdt_s/e62946784ec84db59f722bd993439238.htm",
+              "title": "我院教师赴澳门参加第十届翻译认知研究国际研讨会_中国人民大学外国语学院",
+              "score": 39.216719
+            },
+            {
+              "rank": 6,
+              "sha1": "211778cf87e221dcc9c3be99319744c34bd9b64d",
+              "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/224dfbc644a04796832470e8c0ad9162.htm",
+              "title": "2018级英语口译专业培养方案_中国人民大学外国语学院",
+              "score": 39.210281
+            },
+            {
+              "rank": 7,
+              "sha1": "da3ee0374cd726ca31ca9b692b490c1b11832fcf",
+              "url": "http://fl.ruc.edu.cn/sy/xwtz/xwdt_s/e95b5db34f414469aff4bf6ca4ab72ed.htm",
+              "title": "外国语学院师生参加第八届翻译认知研究国际研讨会_中国人民大学外国语学院",
+              "score": 39.044482
+            },
+            {
+              "rank": 8,
+              "sha1": "9f509a8ac4b3ab8ec52db16f074602e5a5ed3b21",
+              "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/xwdt_s/603a53a2e3a04612b4a0ca04b2689fa2.htm",
+              "title": "喜报|我院2021级翻译硕士研究生向俊璋、刘璐、陈怡宁在2022年“CATTI杯”全国翻译大赛中斩获佳绩_中国人民大学外国语学院",
+              "score": 38.903883
+            },
+            {
+              "rank": 9,
+              "sha1": "191ec07cc7dec2185e9865c0f79d6c65c7ed52e1",
+              "url": "http://fl.ruc.edu.cn/sy/xwtz/xwdt_s/c04a7edbc1194789add418b50933b7c3.htm",
+              "title": "喜报|我院2021级翻译硕士研究生向俊璋、刘璐、陈怡宁在2022年“CATTI杯”全国翻译大赛中斩获佳绩_中国人民大学外国语学院",
+              "score": 38.22139
+            },
+            {
+              "rank": 10,
+              "sha1": "8724ca6c057b52c71099aba7b67a9862d79d88df",
+              "url": "http://fl.ruc.edu.cn/sy/xwtz/xwdt_s/d2d228cc4a0d442e802c9ed96587819c.htm",
+              "title": "蒙特雷国际研究学院陈瑞清教授与中国人民大学MTI教育中心师生交流_中国人民大学外国语学院",
+              "score": 38.176994
+            }
+          ],
+          "gold_rank": null
+        }
+      },
+      "dev_qid": null
+    },
+    {
+      "query": "金融/经济类专业",
+      "parse": {
+        "normalized_query": "金融类专业/经济类专业",
+        "shared_suffix": "类专业",
+        "branches": [
+          [
+            "金融类专业"
+          ],
+          [
+            "经济类专业"
+          ]
+        ],
+        "and_branches": [
+          [
+            "金融"
+          ],
+          [
+            "经济类专业"
+          ]
+        ],
+        "terms": [
+          "金融",
+          "经济",
+          "类",
+          "专业"
+        ],
+        "and_expr": "\"金融\" AND \"经济\" AND \"类\" AND \"专业\"",
+        "or_expr": "(\"金融类\" AND \"专业\") OR (\"经济\" AND \"类\" AND \"专业\")",
+        "and_segments": 2,
+        "or_segments": 2
+      },
+      "modes": {
+        "current": {
+          "semantics": "AND",
+          "expr": "\"金融\" \"/\" \"经济\" \"类\" \"专业\"",
+          "used": [
+            "金融",
+            "/",
+            "经济",
+            "类",
+            "专业"
+          ],
+          "hits": 7260,
+          "top10": [
+            {
+              "rank": 1,
+              "sha1": "86a5041b0f559f3fbb42acd84ec13fed6014049e",
+              "url": "http://math.ruc.edu.cn/xsgz/jysx/jyxx/4716f5a75a6446bf83dd8e1430d566ae.htm",
+              "title": "中国人民大学数学学院",
+              "score": 10.595293
+            },
+            {
+              "rank": 2,
+              "sha1": "cc65bac56584c5905d542da989f9bac30b848cc0",
+              "url": "http://econ.ruc.edu.cn/dtjs/jyfw/0d4776314d214ed39292e125e1f03e92.htm",
+              "title": "中国人民大学经济学院",
+              "score": 10.206262
+            },
+            {
+              "rank": 3,
+              "sha1": "da5b4c12a0f31b55e54a7c0c32b561066bd9a10c",
+              "url": "http://econ.ruc.edu.cn/jxgl/xsxyjs/pygl/7c8628bc9cce4ef183cf6413c278a3a8.htm",
+              "title": "中国人民大学经济学院",
+              "score": 10.134718
+            },
+            {
+              "rank": 4,
+              "sha1": "60a9e297f88f84daeca0f1dbdf8a5e3735f9df34",
+              "url": "http://econ.ruc.edu.cn/dtjs/jyfw/5847775970894e2592c71248506599d1.htm",
+              "title": "中国人民大学经济学院",
+              "score": 10.132839
+            },
+            {
+              "rank": 5,
+              "sha1": "de188a2b30d5b85d154bcc8b87d717068a0b778b",
+              "url": "https://www1.ruc.edu.cn/news/campus/department/101585.html",
+              "title": "财政金融学院金融学类博士生联合第一、第四党支部与京苏两校区12个支部开展党建交流活动",
+              "score": 10.054779
+            },
+            {
+              "rank": 6,
+              "sha1": "06e6f2509665fbebb7bb34bab391f0ce1d9e3ddb",
+              "url": "https://www1.ruc.edu.cn/news/focus/52714.html",
+              "title": "中国经济大讲堂启动仪式暨新时代经济学教育教学工作研讨会在中国人民大学召开",
+              "score": 9.974431
+            },
+            {
+              "rank": 7,
+              "sha1": "261dfc283441aa9d01ebada9b5c286dd2b8ca015",
+              "url": "https://www1.ruc.edu.cn/news/scientific/52715.html",
+              "title": "中国经济大讲堂启动仪式暨新时代经济学教育教学工作研讨会在中国人民大学召开",
+              "score": 9.974431
+            },
+            {
+              "rank": 8,
+              "sha1": "410e3ccafd1673c50512a56c4019ec9d8c5d6df1",
+              "url": "https://www1.ruc.edu.cn/news/media/42013.html",
+              "title": "[经济参考报]类金融行业迎监管新时代",
+              "score": 9.92877
+            },
+            {
+              "rank": 9,
+              "sha1": "7890ea4c250d457a3968dcaffec5858f38cfddc6",
+              "url": "https://www1.ruc.edu.cn/news/campus/department/p/395.html",
+              "title": "院系",
+              "score": 9.892848
+            },
+            {
+              "rank": 10,
+              "sha1": "e5353a7bfeda057bf12fc11e80fa8d3980e73d36",
+              "url": "http://info.ruc.edu.cn/xwgg/xygg/9d40c228afee4a87b27c8c8c59be9cfb.htm",
+              "title": "第一创业证券有限责任公司校园招聘  - 新闻公告 - 中国人民大学信息学院",
+              "score": 9.863185
+            }
+          ],
+          "gold_rank": null
+        },
+        "explicit_and": {
+          "expr": "\"金融\" AND \"经济\" AND \"类\" AND \"专业\"",
+          "hits": 7260,
+          "top10": [
+            {
+              "rank": 1,
+              "sha1": "86a5041b0f559f3fbb42acd84ec13fed6014049e",
+              "url": "http://math.ruc.edu.cn/xsgz/jysx/jyxx/4716f5a75a6446bf83dd8e1430d566ae.htm",
+              "title": "中国人民大学数学学院",
+              "score": 10.595293
+            },
+            {
+              "rank": 2,
+              "sha1": "cc65bac56584c5905d542da989f9bac30b848cc0",
+              "url": "http://econ.ruc.edu.cn/dtjs/jyfw/0d4776314d214ed39292e125e1f03e92.htm",
+              "title": "中国人民大学经济学院",
+              "score": 10.206262
+            },
+            {
+              "rank": 3,
+              "sha1": "da5b4c12a0f31b55e54a7c0c32b561066bd9a10c",
+              "url": "http://econ.ruc.edu.cn/jxgl/xsxyjs/pygl/7c8628bc9cce4ef183cf6413c278a3a8.htm",
+              "title": "中国人民大学经济学院",
+              "score": 10.134718
+            },
+            {
+              "rank": 4,
+              "sha1": "60a9e297f88f84daeca0f1dbdf8a5e3735f9df34",
+              "url": "http://econ.ruc.edu.cn/dtjs/jyfw/5847775970894e2592c71248506599d1.htm",
+              "title": "中国人民大学经济学院",
+              "score": 10.132839
+            },
+            {
+              "rank": 5,
+              "sha1": "de188a2b30d5b85d154bcc8b87d717068a0b778b",
+              "url": "https://www1.ruc.edu.cn/news/campus/department/101585.html",
+              "title": "财政金融学院金融学类博士生联合第一、第四党支部与京苏两校区12个支部开展党建交流活动",
+              "score": 10.054779
+            },
+            {
+              "rank": 6,
+              "sha1": "06e6f2509665fbebb7bb34bab391f0ce1d9e3ddb",
+              "url": "https://www1.ruc.edu.cn/news/focus/52714.html",
+              "title": "中国经济大讲堂启动仪式暨新时代经济学教育教学工作研讨会在中国人民大学召开",
+              "score": 9.974431
+            },
+            {
+              "rank": 7,
+              "sha1": "261dfc283441aa9d01ebada9b5c286dd2b8ca015",
+              "url": "https://www1.ruc.edu.cn/news/scientific/52715.html",
+              "title": "中国经济大讲堂启动仪式暨新时代经济学教育教学工作研讨会在中国人民大学召开",
+              "score": 9.974431
+            },
+            {
+              "rank": 8,
+              "sha1": "410e3ccafd1673c50512a56c4019ec9d8c5d6df1",
+              "url": "https://www1.ruc.edu.cn/news/media/42013.html",
+              "title": "[经济参考报]类金融行业迎监管新时代",
+              "score": 9.92877
+            },
+            {
+              "rank": 9,
+              "sha1": "7890ea4c250d457a3968dcaffec5858f38cfddc6",
+              "url": "https://www1.ruc.edu.cn/news/campus/department/p/395.html",
+              "title": "院系",
+              "score": 9.892848
+            },
+            {
+              "rank": 10,
+              "sha1": "e5353a7bfeda057bf12fc11e80fa8d3980e73d36",
+              "url": "http://info.ruc.edu.cn/xwgg/xygg/9d40c228afee4a87b27c8c8c59be9cfb.htm",
+              "title": "第一创业证券有限责任公司校园招聘  - 新闻公告 - 中国人民大学信息学院",
+              "score": 9.863185
+            }
+          ],
+          "gold_rank": null
+        },
+        "explicit_or": {
+          "expr": "(\"金融类\" AND \"专业\") OR (\"经济\" AND \"类\" AND \"专业\")",
+          "hits": 12159,
+          "top10": [
+            {
+              "rank": 1,
+              "sha1": "cc65bac56584c5905d542da989f9bac30b848cc0",
+              "url": "http://econ.ruc.edu.cn/dtjs/jyfw/0d4776314d214ed39292e125e1f03e92.htm",
+              "title": "中国人民大学经济学院",
+              "score": 21.419466
+            },
+            {
+              "rank": 2,
+              "sha1": "a1797106c8801765fd947d11c380fe6a95bb92c5",
+              "url": "http://econ.ruc.edu.cn/kxyj/mtjj/403a43ee886f4428913129f3ac5ae747.htm",
+              "title": "中国人民大学经济学院",
+              "score": 20.126206
+            },
+            {
+              "rank": 3,
+              "sha1": "c9f255865b36c3ea2ea055d1a6e8fc8f284e38ca",
+              "url": "http://econ.ruc.edu.cn/dtjs/jyfw/7ebaae8d5290432e8974c696fd1ef048.htm",
+              "title": "中国人民大学经济学院",
+              "score": 19.975836
+            },
+            {
+              "rank": 4,
+              "sha1": "174e5a55693b5444121f496bc42b113e7f7dcfff",
+              "url": "http://lawyer.ruc.edu.cn/pxhz/447f1b8c61d84df9a6d8e672121e9896.htm",
+              "title": "培训合作_中国人民大学律师学院",
+              "score": 19.906586
+            },
+            {
+              "rank": 5,
+              "sha1": "152fa60a24c7ed4971f3dcf01ad712ae801ad3f6",
+              "url": "http://econ.ruc.edu.cn/kxyj/xssx/403a43ee886f4428913129f3ac5ae747.htm",
+              "title": "中国人民大学经济学院",
+              "score": 19.539432
+            },
+            {
+              "rank": 6,
+              "sha1": "5cd9760035083efa33029fb05e89426c45d248da",
+              "url": "http://econ.ruc.edu.cn/dtjs/jyfw/45432fd4edd542b6bc699de20c93880c.htm",
+              "title": "中国人民大学经济学院",
+              "score": 19.157983
+            },
+            {
+              "rank": 7,
+              "sha1": "86a5041b0f559f3fbb42acd84ec13fed6014049e",
+              "url": "http://math.ruc.edu.cn/xsgz/jysx/jyxx/4716f5a75a6446bf83dd8e1430d566ae.htm",
+              "title": "中国人民大学数学学院",
+              "score": 18.694049
+            },
+            {
+              "rank": 8,
+              "sha1": "9fcae0584286a0506ad2fed3ea3dd7c4a2276edb",
+              "url": "http://sard.ruc.edu.cn/xysy/mtjj/1cf3793161914c44b493246db587b67d.htm",
+              "title": "中国人民大学农业与农村发展学院",
+              "score": 17.500126
+            },
+            {
+              "rank": 9,
+              "sha1": "6e0b71b8f7c672ff0eb21304580ac43e8155ab37",
+              "url": "https://www1.ruc.edu.cn/news/focus/43015.html",
+              "title": "中国人民大学47人次入选教育部高等学校教学指导委员会",
+              "score": 17.205956
+            },
+            {
+              "rank": 10,
+              "sha1": "0326e4c944bde6db23dff7cbc257405cb3ec44cb",
+              "url": "http://econ.ruc.edu.cn/dtjs/jyfw/b57cb9f337cb4572bf2f3f7dc0494709.htm",
+              "title": "中国人民大学经济学院",
+              "score": 17.082485
+            }
+          ],
+          "gold_rank": null
+        }
+      },
+      "dev_qid": null
+    },
+    {
+      "query": "计算机+人工智能",
+      "parse": {
+        "normalized_query": "计算机+人工智能",
+        "shared_suffix": null,
+        "branches": [
+          [
+            "计算机",
+            "人工智能"
+          ]
+        ],
+        "and_branches": [
+          [
+            "计算机",
+            "人工智能"
+          ]
+        ],
+        "terms": [
+          "计算机",
+          "人工智能"
+        ],
+        "and_expr": "\"计算机\" AND \"人工智能\"",
+        "or_expr": "(\"计算机\" AND \"人工智能\")",
+        "and_segments": 2,
+        "or_segments": 1
+      },
+      "modes": {
+        "current": {
+          "semantics": "AND",
+          "expr": "\"计算机\" \"+\" \"人工智能\"",
+          "used": [
+            "计算机",
+            "+",
+            "人工智能"
+          ],
+          "hits": 2705,
+          "top10": [
+            {
+              "rank": 1,
+              "sha1": "0894f77745551e39ea7d24883be725dbc49f0c38",
+              "url": "https://brain.ruc.edu.cn/xsjl/sjjs/fdf5b18cea1440c19b23d1e5b0ac9336.htm",
+              "title": "中国人民大学国家治理大数据和人工智能创新平台",
+              "score": 13.932265
+            },
+            {
+              "rank": 2,
+              "sha1": "ea11c61d69484bba390ba04894e3fdad7d3e1312",
+              "url": "https://ai.ruc.edu.cn/xwgg/xygg/20240301002.html",
+              "title": "2024年高瓴人工智能学院硕士生初试成绩复核结果公示_中国人民大学高瓴人工智能学院",
+              "score": 13.927667
+            },
+            {
+              "rank": 3,
+              "sha1": "aeee20ade3cc14a771814948b551543ef3872e58",
+              "url": "http://info.ruc.edu.cn/xwgg/xwrw/3fa34cd73b2a4b41a2ec864133eaccde.htm",
+              "title": "走近AlphaGO,探寻科技前沿——卢志武副教授专访  - 新闻公告 - 中国人民大学信息学院",
+              "score": 13.920855
+            },
+            {
+              "rank": 4,
+              "sha1": "e1bbff542a9a3ccf76284d1a52ff23e05f676591",
+              "url": "https://brain.ruc.edu.cn/xsjl/sjjs/69c13f56599f40b3b3538999607ce73d.htm",
+              "title": "中国人民大学国家治理大数据和人工智能创新平台",
+              "score": 13.75573
+            },
+            {
+              "rank": 5,
+              "sha1": "374ce7a446cf2cf36c5513aaeab0160658fbc6ce",
+              "url": "http://info.ruc.edu.cn/xwgg/xyxw/0eb9778797da4c6e9a8744ee869ce7ef.htm",
+              "title": "信息学院、高瓴人工智能学院、数据工程与知识工程教育部重点实验室联合举办新学期全体教职工大会  - 新闻公告 - 中国人民大学信息学院",
+              "score": 13.746905
+            },
+            {
+              "rank": 6,
+              "sha1": "dd695f6cb8e4b6994c716e67baa02b7ca2897121",
+              "url": "https://ai.ruc.edu.cn/xwgg/xyxw/20230722001.html",
+              "title": "我院教师团队荣获2022年度教育部高等学校科学研究优秀成果奖一等奖_中国人民大学高瓴人工智能学院",
+              "score": 13.729205
+            },
+            {
+              "rank": 7,
+              "sha1": "259cb4f6908b3a272551c2a2aa06a9c342a47650",
+              "url": "https://ai.ruc.edu.cn/xsjz/20231221130.html",
+              "title": "学术前沿讲座第70期| 主讲嘉宾：北京大学王选计算机研究所助理教授周嘉欢_中国人民大学高瓴人工智能学院",
+              "score": 13.720056
+            },
+            {
+              "rank": 8,
+              "sha1": "215b2923c88854a08b5296e5fde2ffe1c4d90cb7",
+              "url": "https://www1.ruc.edu.cn/news/focus/78869.html",
+              "title": "高瓴人工智能学院文继荣教授团队荣获2022年度教育部高等学校科学研究优秀成果奖一等奖",
+              "score": 13.679383
+            },
+            {
+              "rank": 9,
+              "sha1": "655cff896750ffd23aa1dc3ae5403baf8bc28b7c",
+              "url": "https://www1.ruc.edu.cn/news/scientific/93757.html",
+              "title": "高瓴人工智能学院文继荣教授团队荣获2022年度教育部高等学校科学研究优秀成果奖一等奖",
+              "score": 13.679383
+            },
+            {
+              "rank": 10,
+              "sha1": "730a6062bb1de56f486f31370a63f5c8a205c062",
+              "url": "http://idke.ruc.edu.cn/sysxw/e95ed1f98f4c4edebfde8342a9edb2f7.htm",
+              "title": "移动 & 云计算主题系列学术报告 中国人民大学数据库研究组 WAMDM",
+              "score": 13.669428
+            }
+          ],
+          "gold_rank": null
+        },
+        "explicit_and": {
+          "expr": "\"计算机\" AND \"人工智能\"",
+          "hits": 2705,
+          "top10": [
+            {
+              "rank": 1,
+              "sha1": "0894f77745551e39ea7d24883be725dbc49f0c38",
+              "url": "https://brain.ruc.edu.cn/xsjl/sjjs/fdf5b18cea1440c19b23d1e5b0ac9336.htm",
+              "title": "中国人民大学国家治理大数据和人工智能创新平台",
+              "score": 13.932265
+            },
+            {
+              "rank": 2,
+              "sha1": "ea11c61d69484bba390ba04894e3fdad7d3e1312",
+              "url": "https://ai.ruc.edu.cn/xwgg/xygg/20240301002.html",
+              "title": "2024年高瓴人工智能学院硕士生初试成绩复核结果公示_中国人民大学高瓴人工智能学院",
+              "score": 13.927667
+            },
+            {
+              "rank": 3,
+              "sha1": "aeee20ade3cc14a771814948b551543ef3872e58",
+              "url": "http://info.ruc.edu.cn/xwgg/xwrw/3fa34cd73b2a4b41a2ec864133eaccde.htm",
+              "title": "走近AlphaGO,探寻科技前沿——卢志武副教授专访  - 新闻公告 - 中国人民大学信息学院",
+              "score": 13.920855
+            },
+            {
+              "rank": 4,
+              "sha1": "e1bbff542a9a3ccf76284d1a52ff23e05f676591",
+              "url": "https://brain.ruc.edu.cn/xsjl/sjjs/69c13f56599f40b3b3538999607ce73d.htm",
+              "title": "中国人民大学国家治理大数据和人工智能创新平台",
+              "score": 13.75573
+            },
+            {
+              "rank": 5,
+              "sha1": "374ce7a446cf2cf36c5513aaeab0160658fbc6ce",
+              "url": "http://info.ruc.edu.cn/xwgg/xyxw/0eb9778797da4c6e9a8744ee869ce7ef.htm",
+              "title": "信息学院、高瓴人工智能学院、数据工程与知识工程教育部重点实验室联合举办新学期全体教职工大会  - 新闻公告 - 中国人民大学信息学院",
+              "score": 13.746905
+            },
+            {
+              "rank": 6,
+              "sha1": "dd695f6cb8e4b6994c716e67baa02b7ca2897121",
+              "url": "https://ai.ruc.edu.cn/xwgg/xyxw/20230722001.html",
+              "title": "我院教师团队荣获2022年度教育部高等学校科学研究优秀成果奖一等奖_中国人民大学高瓴人工智能学院",
+              "score": 13.729205
+            },
+            {
+              "rank": 7,
+              "sha1": "259cb4f6908b3a272551c2a2aa06a9c342a47650",
+              "url": "https://ai.ruc.edu.cn/xsjz/20231221130.html",
+              "title": "学术前沿讲座第70期| 主讲嘉宾：北京大学王选计算机研究所助理教授周嘉欢_中国人民大学高瓴人工智能学院",
+              "score": 13.720056
+            },
+            {
+              "rank": 8,
+              "sha1": "215b2923c88854a08b5296e5fde2ffe1c4d90cb7",
+              "url": "https://www1.ruc.edu.cn/news/focus/78869.html",
+              "title": "高瓴人工智能学院文继荣教授团队荣获2022年度教育部高等学校科学研究优秀成果奖一等奖",
+              "score": 13.679383
+            },
+            {
+              "rank": 9,
+              "sha1": "655cff896750ffd23aa1dc3ae5403baf8bc28b7c",
+              "url": "https://www1.ruc.edu.cn/news/scientific/93757.html",
+              "title": "高瓴人工智能学院文继荣教授团队荣获2022年度教育部高等学校科学研究优秀成果奖一等奖",
+              "score": 13.679383
+            },
+            {
+              "rank": 10,
+              "sha1": "730a6062bb1de56f486f31370a63f5c8a205c062",
+              "url": "http://idke.ruc.edu.cn/sysxw/e95ed1f98f4c4edebfde8342a9edb2f7.htm",
+              "title": "移动 & 云计算主题系列学术报告 中国人民大学数据库研究组 WAMDM",
+              "score": 13.669428
+            }
+          ],
+          "gold_rank": null
+        },
+        "explicit_or": {
+          "expr": "(\"计算机\" AND \"人工智能\")",
+          "hits": 2705,
+          "top10": [
+            {
+              "rank": 1,
+              "sha1": "0894f77745551e39ea7d24883be725dbc49f0c38",
+              "url": "https://brain.ruc.edu.cn/xsjl/sjjs/fdf5b18cea1440c19b23d1e5b0ac9336.htm",
+              "title": "中国人民大学国家治理大数据和人工智能创新平台",
+              "score": 13.932265
+            },
+            {
+              "rank": 2,
+              "sha1": "ea11c61d69484bba390ba04894e3fdad7d3e1312",
+              "url": "https://ai.ruc.edu.cn/xwgg/xygg/20240301002.html",
+              "title": "2024年高瓴人工智能学院硕士生初试成绩复核结果公示_中国人民大学高瓴人工智能学院",
+              "score": 13.927667
+            },
+            {
+              "rank": 3,
+              "sha1": "aeee20ade3cc14a771814948b551543ef3872e58",
+              "url": "http://info.ruc.edu.cn/xwgg/xwrw/3fa34cd73b2a4b41a2ec864133eaccde.htm",
+              "title": "走近AlphaGO,探寻科技前沿——卢志武副教授专访  - 新闻公告 - 中国人民大学信息学院",
+              "score": 13.920855
+            },
+            {
+              "rank": 4,
+              "sha1": "e1bbff542a9a3ccf76284d1a52ff23e05f676591",
+              "url": "https://brain.ruc.edu.cn/xsjl/sjjs/69c13f56599f40b3b3538999607ce73d.htm",
+              "title": "中国人民大学国家治理大数据和人工智能创新平台",
+              "score": 13.75573
+            },
+            {
+              "rank": 5,
+              "sha1": "374ce7a446cf2cf36c5513aaeab0160658fbc6ce",
+              "url": "http://info.ruc.edu.cn/xwgg/xyxw/0eb9778797da4c6e9a8744ee869ce7ef.htm",
+              "title": "信息学院、高瓴人工智能学院、数据工程与知识工程教育部重点实验室联合举办新学期全体教职工大会  - 新闻公告 - 中国人民大学信息学院",
+              "score": 13.746905
+            },
+            {
+              "rank": 6,
+              "sha1": "dd695f6cb8e4b6994c716e67baa02b7ca2897121",
+              "url": "https://ai.ruc.edu.cn/xwgg/xyxw/20230722001.html",
+              "title": "我院教师团队荣获2022年度教育部高等学校科学研究优秀成果奖一等奖_中国人民大学高瓴人工智能学院",
+              "score": 13.729205
+            },
+            {
+              "rank": 7,
+              "sha1": "259cb4f6908b3a272551c2a2aa06a9c342a47650",
+              "url": "https://ai.ruc.edu.cn/xsjz/20231221130.html",
+              "title": "学术前沿讲座第70期| 主讲嘉宾：北京大学王选计算机研究所助理教授周嘉欢_中国人民大学高瓴人工智能学院",
+              "score": 13.720056
+            },
+            {
+              "rank": 8,
+              "sha1": "215b2923c88854a08b5296e5fde2ffe1c4d90cb7",
+              "url": "https://www1.ruc.edu.cn/news/focus/78869.html",
+              "title": "高瓴人工智能学院文继荣教授团队荣获2022年度教育部高等学校科学研究优秀成果奖一等奖",
+              "score": 13.679383
+            },
+            {
+              "rank": 9,
+              "sha1": "655cff896750ffd23aa1dc3ae5403baf8bc28b7c",
+              "url": "https://www1.ruc.edu.cn/news/scientific/93757.html",
+              "title": "高瓴人工智能学院文继荣教授团队荣获2022年度教育部高等学校科学研究优秀成果奖一等奖",
+              "score": 13.679383
+            },
+            {
+              "rank": 10,
+              "sha1": "730a6062bb1de56f486f31370a63f5c8a205c062",
+              "url": "http://idke.ruc.edu.cn/sysxw/e95ed1f98f4c4edebfde8342a9edb2f7.htm",
+              "title": "移动 & 云计算主题系列学术报告 中国人民大学数据库研究组 WAMDM",
+              "score": 13.669428
+            }
+          ],
+          "gold_rank": null
+        }
+      },
+      "dev_qid": null
+    },
+    {
+      "query": "艺术学院和新闻学院的招生",
+      "parse": {
+        "normalized_query": "艺术学院的招生和新闻学院的招生",
+        "shared_suffix": "的招生",
+        "branches": [
+          [
+            "艺术学院的招生",
+            "新闻学院的招生"
+          ]
+        ],
+        "and_branches": [
+          [
+            "艺术学院",
+            "新闻学院的招生"
+          ]
+        ],
+        "terms": [
+          "艺术",
+          "学院",
+          "新闻",
+          "招生"
+        ],
+        "and_expr": "\"艺术\" AND \"学院\" AND \"新闻\" AND \"学院\" AND \"招生\"",
+        "or_expr": "(\"艺术\" AND \"学院\" AND \"招生\" AND \"新闻\" AND \"学院\" AND \"招生\")",
+        "and_segments": 2,
+        "or_segments": 1
+      },
+      "modes": {
+        "current": {
+          "semantics": "AND",
+          "expr": "\"艺术\" \"学院\" \"和\" \"新闻\" \"学院\" \"的\" \"招生\"",
+          "used": [
+            "艺术",
+            "学院",
+            "和",
+            "新闻",
+            "学院",
+            "的",
+            "招生"
+          ],
+          "hits": 5890,
+          "top10": [
+            {
+              "rank": 1,
+              "sha1": "cb4717bbd496b71f6d273f90c1d98918282face7",
+              "url": "http://art.ruc.edu.cn/info/1019/2209.htm",
+              "title": "艺术学院2011年美术专业招生考试工作圆满结束-中国人民大学艺术学院",
+              "score": 10.594895
+            },
+            {
+              "rank": 2,
+              "sha1": "05fa20582ddd8387f2fefd716b2f3ab29f7c7805",
+              "url": "http://art.ruc.edu.cn/info/1019/2333.htm",
+              "title": "艺术学院2010年美术专业招生考试工作圆满结束-中国人民大学艺术学院",
+              "score": 10.550986
+            },
+            {
+              "rank": 3,
+              "sha1": "c58a8858ef607922885eedbcb3c87486205b6de8",
+              "url": "http://art.ruc.edu.cn/info/1019/2215.htm",
+              "title": "艺术学院2011年音乐表演专业招生考试工作顺利结束-中国人民大学艺术学院",
+              "score": 10.543417
+            },
+            {
+              "rank": 4,
+              "sha1": "ad8aea3cbeb2d4c0b812cf25088f06f9bc9da9f9",
+              "url": "http://art.ruc.edu.cn/info/1019/2400.htm",
+              "title": "艺术学院2009年美术专业招生考试工作圆满结束(2009.2.17)-中国人民大学艺术学院",
+              "score": 10.505898
+            },
+            {
+              "rank": 5,
+              "sha1": "e1fc36316e24018b4bab9c04ee491454d4996780",
+              "url": "http://art.ruc.edu.cn/zsxx/sbzs/7.htm",
+              "title": "硕博招生-中国人民大学艺术学院",
+              "score": 10.495655
+            },
+            {
+              "rank": 6,
+              "sha1": "9d96f25dc6c8188ec607aebaf7070c6eb60c81e3",
+              "url": "http://art.ruc.edu.cn/info/1063/5323.htm",
+              "title": "中国人民大学艺术学院拟接收2021年硕士研究生招生调剂公告-中国人民大学艺术学院",
+              "score": 10.408699
+            },
+            {
+              "rank": 7,
+              "sha1": "3e51ceb33f71acedabb617f7e4525d09d0fac9bb",
+              "url": "http://art.ruc.edu.cn/info/1063/6496.htm",
+              "title": "关于艺术学院推荐免试研究生预报名截止时间延长的公告-中国人民大学艺术学院",
+              "score": 10.402739
+            },
+            {
+              "rank": 8,
+              "sha1": "3eb5ef377e405cb7055bb2a9c5ad05d9fac4eb47",
+              "url": "http://art.ruc.edu.cn/info/1063/5252.htm",
+              "title": "艺术学院关于2021年全国硕士研究生招生考试初试成绩复查工作的通知-中国人民大学艺术学院",
+              "score": 10.377952
+            },
+            {
+              "rank": 9,
+              "sha1": "b03fc990a0eb2bd0dd16abe8155156ce01d811e8",
+              "url": "http://art.ruc.edu.cn/info/1063/6677.htm",
+              "title": "艺术学院关于2025年硕士研究生招生考试初试成绩复核工作的通知-中国人民大学艺术学院",
+              "score": 10.357229
+            },
+            {
+              "rank": 10,
+              "sha1": "ca11ed7c4fd12f64052dbbc79c1045737daa997b",
+              "url": "http://art.ruc.edu.cn/info/1063/6930.htm",
+              "title": "艺术学院关于2026年硕士研究生招生考试初试成绩复核工作的通知-中国人民大学艺术学院",
+              "score": 10.356435
+            }
+          ],
+          "gold_rank": null
+        },
+        "explicit_and": {
+          "expr": "\"艺术\" AND \"学院\" AND \"新闻\" AND \"学院\" AND \"招生\"",
+          "hits": 9490,
+          "top10": [
+            {
+              "rank": 1,
+              "sha1": "a54ba18cadfecde30e1b85aa9f1d762300fbee3d",
+              "url": "http://art.ruc.edu.cn/info/1019/2086.htm",
+              "title": "艺术学院2012年美术专业招生考试工作圆满结束-中国人民大学艺术学院",
+              "score": 10.597654
+            },
+            {
+              "rank": 2,
+              "sha1": "cb4717bbd496b71f6d273f90c1d98918282face7",
+              "url": "http://art.ruc.edu.cn/info/1019/2209.htm",
+              "title": "艺术学院2011年美术专业招生考试工作圆满结束-中国人民大学艺术学院",
+              "score": 10.594892
+            },
+            {
+              "rank": 3,
+              "sha1": "dbbb4894d727c57786e7381beaf1f419b0bbe048",
+              "url": "http://art.ruc.edu.cn/info/1019/2089.htm",
+              "title": "艺术学院2012年音乐表演专业招生考试工作顺利结束-中国人民大学艺术学院",
+              "score": 10.569408
+            },
+            {
+              "rank": 4,
+              "sha1": "05fa20582ddd8387f2fefd716b2f3ab29f7c7805",
+              "url": "http://art.ruc.edu.cn/info/1019/2333.htm",
+              "title": "艺术学院2010年美术专业招生考试工作圆满结束-中国人民大学艺术学院",
+              "score": 10.550983
+            },
+            {
+              "rank": 5,
+              "sha1": "c58a8858ef607922885eedbcb3c87486205b6de8",
+              "url": "http://art.ruc.edu.cn/info/1019/2215.htm",
+              "title": "艺术学院2011年音乐表演专业招生考试工作顺利结束-中国人民大学艺术学院",
+              "score": 10.543413
+            },
+            {
+              "rank": 6,
+              "sha1": "9016c5d99f92d458c3a19826b6f03491c0a139b8",
+              "url": "http://art.ruc.edu.cn/info/1063/5319.htm",
+              "title": "中国人民大学艺术学院2021年硕士研究生招生考试复试成绩-中国人民大学艺术学院",
+              "score": 10.535834
+            },
+            {
+              "rank": 7,
+              "sha1": "b74c2bee118d8bf080c445f9d7314bbeaba05cf6",
+              "url": "http://art.ruc.edu.cn/info/1063/6032.htm",
+              "title": "2023年中国人民大学艺术学院博士招生综合考核名单-中国人民大学艺术学院",
+              "score": 10.534441
+            },
+            {
+              "rank": 8,
+              "sha1": "099d24fce5d339404b48ee49667a8ac1b5d9e404",
+              "url": "http://art.ruc.edu.cn/info/1063/5804.htm",
+              "title": "中国人民大学艺术学院2022年博士生招生材料审核成绩单-中国人民大学艺术学院",
+              "score": 10.533026
+            },
+            {
+              "rank": 9,
+              "sha1": "1335943441032cc83450eb084a0757445cddbdb8",
+              "url": "http://art.ruc.edu.cn/info/1063/6442.htm",
+              "title": "中国人民大学艺术学院2024年硕士研究生招生考试复试成绩-中国人民大学艺术学院",
+              "score": 10.527579
+            },
+            {
+              "rank": 10,
+              "sha1": "6cd5751f41e627eb974e01c4c348f12a6f3b7613",
+              "url": "http://art.ruc.edu.cn/zsxx/sbzs/6.htm",
+              "title": "硕博招生-中国人民大学艺术学院",
+              "score": 10.527428
+            }
+          ],
+          "gold_rank": null
+        },
+        "explicit_or": {
+          "expr": "(\"艺术\" AND \"学院\" AND \"招生\" AND \"新闻\" AND \"学院\" AND \"招生\")",
+          "hits": 9490,
+          "top10": [
+            {
+              "rank": 1,
+              "sha1": "cb4717bbd496b71f6d273f90c1d98918282face7",
+              "url": "http://art.ruc.edu.cn/info/1019/2209.htm",
+              "title": "艺术学院2011年美术专业招生考试工作圆满结束-中国人民大学艺术学院",
+              "score": 14.030876
+            },
+            {
+              "rank": 2,
+              "sha1": "a54ba18cadfecde30e1b85aa9f1d762300fbee3d",
+              "url": "http://art.ruc.edu.cn/info/1019/2086.htm",
+              "title": "艺术学院2012年美术专业招生考试工作圆满结束-中国人民大学艺术学院",
+              "score": 14.017572
+            },
+            {
+              "rank": 3,
+              "sha1": "b74c2bee118d8bf080c445f9d7314bbeaba05cf6",
+              "url": "http://art.ruc.edu.cn/info/1063/6032.htm",
+              "title": "2023年中国人民大学艺术学院博士招生综合考核名单-中国人民大学艺术学院",
+              "score": 14.006543
+            },
+            {
+              "rank": 4,
+              "sha1": "099d24fce5d339404b48ee49667a8ac1b5d9e404",
+              "url": "http://art.ruc.edu.cn/info/1063/5804.htm",
+              "title": "中国人民大学艺术学院2022年博士生招生材料审核成绩单-中国人民大学艺术学院",
+              "score": 14.003732
+            },
+            {
+              "rank": 5,
+              "sha1": "9016c5d99f92d458c3a19826b6f03491c0a139b8",
+              "url": "http://art.ruc.edu.cn/info/1063/5319.htm",
+              "title": "中国人民大学艺术学院2021年硕士研究生招生考试复试成绩-中国人民大学艺术学院",
+              "score": 14.003516
+            },
+            {
+              "rank": 6,
+              "sha1": "dbbb4894d727c57786e7381beaf1f419b0bbe048",
+              "url": "http://art.ruc.edu.cn/info/1019/2089.htm",
+              "title": "艺术学院2012年音乐表演专业招生考试工作顺利结束-中国人民大学艺术学院",
+              "score": 13.998363
+            },
+            {
+              "rank": 7,
+              "sha1": "6cd5751f41e627eb974e01c4c348f12a6f3b7613",
+              "url": "http://art.ruc.edu.cn/zsxx/sbzs/6.htm",
+              "title": "硕博招生-中国人民大学艺术学院",
+              "score": 13.995016
+            },
+            {
+              "rank": 8,
+              "sha1": "1335943441032cc83450eb084a0757445cddbdb8",
+              "url": "http://art.ruc.edu.cn/info/1063/6442.htm",
+              "title": "中国人民大学艺术学院2024年硕士研究生招生考试复试成绩-中国人民大学艺术学院",
+              "score": 13.992073
+            },
+            {
+              "rank": 9,
+              "sha1": "341320c29af44e70d1e7e6745d072744858fc3e7",
+              "url": "http://art.ruc.edu.cn/zsxx/sbzs/4.htm",
+              "title": "硕博招生-中国人民大学艺术学院",
+              "score": 13.99028
+            },
+            {
+              "rank": 10,
+              "sha1": "1d8ceeef0b8bfd4a30f68a84f4ea39fa2c9f5d98",
+              "url": "http://art.ruc.edu.cn/info/1063/5805.htm",
+              "title": "中国人民大学艺术学院2022年博士招生综合考核名单及分数线-中国人民大学艺术学院",
+              "score": 13.987768
+            }
+          ],
+          "gold_rank": null
+        }
+      },
+      "dev_qid": null
+    },
+    {
+      "query": "博士或硕士的报考条件",
+      "parse": {
+        "normalized_query": "博士的报考条件或硕士的报考条件",
+        "shared_suffix": "的报考条件",
+        "branches": [
+          [
+            "博士的报考条件"
+          ],
+          [
+            "硕士的报考条件"
+          ]
+        ],
+        "and_branches": [
+          [
+            "博士"
+          ],
+          [
+            "硕士的报考条件"
+          ]
+        ],
+        "terms": [
+          "博士",
+          "硕士",
+          "报考",
+          "条件"
+        ],
+        "and_expr": "\"博士\" AND \"硕士\" AND \"报考\" AND \"条件\"",
+        "or_expr": "(\"博士\" AND \"报考\" AND \"条件\") OR (\"硕士\" AND \"报考\" AND \"条件\")",
+        "and_segments": 2,
+        "or_segments": 2
+      },
+      "modes": {
+        "current": {
+          "semantics": "AND",
+          "expr": "\"博士\" \"或\" \"硕士\" \"的\" \"报考\" \"条件\"",
+          "used": [
+            "博士",
+            "或",
+            "硕士",
+            "的",
+            "报考",
+            "条件"
+          ],
+          "hits": 1328,
+          "top10": [
+            {
+              "rank": 1,
+              "sha1": "6ca1112d45ec37fb77c342321d740134ff89bb4b",
+              "url": "http://pgs.ruc.edu.cn/info/1062/3524.htm",
+              "title": "中国人民大学2026年面向港澳台地区招收研究生招生简章-人大研招网",
+              "score": 19.331669
+            },
+            {
+              "rank": 2,
+              "sha1": "2a0aa0103d419388e6e271da2b6bba6a50fc37b1",
+              "url": "http://pgs.ruc.edu.cn/info/1047/3521.htm",
+              "title": "中国人民大学2026年面向港澳台地区招收研究生招生简章-人大研招网",
+              "score": 19.324396
+            },
+            {
+              "rank": 3,
+              "sha1": "690dfdbc4719e4e8cf2a4e5081171be5252f88b0",
+              "url": "http://pgs.ruc.edu.cn/info/1041/2073.htm",
+              "title": "中国人民大学2020年“少数民族高层次骨干人才计划”研究生招生简章-人大研招网",
+              "score": 19.182956
+            },
+            {
+              "rank": 4,
+              "sha1": "0efd71f1c2aa99e3c0e5fe45cab5fdc74c925cd2",
+              "url": "http://pgs.ruc.edu.cn/info/1062/2074.htm",
+              "title": "中国人民大学2020年“少数民族高层次骨干人才计划”研究生招生简章-人大研招网",
+              "score": 19.162188
+            },
+            {
+              "rank": 5,
+              "sha1": "ea998dd201e9df1da9a6c52fdbc7a6c6ce46289e",
+              "url": "http://pgs.ruc.edu.cn/info/1041/2465.htm",
+              "title": "中国人民大学2021年“少数民族高层次骨干人才计划”研究生招生简章-人大研招网",
+              "score": 19.095389
+            },
+            {
+              "rank": 6,
+              "sha1": "034e79b9b0febb61180471761422f5b3ad636c71",
+              "url": "http://pgs.ruc.edu.cn/info/1041/1711.htm",
+              "title": "中国人民大学2019年“少数民族高层次骨干人才计划”研究生招生简章-人大研招网",
+              "score": 19.07836
+            },
+            {
+              "rank": 7,
+              "sha1": "a563e37c1021129cdfd59ccc7d2cbba3beb89152",
+              "url": "http://pgs.ruc.edu.cn/info/1062/2466.htm",
+              "title": "中国人民大学2021年“少数民族高层次骨干人才计划”研究生招生简章-人大研招网",
+              "score": 19.070071
+            },
+            {
+              "rank": 8,
+              "sha1": "3de373bd0f86ecb8ae07dfa5246f768569d7f1d8",
+              "url": "http://sociologyol.ruc.edu.cn/shxdt/xwgg/shxxszxgg/805cfef9780642738ad06e5c69876386.htm",
+              "title": "社会学学术咨询公告_社会学视野网",
+              "score": 19.065801
+            },
+            {
+              "rank": 9,
+              "sha1": "72852c3b18743c14a22543d63f567e4d874e299d",
+              "url": "http://pgs.ruc.edu.cn/info/1044/1712.htm",
+              "title": "中国人民大学2019年“少数民族高层次骨干人才计划”研究生招生简章-人大研招网",
+              "score": 19.063774
+            },
+            {
+              "rank": 10,
+              "sha1": "82b4790b070cb03d6af0b456b6915d18effa2f0f",
+              "url": "http://pgs.ruc.edu.cn/info/1042/3185.htm",
+              "title": "中国人民大学2024年硕士研究生全国统考报考常见问题答疑-人大研招网",
+              "score": 19.058493
+            }
+          ],
+          "gold_rank": null
+        },
+        "explicit_and": {
+          "expr": "\"博士\" AND \"硕士\" AND \"报考\" AND \"条件\"",
+          "hits": 1505,
+          "top10": [
+            {
+              "rank": 1,
+              "sha1": "690dfdbc4719e4e8cf2a4e5081171be5252f88b0",
+              "url": "http://pgs.ruc.edu.cn/info/1041/2073.htm",
+              "title": "中国人民大学2020年“少数民族高层次骨干人才计划”研究生招生简章-人大研招网",
+              "score": 17.016518
+            },
+            {
+              "rank": 2,
+              "sha1": "0efd71f1c2aa99e3c0e5fe45cab5fdc74c925cd2",
+              "url": "http://pgs.ruc.edu.cn/info/1062/2074.htm",
+              "title": "中国人民大学2020年“少数民族高层次骨干人才计划”研究生招生简章-人大研招网",
+              "score": 16.992151
+            },
+            {
+              "rank": 3,
+              "sha1": "ea998dd201e9df1da9a6c52fdbc7a6c6ce46289e",
+              "url": "http://pgs.ruc.edu.cn/info/1041/2465.htm",
+              "title": "中国人民大学2021年“少数民族高层次骨干人才计划”研究生招生简章-人大研招网",
+              "score": 16.94101
+            },
+            {
+              "rank": 4,
+              "sha1": "fbc28c5c5609eeae1b440f668c134de1223ca7d2",
+              "url": "http://pgs.ruc.edu.cn/info/1041/2824.htm",
+              "title": "中国人民大学2022年“少数民族高层次骨干人才计划”研究生招生简章-人大研招网",
+              "score": 16.934145
+            },
+            {
+              "rank": 5,
+              "sha1": "35451a1fde6d46e0770b716103eed3e7b5f4cfb2",
+              "url": "http://pgs.ruc.edu.cn/info/1044/2827.htm",
+              "title": "中国人民大学2022年“少数民族高层次骨干人才计划”研究生招生简章-人大研招网",
+              "score": 16.92269
+            },
+            {
+              "rank": 6,
+              "sha1": "a563e37c1021129cdfd59ccc7d2cbba3beb89152",
+              "url": "http://pgs.ruc.edu.cn/info/1062/2466.htm",
+              "title": "中国人民大学2021年“少数民族高层次骨干人才计划”研究生招生简章-人大研招网",
+              "score": 16.912133
+            },
+            {
+              "rank": 7,
+              "sha1": "75dc007e8e41c66bdf91536ace879de8ad90ae90",
+              "url": "http://pgs.ruc.edu.cn/info/1062/2825.htm",
+              "title": "中国人民大学2022年“少数民族高层次骨干人才计划”研究生招生简章-人大研招网",
+              "score": 16.904226
+            },
+            {
+              "rank": 8,
+              "sha1": "25e6c270939fc1689d691029b3823148d56041fd",
+              "url": "http://pgs.ruc.edu.cn/info/1041/1389.htm",
+              "title": "中国人民大学2018年“少数民族高层次骨干人才计划”研究生招生简章-人大研招网",
+              "score": 16.875387
+            },
+            {
+              "rank": 9,
+              "sha1": "9f524d180fb58b6ddef9bc3e7ff59dd201a3452e",
+              "url": "http://pgs.ruc.edu.cn/info/1044/1527.htm",
+              "title": "2018年“少民骨干计划”研究生招生简章-人大研招网",
+              "score": 16.86419
+            },
+            {
+              "rank": 10,
+              "sha1": "034e79b9b0febb61180471761422f5b3ad636c71",
+              "url": "http://pgs.ruc.edu.cn/info/1041/1711.htm",
+              "title": "中国人民大学2019年“少数民族高层次骨干人才计划”研究生招生简章-人大研招网",
+              "score": 16.855706
+            }
+          ],
+          "gold_rank": null
+        },
+        "explicit_or": {
+          "expr": "(\"博士\" AND \"报考\" AND \"条件\") OR (\"硕士\" AND \"报考\" AND \"条件\")",
+          "hits": 2622,
+          "top10": [
+            {
+              "rank": 1,
+              "sha1": "690dfdbc4719e4e8cf2a4e5081171be5252f88b0",
+              "url": "http://pgs.ruc.edu.cn/info/1041/2073.htm",
+              "title": "中国人民大学2020年“少数民族高层次骨干人才计划”研究生招生简章-人大研招网",
+              "score": 28.446621
+            },
+            {
+              "rank": 2,
+              "sha1": "0efd71f1c2aa99e3c0e5fe45cab5fdc74c925cd2",
+              "url": "http://pgs.ruc.edu.cn/info/1062/2074.htm",
+              "title": "中国人民大学2020年“少数民族高层次骨干人才计划”研究生招生简章-人大研招网",
+              "score": 28.428106
+            },
+            {
+              "rank": 3,
+              "sha1": "ea998dd201e9df1da9a6c52fdbc7a6c6ce46289e",
+              "url": "http://pgs.ruc.edu.cn/info/1041/2465.htm",
+              "title": "中国人民大学2021年“少数民族高层次骨干人才计划”研究生招生简章-人大研招网",
+              "score": 28.333696
+            },
+            {
+              "rank": 4,
+              "sha1": "fbc28c5c5609eeae1b440f668c134de1223ca7d2",
+              "url": "http://pgs.ruc.edu.cn/info/1041/2824.htm",
+              "title": "中国人民大学2022年“少数民族高层次骨干人才计划”研究生招生简章-人大研招网",
+              "score": 28.332337
+            },
+            {
+              "rank": 5,
+              "sha1": "35451a1fde6d46e0770b716103eed3e7b5f4cfb2",
+              "url": "http://pgs.ruc.edu.cn/info/1044/2827.htm",
+              "title": "中国人民大学2022年“少数民族高层次骨干人才计划”研究生招生简章-人大研招网",
+              "score": 28.32017
+            },
+            {
+              "rank": 6,
+              "sha1": "a563e37c1021129cdfd59ccc7d2cbba3beb89152",
+              "url": "http://pgs.ruc.edu.cn/info/1062/2466.htm",
+              "title": "中国人民大学2021年“少数民族高层次骨干人才计划”研究生招生简章-人大研招网",
+              "score": 28.310727
+            },
+            {
+              "rank": 7,
+              "sha1": "75dc007e8e41c66bdf91536ace879de8ad90ae90",
+              "url": "http://pgs.ruc.edu.cn/info/1062/2825.htm",
+              "title": "中国人民大学2022年“少数民族高层次骨干人才计划”研究生招生简章-人大研招网",
+              "score": 28.308123
+            },
+            {
+              "rank": 8,
+              "sha1": "25e6c270939fc1689d691029b3823148d56041fd",
+              "url": "http://pgs.ruc.edu.cn/info/1041/1389.htm",
+              "title": "中国人民大学2018年“少数民族高层次骨干人才计划”研究生招生简章-人大研招网",
+              "score": 28.275091
+            },
+            {
+              "rank": 9,
+              "sha1": "9f524d180fb58b6ddef9bc3e7ff59dd201a3452e",
+              "url": "http://pgs.ruc.edu.cn/info/1044/1527.htm",
+              "title": "2018年“少民骨干计划”研究生招生简章-人大研招网",
+              "score": 28.270705
+            },
+            {
+              "rank": 10,
+              "sha1": "06a9315b1686e65a94e078f8efc4d15ac27e39f5",
+              "url": "http://pgs.ruc.edu.cn/info/1041/1414.htm",
+              "title": "2015年“少数民族高层次骨干人才计划”招收攻读博士、硕士学位研究生招生简章-人大研招网",
+              "score": 28.265783
+            }
+          ],
+          "gold_rank": null
+        }
+      },
+      "dev_qid": null
+    },
+    {
+      "query": "2023年和2024年的选课",
+      "parse": {
+        "normalized_query": "2023年的选课和2024年的选课",
+        "shared_suffix": "的选课",
+        "branches": [
+          [
+            "2023年的选课",
+            "2024年的选课"
+          ]
+        ],
+        "and_branches": [
+          [
+            "2023年",
+            "2024年的选课"
+          ]
+        ],
+        "terms": [
+          "2023",
+          "2024",
+          "选课"
+        ],
+        "and_expr": "\"2023\" AND \"2024\" AND \"选课\"",
+        "or_expr": "(\"2023\" AND \"选课\" AND \"2024\" AND \"选课\")",
+        "and_segments": 2,
+        "or_segments": 1
+      },
+      "modes": {
+        "current": {
+          "semantics": "AND",
+          "expr": "\"2023\" \"年\" \"和\" \"2024\" \"年\" \"的\" \"选课\"",
+          "used": [
+            "2023",
+            "年",
+            "和",
+            "2024",
+            "年",
+            "的",
+            "选课"
+          ],
+          "hits": 134,
+          "top10": [
+            {
+              "rank": 1,
+              "sha1": "1f1a90b3aa5eb0c5bd3a1d29bd4de58b02a10060",
+              "url": "http://jiaowu.ruc.edu.cn/xsym/xkytkxs/tzggxk/957bd711556d4fdeadab7f965e16023e.htm",
+              "title": "关于本科生选课（2023-2024学年秋季学期）  的预通知 - 中国人民大学本科生院",
+              "score": 17.86684
+            },
+            {
+              "rank": 2,
+              "sha1": "2310737eb66e4387c51754ad714460570dd0c9da",
+              "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/81e95f1f863e41229c87d2f8bae0e9fb.htm",
+              "title": "关于本科生选课（2023-2024学年秋季学期）  的预通知 - 中国人民大学本科生院",
+              "score": 17.811896
+            },
+            {
+              "rank": 3,
+              "sha1": "e90316c9edcbbf910ec0fce7d80cc6a1a82d76d0",
+              "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/9dfc73cd31804bc0815768513fab2924.htm",
+              "title": "关于2023—2024学年春季学期延河联盟校际共享课程选课的通知 - 中国人民大学本科生院",
+              "score": 17.778519
+            },
+            {
+              "rank": 4,
+              "sha1": "8db90f5561fdc82080664b3c87366f32904fb20b",
+              "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/40cc3798e8044d20a4285a01301e131c.htm",
+              "title": "关于2023-2024学年春季学期重修补修等特殊类型选课的通知 - 中国人民大学本科生院",
+              "score": 17.652785
+            },
+            {
+              "rank": 5,
+              "sha1": "e42988f3385fe53d6dbc3295987909a924b241cd",
+              "url": "http://jiaowu.ruc.edu.cn/xsym/xkytkxs/tzggxk/5a53bca533f241868c7b306c053a5e8e.htm",
+              "title": "关于2023-2024学年春季学期重修补修等特殊类型选课的通知 - 中国人民大学本科生院",
+              "score": 17.641673
+            },
+            {
+              "rank": 6,
+              "sha1": "af4fdbf095cb11b7b582779179d3b5cfb143d848",
+              "url": "http://jiaowu.ruc.edu.cn/xsym/xkytkxs/tzggxk/29c2586390e342b6a1449e924df70d8e.htm",
+              "title": "关于2023—2024学年春季学期延河联盟校际共享课程选课的通知 - 中国人民大学本科生院",
+              "score": 17.635907
+            },
+            {
+              "rank": 7,
+              "sha1": "bf2b0cf4c4af749f499ea43730a376fa7653c820",
+              "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/d91ec5f746c0456ca6bd1db7b5d66192.htm",
+              "title": "关于2023-2024学年秋季学期重修补修等特殊类型选课的通知 - 中国人民大学本科生院",
+              "score": 17.599526
+            },
+            {
+              "rank": 8,
+              "sha1": "042f8365d9878a2a79347fc7d0ca81897c1af9cd",
+              "url": "http://jiaowu.ruc.edu.cn/xsym/xkytkxs/tzggxk/1ce642d0cd9745a297fa39de1f0a8895.htm",
+              "title": "关于2023-2024学年秋季学期重修补修等特殊类型选课的通知 - 中国人民大学本科生院",
+              "score": 17.588532
+            },
+            {
+              "rank": 9,
+              "sha1": "4eff7135c24b8483bdbf0e9e0f96ef8982af6152",
+              "url": "http://jiaowu.ruc.edu.cn/xsym/xkytkxs/tzggxk/292929003565470e86c3bea07dc97bd7.htm",
+              "title": "关于2023-2024学年秋季学期延河联盟校际共享课程选课的通知 - 中国人民大学本科生院",
+              "score": 17.496509
+            },
+            {
+              "rank": 10,
+              "sha1": "3e6e1f07d03e0935d352b13b0ea78e69697e9ef9",
+              "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/603a7b16d8d14a8385f76a6c7867d227.htm",
+              "title": "关于2023-2024学年秋季学期延河联盟校际共享课程选课的通知 - 中国人民大学本科生院",
+              "score": 17.485695
+            }
+          ],
+          "gold_rank": null
+        },
+        "explicit_and": {
+          "expr": "\"2023\" AND \"2024\" AND \"选课\"",
+          "hits": 183,
+          "top10": [
+            {
+              "rank": 1,
+              "sha1": "379b1c059521e485bb02983a9e3120100a76f2c4",
+              "url": "http://jiaowu.ruc.edu.cn/xsym/xkytkxs/tzggxk/index3.htm",
+              "title": "通知公告 - 选课与退课 - 中国人民大学本科生院",
+              "score": 18.052259
+            },
+            {
+              "rank": 2,
+              "sha1": "1f1a90b3aa5eb0c5bd3a1d29bd4de58b02a10060",
+              "url": "http://jiaowu.ruc.edu.cn/xsym/xkytkxs/tzggxk/957bd711556d4fdeadab7f965e16023e.htm",
+              "title": "关于本科生选课（2023-2024学年秋季学期）  的预通知 - 中国人民大学本科生院",
+              "score": 17.866833
+            },
+            {
+              "rank": 3,
+              "sha1": "ec428ead7cf5a47810d6e3fb1c972d6b6166fcb2",
+              "url": "http://jiaowu.ruc.edu.cn/xsym/xkytkxs/tzggxk/index2.htm",
+              "title": "通知公告 - 选课与退课 - 中国人民大学本科生院",
+              "score": 17.841628
+            },
+            {
+              "rank": 4,
+              "sha1": "2310737eb66e4387c51754ad714460570dd0c9da",
+              "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/81e95f1f863e41229c87d2f8bae0e9fb.htm",
+              "title": "关于本科生选课（2023-2024学年秋季学期）  的预通知 - 中国人民大学本科生院",
+              "score": 17.81189
+            },
+            {
+              "rank": 5,
+              "sha1": "e90316c9edcbbf910ec0fce7d80cc6a1a82d76d0",
+              "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/9dfc73cd31804bc0815768513fab2924.htm",
+              "title": "关于2023—2024学年春季学期延河联盟校际共享课程选课的通知 - 中国人民大学本科生院",
+              "score": 17.778511
+            },
+            {
+              "rank": 6,
+              "sha1": "8db90f5561fdc82080664b3c87366f32904fb20b",
+              "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/40cc3798e8044d20a4285a01301e131c.htm",
+              "title": "关于2023-2024学年春季学期重修补修等特殊类型选课的通知 - 中国人民大学本科生院",
+              "score": 17.652779
+            },
+            {
+              "rank": 7,
+              "sha1": "e42988f3385fe53d6dbc3295987909a924b241cd",
+              "url": "http://jiaowu.ruc.edu.cn/xsym/xkytkxs/tzggxk/5a53bca533f241868c7b306c053a5e8e.htm",
+              "title": "关于2023-2024学年春季学期重修补修等特殊类型选课的通知 - 中国人民大学本科生院",
+              "score": 17.641667
+            },
+            {
+              "rank": 8,
+              "sha1": "af4fdbf095cb11b7b582779179d3b5cfb143d848",
+              "url": "http://jiaowu.ruc.edu.cn/xsym/xkytkxs/tzggxk/29c2586390e342b6a1449e924df70d8e.htm",
+              "title": "关于2023—2024学年春季学期延河联盟校际共享课程选课的通知 - 中国人民大学本科生院",
+              "score": 17.635899
+            },
+            {
+              "rank": 9,
+              "sha1": "bf2b0cf4c4af749f499ea43730a376fa7653c820",
+              "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/d91ec5f746c0456ca6bd1db7b5d66192.htm",
+              "title": "关于2023-2024学年秋季学期重修补修等特殊类型选课的通知 - 中国人民大学本科生院",
+              "score": 17.59952
+            },
+            {
+              "rank": 10,
+              "sha1": "042f8365d9878a2a79347fc7d0ca81897c1af9cd",
+              "url": "http://jiaowu.ruc.edu.cn/xsym/xkytkxs/tzggxk/1ce642d0cd9745a297fa39de1f0a8895.htm",
+              "title": "关于2023-2024学年秋季学期重修补修等特殊类型选课的通知 - 中国人民大学本科生院",
+              "score": 17.588526
+            }
+          ],
+          "gold_rank": null
+        },
+        "explicit_or": {
+          "expr": "(\"2023\" AND \"选课\" AND \"2024\" AND \"选课\")",
+          "hits": 183,
+          "top10": [
+            {
+              "rank": 1,
+              "sha1": "379b1c059521e485bb02983a9e3120100a76f2c4",
+              "url": "http://jiaowu.ruc.edu.cn/xsym/xkytkxs/tzggxk/index3.htm",
+              "title": "通知公告 - 选课与退课 - 中国人民大学本科生院",
+              "score": 30.238125
+            },
+            {
+              "rank": 2,
+              "sha1": "ec428ead7cf5a47810d6e3fb1c972d6b6166fcb2",
+              "url": "http://jiaowu.ruc.edu.cn/xsym/xkytkxs/tzggxk/index2.htm",
+              "title": "通知公告 - 选课与退课 - 中国人民大学本科生院",
+              "score": 30.05851
+            },
+            {
+              "rank": 3,
+              "sha1": "8db90f5561fdc82080664b3c87366f32904fb20b",
+              "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/40cc3798e8044d20a4285a01301e131c.htm",
+              "title": "关于2023-2024学年春季学期重修补修等特殊类型选课的通知 - 中国人民大学本科生院",
+              "score": 29.932826
+            },
+            {
+              "rank": 4,
+              "sha1": "e42988f3385fe53d6dbc3295987909a924b241cd",
+              "url": "http://jiaowu.ruc.edu.cn/xsym/xkytkxs/tzggxk/5a53bca533f241868c7b306c053a5e8e.htm",
+              "title": "关于2023-2024学年春季学期重修补修等特殊类型选课的通知 - 中国人民大学本科生院",
+              "score": 29.930017
+            },
+            {
+              "rank": 5,
+              "sha1": "1f1a90b3aa5eb0c5bd3a1d29bd4de58b02a10060",
+              "url": "http://jiaowu.ruc.edu.cn/xsym/xkytkxs/tzggxk/957bd711556d4fdeadab7f965e16023e.htm",
+              "title": "关于本科生选课（2023-2024学年秋季学期）  的预通知 - 中国人民大学本科生院",
+              "score": 29.927056
+            },
+            {
+              "rank": 6,
+              "sha1": "bf2b0cf4c4af749f499ea43730a376fa7653c820",
+              "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/d91ec5f746c0456ca6bd1db7b5d66192.htm",
+              "title": "关于2023-2024学年秋季学期重修补修等特殊类型选课的通知 - 中国人民大学本科生院",
+              "score": 29.883041
+            },
+            {
+              "rank": 7,
+              "sha1": "042f8365d9878a2a79347fc7d0ca81897c1af9cd",
+              "url": "http://jiaowu.ruc.edu.cn/xsym/xkytkxs/tzggxk/1ce642d0cd9745a297fa39de1f0a8895.htm",
+              "title": "关于2023-2024学年秋季学期重修补修等特殊类型选课的通知 - 中国人民大学本科生院",
+              "score": 29.879276
+            },
+            {
+              "rank": 8,
+              "sha1": "e90316c9edcbbf910ec0fce7d80cc6a1a82d76d0",
+              "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/9dfc73cd31804bc0815768513fab2924.htm",
+              "title": "关于2023—2024学年春季学期延河联盟校际共享课程选课的通知 - 中国人民大学本科生院",
+              "score": 29.843965
+            },
+            {
+              "rank": 9,
+              "sha1": "2310737eb66e4387c51754ad714460570dd0c9da",
+              "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/81e95f1f863e41229c87d2f8bae0e9fb.htm",
+              "title": "关于本科生选课（2023-2024学年秋季学期）  的预通知 - 中国人民大学本科生院",
+              "score": 29.797389
+            },
+            {
+              "rank": 10,
+              "sha1": "58a3772af5c3d0b71c38d25d65e34d770e6252b0",
+              "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/fb516a0de88d490186e1cf20d3f1dbea.htm",
+              "title": "关于2024—2025学年春季学期本科生选课的通知 - 中国人民大学本科生院",
+              "score": 29.746299
+            }
+          ],
+          "gold_rank": null
+        }
+      },
+      "dev_qid": null
+    },
+    {
+      "query": "奖学金/助学金申请",
+      "parse": {
+        "normalized_query": "奖学金申请/助学金申请",
+        "shared_suffix": "申请",
+        "branches": [
+          [
+            "奖学金申请"
+          ],
+          [
+            "助学金申请"
+          ]
+        ],
+        "and_branches": [
+          [
+            "奖学金"
+          ],
+          [
+            "助学金申请"
+          ]
+        ],
+        "terms": [
+          "奖学金",
+          "助学金",
+          "申请"
+        ],
+        "and_expr": "\"奖学金\" AND \"助学金\" AND \"申请\"",
+        "or_expr": "(\"奖学金\" AND \"申请\") OR (\"助学金\" AND \"申请\")",
+        "and_segments": 2,
+        "or_segments": 2
+      },
+      "modes": {
+        "current": {
+          "semantics": "AND",
+          "expr": "\"奖学金\" \"/\" \"助学金\" \"申请\"",
+          "used": [
+            "奖学金",
+            "/",
+            "助学金",
+            "申请"
+          ],
+          "hits": 376,
+          "top10": [
+            {
+              "rank": 1,
+              "sha1": "c49c89b7442b42ddf43f76d8d28b80eee0dfd76c",
+              "url": "http://xsc.ruc.edu.cn/info/1022/3290.htm",
+              "title": "2007年国家新设励志奖学金，国家奖助政策有了新变化-中国人民大学党委学生工作部（党委研究生工作部、党委人民武装部）",
+              "score": 24.312544
+            },
+            {
+              "rank": 2,
+              "sha1": "2d3931d2c3835e5756c4f83ec3446f7434c50b07",
+              "url": "http://xsc.ruc.edu.cn/info/1022/3360.htm",
+              "title": "2007年国家新设励志奖学金，国家奖助政策有了新变化-中国人民大学党委学生工作部（党委研究生工作部、党委人民武装部）",
+              "score": 24.300131
+            },
+            {
+              "rank": 3,
+              "sha1": "b096e050d59a5a09942cfcae6e312122c0b7b913",
+              "url": "http://xsc.ruc.edu.cn/info/1022/3333.htm",
+              "title": "关于评审2005年国家助学奖学金的通知-中国人民大学党委学生工作部（党委研究生工作部、党委人民武装部）",
+              "score": 23.163953
+            },
+            {
+              "rank": 4,
+              "sha1": "b24e43efae0b04f60252da62dbf65490c33819f7",
+              "url": "http://art.ruc.edu.cn/info/1020/1229.htm",
+              "title": "2008-2009学年艺术学院奖学金助学金推荐名单公示-中国人民大学艺术学院",
+              "score": 23.070417
+            },
+            {
+              "rank": 5,
+              "sha1": "79afd4ad254f7e6c3a0e088b152c21027940b414",
+              "url": "http://art.ruc.edu.cn/info/1020/1183.htm",
+              "title": "艺术学院2012奖学金、助学金推荐名单公示-中国人民大学艺术学院",
+              "score": 23.067727
+            },
+            {
+              "rank": 6,
+              "sha1": "330f4383752e0ede51b5ba41d4521287949d4d76",
+              "url": "http://art.ruc.edu.cn/info/1020/1254.htm",
+              "title": "2009-2010学年艺术学院奖学金、助学金推荐名单公示-中国人民大学艺术学院",
+              "score": 23.048715
+            },
+            {
+              "rank": 7,
+              "sha1": "15970588b54a29f091f95272bab13b1a27745ced",
+              "url": "http://econ.ruc.edu.cn/dtjs/dtdt/543741489c004cef9172e5029e8911f2.htm",
+              "title": "中国人民大学经济学院",
+              "score": 23.032372
+            },
+            {
+              "rank": 8,
+              "sha1": "e5be9f99d8ae4362bf0fa0a86a23eb721de6e5cb",
+              "url": "http://art.ruc.edu.cn/info/1020/1271.htm",
+              "title": "艺术学院2010-2011学年奖学金、助学金推荐名单公示-中国人民大学艺术学院",
+              "score": 23.030202
+            },
+            {
+              "rank": 9,
+              "sha1": "2ddda91020a54cb6dbbfe679eb22627ef3fa9b23",
+              "url": "http://econ.ruc.edu.cn/dtjs/dtdt/e84f04a8c7e941d78abc045e4f862d49.htm",
+              "title": "中国人民大学经济学院",
+              "score": 22.809623
+            },
+            {
+              "rank": 10,
+              "sha1": "5ed48d3179ebe7bfc275c850b4312d12ba0873c9",
+              "url": "http://info.ruc.edu.cn/xwgg/xygg/602aa13e9eef4e8dafa405b85a254845.htm",
+              "title": "2011助学金及其他资助相关通知、表格  - 新闻公告 - 中国人民大学信息学院",
+              "score": 22.712227
+            }
+          ],
+          "gold_rank": null
+        },
+        "explicit_and": {
+          "expr": "\"奖学金\" AND \"助学金\" AND \"申请\"",
+          "hits": 376,
+          "top10": [
+            {
+              "rank": 1,
+              "sha1": "c49c89b7442b42ddf43f76d8d28b80eee0dfd76c",
+              "url": "http://xsc.ruc.edu.cn/info/1022/3290.htm",
+              "title": "2007年国家新设励志奖学金，国家奖助政策有了新变化-中国人民大学党委学生工作部（党委研究生工作部、党委人民武装部）",
+              "score": 24.312544
+            },
+            {
+              "rank": 2,
+              "sha1": "2d3931d2c3835e5756c4f83ec3446f7434c50b07",
+              "url": "http://xsc.ruc.edu.cn/info/1022/3360.htm",
+              "title": "2007年国家新设励志奖学金，国家奖助政策有了新变化-中国人民大学党委学生工作部（党委研究生工作部、党委人民武装部）",
+              "score": 24.300131
+            },
+            {
+              "rank": 3,
+              "sha1": "b096e050d59a5a09942cfcae6e312122c0b7b913",
+              "url": "http://xsc.ruc.edu.cn/info/1022/3333.htm",
+              "title": "关于评审2005年国家助学奖学金的通知-中国人民大学党委学生工作部（党委研究生工作部、党委人民武装部）",
+              "score": 23.163953
+            },
+            {
+              "rank": 4,
+              "sha1": "b24e43efae0b04f60252da62dbf65490c33819f7",
+              "url": "http://art.ruc.edu.cn/info/1020/1229.htm",
+              "title": "2008-2009学年艺术学院奖学金助学金推荐名单公示-中国人民大学艺术学院",
+              "score": 23.070417
+            },
+            {
+              "rank": 5,
+              "sha1": "79afd4ad254f7e6c3a0e088b152c21027940b414",
+              "url": "http://art.ruc.edu.cn/info/1020/1183.htm",
+              "title": "艺术学院2012奖学金、助学金推荐名单公示-中国人民大学艺术学院",
+              "score": 23.067727
+            },
+            {
+              "rank": 6,
+              "sha1": "330f4383752e0ede51b5ba41d4521287949d4d76",
+              "url": "http://art.ruc.edu.cn/info/1020/1254.htm",
+              "title": "2009-2010学年艺术学院奖学金、助学金推荐名单公示-中国人民大学艺术学院",
+              "score": 23.048715
+            },
+            {
+              "rank": 7,
+              "sha1": "15970588b54a29f091f95272bab13b1a27745ced",
+              "url": "http://econ.ruc.edu.cn/dtjs/dtdt/543741489c004cef9172e5029e8911f2.htm",
+              "title": "中国人民大学经济学院",
+              "score": 23.032372
+            },
+            {
+              "rank": 8,
+              "sha1": "e5be9f99d8ae4362bf0fa0a86a23eb721de6e5cb",
+              "url": "http://art.ruc.edu.cn/info/1020/1271.htm",
+              "title": "艺术学院2010-2011学年奖学金、助学金推荐名单公示-中国人民大学艺术学院",
+              "score": 23.030202
+            },
+            {
+              "rank": 9,
+              "sha1": "2ddda91020a54cb6dbbfe679eb22627ef3fa9b23",
+              "url": "http://econ.ruc.edu.cn/dtjs/dtdt/e84f04a8c7e941d78abc045e4f862d49.htm",
+              "title": "中国人民大学经济学院",
+              "score": 22.809623
+            },
+            {
+              "rank": 10,
+              "sha1": "5ed48d3179ebe7bfc275c850b4312d12ba0873c9",
+              "url": "http://info.ruc.edu.cn/xwgg/xygg/602aa13e9eef4e8dafa405b85a254845.htm",
+              "title": "2011助学金及其他资助相关通知、表格  - 新闻公告 - 中国人民大学信息学院",
+              "score": 22.712227
+            }
+          ],
+          "gold_rank": null
+        },
+        "explicit_or": {
+          "expr": "(\"奖学金\" AND \"申请\") OR (\"助学金\" AND \"申请\")",
+          "hits": 5608,
+          "top10": [
+            {
+              "rank": 1,
+              "sha1": "c49c89b7442b42ddf43f76d8d28b80eee0dfd76c",
+              "url": "http://xsc.ruc.edu.cn/info/1022/3290.htm",
+              "title": "2007年国家新设励志奖学金，国家奖助政策有了新变化-中国人民大学党委学生工作部（党委研究生工作部、党委人民武装部）",
+              "score": 28.793251
+            },
+            {
+              "rank": 2,
+              "sha1": "2d3931d2c3835e5756c4f83ec3446f7434c50b07",
+              "url": "http://xsc.ruc.edu.cn/info/1022/3360.htm",
+              "title": "2007年国家新设励志奖学金，国家奖助政策有了新变化-中国人民大学党委学生工作部（党委研究生工作部、党委人民武装部）",
+              "score": 28.778573
+            },
+            {
+              "rank": 3,
+              "sha1": "15970588b54a29f091f95272bab13b1a27745ced",
+              "url": "http://econ.ruc.edu.cn/dtjs/dtdt/543741489c004cef9172e5029e8911f2.htm",
+              "title": "中国人民大学经济学院",
+              "score": 27.459309
+            },
+            {
+              "rank": 4,
+              "sha1": "b096e050d59a5a09942cfcae6e312122c0b7b913",
+              "url": "http://xsc.ruc.edu.cn/info/1022/3333.htm",
+              "title": "关于评审2005年国家助学奖学金的通知-中国人民大学党委学生工作部（党委研究生工作部、党委人民武装部）",
+              "score": 27.234056
+            },
+            {
+              "rank": 5,
+              "sha1": "2ddda91020a54cb6dbbfe679eb22627ef3fa9b23",
+              "url": "http://econ.ruc.edu.cn/dtjs/dtdt/e84f04a8c7e941d78abc045e4f862d49.htm",
+              "title": "中国人民大学经济学院",
+              "score": 26.95811
+            },
+            {
+              "rank": 6,
+              "sha1": "5ed48d3179ebe7bfc275c850b4312d12ba0873c9",
+              "url": "http://info.ruc.edu.cn/xwgg/xygg/602aa13e9eef4e8dafa405b85a254845.htm",
+              "title": "2011助学金及其他资助相关通知、表格  - 新闻公告 - 中国人民大学信息学院",
+              "score": 26.867193
+            },
+            {
+              "rank": 7,
+              "sha1": "79afd4ad254f7e6c3a0e088b152c21027940b414",
+              "url": "http://art.ruc.edu.cn/info/1020/1183.htm",
+              "title": "艺术学院2012奖学金、助学金推荐名单公示-中国人民大学艺术学院",
+              "score": 26.41287
+            },
+            {
+              "rank": 8,
+              "sha1": "f634345b7c0038653e5cd0c3126aa155174677d9",
+              "url": "https://irm.ruc.edu.cn/xydt/tzgg/f449601ee88f42d39b12f6b4676dd741.htm",
+              "title": "关于做好2012-2013学年助学金评审工作的通知 - 通知公告 - 中国人民大学信息资源管理学院",
+              "score": 26.384335
+            },
+            {
+              "rank": 9,
+              "sha1": "7f2179757c0c3cef4b81ed6e7c4d044a958771cd",
+              "url": "http://zz.ruc.edu.cn/zzzc/rdzxjxmpsxz/ea568e82c6454ed2a67afff806893c2e.htm",
+              "title": "学生资助管理中心",
+              "score": 26.381651
+            },
+            {
+              "rank": 10,
+              "sha1": "b24e43efae0b04f60252da62dbf65490c33819f7",
+              "url": "http://art.ruc.edu.cn/info/1020/1229.htm",
+              "title": "2008-2009学年艺术学院奖学金助学金推荐名单公示-中国人民大学艺术学院",
+              "score": 26.352128
+            }
+          ],
+          "gold_rank": null
+        }
+      },
+      "dev_qid": null
+    }
+  ]
+}

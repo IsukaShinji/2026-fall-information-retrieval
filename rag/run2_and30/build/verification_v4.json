@@ -1,0 +1,84 @@
+{
+  "checks": {
+    "A_header": true,
+    "A_ids": true,
+    "A_groups": true,
+    "A_queries": true,
+    "A_content": true,
+    "A_dedupe": true,
+    "B_header": true,
+    "B_ids": true,
+    "B_groups": true,
+    "B_queries": true,
+    "B_content": true,
+    "B_dedupe": true,
+    "run1_frozen_hash": true,
+    "folder_files": true,
+    "temp_url_membership": true
+  },
+  "details": {
+    "A": {
+      "rows": 1680,
+      "queries": 168,
+      "header": [
+        "id",
+        "query",
+        "rank",
+        "URL",
+        "content"
+      ],
+      "empty_content": 0,
+      "over_max": 0,
+      "sanitized_prefix_mismatch": 0,
+      "replacement_chars": 0,
+      "forbidden_content_rows": 0,
+      "same_sha1_dups": 0,
+      "near_dup_pairs": 0,
+      "urls_missing": 0
+    },
+    "B": {
+      "rows": 1680,
+      "queries": 168,
+      "header": [
+        "id",
+        "query",
+        "rank",
+        "URL",
+        "content"
+      ],
+      "empty_content": 0,
+      "over_max": 0,
+      "sanitized_prefix_mismatch": 0,
+      "replacement_chars": 0,
+      "forbidden_content_rows": 0,
+      "same_sha1_dups": 0,
+      "near_dup_pairs": 0,
+      "urls_missing": 0
+    }
+  },
+  "package": {
+    "directory": "rag/run2_and30/build",
+    "files": {
+      "run1.xlsx": {
+        "size": 10657697,
+        "sha256": "a6941c79018601a28b3755971633e090263e6907b8df9257500041e4edf9a33a"
+      },
+      "run2.xlsx": {
+        "size": 10435053,
+        "sha256": "9a48c4e12a5b1b318bb1e36767fd6406bd5ea4943426fb9b171f9344ff9a4e52"
+      }
+    },
+    "run1_sha256": "a6941c79018601a28b3755971633e090263e6907b8df9257500041e4edf9a33a",
+    "run2_sha256": "9a48c4e12a5b1b318bb1e36767fd6406bd5ea4943426fb9b171f9344ff9a4e52",
+    "frozen_run1_sha256": "a6941c79018601a28b3755971633e090263e6907b8df9257500041e4edf9a33a",
+    "run1_matches_frozen": true
+  },
+  "urls": {
+    "xlsx_url_rows": 3360,
+    "unique_urls": 1490,
+    "temp_url_count": 753315,
+    "found": 1490,
+    "missing": 0
+  },
+  "all_12_ok": true
+}

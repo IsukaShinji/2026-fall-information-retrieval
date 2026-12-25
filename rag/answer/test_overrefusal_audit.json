@@ -1,0 +1,451 @@
+{
+  "meta": {
+    "generated_at": "2026-11-29T22:38:24+08:00",
+    "source_answers": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/rag/e2/e2a_answers.jsonl",
+    "source_answers_sha256": "5f03aed13642ec93ce83a0b65852c1971a3c6dfa7ca26b182e50d81e9300f683",
+    "source_metrics": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/rag/e2/e2a_metrics.json",
+    "source_metrics_sha256": "e4e755bcdae44981547d549c27b6d5580a18f8d78cec8afa01574b9233abd669",
+    "archive_date": "2026-11-21",
+    "frozen_server_sha256": "9fb32d8c599daa2a0f7395aace6109ec4a649954038c4d171a7681beab844796",
+    "frozen_version": "d1.3-20261121",
+    "scope_note": "早期冻结版 server=9fb32d8c，早于 H2-H65 与 I1；只读已归档结果，未读取 queries_test.jsonl，未重跑 test。",
+    "classification_rule": "gold_doc_in_citations=false => 文档未召回；true => 段落/生成器不足，无法从存档再分。"
+  },
+  "summary": {
+    "n": 6,
+    "document_not_recalled": 3,
+    "paragraph_or_generator_insufficient": 3,
+    "status_counts": {
+      "refused": 6
+    },
+    "reason_counts": {
+      "generator_insufficient": 6
+    }
+  },
+  "items": [
+    {
+      "qid": "test-004",
+      "query": "第九届“公管杯”中国人民大学网球友谊赛怎么报名？",
+      "archived_status": "refused",
+      "reason": "generator_insufficient",
+      "failure": "over_refusal",
+      "failure_detail": "generator_insufficient",
+      "gold_sha1": "55a64085f54e61849344e37fd5c4a1c79978d5f3",
+      "gold_doc_in_citations": true,
+      "top5": [
+        {
+          "n": 1,
+          "sha1": "b64d4d51aca65c41b43033cc6df38c6c033ab1b2",
+          "title": "关于第九届“公管杯”中国人民大学网球友谊赛报名通知_中国人民大学教职工之家",
+          "is_gold_doc": false,
+          "query_title_overlap": [
+            "第九届",
+            "公管杯",
+            "中国人民大学",
+            "网球",
+            "友谊赛",
+            "报名"
+          ]
+        },
+        {
+          "n": 2,
+          "sha1": "55a64085f54e61849344e37fd5c4a1c79978d5f3",
+          "title": "关于第九届“公管杯”中国人民大学网球友谊赛报名通知_中国人民大学教职工之家",
+          "is_gold_doc": true,
+          "query_title_overlap": [
+            "第九届",
+            "公管杯",
+            "中国人民大学",
+            "网球",
+            "友谊赛",
+            "报名"
+          ]
+        },
+        {
+          "n": 3,
+          "sha1": "b64d4d51aca65c41b43033cc6df38c6c033ab1b2",
+          "title": "关于第九届“公管杯”中国人民大学网球友谊赛报名通知_中国人民大学教职工之家",
+          "is_gold_doc": false,
+          "query_title_overlap": [
+            "第九届",
+            "公管杯",
+            "中国人民大学",
+            "网球",
+            "友谊赛",
+            "报名"
+          ]
+        },
+        {
+          "n": 4,
+          "sha1": "55a64085f54e61849344e37fd5c4a1c79978d5f3",
+          "title": "关于第九届“公管杯”中国人民大学网球友谊赛报名通知_中国人民大学教职工之家",
+          "is_gold_doc": true,
+          "query_title_overlap": [
+            "第九届",
+            "公管杯",
+            "中国人民大学",
+            "网球",
+            "友谊赛",
+            "报名"
+          ]
+        },
+        {
+          "n": 5,
+          "sha1": "a3e7dbeedf2898795ce4cf9d5486016abd2cf423",
+          "title": "社团活动_中国人民大学教职工之家",
+          "is_gold_doc": false,
+          "query_title_overlap": [
+            "中国人民大学"
+          ]
+        }
+      ],
+      "failure_stage": "paragraph_or_generator_insufficient",
+      "failure_stage_cn": "段落/生成器不足（gold 文档已进入 5 条引用）"
+    },
+    {
+      "qid": "test-005",
+      "query": "第8届宗教社会科学研讨会的会议地点在哪里？",
+      "archived_status": "refused",
+      "reason": "generator_insufficient",
+      "failure": "over_refusal",
+      "failure_detail": "generator_insufficient",
+      "gold_sha1": "02bb6d98f15cf38d3ef62aaa7fa439f72c6f129e",
+      "gold_doc_in_citations": false,
+      "top5": [
+        {
+          "n": 1,
+          "sha1": "13ddd6516f31f0f597b47e5a6a94ca095f5494e1",
+          "title": "社会学研究方法_社会学视野网",
+          "is_gold_doc": false,
+          "query_title_overlap": []
+        },
+        {
+          "n": 2,
+          "sha1": "c671b11834ecb46f19c6988787c641109ff7b3b8",
+          "title": "公告：“中国宗教的现状与走向——第7届宗教社会科学研讨会”征稿-会议-中国人民大学佛教与宗教学理论研究所",
+          "is_gold_doc": false,
+          "query_title_overlap": [
+            "宗教",
+            "社会科学",
+            "研讨会",
+            "会议"
+          ]
+        },
+        {
+          "n": 3,
+          "sha1": "13ddd6516f31f0f597b47e5a6a94ca095f5494e1",
+          "title": "社会学研究方法_社会学视野网",
+          "is_gold_doc": false,
+          "query_title_overlap": []
+        },
+        {
+          "n": 4,
+          "sha1": "43f9807f37fa3a0b73a165ffa4aeecdfa3cad10e",
+          "title": "第9届宗教社会科学年会征文启事-会议-中国人民大学佛教与宗教学理论研究所",
+          "is_gold_doc": false,
+          "query_title_overlap": [
+            "宗教",
+            "社会科学",
+            "会议"
+          ]
+        },
+        {
+          "n": 5,
+          "sha1": "625ffc7efcefbb9455f4a485e8ff9facc052bbbe",
+          "title": "学术会议预告：第4届宗教与公益事业论坛“居士佛教与慈善文化”-会议-中国人民大学佛教与宗教学理论研究所",
+          "is_gold_doc": false,
+          "query_title_overlap": [
+            "宗教",
+            "会议"
+          ]
+        }
+      ],
+      "failure_stage": "document_not_recalled",
+      "failure_stage_cn": "文档未召回（gold 文档不在 5 条引用）"
+    },
+    {
+      "qid": "test-006",
+      "query": "“中国新型政党制度与中国式现代化”学术研讨会的投稿邮箱是什么？",
+      "archived_status": "refused",
+      "reason": "generator_insufficient",
+      "failure": "over_refusal",
+      "failure_detail": "generator_insufficient",
+      "gold_sha1": "02dbaee17560dacdfc8215c1a23356433ef29285",
+      "gold_doc_in_citations": false,
+      "top5": [
+        {
+          "n": 1,
+          "sha1": "45a9795c887487a5220e230963a0e322ae1bd637",
+          "title": "[中国社会科学报]加快建构中国政党研究自主知识体系",
+          "is_gold_doc": false,
+          "query_title_overlap": [
+            "政党"
+          ]
+        },
+        {
+          "n": 2,
+          "sha1": "45a9795c887487a5220e230963a0e322ae1bd637",
+          "title": "[中国社会科学报]加快建构中国政党研究自主知识体系",
+          "is_gold_doc": false,
+          "query_title_overlap": [
+            "政党"
+          ]
+        },
+        {
+          "n": 3,
+          "sha1": "c6d5a3f58c63209465965aa372115be5dd9ed37f",
+          "title": "[光明日报]政党携手，共铸人类命运共同体",
+          "is_gold_doc": false,
+          "query_title_overlap": [
+            "政党"
+          ]
+        },
+        {
+          "n": 4,
+          "sha1": "c6d5a3f58c63209465965aa372115be5dd9ed37f",
+          "title": "[光明日报]政党携手，共铸人类命运共同体",
+          "is_gold_doc": false,
+          "query_title_overlap": [
+            "政党"
+          ]
+        },
+        {
+          "n": 5,
+          "sha1": "62f323b07b1d46244e45988c0687770ccdfb4168",
+          "title": "[中国纪检监察]张东刚：推动党纪学习教育走深走实",
+          "is_gold_doc": false,
+          "query_title_overlap": []
+        }
+      ],
+      "failure_stage": "document_not_recalled",
+      "failure_stage_cn": "文档未召回（gold 文档不在 5 条引用）"
+    },
+    {
+      "qid": "test-013",
+      "query": "高瓴人工智能学院2025年数据计算及应用（智能科学）强基计划的共同课和基础课有哪些？",
+      "archived_status": "refused",
+      "reason": "generator_insufficient",
+      "failure": "over_refusal",
+      "failure_detail": "generator_insufficient",
+      "gold_sha1": "976f9d238d384217b15f104de1071611ff9f422e",
+      "gold_doc_in_citations": true,
+      "top5": [
+        {
+          "n": 1,
+          "sha1": "6c8ecefa92e8ff2f2114f5279299519d4602be21",
+          "title": "中国人民大学高瓴人工智能学院2026年数据计算及应用（智能科学）强基计划专业介绍_中国人民大学高瓴人工智能学院",
+          "is_gold_doc": false,
+          "query_title_overlap": [
+            "高瓴",
+            "人工智能",
+            "学院",
+            "数据",
+            "计算",
+            "应用",
+            "智能科学",
+            "强基"
+          ]
+        },
+        {
+          "n": 2,
+          "sha1": "6fbe9dbbf6f60b0c8747edbd382d095c1bb62728",
+          "title": "中国人民大学高瓴人工智能学院2026年数据计算及应用（智能科学）强基计划专业介绍_中国人民大学高瓴人工智能学院",
+          "is_gold_doc": false,
+          "query_title_overlap": [
+            "高瓴",
+            "人工智能",
+            "学院",
+            "数据",
+            "计算",
+            "应用",
+            "智能科学",
+            "强基"
+          ]
+        },
+        {
+          "n": 3,
+          "sha1": "976f9d238d384217b15f104de1071611ff9f422e",
+          "title": "中国人民大学高瓴人工智能学院2025年数据计算及应用（智能科学）强基计划专业培养方案_中国人民大学高瓴人工智能学院",
+          "is_gold_doc": true,
+          "query_title_overlap": [
+            "高瓴",
+            "人工智能",
+            "学院",
+            "2025",
+            "数据",
+            "计算",
+            "应用",
+            "智能科学"
+          ]
+        },
+        {
+          "n": 4,
+          "sha1": "c87c2bfcd5d1d8c0648bb3a6ffc3adcb22976ca8",
+          "title": "中国人民大学高瓴人工智能学院2026年数据计算及应用 智能科学 强基计划专业介绍 _中国人民大学科学技术发展部",
+          "is_gold_doc": false,
+          "query_title_overlap": [
+            "高瓴",
+            "人工智能",
+            "学院",
+            "数据",
+            "计算",
+            "应用",
+            "智能科学",
+            "强基"
+          ]
+        },
+        {
+          "n": 5,
+          "sha1": "976f9d238d384217b15f104de1071611ff9f422e",
+          "title": "中国人民大学高瓴人工智能学院2025年数据计算及应用（智能科学）强基计划专业培养方案_中国人民大学高瓴人工智能学院",
+          "is_gold_doc": true,
+          "query_title_overlap": [
+            "高瓴",
+            "人工智能",
+            "学院",
+            "2025",
+            "数据",
+            "计算",
+            "应用",
+            "智能科学"
+          ]
+        }
+      ],
+      "failure_stage": "paragraph_or_generator_insufficient",
+      "failure_stage_cn": "段落/生成器不足（gold 文档已进入 5 条引用）"
+    },
+    {
+      "qid": "test-016",
+      "query": "博士硕士学位授予资格的审核流程是什么？",
+      "archived_status": "refused",
+      "reason": "generator_insufficient",
+      "failure": "over_refusal",
+      "failure_detail": "generator_insufficient",
+      "gold_sha1": "0cc8b77c605b3bdcb48f68508153524e081fe011",
+      "gold_doc_in_citations": true,
+      "top5": [
+        {
+          "n": 1,
+          "sha1": "d78771c531d9880df0f55267227bd67ce427919e",
+          "title": "同等学力申请硕士学位_中国人民大学统计学院",
+          "is_gold_doc": false,
+          "query_title_overlap": [
+            "硕士学位"
+          ]
+        },
+        {
+          "n": 2,
+          "sha1": "d78771c531d9880df0f55267227bd67ce427919e",
+          "title": "同等学力申请硕士学位_中国人民大学统计学院",
+          "is_gold_doc": false,
+          "query_title_overlap": [
+            "硕士学位"
+          ]
+        },
+        {
+          "n": 3,
+          "sha1": "2a60a2e6f105d926427cb09db3259fe0cbdaf7b3",
+          "title": "中国人民大学心理学系官网psy",
+          "is_gold_doc": false,
+          "query_title_overlap": []
+        },
+        {
+          "n": 4,
+          "sha1": "0cc8b77c605b3bdcb48f68508153524e081fe011",
+          "title": "国务院学位委员会关于印发《博士硕士学位授予资格审核办法》的通知-中国人民大学研究生院",
+          "is_gold_doc": true,
+          "query_title_overlap": [
+            "博士",
+            "硕士学位",
+            "授予",
+            "资格",
+            "审核"
+          ]
+        },
+        {
+          "n": 5,
+          "sha1": "bd60249e4034993d1efd56c1c9f0263b1cc5d1c8",
+          "title": "国务院学位委员会关于印发《博士硕士学位授予资格审核办法》的通知-中国人民大学研究生院",
+          "is_gold_doc": false,
+          "query_title_overlap": [
+            "博士",
+            "硕士学位",
+            "授予",
+            "资格",
+            "审核"
+          ]
+        }
+      ],
+      "failure_stage": "paragraph_or_generator_insufficient",
+      "failure_stage_cn": "段落/生成器不足（gold 文档已进入 5 条引用）"
+    },
+    {
+      "qid": "test-018",
+      "query": "公共管理学院接受同等学力人员申请硕士学位的办理流程是什么？",
+      "archived_status": "refused",
+      "reason": "generator_insufficient",
+      "failure": "over_refusal",
+      "failure_detail": "generator_insufficient",
+      "gold_sha1": "8613051ff6eb07b5276c36d8f9baf536f893320b",
+      "gold_doc_in_citations": false,
+      "top5": [
+        {
+          "n": 1,
+          "sha1": "2a60a2e6f105d926427cb09db3259fe0cbdaf7b3",
+          "title": "中国人民大学心理学系官网psy",
+          "is_gold_doc": false,
+          "query_title_overlap": []
+        },
+        {
+          "n": 2,
+          "sha1": "d78771c531d9880df0f55267227bd67ce427919e",
+          "title": "同等学力申请硕士学位_中国人民大学统计学院",
+          "is_gold_doc": false,
+          "query_title_overlap": [
+            "学院",
+            "同等学力",
+            "申请",
+            "硕士学位"
+          ]
+        },
+        {
+          "n": 3,
+          "sha1": "2a60a2e6f105d926427cb09db3259fe0cbdaf7b3",
+          "title": "中国人民大学心理学系官网psy",
+          "is_gold_doc": false,
+          "query_title_overlap": []
+        },
+        {
+          "n": 4,
+          "sha1": "152e755d09320f01201654eb64e5918485e98360",
+          "title": "中国人民大学商学院接受具有研究生毕业同等学力人员申请硕士学位工作流程 - 新闻中心 -\r\n        中国人民大学商学院课程研修班学习平台",
+          "is_gold_doc": false,
+          "query_title_overlap": [
+            "学院",
+            "接受",
+            "同等学力",
+            "人员",
+            "申请",
+            "硕士学位"
+          ]
+        },
+        {
+          "n": 5,
+          "sha1": "152e755d09320f01201654eb64e5918485e98360",
+          "title": "中国人民大学商学院接受具有研究生毕业同等学力人员申请硕士学位工作流程 - 新闻中心 -\r\n        中国人民大学商学院课程研修班学习平台",
+          "is_gold_doc": false,
+          "query_title_overlap": [
+            "学院",
+            "接受",
+            "同等学力",
+            "人员",
+            "申请",
+            "硕士学位"
+          ]
+        }
+      ],
+      "failure_stage": "document_not_recalled",
+      "failure_stage_cn": "文档未召回（gold 文档不在 5 条引用）"
+    }
+  ]
+}

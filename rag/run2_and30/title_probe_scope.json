@@ -1,0 +1,1521 @@
+{
+  "queries": 168,
+  "fallback_title1": 0,
+  "fallback_title3": 0,
+  "fallback_mismatch": 0,
+  "mismatches": [],
+  "rows": [
+    {
+      "query": "智能信息检索导论 教学大纲 考核方式",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "2026 本科招生 专业设置",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "2024级 本科生 培养方案",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "2026 高瓴人工智能学院 学术成果",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 生源地助学贷款 回执码 录入时间 未录入",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 藏书馆 自习座位 预约规则",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 校医院 公费医疗报销 地点 流程",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 本科生 四六级考试 报名时间 报名资格 报名规则",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 选课 思政课 漏选 补选 时间",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 本科生 海外交换交流项目 学校",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 高瓴人工智能学院 毛老师",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学新闻网 高瓴人工智能学院 贺团队 顶会",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "本科生 培养方案 通识教育 学分要求",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "本科生 境外交流 学分认定 管理办法",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "大学生创新实验计划 申报 管理办法",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "体育场馆 网球场 健身房 开放时间 预约",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "食品安全治理 研讨会",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国家庭能源消费调查",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国教育追踪调查 抽样设计",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "国际新闻界 投稿",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "图书馆 借书 馆藏位置 荐购",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "高瓴人工智能学院 科研成果",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "本科生 推免 条件 成绩 外语",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "公共教室 借用 申请",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学图书馆 周末 阅览室 学习室 开放时间",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 2026—2027 学年校历 开学 放假",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 通州校区 校园地图 地址 建筑位置",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 电子资源 校外访问方式 登录",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "空闲教室 时间 预约",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "人大图书馆 电子资源 校外访问 身份认证",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 图书馆 本校学位论文 检索",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 校园网 有线网络 连接 认证",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "人大 校园卡 挂失 自助补办 虚拟校园卡",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "人大 VPN Windows 客户端 安装 登录 校外访问",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "人大 宿舍 水暖维修 网上报修 受理部门",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "人大 室外体育场地 借用申请 办理部门",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 推免生 接收 报名通知",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "高瓴人工智能学院 教师 研究方向",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 校际交换生 申请 通知",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 本科生 奖学金 评审条件",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 高瓴人工智能学院 信息检索 搜索排序 推荐系统 导师",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "人大 大语言模型 AIGC 通识讲座 主讲人 时间 地点",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "高瓴人工智能学院 2026 本科生综合类奖学金 评审通知 申请表",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 本科专业目录 拔尖创新人才培养项目 荣誉辅修项目",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 校外人员 入校参观 预约方式 证件要求",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 硕士研究生 招生简章 报考条件 报名流程 时间",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 人工智能 讲座 活动通知 时间 地点 报名",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学图书馆 馆藏查询 借阅规则 借期 续借",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学大创项目截止时间",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "图书馆 校外访问 数据库 site:ruc.edu.cn",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "网络信息中心 校园网 账号 密码 报修 site:ruc.edu.cn",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "学生就业指导中心 实习 宣讲会 招聘 site:ruc.edu.cn",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "校园卡 挂失 补办 虚拟校园卡",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "人大图书馆 本科生 借期 续借 逾期",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "人大图书馆 电子资源 校外访问 方法",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "人大本科生 家庭经济困难认定 助学金 申请流程",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "工程硕博士 推免 报名 通知",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "大学生创新创业 中期检查 通知",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "境外交换 暑期学校 资助 申请",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "人工智能 哲学 学术讲座 预告",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "人大 2026 2027 校历",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "人大 教室借用 申请",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "人大 本科生 缓考 申请 证明材料",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "人大 法学院 2026 转专业 成绩 考核",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "转专业 实施办法；转专业 申请条件；转专业 通知",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "补考 重修 成绩记载；成绩管理办法 补考 重修；推免 奖学金 成绩 补考",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "一站式服务大厅；校园门户 服务大厅；校园卡 网络 报修",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "推免 实施办法；推免 基本条件；推免 遴选 通知",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 校园卡 挂失 补办",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 vpn 使用方法",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 2027 境外交换",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "高瓴 强基计划 介绍",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "第三届江山论坛 主题 嘉宾 主旨演讲 新质生产力 文化软实力",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "脑经济学交叉学科发展论坛 主办单位 专家 主旨报告 脑健康 脑资本",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "6. 中国人民大学苏州校区 2026级 新生开学典礼 时间 地点 新生代表",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 曾宪义 诞辰九十周年 学术研讨会 时间 主办单位 议题",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "2027年Mitacs项目申请",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "高瓴2027年推免生报名通知",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "人大通州校区图书馆的建设时间",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "怎么把人大校园卡绑定到手机NFC上使用",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "MATLAB 正版软件 激活",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "校园卡 补办 IT服务",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "形势与政策 讲座报名 学务",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "入校预约 校外人员 访校",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "2027年春季 本科生 境外高校交换学习 申请条件",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "人工智能生成图片 著作权 独创性 作者署名权 信息网络传播权 北京互联网法院",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学校内网球场 开放时间 预约收费 普通场 弹力场",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "人大校医院 口腔科 出诊时间 门诊安排 诊疗范围 医生特长",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "`site:ruc.edu.cn 2025 本科 拔尖创新人才培养项目 项目名单 院系 培养特色",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "site:ruc.edu.cn 2025 本科招生 新增专业 专业方向 学院 人才培养",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "人工智能 智慧治理 学术讲座 主讲人 时间 地点",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 校史 前身 更名 迁址 办学发展",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 硕士研究生 招生专业目录 招生简章",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "高瓴人工智能学院  培养方案 课程设置 学术成果",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "校园一卡通 补办 挂失 充值 校园卡功能",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "本科辅修 辅修学位 辅修专业 金融 经济学",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 校医院 转诊单 一个月 两次 有效期",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 游泳馆 开放时间 学生",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学图书馆 研修室 预约规则",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中关村 通州 通勤 交通",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 高瓴人工智能学院 2026 强基计划 数据计算及应用 智能科学 专业介绍",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "高瓴人工智能学院 2026 硕士研究生 复试分数线 复试名单 复试录取工作方案",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 2026级 本科新生 硕士新生 通州校区 入驻 研究生院",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 阳光招生信息平台 本科招生 强基计划 招生通知",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学2026年本科生推荐免试研究生资格认定",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学本科生培养方案2024级毕业学分要求及学分查询",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学本科生体质健康测试安排及毕业要求",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学2026年秋季校园招聘会时间及参会企业名单",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 校园卡 挂失 自助 补办 地点 时间",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 VPN 使用指南 客户端 下载 登录",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "人大 人工智能 本科 培养方案 课程设置 科研训练",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "人大 2026 毕业季 美食文化节",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 2026—2027学年 校历",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学图书馆 借阅期限 续借规则",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "校园卡 挂失 补办 余额",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学校医院 看病流程",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 校园卡挂失 补办地点 所需证件 虚拟卡使用",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 校外访问 VPN 客户端下载 安装登录指南",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学图书馆 馆际互借 申请流程 借阅期限 费用",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 校内勤工助学 岗位招聘 申请条件 报名材料 流程",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "人大美育工作坊，音乐、舞蹈、戏剧、校园艺术活动",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "通州校区体育中心建设情况、资金来源、设施",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "艺术学院2027年推免申请条件、报名时间、所需材料、考核",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "人大学者对于人民币国际化的推进路径以及挑战的研究",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "图书馆 校外访问 电子资源",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中关村 学生校园卡 挂失 补办",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "图书馆 研讨室 预约 使用规则",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "高瓴人工智能学院 信息检索 教师",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "高瓴 王希廷",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "2026 长征",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "体测",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "校园网",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "PPE实验班 新生二次选拔 考核方案",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "国际交流处 本科生 校级交换项目 申请条件",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "校医院 学生公费医疗报销 转诊 报销时间",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "世纪馆 羽毛球场 预约规则 开放时间",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 校园卡 挂失 补办 虚拟校园卡",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 图书馆 电子资源 校外访问 登录 VPN",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 藏书馆 研讨室 预约 使用规定",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 正版Office 下载 安装 激活",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "最优传输",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "校徽盲盒",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "校史话剧",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "文艺评论写作",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "入党 指南",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "门禁 nfc",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "体育 课程",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "公费医疗 报销 时限",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 教务处 本科生 选课时间 退课截止日期",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "人大图书馆 数据库 校外访问 指南 VPN",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 研究生院 信息学院 硕士招生简章 复试分数线",
+      "mode30": "AND",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 校历 寒假放假时间 开学报到日期",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学2024年培养方案  选修课  教务处",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "求是学术  中期结项  结项报告",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "运动ruc 体测  成绩认定",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "校医院 转诊  流程  文件",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "site:ruc.edu.cn 大创 申报 通知 时间 / site:ruc.edu.cn 创新杯 小创 公告 时间",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "site:ruc.edu.cn 志愿 招募 报名 截止 / site:ruc.edu.cn 志愿者 招募 通知",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "site:ruc.edu.cn 活动 预告 讲座 会议 / site:ruc.edu.cn 论坛 举办 时间",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "site:ruc.edu.cn 图书馆 开放时间 寒暑假 / site:ruc.edu.cn 体育场馆 开放时间 调整",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "site:lib.ruc.edu.cn 座位预约 预约规则 签到 site:lib.ruc.edu.cn (研修室 OR 研讨室) 预约入口 使用须知",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "site:ruc.edu.cn 校历 2026-2027 学年 site:ruc.edu.cn 寒假 放假安排 通知 政办字",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "site:jiaowu.ruc.edu.cn 缓考 申请 本科生 办理流程 site:jiaowu.ruc.edu.cn filetype:docx 学生缓考申请操作手册",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "site:xyy.ruc.edu.cn 转诊须知 门诊 报销 时限 学生 site:xyy.ruc.edu.cn 公费医疗 报销须知 转诊单 收费票据 site:xyy.ruc.edu.cn 公费医疗门诊费用 个人负担比例 学生",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 数据科学 辅修 培养方案 学分要求 课程设置",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 德国 校级交换项目 申请条件 学分互认",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 新闻学院 推免 研究生 资格 绩点 名额",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    },
+    {
+      "query": "中国人民大学 就业指导中心 秋招 宣讲会 双选会 就业质量报告",
+      "mode30": "OR",
+      "a_top_title1": 10,
+      "a_top_title3": 10,
+      "fallback_title1": false,
+      "fallback_title3": false,
+      "fallback_mismatch": false
+    }
+  ]
+}

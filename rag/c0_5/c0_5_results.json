@@ -1,0 +1,2726 @@
+{
+ "n": 17,
+ "summary": {
+  "baseline": {
+   "hit_any": 12,
+   "hit_all": 10,
+   "mrr": 0.4853,
+   "fail_qids": [
+    "dev-004",
+    "dev-011",
+    "dev-013",
+    "dev-014",
+    "dev-017"
+   ]
+  },
+  "V1_BM25F": {
+   "hit_any": 12,
+   "hit_all": 10,
+   "mrr": 0.4725,
+   "fail_qids": [
+    "dev-004",
+    "dev-011",
+    "dev-013",
+    "dev-014",
+    "dev-017"
+   ]
+  },
+  "V2_answer_type": {
+   "hit_any": 14,
+   "hit_all": 11,
+   "mrr": 0.5147,
+   "fail_qids": [
+    "dev-004",
+    "dev-011",
+    "dev-013"
+   ]
+  },
+  "V3_coverage": {
+   "hit_any": 13,
+   "hit_all": 11,
+   "mrr": 0.5147,
+   "fail_qids": [
+    "dev-004",
+    "dev-011",
+    "dev-014",
+    "dev-017"
+   ]
+  }
+ },
+ "category_delta": {
+  "报名": {
+   "baseline": 0,
+   "V1_BM25F": 0,
+   "V2_answer_type": 0,
+   "V3_coverage": 0
+  },
+  "通知": {
+   "baseline": 0,
+   "V1_BM25F": 0,
+   "V2_answer_type": 0,
+   "V3_coverage": 0
+  },
+  "培养方案": {
+   "baseline": 0,
+   "V1_BM25F": 0,
+   "V2_answer_type": 1,
+   "V3_coverage": 1
+  },
+  "规章": {
+   "baseline": 0,
+   "V1_BM25F": 0,
+   "V2_answer_type": 1,
+   "V3_coverage": 0
+  }
+ },
+ "baseline_source": "C0b c0_eval.py rank_paras (k1=1.2,b=0.3,title2x+heading,doc prior 1.0)",
+ "alpha_ref_c0": 12,
+ "sensitivity_v2_bonus": {
+  "0.15": {
+   "hit_any": 14,
+   "fail_qids": [
+    "dev-004",
+    "dev-011",
+    "dev-013"
+   ]
+  },
+  "0.25": {
+   "hit_any": 13,
+   "fail_qids": [
+    "dev-004",
+    "dev-011",
+    "dev-013",
+    "dev-014"
+   ]
+  },
+  "0.35": {
+   "hit_any": 13,
+   "fail_qids": [
+    "dev-004",
+    "dev-011",
+    "dev-013",
+    "dev-014"
+   ]
+  }
+ },
+ "per_query": [
+  {
+   "qid": "dev-001",
+   "category": "报名",
+   "doc_rank": 1,
+   "pool": 527,
+   "baseline": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 1.0,
+    "top5": [
+     {
+      "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+      "start": 397,
+      "end": 970,
+      "score": 2.0
+     },
+     {
+      "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+      "start": 0,
+      "end": 397,
+      "score": 1.9006
+     },
+     {
+      "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+      "start": 2748,
+      "end": 3103,
+      "score": 1.414
+     },
+     {
+      "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+      "start": 1690,
+      "end": 2072,
+      "score": 1.2062
+     },
+     {
+      "sha1": "b003ccf4a18a7ccdd1a5adfe0f17e0406391a637",
+      "start": 8053,
+      "end": 10045,
+      "score": 0.7684
+     }
+    ]
+   },
+   "V1_BM25F": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 0.5,
+    "top5": [
+     {
+      "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+      "start": 0,
+      "end": 397,
+      "score": 2.0
+     },
+     {
+      "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+      "start": 397,
+      "end": 970,
+      "score": 1.9967
+     },
+     {
+      "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+      "start": 2748,
+      "end": 3103,
+      "score": 1.4534
+     },
+     {
+      "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+      "start": 1690,
+      "end": 2072,
+      "score": 1.2532
+     },
+     {
+      "sha1": "b003ccf4a18a7ccdd1a5adfe0f17e0406391a637",
+      "start": 8053,
+      "end": 10045,
+      "score": 0.8651
+     }
+    ]
+   },
+   "V2_answer_type": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 1.0,
+    "top5": [
+     {
+      "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+      "start": 397,
+      "end": 970,
+      "score": 2.15
+     },
+     {
+      "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+      "start": 0,
+      "end": 397,
+      "score": 1.9006
+     },
+     {
+      "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+      "start": 2748,
+      "end": 3103,
+      "score": 1.564
+     },
+     {
+      "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+      "start": 2073,
+      "end": 2377,
+      "score": 1.3299
+     },
+     {
+      "sha1": "e2501a34072a017b4e7889afa1e9b30d5843d229",
+      "start": 2864,
+      "end": 3148,
+      "score": 0.8858
+     }
+    ]
+   },
+   "V3_coverage": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 1.0,
+    "top5": [
+     {
+      "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+      "start": 397,
+      "end": 970,
+      "score": 2.0741
+     },
+     {
+      "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+      "start": 0,
+      "end": 397,
+      "score": 2.0704
+     },
+     {
+      "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+      "start": 2748,
+      "end": 3103,
+      "score": 1.5712
+     },
+     {
+      "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+      "start": 1690,
+      "end": 2072,
+      "score": 1.33
+     },
+     {
+      "sha1": "b003ccf4a18a7ccdd1a5adfe0f17e0406391a637",
+      "start": 8053,
+      "end": 10045,
+      "score": 0.9171
+     }
+    ]
+   }
+  },
+  {
+   "qid": "dev-002",
+   "category": "报名",
+   "doc_rank": 1,
+   "pool": 643,
+   "baseline": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 1.0,
+    "top5": [
+     {
+      "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+      "start": 1800,
+      "end": 2147,
+      "score": 2.0
+     },
+     {
+      "sha1": "13eca01d4ec52fcf3ba31e605f2ba3e46374f2fe",
+      "start": 2064,
+      "end": 2438,
+      "score": 1.6332
+     },
+     {
+      "sha1": "1b40ab252b0d1c56693075b3042fbe2547ac7808",
+      "start": 1776,
+      "end": 2030,
+      "score": 1.5943
+     },
+     {
+      "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+      "start": 2871,
+      "end": 2994,
+      "score": 1.5815
+     },
+     {
+      "sha1": "bce88005a04fbae429e1d5920c75de4b5b78cfa5",
+      "start": 2597,
+      "end": 2890,
+      "score": 1.5531
+     }
+    ]
+   },
+   "V1_BM25F": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 1.0,
+    "top5": [
+     {
+      "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+      "start": 1800,
+      "end": 2147,
+      "score": 2.0
+     },
+     {
+      "sha1": "1b40ab252b0d1c56693075b3042fbe2547ac7808",
+      "start": 1776,
+      "end": 2030,
+      "score": 1.7291
+     },
+     {
+      "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+      "start": 2871,
+      "end": 2994,
+      "score": 1.6847
+     },
+     {
+      "sha1": "bce88005a04fbae429e1d5920c75de4b5b78cfa5",
+      "start": 2597,
+      "end": 2890,
+      "score": 1.657
+     },
+     {
+      "sha1": "bce88005a04fbae429e1d5920c75de4b5b78cfa5",
+      "start": 1889,
+      "end": 2164,
+      "score": 1.6504
+     }
+    ]
+   },
+   "V2_answer_type": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 1.0,
+    "top5": [
+     {
+      "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+      "start": 1800,
+      "end": 2147,
+      "score": 2.15
+     },
+     {
+      "sha1": "1b40ab252b0d1c56693075b3042fbe2547ac7808",
+      "start": 1776,
+      "end": 2030,
+      "score": 1.7443
+     },
+     {
+      "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+      "start": 2871,
+      "end": 2994,
+      "score": 1.7315
+     },
+     {
+      "sha1": "bce88005a04fbae429e1d5920c75de4b5b78cfa5",
+      "start": 1889,
+      "end": 2164,
+      "score": 1.6919
+     },
+     {
+      "sha1": "1b40ab252b0d1c56693075b3042fbe2547ac7808",
+      "start": 2289,
+      "end": 2526,
+      "score": 1.6596
+     }
+    ]
+   },
+   "V3_coverage": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 1.0,
+    "top5": [
+     {
+      "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+      "start": 1800,
+      "end": 2147,
+      "score": 2.1325
+     },
+     {
+      "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+      "start": 2871,
+      "end": 2994,
+      "score": 1.7771
+     },
+     {
+      "sha1": "13eca01d4ec52fcf3ba31e605f2ba3e46374f2fe",
+      "start": 2064,
+      "end": 2438,
+      "score": 1.7657
+     },
+     {
+      "sha1": "1b40ab252b0d1c56693075b3042fbe2547ac7808",
+      "start": 1776,
+      "end": 2030,
+      "score": 1.7268
+     },
+     {
+      "sha1": "bce88005a04fbae429e1d5920c75de4b5b78cfa5",
+      "start": 1889,
+      "end": 2164,
+      "score": 1.6744
+     }
+    ]
+   }
+  },
+  {
+   "qid": "dev-003",
+   "category": "报名",
+   "doc_rank": 4,
+   "pool": 290,
+   "baseline": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 0.25,
+    "top5": [
+     {
+      "sha1": "9acad25c57f809bf3e2b779ba7c4620da41937ff",
+      "start": 899,
+      "end": 1112,
+      "score": 1.9623
+     },
+     {
+      "sha1": "b000cb10be5db3a3736af61bbfb6b8cea41b1c53",
+      "start": 1512,
+      "end": 1732,
+      "score": 1.9119
+     },
+     {
+      "sha1": "19af1b7a81c92fd2683f49fefe9f4e4b0bfb0ad0",
+      "start": 1453,
+      "end": 1682,
+      "score": 1.8931
+     },
+     {
+      "sha1": "060dc4adbf0111c294eece7c04e8ed3d41d53e8a",
+      "start": 1710,
+      "end": 1939,
+      "score": 1.8849
+     },
+     {
+      "sha1": "18a4d1f72891b7882e10213e195285aa04a30637",
+      "start": 1694,
+      "end": 1928,
+      "score": 1.8801
+     }
+    ]
+   },
+   "V1_BM25F": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 0.2,
+    "top5": [
+     {
+      "sha1": "9acad25c57f809bf3e2b779ba7c4620da41937ff",
+      "start": 899,
+      "end": 1112,
+      "score": 1.9589
+     },
+     {
+      "sha1": "b000cb10be5db3a3736af61bbfb6b8cea41b1c53",
+      "start": 1512,
+      "end": 1732,
+      "score": 1.9119
+     },
+     {
+      "sha1": "19af1b7a81c92fd2683f49fefe9f4e4b0bfb0ad0",
+      "start": 1453,
+      "end": 1682,
+      "score": 1.8896
+     },
+     {
+      "sha1": "18a4d1f72891b7882e10213e195285aa04a30637",
+      "start": 1694,
+      "end": 1928,
+      "score": 1.8837
+     },
+     {
+      "sha1": "060dc4adbf0111c294eece7c04e8ed3d41d53e8a",
+      "start": 1710,
+      "end": 1939,
+      "score": 1.8814
+     }
+    ]
+   },
+   "V2_answer_type": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 0.25,
+    "top5": [
+     {
+      "sha1": "9acad25c57f809bf3e2b779ba7c4620da41937ff",
+      "start": 899,
+      "end": 1112,
+      "score": 2.1123
+     },
+     {
+      "sha1": "b000cb10be5db3a3736af61bbfb6b8cea41b1c53",
+      "start": 1512,
+      "end": 1732,
+      "score": 2.0619
+     },
+     {
+      "sha1": "19af1b7a81c92fd2683f49fefe9f4e4b0bfb0ad0",
+      "start": 1453,
+      "end": 1682,
+      "score": 2.0431
+     },
+     {
+      "sha1": "060dc4adbf0111c294eece7c04e8ed3d41d53e8a",
+      "start": 1710,
+      "end": 1939,
+      "score": 2.0349
+     },
+     {
+      "sha1": "18a4d1f72891b7882e10213e195285aa04a30637",
+      "start": 1694,
+      "end": 1928,
+      "score": 2.0301
+     }
+    ]
+   },
+   "V3_coverage": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 0.25,
+    "top5": [
+     {
+      "sha1": "9acad25c57f809bf3e2b779ba7c4620da41937ff",
+      "start": 899,
+      "end": 1112,
+      "score": 2.0985
+     },
+     {
+      "sha1": "b000cb10be5db3a3736af61bbfb6b8cea41b1c53",
+      "start": 1512,
+      "end": 1732,
+      "score": 2.048
+     },
+     {
+      "sha1": "19af1b7a81c92fd2683f49fefe9f4e4b0bfb0ad0",
+      "start": 1453,
+      "end": 1682,
+      "score": 2.0293
+     },
+     {
+      "sha1": "060dc4adbf0111c294eece7c04e8ed3d41d53e8a",
+      "start": 1710,
+      "end": 1939,
+      "score": 2.0211
+     },
+     {
+      "sha1": "18a4d1f72891b7882e10213e195285aa04a30637",
+      "start": 1694,
+      "end": 1928,
+      "score": 2.0163
+     }
+    ]
+   }
+  },
+  {
+   "qid": "dev-004",
+   "category": "报名",
+   "doc_rank": 1,
+   "pool": 484,
+   "baseline": {
+    "hit_any": false,
+    "hit_all": false,
+    "mrr": 0.0,
+    "top5": [
+     {
+      "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+      "start": 1613,
+      "end": 1878,
+      "score": 2.0
+     },
+     {
+      "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+      "start": 1321,
+      "end": 1612,
+      "score": 1.8185
+     },
+     {
+      "sha1": "2b8acbe79fc2a14bcdf0398e29f14927cbb754f0",
+      "start": 1680,
+      "end": 1912,
+      "score": 1.338
+     },
+     {
+      "sha1": "2b8acbe79fc2a14bcdf0398e29f14927cbb754f0",
+      "start": 1433,
+      "end": 1679,
+      "score": 1.2319
+     },
+     {
+      "sha1": "242f4f6e028c9674616a520ae7be23be015dd437",
+      "start": 1680,
+      "end": 1919,
+      "score": 1.1522
+     }
+    ]
+   },
+   "V1_BM25F": {
+    "hit_any": false,
+    "hit_all": false,
+    "mrr": 0.0,
+    "top5": [
+     {
+      "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+      "start": 1613,
+      "end": 1878,
+      "score": 1.9485
+     },
+     {
+      "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+      "start": 1321,
+      "end": 1612,
+      "score": 1.6851
+     },
+     {
+      "sha1": "2b8acbe79fc2a14bcdf0398e29f14927cbb754f0",
+      "start": 1680,
+      "end": 1912,
+      "score": 1.2702
+     },
+     {
+      "sha1": "3bb34a315f7fb37d18304ca60e253999e272603e",
+      "start": 926,
+      "end": 1176,
+      "score": 1.2349
+     },
+     {
+      "sha1": "aea41d9d754ea528445e0b5e074255f80ae64129",
+      "start": 914,
+      "end": 1146,
+      "score": 1.2085
+     }
+    ]
+   },
+   "V2_answer_type": {
+    "hit_any": false,
+    "hit_all": false,
+    "mrr": 0.0,
+    "top5": [
+     {
+      "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+      "start": 1613,
+      "end": 1878,
+      "score": 2.15
+     },
+     {
+      "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+      "start": 1321,
+      "end": 1612,
+      "score": 1.8185
+     },
+     {
+      "sha1": "2b8acbe79fc2a14bcdf0398e29f14927cbb754f0",
+      "start": 1680,
+      "end": 1912,
+      "score": 1.488
+     },
+     {
+      "sha1": "242f4f6e028c9674616a520ae7be23be015dd437",
+      "start": 1680,
+      "end": 1919,
+      "score": 1.3022
+     },
+     {
+      "sha1": "69b403e40c9377de68faf4bd8a9d1cb409044aff",
+      "start": 1543,
+      "end": 1808,
+      "score": 1.3005
+     }
+    ]
+   },
+   "V3_coverage": {
+    "hit_any": false,
+    "hit_all": false,
+    "mrr": 0.0,
+    "top5": [
+     {
+      "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+      "start": 1613,
+      "end": 1878,
+      "score": 2.1206
+     },
+     {
+      "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+      "start": 1321,
+      "end": 1612,
+      "score": 1.8999
+     },
+     {
+      "sha1": "2b8acbe79fc2a14bcdf0398e29f14927cbb754f0",
+      "start": 1680,
+      "end": 1912,
+      "score": 1.4194
+     },
+     {
+      "sha1": "2b8acbe79fc2a14bcdf0398e29f14927cbb754f0",
+      "start": 1433,
+      "end": 1679,
+      "score": 1.3133
+     },
+     {
+      "sha1": "3bb34a315f7fb37d18304ca60e253999e272603e",
+      "start": 926,
+      "end": 1176,
+      "score": 1.2774
+     }
+    ]
+   }
+  },
+  {
+   "qid": "dev-005",
+   "category": "报名",
+   "doc_rank": 2,
+   "pool": 595,
+   "baseline": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 0.5,
+    "top5": [
+     {
+      "sha1": "384b326a771db82bc099087795d748a37f979e5f",
+      "start": 1683,
+      "end": 1992,
+      "score": 1.5342
+     },
+     {
+      "sha1": "0839c9481c33062a3f5ae5efa98790c9867bf2ba",
+      "start": 1892,
+      "end": 2195,
+      "score": 1.4604
+     },
+     {
+      "sha1": "384b326a771db82bc099087795d748a37f979e5f",
+      "start": 1400,
+      "end": 1682,
+      "score": 1.4598
+     },
+     {
+      "sha1": "0839c9481c33062a3f5ae5efa98790c9867bf2ba",
+      "start": 1431,
+      "end": 1663,
+      "score": 1.4105
+     },
+     {
+      "sha1": "7a899a55344b74dc99517c52ff503c9ee16454f1",
+      "start": 0,
+      "end": 235,
+      "score": 1.3054
+     }
+    ]
+   },
+   "V1_BM25F": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 0.3333,
+    "top5": [
+     {
+      "sha1": "384b326a771db82bc099087795d748a37f979e5f",
+      "start": 1683,
+      "end": 1992,
+      "score": 1.4828
+     },
+     {
+      "sha1": "384b326a771db82bc099087795d748a37f979e5f",
+      "start": 1400,
+      "end": 1682,
+      "score": 1.4048
+     },
+     {
+      "sha1": "0839c9481c33062a3f5ae5efa98790c9867bf2ba",
+      "start": 1892,
+      "end": 2195,
+      "score": 1.3872
+     },
+     {
+      "sha1": "0839c9481c33062a3f5ae5efa98790c9867bf2ba",
+      "start": 1431,
+      "end": 1663,
+      "score": 1.3225
+     },
+     {
+      "sha1": "7a899a55344b74dc99517c52ff503c9ee16454f1",
+      "start": 0,
+      "end": 235,
+      "score": 1.3118
+     }
+    ]
+   },
+   "V2_answer_type": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 0.5,
+    "top5": [
+     {
+      "sha1": "384b326a771db82bc099087795d748a37f979e5f",
+      "start": 1683,
+      "end": 1992,
+      "score": 1.6842
+     },
+     {
+      "sha1": "0839c9481c33062a3f5ae5efa98790c9867bf2ba",
+      "start": 1892,
+      "end": 2195,
+      "score": 1.6104
+     },
+     {
+      "sha1": "384b326a771db82bc099087795d748a37f979e5f",
+      "start": 317,
+      "end": 632,
+      "score": 1.499
+     },
+     {
+      "sha1": "0839c9481c33062a3f5ae5efa98790c9867bf2ba",
+      "start": 3109,
+      "end": 3212,
+      "score": 1.4599
+     },
+     {
+      "sha1": "7a899a55344b74dc99517c52ff503c9ee16454f1",
+      "start": 0,
+      "end": 235,
+      "score": 1.4554
+     }
+    ]
+   },
+   "V3_coverage": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 0.5,
+    "top5": [
+     {
+      "sha1": "384b326a771db82bc099087795d748a37f979e5f",
+      "start": 1683,
+      "end": 1992,
+      "score": 1.5989
+     },
+     {
+      "sha1": "0839c9481c33062a3f5ae5efa98790c9867bf2ba",
+      "start": 1892,
+      "end": 2195,
+      "score": 1.5251
+     },
+     {
+      "sha1": "384b326a771db82bc099087795d748a37f979e5f",
+      "start": 1400,
+      "end": 1682,
+      "score": 1.5045
+     },
+     {
+      "sha1": "0839c9481c33062a3f5ae5efa98790c9867bf2ba",
+      "start": 1431,
+      "end": 1663,
+      "score": 1.4552
+     },
+     {
+      "sha1": "d1e3706fadbe33b1157a2c41cd9b01f4a0e83d58",
+      "start": 6275,
+      "end": 6539,
+      "score": 1.4508
+     }
+    ]
+   }
+  },
+  {
+   "qid": "dev-006",
+   "category": "通知",
+   "doc_rank": 1,
+   "pool": 260,
+   "baseline": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 1.0,
+    "top5": [
+     {
+      "sha1": "007d317a137ab868fdcf676d638b81872c6e02fb",
+      "start": 2576,
+      "end": 2933,
+      "score": 2.0
+     },
+     {
+      "sha1": "5b979cf58ac081f525cb32c9276a02f769355bb4",
+      "start": 2953,
+      "end": 3346,
+      "score": 1.8964
+     },
+     {
+      "sha1": "5b979cf58ac081f525cb32c9276a02f769355bb4",
+      "start": 3347,
+      "end": 3738,
+      "score": 1.6695
+     },
+     {
+      "sha1": "007d317a137ab868fdcf676d638b81872c6e02fb",
+      "start": 0,
+      "end": 373,
+      "score": 1.6367
+     },
+     {
+      "sha1": "0922776e3573c711b9afd9cad4c4c9fb455b2806",
+      "start": 568,
+      "end": 955,
+      "score": 1.271
+     }
+    ]
+   },
+   "V1_BM25F": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 1.0,
+    "top5": [
+     {
+      "sha1": "007d317a137ab868fdcf676d638b81872c6e02fb",
+      "start": 2576,
+      "end": 2933,
+      "score": 2.0
+     },
+     {
+      "sha1": "5b979cf58ac081f525cb32c9276a02f769355bb4",
+      "start": 2953,
+      "end": 3346,
+      "score": 1.8383
+     },
+     {
+      "sha1": "5b979cf58ac081f525cb32c9276a02f769355bb4",
+      "start": 3347,
+      "end": 3738,
+      "score": 1.6877
+     },
+     {
+      "sha1": "007d317a137ab868fdcf676d638b81872c6e02fb",
+      "start": 0,
+      "end": 373,
+      "score": 1.6763
+     },
+     {
+      "sha1": "0922776e3573c711b9afd9cad4c4c9fb455b2806",
+      "start": 0,
+      "end": 568,
+      "score": 1.189
+     }
+    ]
+   },
+   "V2_answer_type": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 1.0,
+    "top5": [
+     {
+      "sha1": "007d317a137ab868fdcf676d638b81872c6e02fb",
+      "start": 2576,
+      "end": 2933,
+      "score": 2.3
+     },
+     {
+      "sha1": "5b979cf58ac081f525cb32c9276a02f769355bb4",
+      "start": 2953,
+      "end": 3346,
+      "score": 2.1964
+     },
+     {
+      "sha1": "5b979cf58ac081f525cb32c9276a02f769355bb4",
+      "start": 3347,
+      "end": 3738,
+      "score": 1.8195
+     },
+     {
+      "sha1": "007d317a137ab868fdcf676d638b81872c6e02fb",
+      "start": 0,
+      "end": 373,
+      "score": 1.7867
+     },
+     {
+      "sha1": "0922776e3573c711b9afd9cad4c4c9fb455b2806",
+      "start": 1703,
+      "end": 2068,
+      "score": 1.5417
+     }
+    ]
+   },
+   "V3_coverage": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 1.0,
+    "top5": [
+     {
+      "sha1": "007d317a137ab868fdcf676d638b81872c6e02fb",
+      "start": 2576,
+      "end": 2933,
+      "score": 2.1697
+     },
+     {
+      "sha1": "5b979cf58ac081f525cb32c9276a02f769355bb4",
+      "start": 2953,
+      "end": 3346,
+      "score": 2.0661
+     },
+     {
+      "sha1": "5b979cf58ac081f525cb32c9276a02f769355bb4",
+      "start": 3347,
+      "end": 3738,
+      "score": 1.7977
+     },
+     {
+      "sha1": "007d317a137ab868fdcf676d638b81872c6e02fb",
+      "start": 0,
+      "end": 373,
+      "score": 1.7692
+     },
+     {
+      "sha1": "0922776e3573c711b9afd9cad4c4c9fb455b2806",
+      "start": 568,
+      "end": 955,
+      "score": 1.3669
+     }
+    ]
+   }
+  },
+  {
+   "qid": "dev-007",
+   "category": "通知",
+   "doc_rank": 2,
+   "pool": 219,
+   "baseline": {
+    "hit_any": true,
+    "hit_all": false,
+    "mrr": 0.5,
+    "top5": [
+     {
+      "sha1": "1ae4c05954de647ee267310d974c0f9dd0331531",
+      "start": 1182,
+      "end": 1340,
+      "score": 2.0
+     },
+     {
+      "sha1": "00bd8ea62afc666c37fde970729014edc8bd75e0",
+      "start": 1082,
+      "end": 1290,
+      "score": 1.9606
+     },
+     {
+      "sha1": "1ae4c05954de647ee267310d974c0f9dd0331531",
+      "start": 0,
+      "end": 248,
+      "score": 1.5693
+     },
+     {
+      "sha1": "25c8d0928552e2c964765adc43eb73a04716120f",
+      "start": 1262,
+      "end": 1501,
+      "score": 1.5396
+     },
+     {
+      "sha1": "6cd5e22c2ed69836ea77dfff96e629fcc6042f20",
+      "start": 1262,
+      "end": 1501,
+      "score": 1.538
+     }
+    ]
+   },
+   "V1_BM25F": {
+    "hit_any": true,
+    "hit_all": false,
+    "mrr": 0.5,
+    "top5": [
+     {
+      "sha1": "1ae4c05954de647ee267310d974c0f9dd0331531",
+      "start": 1182,
+      "end": 1340,
+      "score": 2.0
+     },
+     {
+      "sha1": "00bd8ea62afc666c37fde970729014edc8bd75e0",
+      "start": 1082,
+      "end": 1290,
+      "score": 1.9565
+     },
+     {
+      "sha1": "1ae4c05954de647ee267310d974c0f9dd0331531",
+      "start": 0,
+      "end": 248,
+      "score": 1.5954
+     },
+     {
+      "sha1": "25c8d0928552e2c964765adc43eb73a04716120f",
+      "start": 1262,
+      "end": 1501,
+      "score": 1.5784
+     },
+     {
+      "sha1": "6cd5e22c2ed69836ea77dfff96e629fcc6042f20",
+      "start": 1262,
+      "end": 1501,
+      "score": 1.5768
+     }
+    ]
+   },
+   "V2_answer_type": {
+    "hit_any": true,
+    "hit_all": false,
+    "mrr": 0.5,
+    "top5": [
+     {
+      "sha1": "1ae4c05954de647ee267310d974c0f9dd0331531",
+      "start": 1182,
+      "end": 1340,
+      "score": 2.15
+     },
+     {
+      "sha1": "00bd8ea62afc666c37fde970729014edc8bd75e0",
+      "start": 1082,
+      "end": 1290,
+      "score": 2.1106
+     },
+     {
+      "sha1": "25c8d0928552e2c964765adc43eb73a04716120f",
+      "start": 1262,
+      "end": 1501,
+      "score": 1.6896
+     },
+     {
+      "sha1": "6cd5e22c2ed69836ea77dfff96e629fcc6042f20",
+      "start": 1262,
+      "end": 1501,
+      "score": 1.688
+     },
+     {
+      "sha1": "00bd8ea62afc666c37fde970729014edc8bd75e0",
+      "start": 1291,
+      "end": 1359,
+      "score": 1.6389
+     }
+    ]
+   },
+   "V3_coverage": {
+    "hit_any": true,
+    "hit_all": false,
+    "mrr": 0.5,
+    "top5": [
+     {
+      "sha1": "1ae4c05954de647ee267310d974c0f9dd0331531",
+      "start": 1182,
+      "end": 1340,
+      "score": 2.1954
+     },
+     {
+      "sha1": "00bd8ea62afc666c37fde970729014edc8bd75e0",
+      "start": 1082,
+      "end": 1290,
+      "score": 2.156
+     },
+     {
+      "sha1": "25c8d0928552e2c964765adc43eb73a04716120f",
+      "start": 1262,
+      "end": 1501,
+      "score": 1.7705
+     },
+     {
+      "sha1": "6cd5e22c2ed69836ea77dfff96e629fcc6042f20",
+      "start": 1262,
+      "end": 1501,
+      "score": 1.7689
+     },
+     {
+      "sha1": "1ae4c05954de647ee267310d974c0f9dd0331531",
+      "start": 0,
+      "end": 248,
+      "score": 1.7435
+     }
+    ]
+   }
+  },
+  {
+   "qid": "dev-008",
+   "category": "通知",
+   "doc_rank": 1,
+   "pool": 263,
+   "baseline": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 1.0,
+    "top5": [
+     {
+      "sha1": "0132591e94fdd2e49d548fa21a15cbeddcbe26e8",
+      "start": 363,
+      "end": 619,
+      "score": 2.0
+     },
+     {
+      "sha1": "0132591e94fdd2e49d548fa21a15cbeddcbe26e8",
+      "start": 881,
+      "end": 1114,
+      "score": 1.7947
+     },
+     {
+      "sha1": "b5b645ba8966752f4f520c5ef9e9b86619b5a1a0",
+      "start": 305,
+      "end": 567,
+      "score": 1.7093
+     },
+     {
+      "sha1": "bc4cbe243004ade1b5c3f0bc65974d08fbb70ef2",
+      "start": 0,
+      "end": 326,
+      "score": 1.4785
+     },
+     {
+      "sha1": "b5b645ba8966752f4f520c5ef9e9b86619b5a1a0",
+      "start": 0,
+      "end": 304,
+      "score": 1.4715
+     }
+    ]
+   },
+   "V1_BM25F": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 1.0,
+    "top5": [
+     {
+      "sha1": "0132591e94fdd2e49d548fa21a15cbeddcbe26e8",
+      "start": 363,
+      "end": 619,
+      "score": 1.8877
+     },
+     {
+      "sha1": "0132591e94fdd2e49d548fa21a15cbeddcbe26e8",
+      "start": 0,
+      "end": 362,
+      "score": 1.7544
+     },
+     {
+      "sha1": "b5b645ba8966752f4f520c5ef9e9b86619b5a1a0",
+      "start": 305,
+      "end": 567,
+      "score": 1.6399
+     },
+     {
+      "sha1": "b5b645ba8966752f4f520c5ef9e9b86619b5a1a0",
+      "start": 0,
+      "end": 304,
+      "score": 1.4743
+     },
+     {
+      "sha1": "bc4cbe243004ade1b5c3f0bc65974d08fbb70ef2",
+      "start": 0,
+      "end": 326,
+      "score": 1.3631
+     }
+    ]
+   },
+   "V2_answer_type": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 1.0,
+    "top5": [
+     {
+      "sha1": "0132591e94fdd2e49d548fa21a15cbeddcbe26e8",
+      "start": 363,
+      "end": 619,
+      "score": 2.15
+     },
+     {
+      "sha1": "b5b645ba8966752f4f520c5ef9e9b86619b5a1a0",
+      "start": 305,
+      "end": 567,
+      "score": 1.8593
+     },
+     {
+      "sha1": "0132591e94fdd2e49d548fa21a15cbeddcbe26e8",
+      "start": 881,
+      "end": 1114,
+      "score": 1.7947
+     },
+     {
+      "sha1": "bc4cbe243004ade1b5c3f0bc65974d08fbb70ef2",
+      "start": 0,
+      "end": 326,
+      "score": 1.4785
+     },
+     {
+      "sha1": "b5b645ba8966752f4f520c5ef9e9b86619b5a1a0",
+      "start": 0,
+      "end": 304,
+      "score": 1.4715
+     }
+    ]
+   },
+   "V3_coverage": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 1.0,
+    "top5": [
+     {
+      "sha1": "0132591e94fdd2e49d548fa21a15cbeddcbe26e8",
+      "start": 363,
+      "end": 619,
+      "score": 2.061
+     },
+     {
+      "sha1": "0132591e94fdd2e49d548fa21a15cbeddcbe26e8",
+      "start": 0,
+      "end": 362,
+      "score": 1.894
+     },
+     {
+      "sha1": "b5b645ba8966752f4f520c5ef9e9b86619b5a1a0",
+      "start": 305,
+      "end": 567,
+      "score": 1.7703
+     },
+     {
+      "sha1": "bc4cbe243004ade1b5c3f0bc65974d08fbb70ef2",
+      "start": 0,
+      "end": 326,
+      "score": 1.5753
+     },
+     {
+      "sha1": "b5b645ba8966752f4f520c5ef9e9b86619b5a1a0",
+      "start": 0,
+      "end": 304,
+      "score": 1.5683
+     }
+    ]
+   }
+  },
+  {
+   "qid": "dev-009",
+   "category": "通知",
+   "doc_rank": 2,
+   "pool": 237,
+   "baseline": {
+    "hit_any": true,
+    "hit_all": false,
+    "mrr": 0.5,
+    "top5": [
+     {
+      "sha1": "bf3790ebe02e03eaebcb3ec933cdb44f1a81b481",
+      "start": 0,
+      "end": 161,
+      "score": 2.0
+     },
+     {
+      "sha1": "01722fe731c591643b29add464dd731e9eb18308",
+      "start": 0,
+      "end": 161,
+      "score": 1.9929
+     },
+     {
+      "sha1": "bf3790ebe02e03eaebcb3ec933cdb44f1a81b481",
+      "start": 903,
+      "end": 997,
+      "score": 1.9113
+     },
+     {
+      "sha1": "01722fe731c591643b29add464dd731e9eb18308",
+      "start": 903,
+      "end": 997,
+      "score": 1.9042
+     },
+     {
+      "sha1": "d5f283a6234008b3a3d14dffb1702a500cf93466",
+      "start": 0,
+      "end": 597,
+      "score": 1.0511
+     }
+    ]
+   },
+   "V1_BM25F": {
+    "hit_any": true,
+    "hit_all": false,
+    "mrr": 0.5,
+    "top5": [
+     {
+      "sha1": "bf3790ebe02e03eaebcb3ec933cdb44f1a81b481",
+      "start": 0,
+      "end": 161,
+      "score": 2.0
+     },
+     {
+      "sha1": "01722fe731c591643b29add464dd731e9eb18308",
+      "start": 0,
+      "end": 161,
+      "score": 1.9929
+     },
+     {
+      "sha1": "bf3790ebe02e03eaebcb3ec933cdb44f1a81b481",
+      "start": 903,
+      "end": 997,
+      "score": 1.6661
+     },
+     {
+      "sha1": "01722fe731c591643b29add464dd731e9eb18308",
+      "start": 903,
+      "end": 997,
+      "score": 1.6589
+     },
+     {
+      "sha1": "4c418232e912a0d68b3b5a70ab0357669750547e",
+      "start": 0,
+      "end": 182,
+      "score": 1.0746
+     }
+    ]
+   },
+   "V2_answer_type": {
+    "hit_any": true,
+    "hit_all": false,
+    "mrr": 0.5,
+    "top5": [
+     {
+      "sha1": "bf3790ebe02e03eaebcb3ec933cdb44f1a81b481",
+      "start": 0,
+      "end": 161,
+      "score": 2.15
+     },
+     {
+      "sha1": "01722fe731c591643b29add464dd731e9eb18308",
+      "start": 0,
+      "end": 161,
+      "score": 2.1429
+     },
+     {
+      "sha1": "bf3790ebe02e03eaebcb3ec933cdb44f1a81b481",
+      "start": 903,
+      "end": 997,
+      "score": 1.9113
+     },
+     {
+      "sha1": "01722fe731c591643b29add464dd731e9eb18308",
+      "start": 903,
+      "end": 997,
+      "score": 1.9042
+     },
+     {
+      "sha1": "d5f283a6234008b3a3d14dffb1702a500cf93466",
+      "start": 0,
+      "end": 597,
+      "score": 1.2011
+     }
+    ]
+   },
+   "V3_coverage": {
+    "hit_any": true,
+    "hit_all": false,
+    "mrr": 0.5,
+    "top5": [
+     {
+      "sha1": "bf3790ebe02e03eaebcb3ec933cdb44f1a81b481",
+      "start": 0,
+      "end": 161,
+      "score": 2.2059
+     },
+     {
+      "sha1": "01722fe731c591643b29add464dd731e9eb18308",
+      "start": 0,
+      "end": 161,
+      "score": 2.1987
+     },
+     {
+      "sha1": "bf3790ebe02e03eaebcb3ec933cdb44f1a81b481",
+      "start": 903,
+      "end": 997,
+      "score": 1.9579
+     },
+     {
+      "sha1": "01722fe731c591643b29add464dd731e9eb18308",
+      "start": 903,
+      "end": 997,
+      "score": 1.9507
+     },
+     {
+      "sha1": "d5f283a6234008b3a3d14dffb1702a500cf93466",
+      "start": 0,
+      "end": 597,
+      "score": 1.1932
+     }
+    ]
+   }
+  },
+  {
+   "qid": "dev-010",
+   "category": "培养方案",
+   "doc_rank": 1,
+   "pool": 610,
+   "baseline": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 0.5,
+    "top5": [
+     {
+      "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+      "start": 593,
+      "end": 843,
+      "score": 2.0
+     },
+     {
+      "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+      "start": 1099,
+      "end": 1861,
+      "score": 1.9401
+     },
+     {
+      "sha1": "211778cf87e221dcc9c3be99319744c34bd9b64d",
+      "start": 591,
+      "end": 841,
+      "score": 1.6971
+     },
+     {
+      "sha1": "211778cf87e221dcc9c3be99319744c34bd9b64d",
+      "start": 1097,
+      "end": 1848,
+      "score": 1.6467
+     },
+     {
+      "sha1": "652ae3c05ca02553fa23bba5b126dcc3ea61ea16",
+      "start": 581,
+      "end": 831,
+      "score": 1.4372
+     }
+    ]
+   },
+   "V1_BM25F": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 0.5,
+    "top5": [
+     {
+      "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+      "start": 593,
+      "end": 843,
+      "score": 2.0
+     },
+     {
+      "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+      "start": 1099,
+      "end": 1861,
+      "score": 1.9814
+     },
+     {
+      "sha1": "211778cf87e221dcc9c3be99319744c34bd9b64d",
+      "start": 591,
+      "end": 841,
+      "score": 1.7123
+     },
+     {
+      "sha1": "211778cf87e221dcc9c3be99319744c34bd9b64d",
+      "start": 1097,
+      "end": 1848,
+      "score": 1.6947
+     },
+     {
+      "sha1": "92801071cc700f06a0364d460726d33afaa12299",
+      "start": 3419,
+      "end": 4167,
+      "score": 1.4997
+     }
+    ]
+   },
+   "V2_answer_type": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 0.5,
+    "top5": [
+     {
+      "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+      "start": 593,
+      "end": 843,
+      "score": 2.15
+     },
+     {
+      "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+      "start": 1099,
+      "end": 1861,
+      "score": 2.0901
+     },
+     {
+      "sha1": "211778cf87e221dcc9c3be99319744c34bd9b64d",
+      "start": 591,
+      "end": 841,
+      "score": 1.8471
+     },
+     {
+      "sha1": "211778cf87e221dcc9c3be99319744c34bd9b64d",
+      "start": 1097,
+      "end": 1848,
+      "score": 1.7967
+     },
+     {
+      "sha1": "652ae3c05ca02553fa23bba5b126dcc3ea61ea16",
+      "start": 581,
+      "end": 831,
+      "score": 1.5872
+     }
+    ]
+   },
+   "V3_coverage": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 0.5,
+    "top5": [
+     {
+      "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+      "start": 593,
+      "end": 843,
+      "score": 2.1327
+     },
+     {
+      "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+      "start": 1099,
+      "end": 1861,
+      "score": 2.0854
+     },
+     {
+      "sha1": "211778cf87e221dcc9c3be99319744c34bd9b64d",
+      "start": 591,
+      "end": 841,
+      "score": 1.8298
+     },
+     {
+      "sha1": "211778cf87e221dcc9c3be99319744c34bd9b64d",
+      "start": 1097,
+      "end": 1848,
+      "score": 1.7921
+     },
+     {
+      "sha1": "652ae3c05ca02553fa23bba5b126dcc3ea61ea16",
+      "start": 581,
+      "end": 831,
+      "score": 1.5699
+     }
+    ]
+   }
+  },
+  {
+   "qid": "dev-011",
+   "category": "培养方案",
+   "doc_rank": 4,
+   "pool": 422,
+   "baseline": {
+    "hit_any": false,
+    "hit_all": false,
+    "mrr": 0.0,
+    "top5": [
+     {
+      "sha1": "e32b580fc0fa937eec3cf298d490307111874ead",
+      "start": 0,
+      "end": 214,
+      "score": 2.0
+     },
+     {
+      "sha1": "2f5ff6791a5410e83a2ab949c7634a4eefc9b968",
+      "start": 0,
+      "end": 214,
+      "score": 1.992
+     },
+     {
+      "sha1": "bf2b0cf4c4af749f499ea43730a376fa7653c820",
+      "start": 0,
+      "end": 214,
+      "score": 1.9437
+     },
+     {
+      "sha1": "042f8365d9878a2a79347fc7d0ca81897c1af9cd",
+      "start": 0,
+      "end": 214,
+      "score": 1.9357
+     },
+     {
+      "sha1": "eb2d96f051ff69fe8e1ce45cf3e07728909601dd",
+      "start": 0,
+      "end": 224,
+      "score": 1.7407
+     }
+    ]
+   },
+   "V1_BM25F": {
+    "hit_any": false,
+    "hit_all": false,
+    "mrr": 0.0,
+    "top5": [
+     {
+      "sha1": "e32b580fc0fa937eec3cf298d490307111874ead",
+      "start": 0,
+      "end": 214,
+      "score": 2.0
+     },
+     {
+      "sha1": "2f5ff6791a5410e83a2ab949c7634a4eefc9b968",
+      "start": 0,
+      "end": 214,
+      "score": 1.992
+     },
+     {
+      "sha1": "bf2b0cf4c4af749f499ea43730a376fa7653c820",
+      "start": 0,
+      "end": 214,
+      "score": 1.8661
+     },
+     {
+      "sha1": "042f8365d9878a2a79347fc7d0ca81897c1af9cd",
+      "start": 0,
+      "end": 214,
+      "score": 1.8581
+     },
+     {
+      "sha1": "e015b1e902f2dd1754ae9dd24b1ad5b5e3250d65",
+      "start": 0,
+      "end": 218,
+      "score": 1.7512
+     }
+    ]
+   },
+   "V2_answer_type": {
+    "hit_any": false,
+    "hit_all": false,
+    "mrr": 0.0,
+    "top5": [
+     {
+      "sha1": "e32b580fc0fa937eec3cf298d490307111874ead",
+      "start": 0,
+      "end": 214,
+      "score": 2.15
+     },
+     {
+      "sha1": "2f5ff6791a5410e83a2ab949c7634a4eefc9b968",
+      "start": 0,
+      "end": 214,
+      "score": 2.142
+     },
+     {
+      "sha1": "bf2b0cf4c4af749f499ea43730a376fa7653c820",
+      "start": 0,
+      "end": 214,
+      "score": 2.0937
+     },
+     {
+      "sha1": "042f8365d9878a2a79347fc7d0ca81897c1af9cd",
+      "start": 0,
+      "end": 214,
+      "score": 2.0857
+     },
+     {
+      "sha1": "e32b580fc0fa937eec3cf298d490307111874ead",
+      "start": 215,
+      "end": 420,
+      "score": 1.946
+     }
+    ]
+   },
+   "V3_coverage": {
+    "hit_any": false,
+    "hit_all": false,
+    "mrr": 0.0,
+    "top5": [
+     {
+      "sha1": "e32b580fc0fa937eec3cf298d490307111874ead",
+      "start": 0,
+      "end": 214,
+      "score": 2.3
+     },
+     {
+      "sha1": "2f5ff6791a5410e83a2ab949c7634a4eefc9b968",
+      "start": 0,
+      "end": 214,
+      "score": 2.292
+     },
+     {
+      "sha1": "bf2b0cf4c4af749f499ea43730a376fa7653c820",
+      "start": 0,
+      "end": 214,
+      "score": 2.1539
+     },
+     {
+      "sha1": "042f8365d9878a2a79347fc7d0ca81897c1af9cd",
+      "start": 0,
+      "end": 214,
+      "score": 2.1459
+     },
+     {
+      "sha1": "c50d82a1305f913744dd4010a1eb5789308978c7",
+      "start": 0,
+      "end": 199,
+      "score": 1.992
+     }
+    ]
+   }
+  },
+  {
+   "qid": "dev-012",
+   "category": "培养方案",
+   "doc_rank": 1,
+   "pool": 447,
+   "baseline": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 0.5,
+    "top5": [
+     {
+      "sha1": "064a3bbf4f8312404722a81a7a3c3d0e337f721d",
+      "start": 286,
+      "end": 536,
+      "score": 2.0
+     },
+     {
+      "sha1": "064a3bbf4f8312404722a81a7a3c3d0e337f721d",
+      "start": 812,
+      "end": 1604,
+      "score": 1.9801
+     },
+     {
+      "sha1": "6406937e85157075225b4fc22858f85e67de12d6",
+      "start": 3931,
+      "end": 4703,
+      "score": 1.8819
+     },
+     {
+      "sha1": "6406937e85157075225b4fc22858f85e67de12d6",
+      "start": 816,
+      "end": 1570,
+      "score": 1.8689
+     },
+     {
+      "sha1": "249a883a441b9f4396b82f53a68b8a224835a5f9",
+      "start": 1888,
+      "end": 2668,
+      "score": 1.7654
+     }
+    ]
+   },
+   "V1_BM25F": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 1.0,
+    "top5": [
+     {
+      "sha1": "064a3bbf4f8312404722a81a7a3c3d0e337f721d",
+      "start": 812,
+      "end": 1604,
+      "score": 2.0
+     },
+     {
+      "sha1": "064a3bbf4f8312404722a81a7a3c3d0e337f721d",
+      "start": 2394,
+      "end": 3132,
+      "score": 1.9948
+     },
+     {
+      "sha1": "6406937e85157075225b4fc22858f85e67de12d6",
+      "start": 3931,
+      "end": 4703,
+      "score": 1.9103
+     },
+     {
+      "sha1": "6406937e85157075225b4fc22858f85e67de12d6",
+      "start": 1571,
+      "end": 2360,
+      "score": 1.8804
+     },
+     {
+      "sha1": "249a883a441b9f4396b82f53a68b8a224835a5f9",
+      "start": 1888,
+      "end": 2668,
+      "score": 1.8008
+     }
+    ]
+   },
+   "V2_answer_type": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 0.5,
+    "top5": [
+     {
+      "sha1": "064a3bbf4f8312404722a81a7a3c3d0e337f721d",
+      "start": 286,
+      "end": 536,
+      "score": 2.15
+     },
+     {
+      "sha1": "064a3bbf4f8312404722a81a7a3c3d0e337f721d",
+      "start": 812,
+      "end": 1604,
+      "score": 2.1301
+     },
+     {
+      "sha1": "6406937e85157075225b4fc22858f85e67de12d6",
+      "start": 3931,
+      "end": 4703,
+      "score": 2.0319
+     },
+     {
+      "sha1": "6406937e85157075225b4fc22858f85e67de12d6",
+      "start": 816,
+      "end": 1570,
+      "score": 2.0189
+     },
+     {
+      "sha1": "249a883a441b9f4396b82f53a68b8a224835a5f9",
+      "start": 1888,
+      "end": 2668,
+      "score": 1.9154
+     }
+    ]
+   },
+   "V3_coverage": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 0.5,
+    "top5": [
+     {
+      "sha1": "064a3bbf4f8312404722a81a7a3c3d0e337f721d",
+      "start": 286,
+      "end": 536,
+      "score": 2.1203
+     },
+     {
+      "sha1": "064a3bbf4f8312404722a81a7a3c3d0e337f721d",
+      "start": 812,
+      "end": 1604,
+      "score": 2.1004
+     },
+     {
+      "sha1": "6406937e85157075225b4fc22858f85e67de12d6",
+      "start": 290,
+      "end": 540,
+      "score": 1.9852
+     },
+     {
+      "sha1": "6406937e85157075225b4fc22858f85e67de12d6",
+      "start": 3931,
+      "end": 4703,
+      "score": 1.9846
+     },
+     {
+      "sha1": "249a883a441b9f4396b82f53a68b8a224835a5f9",
+      "start": 1888,
+      "end": 2668,
+      "score": 1.9114
+     }
+    ]
+   }
+  },
+  {
+   "qid": "dev-013",
+   "category": "培养方案",
+   "doc_rank": 1,
+   "pool": 455,
+   "baseline": {
+    "hit_any": false,
+    "hit_all": false,
+    "mrr": 0.0,
+    "top5": [
+     {
+      "sha1": "0b22336cdfbbbd2bd11af0a676c91eacb542b1b3",
+      "start": 1609,
+      "end": 2396,
+      "score": 2.0
+     },
+     {
+      "sha1": "0b22336cdfbbbd2bd11af0a676c91eacb542b1b3",
+      "start": 3190,
+      "end": 3612,
+      "score": 1.9833
+     },
+     {
+      "sha1": "1eed601245d5a4ecb659f77df10e66e3e3a3b113",
+      "start": 2400,
+      "end": 3194,
+      "score": 1.9778
+     },
+     {
+      "sha1": "1eed601245d5a4ecb659f77df10e66e3e3a3b113",
+      "start": 1619,
+      "end": 2399,
+      "score": 1.8421
+     },
+     {
+      "sha1": "2950cde13aa24724ceedf509666cbb77845a713b",
+      "start": 1619,
+      "end": 2406,
+      "score": 1.7397
+     }
+    ]
+   },
+   "V1_BM25F": {
+    "hit_any": false,
+    "hit_all": false,
+    "mrr": 0.0,
+    "top5": [
+     {
+      "sha1": "0b22336cdfbbbd2bd11af0a676c91eacb542b1b3",
+      "start": 1609,
+      "end": 2396,
+      "score": 1.9882
+     },
+     {
+      "sha1": "1eed601245d5a4ecb659f77df10e66e3e3a3b113",
+      "start": 2400,
+      "end": 3194,
+      "score": 1.9832
+     },
+     {
+      "sha1": "0b22336cdfbbbd2bd11af0a676c91eacb542b1b3",
+      "start": 2397,
+      "end": 3189,
+      "score": 1.9363
+     },
+     {
+      "sha1": "1eed601245d5a4ecb659f77df10e66e3e3a3b113",
+      "start": 1619,
+      "end": 2399,
+      "score": 1.8404
+     },
+     {
+      "sha1": "2950cde13aa24724ceedf509666cbb77845a713b",
+      "start": 1619,
+      "end": 2406,
+      "score": 1.7569
+     }
+    ]
+   },
+   "V2_answer_type": {
+    "hit_any": false,
+    "hit_all": false,
+    "mrr": 0.0,
+    "top5": [
+     {
+      "sha1": "0b22336cdfbbbd2bd11af0a676c91eacb542b1b3",
+      "start": 1609,
+      "end": 2396,
+      "score": 2.15
+     },
+     {
+      "sha1": "0b22336cdfbbbd2bd11af0a676c91eacb542b1b3",
+      "start": 3190,
+      "end": 3612,
+      "score": 2.1333
+     },
+     {
+      "sha1": "1eed601245d5a4ecb659f77df10e66e3e3a3b113",
+      "start": 2400,
+      "end": 3194,
+      "score": 2.1278
+     },
+     {
+      "sha1": "1eed601245d5a4ecb659f77df10e66e3e3a3b113",
+      "start": 1619,
+      "end": 2399,
+      "score": 1.9921
+     },
+     {
+      "sha1": "2950cde13aa24724ceedf509666cbb77845a713b",
+      "start": 1619,
+      "end": 2406,
+      "score": 1.8897
+     }
+    ]
+   },
+   "V3_coverage": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 0.5,
+    "top5": [
+     {
+      "sha1": "0b22336cdfbbbd2bd11af0a676c91eacb542b1b3",
+      "start": 0,
+      "end": 293,
+      "score": 2.1737
+     },
+     {
+      "sha1": "0b22336cdfbbbd2bd11af0a676c91eacb542b1b3",
+      "start": 824,
+      "end": 1608,
+      "score": 2.1116
+     },
+     {
+      "sha1": "1eed601245d5a4ecb659f77df10e66e3e3a3b113",
+      "start": 2400,
+      "end": 3194,
+      "score": 2.0778
+     },
+     {
+      "sha1": "1eed601245d5a4ecb659f77df10e66e3e3a3b113",
+      "start": 288,
+      "end": 539,
+      "score": 1.9532
+     },
+     {
+      "sha1": "2950cde13aa24724ceedf509666cbb77845a713b",
+      "start": 824,
+      "end": 1618,
+      "score": 1.8491
+     }
+    ]
+   }
+  },
+  {
+   "qid": "dev-014",
+   "category": "培养方案",
+   "doc_rank": 1,
+   "pool": 652,
+   "baseline": {
+    "hit_any": false,
+    "hit_all": false,
+    "mrr": 0.0,
+    "top5": [
+     {
+      "sha1": "22d847433b19d6a7fdebe1a407c5d9bbba3371ef",
+      "start": 1826,
+      "end": 2179,
+      "score": 1.9671
+     },
+     {
+      "sha1": "f78372071ae19203ed8fcbded5fb3cc3f09eeb07",
+      "start": 1834,
+      "end": 2173,
+      "score": 1.881
+     },
+     {
+      "sha1": "462a506f8235b1f1e6319461c2d01f5aa402debe",
+      "start": 3823,
+      "end": 4216,
+      "score": 1.7284
+     },
+     {
+      "sha1": "462a506f8235b1f1e6319461c2d01f5aa402debe",
+      "start": 4216,
+      "end": 4604,
+      "score": 1.488
+     },
+     {
+      "sha1": "72c1df88719f79159cfca8c26c8b4c7734887851",
+      "start": 5283,
+      "end": 5630,
+      "score": 1.4341
+     }
+    ]
+   },
+   "V1_BM25F": {
+    "hit_any": false,
+    "hit_all": false,
+    "mrr": 0.0,
+    "top5": [
+     {
+      "sha1": "22d847433b19d6a7fdebe1a407c5d9bbba3371ef",
+      "start": 1826,
+      "end": 2179,
+      "score": 1.8947
+     },
+     {
+      "sha1": "f78372071ae19203ed8fcbded5fb3cc3f09eeb07",
+      "start": 1834,
+      "end": 2173,
+      "score": 1.8086
+     },
+     {
+      "sha1": "462a506f8235b1f1e6319461c2d01f5aa402debe",
+      "start": 3823,
+      "end": 4216,
+      "score": 1.723
+     },
+     {
+      "sha1": "462a506f8235b1f1e6319461c2d01f5aa402debe",
+      "start": 4216,
+      "end": 4604,
+      "score": 1.4842
+     },
+     {
+      "sha1": "22d847433b19d6a7fdebe1a407c5d9bbba3371ef",
+      "start": 4141,
+      "end": 4507,
+      "score": 1.3816
+     }
+    ]
+   },
+   "V2_answer_type": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 0.25,
+    "top5": [
+     {
+      "sha1": "22d847433b19d6a7fdebe1a407c5d9bbba3371ef",
+      "start": 1826,
+      "end": 2179,
+      "score": 2.1171
+     },
+     {
+      "sha1": "f78372071ae19203ed8fcbded5fb3cc3f09eeb07",
+      "start": 1834,
+      "end": 2173,
+      "score": 2.031
+     },
+     {
+      "sha1": "462a506f8235b1f1e6319461c2d01f5aa402debe",
+      "start": 3823,
+      "end": 4216,
+      "score": 1.8784
+     },
+     {
+      "sha1": "22d847433b19d6a7fdebe1a407c5d9bbba3371ef",
+      "start": 637,
+      "end": 1212,
+      "score": 1.675
+     },
+     {
+      "sha1": "462a506f8235b1f1e6319461c2d01f5aa402debe",
+      "start": 4216,
+      "end": 4604,
+      "score": 1.638
+     }
+    ]
+   },
+   "V3_coverage": {
+    "hit_any": false,
+    "hit_all": false,
+    "mrr": 0.0,
+    "top5": [
+     {
+      "sha1": "22d847433b19d6a7fdebe1a407c5d9bbba3371ef",
+      "start": 1826,
+      "end": 2179,
+      "score": 2.1512
+     },
+     {
+      "sha1": "f78372071ae19203ed8fcbded5fb3cc3f09eeb07",
+      "start": 1834,
+      "end": 2173,
+      "score": 2.0652
+     },
+     {
+      "sha1": "462a506f8235b1f1e6319461c2d01f5aa402debe",
+      "start": 3823,
+      "end": 4216,
+      "score": 1.8853
+     },
+     {
+      "sha1": "462a506f8235b1f1e6319461c2d01f5aa402debe",
+      "start": 4216,
+      "end": 4604,
+      "score": 1.6123
+     },
+     {
+      "sha1": "72c1df88719f79159cfca8c26c8b4c7734887851",
+      "start": 5283,
+      "end": 5630,
+      "score": 1.5911
+     }
+    ]
+   }
+  },
+  {
+   "qid": "dev-015",
+   "category": "规章",
+   "doc_rank": 5,
+   "pool": 382,
+   "baseline": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 0.5,
+    "top5": [
+     {
+      "sha1": "ad5cb21cd649a3a9984c0f7c071018241ae0b71c",
+      "start": 632,
+      "end": 970,
+      "score": 1.7931
+     },
+     {
+      "sha1": "00458669b7411c854b9016261c186b14a7d0248e",
+      "start": 1049,
+      "end": 1422,
+      "score": 1.7885
+     },
+     {
+      "sha1": "ad5cb21cd649a3a9984c0f7c071018241ae0b71c",
+      "start": 971,
+      "end": 1350,
+      "score": 1.7853
+     },
+     {
+      "sha1": "ee6b7e5ee28c80b70671f1b75ad3b9aa097e9d36",
+      "start": 715,
+      "end": 1085,
+      "score": 1.7189
+     },
+     {
+      "sha1": "aae443e0b9555f59bd359ff40871f96dcbe0787d",
+      "start": 632,
+      "end": 1002,
+      "score": 1.6928
+     }
+    ]
+   },
+   "V1_BM25F": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 0.5,
+    "top5": [
+     {
+      "sha1": "ad5cb21cd649a3a9984c0f7c071018241ae0b71c",
+      "start": 632,
+      "end": 970,
+      "score": 1.8489
+     },
+     {
+      "sha1": "00458669b7411c854b9016261c186b14a7d0248e",
+      "start": 1049,
+      "end": 1422,
+      "score": 1.7885
+     },
+     {
+      "sha1": "ad5cb21cd649a3a9984c0f7c071018241ae0b71c",
+      "start": 971,
+      "end": 1350,
+      "score": 1.762
+     },
+     {
+      "sha1": "531df7d795fa222e66a2057279e4b81ba0eba5f1",
+      "start": 0,
+      "end": 393,
+      "score": 1.7334
+     },
+     {
+      "sha1": "ee6b7e5ee28c80b70671f1b75ad3b9aa097e9d36",
+      "start": 715,
+      "end": 1085,
+      "score": 1.7123
+     }
+    ]
+   },
+   "V2_answer_type": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 0.25,
+    "top5": [
+     {
+      "sha1": "40b84a26bb04a4294937f02400f95fd80d75629b",
+      "start": 692,
+      "end": 1073,
+      "score": 1.8075
+     },
+     {
+      "sha1": "696f6f4db349c4c9a2376edd6c98fed6c275bdb6",
+      "start": 692,
+      "end": 1073,
+      "score": 1.7977
+     },
+     {
+      "sha1": "ad5cb21cd649a3a9984c0f7c071018241ae0b71c",
+      "start": 632,
+      "end": 970,
+      "score": 1.7931
+     },
+     {
+      "sha1": "00458669b7411c854b9016261c186b14a7d0248e",
+      "start": 1049,
+      "end": 1422,
+      "score": 1.7885
+     },
+     {
+      "sha1": "ad5cb21cd649a3a9984c0f7c071018241ae0b71c",
+      "start": 971,
+      "end": 1350,
+      "score": 1.7853
+     }
+    ]
+   },
+   "V3_coverage": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 0.5,
+    "top5": [
+     {
+      "sha1": "ad5cb21cd649a3a9984c0f7c071018241ae0b71c",
+      "start": 632,
+      "end": 970,
+      "score": 2.0027
+     },
+     {
+      "sha1": "00458669b7411c854b9016261c186b14a7d0248e",
+      "start": 1049,
+      "end": 1422,
+      "score": 1.953
+     },
+     {
+      "sha1": "531df7d795fa222e66a2057279e4b81ba0eba5f1",
+      "start": 0,
+      "end": 393,
+      "score": 1.8885
+     },
+     {
+      "sha1": "ee6b7e5ee28c80b70671f1b75ad3b9aa097e9d36",
+      "start": 715,
+      "end": 1085,
+      "score": 1.8834
+     },
+     {
+      "sha1": "ad5cb21cd649a3a9984c0f7c071018241ae0b71c",
+      "start": 971,
+      "end": 1350,
+      "score": 1.8766
+     }
+    ]
+   }
+  },
+  {
+   "qid": "dev-016",
+   "category": "规章",
+   "doc_rank": 1,
+   "pool": 292,
+   "baseline": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 1.0,
+    "top5": [
+     {
+      "sha1": "00bdfe1ed4f4d76bd4167e27bf463149ef88ccf6",
+      "start": 832,
+      "end": 1105,
+      "score": 1.9832
+     },
+     {
+      "sha1": "00bdfe1ed4f4d76bd4167e27bf463149ef88ccf6",
+      "start": 0,
+      "end": 322,
+      "score": 1.842
+     },
+     {
+      "sha1": "59f4752135aeaaee8cd63758bfc7c1cbec31cef2",
+      "start": 799,
+      "end": 1006,
+      "score": 1.6463
+     },
+     {
+      "sha1": "59f4752135aeaaee8cd63758bfc7c1cbec31cef2",
+      "start": 0,
+      "end": 285,
+      "score": 1.4892
+     },
+     {
+      "sha1": "aa07bce0c032e251a332bf8c92a0ebd436ec118c",
+      "start": 0,
+      "end": 293,
+      "score": 1.434
+     }
+    ]
+   },
+   "V1_BM25F": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 1.0,
+    "top5": [
+     {
+      "sha1": "00bdfe1ed4f4d76bd4167e27bf463149ef88ccf6",
+      "start": 832,
+      "end": 1105,
+      "score": 1.9189
+     },
+     {
+      "sha1": "00bdfe1ed4f4d76bd4167e27bf463149ef88ccf6",
+      "start": 0,
+      "end": 322,
+      "score": 1.8336
+     },
+     {
+      "sha1": "59f4752135aeaaee8cd63758bfc7c1cbec31cef2",
+      "start": 799,
+      "end": 1006,
+      "score": 1.5578
+     },
+     {
+      "sha1": "59f4752135aeaaee8cd63758bfc7c1cbec31cef2",
+      "start": 0,
+      "end": 285,
+      "score": 1.4652
+     },
+     {
+      "sha1": "aa07bce0c032e251a332bf8c92a0ebd436ec118c",
+      "start": 0,
+      "end": 293,
+      "score": 1.4361
+     }
+    ]
+   },
+   "V2_answer_type": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 1.0,
+    "top5": [
+     {
+      "sha1": "00bdfe1ed4f4d76bd4167e27bf463149ef88ccf6",
+      "start": 832,
+      "end": 1105,
+      "score": 2.1332
+     },
+     {
+      "sha1": "00bdfe1ed4f4d76bd4167e27bf463149ef88ccf6",
+      "start": 0,
+      "end": 322,
+      "score": 1.842
+     },
+     {
+      "sha1": "59f4752135aeaaee8cd63758bfc7c1cbec31cef2",
+      "start": 799,
+      "end": 1006,
+      "score": 1.7963
+     },
+     {
+      "sha1": "59f4752135aeaaee8cd63758bfc7c1cbec31cef2",
+      "start": 0,
+      "end": 285,
+      "score": 1.4892
+     },
+     {
+      "sha1": "d68cb8d107a70a0f141b50cc2344b981d5278699",
+      "start": 352,
+      "end": 560,
+      "score": 1.4692
+     }
+    ]
+   },
+   "V3_coverage": {
+    "hit_any": true,
+    "hit_all": true,
+    "mrr": 1.0,
+    "top5": [
+     {
+      "sha1": "00bdfe1ed4f4d76bd4167e27bf463149ef88ccf6",
+      "start": 832,
+      "end": 1105,
+      "score": 2.135
+     },
+     {
+      "sha1": "00bdfe1ed4f4d76bd4167e27bf463149ef88ccf6",
+      "start": 0,
+      "end": 322,
+      "score": 1.997
+     },
+     {
+      "sha1": "59f4752135aeaaee8cd63758bfc7c1cbec31cef2",
+      "start": 799,
+      "end": 1006,
+      "score": 1.7389
+     },
+     {
+      "sha1": "59f4752135aeaaee8cd63758bfc7c1cbec31cef2",
+      "start": 0,
+      "end": 285,
+      "score": 1.6166
+     },
+     {
+      "sha1": "aa07bce0c032e251a332bf8c92a0ebd436ec118c",
+      "start": 0,
+      "end": 293,
+      "score": 1.5614
+     }
+    ]
+   }
+  },
+  {
+   "qid": "dev-017",
+   "category": "规章",
+   "doc_rank": 1,
+   "pool": 268,
+   "baseline": {
+    "hit_any": false,
+    "hit_all": false,
+    "mrr": 0.0,
+    "top5": [
+     {
+      "sha1": "2167eee7cff2d3a355b24054ae6d9c04c09ee50f",
+      "start": 231,
+      "end": 445,
+      "score": 1.974
+     },
+     {
+      "sha1": "2482a8e585f5acf2825f9d877960fed999847075",
+      "start": 221,
+      "end": 467,
+      "score": 1.8942
+     },
+     {
+      "sha1": "2482a8e585f5acf2825f9d877960fed999847075",
+      "start": 1007,
+      "end": 1267,
+      "score": 1.8733
+     },
+     {
+      "sha1": "20a2892c6ea7edcead60f6e30b6c79a4d942bbd8",
+      "start": 0,
+      "end": 389,
+      "score": 1.7843
+     },
+     {
+      "sha1": "02768a8c3404fe8eba179259e6bae899ce571851",
+      "start": 0,
+      "end": 283,
+      "score": 1.7785
+     }
+    ]
+   },
+   "V1_BM25F": {
+    "hit_any": false,
+    "hit_all": false,
+    "mrr": 0.0,
+    "top5": [
+     {
+      "sha1": "2167eee7cff2d3a355b24054ae6d9c04c09ee50f",
+      "start": 231,
+      "end": 445,
+      "score": 1.974
+     },
+     {
+      "sha1": "2482a8e585f5acf2825f9d877960fed999847075",
+      "start": 1007,
+      "end": 1267,
+      "score": 1.8704
+     },
+     {
+      "sha1": "2482a8e585f5acf2825f9d877960fed999847075",
+      "start": 1268,
+      "end": 1480,
+      "score": 1.8547
+     },
+     {
+      "sha1": "20a2892c6ea7edcead60f6e30b6c79a4d942bbd8",
+      "start": 0,
+      "end": 389,
+      "score": 1.8038
+     },
+     {
+      "sha1": "02768a8c3404fe8eba179259e6bae899ce571851",
+      "start": 0,
+      "end": 283,
+      "score": 1.793
+     }
+    ]
+   },
+   "V2_answer_type": {
+    "hit_any": true,
+    "hit_all": false,
+    "mrr": 0.5,
+    "top5": [
+     {
+      "sha1": "2482a8e585f5acf2825f9d877960fed999847075",
+      "start": 221,
+      "end": 467,
+      "score": 2.0442
+     },
+     {
+      "sha1": "2482a8e585f5acf2825f9d877960fed999847075",
+      "start": 468,
+      "end": 738,
+      "score": 2.0118
+     },
+     {
+      "sha1": "2167eee7cff2d3a355b24054ae6d9c04c09ee50f",
+      "start": 231,
+      "end": 445,
+      "score": 1.974
+     },
+     {
+      "sha1": "20a2892c6ea7edcead60f6e30b6c79a4d942bbd8",
+      "start": 0,
+      "end": 389,
+      "score": 1.9343
+     },
+     {
+      "sha1": "02768a8c3404fe8eba179259e6bae899ce571851",
+      "start": 0,
+      "end": 283,
+      "score": 1.9285
+     }
+    ]
+   },
+   "V3_coverage": {
+    "hit_any": false,
+    "hit_all": false,
+    "mrr": 0.0,
+    "top5": [
+     {
+      "sha1": "2167eee7cff2d3a355b24054ae6d9c04c09ee50f",
+      "start": 231,
+      "end": 445,
+      "score": 2.204
+     },
+     {
+      "sha1": "2482a8e585f5acf2825f9d877960fed999847075",
+      "start": 0,
+      "end": 220,
+      "score": 2.0907
+     },
+     {
+      "sha1": "20a2892c6ea7edcead60f6e30b6c79a4d942bbd8",
+      "start": 0,
+      "end": 389,
+      "score": 2.0843
+     },
+     {
+      "sha1": "02768a8c3404fe8eba179259e6bae899ce571851",
+      "start": 0,
+      "end": 283,
+      "score": 2.0785
+     },
+     {
+      "sha1": "6a11456d41371eb5e6198e01a59024ae1cb0aa57",
+      "start": 0,
+      "end": 294,
+      "score": 2.0625
+     }
+    ]
+   }
+  }
+ ]
+}

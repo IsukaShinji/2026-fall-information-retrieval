@@ -1,0 +1,30 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, position: 'relative' }} notes={`我的判断是：校园搜索真正缺的不是召回。链接一直都在，缺的是把多条页面里的约束拼成一个答案，并且让人看得出这个答案从哪儿来。\n\n反过来说，直接把问题丢给大模型也不行。它答得很流畅，但答错的时候你看不出来——因为它不给依据。\n\n所以我把项目目标收敛成三个词：可核验，每条结论必须绑定编号来源；可评测，检索指标和答案指标一起报；可退化，模型不可用时搜索列表仍然能用。这三个词也是我后面所有设计的约束条件。`}>
+    <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 72, background: '#1E4FA8', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold' }}>核心主张：可核验的答案</Text>
+        <Text style={{ fontSize: 16, color: '#C9D8F0' }}>01 · THESIS</Text>
+    </Box>
+    <Box style={{ position: 'absolute', left: 60, top: 98, width: 1160, height: 560, flexDirection: 'column' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', background: '#E8EFF8', borderLeft: '4px solid #1E4FA8', padding: '14px 24px' }}>
+            <Text style={{ fontSize: 20, color: '#1E4FA8', fontWeight: 'bold' }}>问题不在召回，而在拼装与可核验性</Text>
+        </Box>
+        <Text style={{ fontSize: 34, color: '#1A2230', lineHeight: 1.6, marginTop: 32, width: 1100 }}>校园搜索的瓶颈不是<span style={{ color: '#1E4FA8', fontWeight: 'bold' }}>找不到页面</span>，而是答案要用户自己拼；<br />纯大模型的瓶颈不是<span style={{ color: '#1E4FA8', fontWeight: 'bold' }}>不会回答</span>，而是答错时看不出来。</Text>
+        <Box style={{ flexDirection: 'row', gap: 24, marginTop: 40 }}>
+            <Box style={{ flex: 1, border: '1px solid #D6DCE5', padding: 24, height: 210, flexDirection: 'column' }}>
+                <Text style={{ fontSize: 24, color: '#1E4FA8', fontWeight: 'bold' }}>可核验</Text>
+                <Text style={{ fontSize: 20, color: '#4A5568', lineHeight: 1.7, marginTop: 14 }}>每条结论绑定 <span style={{ color: '#1A2230', fontWeight: 'bold' }}>[1]…[k]</span> 编号来源，可逐条回查原页面。</Text>
+            </Box>
+            <Box style={{ flex: 1, border: '1px solid #D6DCE5', padding: 24, height: 210, flexDirection: 'column' }}>
+                <Text style={{ fontSize: 24, color: '#1E4FA8', fontWeight: 'bold' }}>可评测</Text>
+                <Text style={{ fontSize: 20, color: '#4A5568', lineHeight: 1.7, marginTop: 14 }}>检索指标与答案指标<Text style={{ fontSize: 20, color: '#1A2230', fontWeight: 'bold' }}>同时报告</Text>，不只挑好例子。</Text>
+            </Box>
+            <Box style={{ flex: 1, border: '1px solid #D6DCE5', padding: 24, height: 210, flexDirection: 'column' }}>
+                <Text style={{ fontSize: 24, color: '#1E4FA8', fontWeight: 'bold' }}>可退化</Text>
+                <Text style={{ fontSize: 20, color: '#4A5568', lineHeight: 1.7, marginTop: 14 }}>模型或网络不可用时，原有关键词<Text style={{ fontSize: 20, color: '#1A2230', fontWeight: 'bold' }}>结果列表仍然可用</Text>。</Text>
+            </Box>
+        </Box>
+    </Box>
+    <Box style={{ position: 'absolute', left: 60, top: 668, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#8B97A8' }}>增强校园搜索引擎 · 第 10 周 Proposal</Text>
+        <Text style={{ fontSize: 14, color: '#8B97A8' }}>02 / 11</Text>
+    </Box>
+</Slide>

@@ -1,0 +1,331 @@
+{
+  "generated_at_utc": "2026-11-25T13:14:33.593470+00:00",
+  "server": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/rag/current/server.py",
+  "startup_ms_with_warmup": 8534.963,
+  "health": {
+    "status": "ok",
+    "doc_count": 544615,
+    "index_path": "~/search3_work/full_index_v2/full_index_544615_simhash.sqlite",
+    "version": "h11_1-20261125",
+    "prompt_version": "v1"
+  },
+  "startup_error": null,
+  "warmup_enabled": true,
+  "warmup_queries": [
+    "中国人民大学艺术学院东方女子学堂招生简章对申请者有哪些条件要求？",
+    "劳动人事学院2026年学术型硕士复试各专业分别什么时候报到？",
+    "最新英语口译培养方案"
+  ],
+  "queries": [
+    {
+      "source": "dev",
+      "qid": "dev-002",
+      "query": "中国人民大学商学院EMBA 2026年硕士复试的报到和抽签时间是怎么安排的？"
+    },
+    {
+      "source": "dev",
+      "qid": "dev-005",
+      "query": "统计与大数据研究院2026年硕士复试什么时候报到？"
+    },
+    {
+      "source": "dev",
+      "qid": "dev-006",
+      "query": "第二十六届中国专利奖北京地区申报材料的截止时间是什么时候？"
+    },
+    {
+      "source": "dev",
+      "qid": "dev-008",
+      "query": "第三届“中科杯”全国软件设计大赛的报名流程是什么？"
+    },
+    {
+      "source": "dev",
+      "qid": "dev-011",
+      "query": "2023-2024学年秋季学期重修、补修等特殊类型选课的时间是怎么安排的？"
+    },
+    {
+      "source": "time",
+      "qid": "time-1",
+      "query": "中国人民大学2023年接收推免生的报名方式是什么？"
+    },
+    {
+      "source": "time",
+      "qid": "time-2",
+      "query": "2013-2014学年秋季学期选课时间是怎么安排的？"
+    },
+    {
+      "source": "time",
+      "qid": "time-3",
+      "query": "中国人民大学最新本科招生简章在哪里查看？"
+    },
+    {
+      "source": "entity",
+      "qid": "entity-1",
+      "pair": "口译 vs 笔译",
+      "query": "英语口译专业硕士培养方案"
+    },
+    {
+      "source": "entity",
+      "qid": "entity-2",
+      "pair": "金融 vs 法律",
+      "query": "金融学专业硕士招生"
+    }
+  ],
+  "cold_set_disjoint_from_warmup": true,
+  "warmup_log_ok": true,
+  "warmup_log_tail": [
+    "WARMUP tokenizer elapsed_ms=831.420",
+    "WARMUP vocab terms=164 found=155 elapsed_ms=2345.717 status=ok",
+    "WARMUP ok elapsed_ms=7977.737 queries=3 vocab_ms=2345.717 errors=0"
+  ],
+  "cold": [
+    {
+      "source": "dev",
+      "qid": "dev-002",
+      "query": "中国人民大学商学院EMBA 2026年硕士复试的报到和抽签时间是怎么安排的？",
+      "http_status": 200,
+      "client_ms": 916.716,
+      "server_took_ms": 914.233,
+      "n": 10,
+      "error": null
+    },
+    {
+      "source": "dev",
+      "qid": "dev-005",
+      "query": "统计与大数据研究院2026年硕士复试什么时候报到？",
+      "http_status": 200,
+      "client_ms": 748.116,
+      "server_took_ms": 745.737,
+      "n": 10,
+      "error": null
+    },
+    {
+      "source": "dev",
+      "qid": "dev-006",
+      "query": "第二十六届中国专利奖北京地区申报材料的截止时间是什么时候？",
+      "http_status": 200,
+      "client_ms": 338.043,
+      "server_took_ms": 335.706,
+      "n": 10,
+      "error": null
+    },
+    {
+      "source": "dev",
+      "qid": "dev-008",
+      "query": "第三届“中科杯”全国软件设计大赛的报名流程是什么？",
+      "http_status": 200,
+      "client_ms": 510.464,
+      "server_took_ms": 507.718,
+      "n": 10,
+      "error": null
+    },
+    {
+      "source": "dev",
+      "qid": "dev-011",
+      "query": "2023-2024学年秋季学期重修、补修等特殊类型选课的时间是怎么安排的？",
+      "http_status": 200,
+      "client_ms": 761.402,
+      "server_took_ms": 758.843,
+      "n": 10,
+      "error": null
+    },
+    {
+      "source": "time",
+      "qid": "time-1",
+      "query": "中国人民大学2023年接收推免生的报名方式是什么？",
+      "http_status": 200,
+      "client_ms": 599.284,
+      "server_took_ms": 595.925,
+      "n": 10,
+      "error": null
+    },
+    {
+      "source": "time",
+      "qid": "time-2",
+      "query": "2013-2014学年秋季学期选课时间是怎么安排的？",
+      "http_status": 200,
+      "client_ms": 594.079,
+      "server_took_ms": 590.769,
+      "n": 10,
+      "error": null
+    },
+    {
+      "source": "time",
+      "qid": "time-3",
+      "query": "中国人民大学最新本科招生简章在哪里查看？",
+      "http_status": 200,
+      "client_ms": 358.332,
+      "server_took_ms": 355.9,
+      "n": 10,
+      "error": null
+    },
+    {
+      "source": "entity",
+      "qid": "entity-1",
+      "pair": "口译 vs 笔译",
+      "query": "英语口译专业硕士培养方案",
+      "http_status": 200,
+      "client_ms": 133.866,
+      "server_took_ms": 131.784,
+      "n": 10,
+      "error": null
+    },
+    {
+      "source": "entity",
+      "qid": "entity-2",
+      "pair": "金融 vs 法律",
+      "query": "金融学专业硕士招生",
+      "http_status": 200,
+      "client_ms": 143.145,
+      "server_took_ms": 140.397,
+      "n": 10,
+      "error": null
+    }
+  ],
+  "warm": [
+    {
+      "source": "dev",
+      "qid": "dev-002",
+      "query": "中国人民大学商学院EMBA 2026年硕士复试的报到和抽签时间是怎么安排的？",
+      "http_status": 200,
+      "client_ms": 437.616,
+      "server_took_ms": 433.317,
+      "n": 10,
+      "error": null
+    },
+    {
+      "source": "dev",
+      "qid": "dev-005",
+      "query": "统计与大数据研究院2026年硕士复试什么时候报到？",
+      "http_status": 200,
+      "client_ms": 384.009,
+      "server_took_ms": 381.124,
+      "n": 10,
+      "error": null
+    },
+    {
+      "source": "dev",
+      "qid": "dev-006",
+      "query": "第二十六届中国专利奖北京地区申报材料的截止时间是什么时候？",
+      "http_status": 200,
+      "client_ms": 234.348,
+      "server_took_ms": 209.788,
+      "n": 10,
+      "error": null
+    },
+    {
+      "source": "dev",
+      "qid": "dev-008",
+      "query": "第三届“中科杯”全国软件设计大赛的报名流程是什么？",
+      "http_status": 200,
+      "client_ms": 333.745,
+      "server_took_ms": 330.954,
+      "n": 10,
+      "error": null
+    },
+    {
+      "source": "dev",
+      "qid": "dev-011",
+      "query": "2023-2024学年秋季学期重修、补修等特殊类型选课的时间是怎么安排的？",
+      "http_status": 200,
+      "client_ms": 374.468,
+      "server_took_ms": 371.963,
+      "n": 10,
+      "error": null
+    },
+    {
+      "source": "time",
+      "qid": "time-1",
+      "query": "中国人民大学2023年接收推免生的报名方式是什么？",
+      "http_status": 200,
+      "client_ms": 318.785,
+      "server_took_ms": 316.263,
+      "n": 10,
+      "error": null
+    },
+    {
+      "source": "time",
+      "qid": "time-2",
+      "query": "2013-2014学年秋季学期选课时间是怎么安排的？",
+      "http_status": 200,
+      "client_ms": 353.273,
+      "server_took_ms": 350.797,
+      "n": 10,
+      "error": null
+    },
+    {
+      "source": "time",
+      "qid": "time-3",
+      "query": "中国人民大学最新本科招生简章在哪里查看？",
+      "http_status": 200,
+      "client_ms": 202.858,
+      "server_took_ms": 200.852,
+      "n": 10,
+      "error": null
+    },
+    {
+      "source": "entity",
+      "qid": "entity-1",
+      "pair": "口译 vs 笔译",
+      "query": "英语口译专业硕士培养方案",
+      "http_status": 200,
+      "client_ms": 70.04,
+      "server_took_ms": 67.96,
+      "n": 10,
+      "error": null
+    },
+    {
+      "source": "entity",
+      "qid": "entity-2",
+      "pair": "金融 vs 法律",
+      "query": "金融学专业硕士招生",
+      "http_status": 200,
+      "client_ms": 71.03,
+      "server_took_ms": 67.631,
+      "n": 10,
+      "error": null
+    }
+  ],
+  "cold_summary": {
+    "n": 10,
+    "p50": 549.244,
+    "p95": 844.307,
+    "max": 914.233,
+    "over_500": 6
+  },
+  "warm_summary": {
+    "n": 10,
+    "p50": 323.608,
+    "p95": 409.83,
+    "max": 433.317,
+    "over_500": 0
+  },
+  "disabled_check": {
+    "startup_ms": 572.384,
+    "health": {
+      "status": "ok",
+      "doc_count": 544615,
+      "index_path": "~/search3_work/full_index_v2/full_index_544615_simhash.sqlite",
+      "version": "h11_1-20261125",
+      "prompt_version": "v1"
+    },
+    "startup_error": null,
+    "skipped_log": true,
+    "warmup_ok_log": false
+  },
+  "logs": {
+    "matches": {
+      "sk_token": 0,
+      "bearer": 0,
+      "api_key_assignment": 0
+    },
+    "total": 0
+  },
+  "pass": {
+    "cold_p95_lt_500": false,
+    "startup_lt_10s": true,
+    "warmup_log_ok": true,
+    "disabled_skip_ok": true,
+    "no_key_in_logs": true,
+    "all": false
+  }
+}

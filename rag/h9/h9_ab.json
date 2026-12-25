@@ -1,0 +1,2075 @@
+{
+  "generated_at_utc": "2026-11-25T12:11:03.144829+00:00",
+  "default_top_k": 50,
+  "config_env": "RAG_DOC_TOP_K",
+  "a": {
+    "top_k": 50,
+    "doc_top_k": 50,
+    "version": "h9-20261125",
+    "dev": {
+      "all18": {
+        "n": 18,
+        "hit_any": 14,
+        "hit_all": 11,
+        "mrr": 0.5046,
+        "fail_qids": [
+          "dev-004",
+          "dev-011",
+          "dev-013",
+          "dev-018"
+        ]
+      },
+      "doc17": {
+        "n": 17,
+        "hit_any": 14,
+        "hit_all": 11,
+        "mrr": 0.5343,
+        "fail_qids": [
+          "dev-004",
+          "dev-011",
+          "dev-013"
+        ]
+      },
+      "doc_recall_at_50": {
+        "hits": 17,
+        "n": 18,
+        "rate": 0.9444,
+        "miss_qids": [
+          "dev-018"
+        ]
+      },
+      "doc_recall_at_100": {
+        "hits": 17,
+        "n": 18,
+        "rate": 0.9444,
+        "miss_qids": [
+          "dev-018"
+        ]
+      },
+      "dev018": {
+        "qid": "dev-018",
+        "query": "以同等学力申请硕士学位，课程考试有什么要求？",
+        "semantics": "AND",
+        "hits": 21,
+        "doc_rank": null,
+        "docs": 21,
+        "pool": 378,
+        "gold_top5_rank": null,
+        "hit_any": false,
+        "hit_all": false,
+        "mrr": 0.0,
+        "top5": [
+          {
+            "sha1": "c24bc405f824c127d76c730ad5ab97e9db16fa60",
+            "para_id": 330883
+          },
+          {
+            "sha1": "d9753216ea3b43c04338aee07712d2ec789b7bf7",
+            "para_id": 766896
+          },
+          {
+            "sha1": "2e72d03a6efe731e1f7e8324016e9657fb813ac8",
+            "para_id": 302520
+          },
+          {
+            "sha1": "2e72d03a6efe731e1f7e8324016e9657fb813ac8",
+            "para_id": 302528
+          },
+          {
+            "sha1": "5927c77f18936d5bfa2ed6144337026d21a6c127",
+            "para_id": 3820858
+          }
+        ]
+      },
+      "per_query": [
+        {
+          "qid": "dev-001",
+          "query": "中国人民大学艺术学院东方女子学堂招生简章对申请者有哪些条件要求？",
+          "semantics": "OR",
+          "hits": 176628,
+          "doc_rank": 1,
+          "docs": 50,
+          "pool": 527,
+          "gold_top5_rank": 1,
+          "hit_any": true,
+          "hit_all": true,
+          "mrr": 1.0,
+          "top5": [
+            {
+              "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+              "para_id": 40916
+            },
+            {
+              "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+              "para_id": 40915
+            },
+            {
+              "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+              "para_id": 3050807
+            },
+            {
+              "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+              "para_id": 3050805
+            },
+            {
+              "sha1": "e2501a34072a017b4e7889afa1e9b30d5843d229",
+              "para_id": 2752882
+            }
+          ]
+        },
+        {
+          "qid": "dev-002",
+          "query": "中国人民大学商学院EMBA 2026年硕士复试的报到和抽签时间是怎么安排的？",
+          "semantics": "OR",
+          "hits": 190349,
+          "doc_rank": 1,
+          "docs": 50,
+          "pool": 643,
+          "gold_top5_rank": 1,
+          "hit_any": true,
+          "hit_all": true,
+          "mrr": 1.0,
+          "top5": [
+            {
+              "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+              "para_id": 2785481
+            },
+            {
+              "sha1": "1b40ab252b0d1c56693075b3042fbe2547ac7808",
+              "para_id": 3779524
+            },
+            {
+              "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+              "para_id": 2785484
+            },
+            {
+              "sha1": "bce88005a04fbae429e1d5920c75de4b5b78cfa5",
+              "para_id": 3778559
+            },
+            {
+              "sha1": "1b40ab252b0d1c56693075b3042fbe2547ac7808",
+              "para_id": 3779526
+            }
+          ]
+        },
+        {
+          "qid": "dev-003",
+          "query": "中国人民大学高瓴人工智能学院2022年优秀大学生夏令营的申请条件是什么？",
+          "semantics": "OR",
+          "hits": 195638,
+          "doc_rank": 4,
+          "docs": 50,
+          "pool": 290,
+          "gold_top5_rank": 2,
+          "hit_any": true,
+          "hit_all": true,
+          "mrr": 0.5,
+          "top5": [
+            {
+              "sha1": "19af1b7a81c92fd2683f49fefe9f4e4b0bfb0ad0",
+              "para_id": 2715307
+            },
+            {
+              "sha1": "060dc4adbf0111c294eece7c04e8ed3d41d53e8a",
+              "para_id": 2715235
+            },
+            {
+              "sha1": "18a4d1f72891b7882e10213e195285aa04a30637",
+              "para_id": 2715091
+            },
+            {
+              "sha1": "9acad25c57f809bf3e2b779ba7c4620da41937ff",
+              "para_id": 2714814
+            },
+            {
+              "sha1": "b000cb10be5db3a3736af61bbfb6b8cea41b1c53",
+              "para_id": 2714955
+            }
+          ]
+        },
+        {
+          "qid": "dev-004",
+          "query": "劳动人事学院2026年学术型硕士复试各专业分别什么时候报到？",
+          "semantics": "OR",
+          "hits": 179285,
+          "doc_rank": 1,
+          "docs": 50,
+          "pool": 489,
+          "gold_top5_rank": 1,
+          "hit_any": false,
+          "hit_all": false,
+          "mrr": 0.0,
+          "top5": [
+            {
+              "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+              "para_id": 2056202
+            },
+            {
+              "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+              "para_id": 2056201
+            },
+            {
+              "sha1": "242f4f6e028c9674616a520ae7be23be015dd437",
+              "para_id": 2056611
+            },
+            {
+              "sha1": "69b403e40c9377de68faf4bd8a9d1cb409044aff",
+              "para_id": 2056324
+            },
+            {
+              "sha1": "2b8acbe79fc2a14bcdf0398e29f14927cbb754f0",
+              "para_id": 2056342
+            }
+          ]
+        },
+        {
+          "qid": "dev-005",
+          "query": "统计与大数据研究院2026年硕士复试什么时候报到？",
+          "semantics": "OR",
+          "hits": 169800,
+          "doc_rank": 2,
+          "docs": 50,
+          "pool": 595,
+          "gold_top5_rank": 2,
+          "hit_any": true,
+          "hit_all": true,
+          "mrr": 0.5,
+          "top5": [
+            {
+              "sha1": "384b326a771db82bc099087795d748a37f979e5f",
+              "para_id": 2378294
+            },
+            {
+              "sha1": "0839c9481c33062a3f5ae5efa98790c9867bf2ba",
+              "para_id": 567895
+            },
+            {
+              "sha1": "384b326a771db82bc099087795d748a37f979e5f",
+              "para_id": 2378289
+            },
+            {
+              "sha1": "0839c9481c33062a3f5ae5efa98790c9867bf2ba",
+              "para_id": 567900
+            },
+            {
+              "sha1": "7a899a55344b74dc99517c52ff503c9ee16454f1",
+              "para_id": 2911695
+            }
+          ]
+        },
+        {
+          "qid": "dev-006",
+          "query": "第二十六届中国专利奖北京地区申报材料的截止时间是什么时候？",
+          "semantics": "OR",
+          "hits": 96115,
+          "doc_rank": 1,
+          "docs": 50,
+          "pool": 260,
+          "gold_top5_rank": 1,
+          "hit_any": true,
+          "hit_all": true,
+          "mrr": 1.0,
+          "top5": [
+            {
+              "sha1": "007d317a137ab868fdcf676d638b81872c6e02fb",
+              "para_id": 1968041
+            },
+            {
+              "sha1": "5b979cf58ac081f525cb32c9276a02f769355bb4",
+              "para_id": 1970387
+            },
+            {
+              "sha1": "5b979cf58ac081f525cb32c9276a02f769355bb4",
+              "para_id": 1970388
+            },
+            {
+              "sha1": "007d317a137ab868fdcf676d638b81872c6e02fb",
+              "para_id": 1968034
+            },
+            {
+              "sha1": "0922776e3573c711b9afd9cad4c4c9fb455b2806",
+              "para_id": 1969787
+            }
+          ]
+        },
+        {
+          "qid": "dev-007",
+          "query": "2025-2026学年秋季学期同等学力人员申请硕士学位题库课程考试的考点监督举报电话是多少？",
+          "semantics": "OR",
+          "hits": 169834,
+          "doc_rank": 2,
+          "docs": 50,
+          "pool": 219,
+          "gold_top5_rank": 2,
+          "hit_any": true,
+          "hit_all": false,
+          "mrr": 0.5,
+          "top5": [
+            {
+              "sha1": "1ae4c05954de647ee267310d974c0f9dd0331531",
+              "para_id": 411936
+            },
+            {
+              "sha1": "00bd8ea62afc666c37fde970729014edc8bd75e0",
+              "para_id": 343115
+            },
+            {
+              "sha1": "25c8d0928552e2c964765adc43eb73a04716120f",
+              "para_id": 343128
+            },
+            {
+              "sha1": "6cd5e22c2ed69836ea77dfff96e629fcc6042f20",
+              "para_id": 2903111
+            },
+            {
+              "sha1": "00bd8ea62afc666c37fde970729014edc8bd75e0",
+              "para_id": 343116
+            }
+          ]
+        },
+        {
+          "qid": "dev-008",
+          "query": "第三届“中科杯”全国软件设计大赛的报名流程是什么？",
+          "semantics": "OR",
+          "hits": 188143,
+          "doc_rank": 1,
+          "docs": 50,
+          "pool": 267,
+          "gold_top5_rank": 1,
+          "hit_any": true,
+          "hit_all": true,
+          "mrr": 1.0,
+          "top5": [
+            {
+              "sha1": "0132591e94fdd2e49d548fa21a15cbeddcbe26e8",
+              "para_id": 412929
+            },
+            {
+              "sha1": "b5b645ba8966752f4f520c5ef9e9b86619b5a1a0",
+              "para_id": 419193
+            },
+            {
+              "sha1": "0132591e94fdd2e49d548fa21a15cbeddcbe26e8",
+              "para_id": 412931
+            },
+            {
+              "sha1": "bc4cbe243004ade1b5c3f0bc65974d08fbb70ef2",
+              "para_id": 409740
+            },
+            {
+              "sha1": "b5b645ba8966752f4f520c5ef9e9b86619b5a1a0",
+              "para_id": 419192
+            }
+          ]
+        },
+        {
+          "qid": "dev-009",
+          "query": "2024年秋季第二批校级境外交换学习项目及港澳地区高校交换项目的面试地点在哪里？",
+          "semantics": "OR",
+          "hits": 154606,
+          "doc_rank": 2,
+          "docs": 50,
+          "pool": 237,
+          "gold_top5_rank": 2,
+          "hit_any": true,
+          "hit_all": false,
+          "mrr": 0.5,
+          "top5": [
+            {
+              "sha1": "bf3790ebe02e03eaebcb3ec933cdb44f1a81b481",
+              "para_id": 614496
+            },
+            {
+              "sha1": "01722fe731c591643b29add464dd731e9eb18308",
+              "para_id": 619052
+            },
+            {
+              "sha1": "bf3790ebe02e03eaebcb3ec933cdb44f1a81b481",
+              "para_id": 614498
+            },
+            {
+              "sha1": "01722fe731c591643b29add464dd731e9eb18308",
+              "para_id": 619054
+            },
+            {
+              "sha1": "d5f283a6234008b3a3d14dffb1702a500cf93466",
+              "para_id": 614698
+            }
+          ]
+        },
+        {
+          "qid": "dev-010",
+          "query": "2017级英语口译专业培养方案的公共课和必修课学分要求是什么？",
+          "semantics": "OR",
+          "hits": 185752,
+          "doc_rank": 1,
+          "docs": 50,
+          "pool": 610,
+          "gold_top5_rank": 1,
+          "hit_any": true,
+          "hit_all": true,
+          "mrr": 0.5,
+          "top5": [
+            {
+              "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+              "para_id": 303736
+            },
+            {
+              "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+              "para_id": 303739
+            },
+            {
+              "sha1": "211778cf87e221dcc9c3be99319744c34bd9b64d",
+              "para_id": 303766
+            },
+            {
+              "sha1": "211778cf87e221dcc9c3be99319744c34bd9b64d",
+              "para_id": 303769
+            },
+            {
+              "sha1": "652ae3c05ca02553fa23bba5b126dcc3ea61ea16",
+              "para_id": 303785
+            }
+          ]
+        },
+        {
+          "qid": "dev-011",
+          "query": "2023-2024学年秋季学期重修、补修等特殊类型选课的时间是怎么安排的？",
+          "semantics": "OR",
+          "hits": 179544,
+          "doc_rank": 4,
+          "docs": 50,
+          "pool": 423,
+          "gold_top5_rank": 4,
+          "hit_any": false,
+          "hit_all": false,
+          "mrr": 0.0,
+          "top5": [
+            {
+              "sha1": "e32b580fc0fa937eec3cf298d490307111874ead",
+              "para_id": 617739
+            },
+            {
+              "sha1": "2f5ff6791a5410e83a2ab949c7634a4eefc9b968",
+              "para_id": 619820
+            },
+            {
+              "sha1": "bf2b0cf4c4af749f499ea43730a376fa7653c820",
+              "para_id": 618045
+            },
+            {
+              "sha1": "042f8365d9878a2a79347fc7d0ca81897c1af9cd",
+              "para_id": 619598
+            },
+            {
+              "sha1": "e32b580fc0fa937eec3cf298d490307111874ead",
+              "para_id": 617740
+            }
+          ]
+        },
+        {
+          "qid": "dev-012",
+          "query": "2017级日语语言文学（日语语言学）专业培养方案的公共课学分要求是什么？",
+          "semantics": "OR",
+          "hits": 181007,
+          "doc_rank": 1,
+          "docs": 50,
+          "pool": 447,
+          "gold_top5_rank": 1,
+          "hit_any": true,
+          "hit_all": true,
+          "mrr": 0.5,
+          "top5": [
+            {
+              "sha1": "064a3bbf4f8312404722a81a7a3c3d0e337f721d",
+              "para_id": 303841
+            },
+            {
+              "sha1": "064a3bbf4f8312404722a81a7a3c3d0e337f721d",
+              "para_id": 303844
+            },
+            {
+              "sha1": "6406937e85157075225b4fc22858f85e67de12d6",
+              "para_id": 303937
+            },
+            {
+              "sha1": "6406937e85157075225b4fc22858f85e67de12d6",
+              "para_id": 303933
+            },
+            {
+              "sha1": "249a883a441b9f4396b82f53a68b8a224835a5f9",
+              "para_id": 303304
+            }
+          ]
+        },
+        {
+          "qid": "dev-013",
+          "query": "2016级俄语语言文学（俄罗斯文学与文化）专业培养方案的公共课学分要求是什么？",
+          "semantics": "OR",
+          "hits": 199518,
+          "doc_rank": 1,
+          "docs": 50,
+          "pool": 455,
+          "gold_top5_rank": 1,
+          "hit_any": false,
+          "hit_all": false,
+          "mrr": 0.0,
+          "top5": [
+            {
+              "sha1": "0b22336cdfbbbd2bd11af0a676c91eacb542b1b3",
+              "para_id": 303981
+            },
+            {
+              "sha1": "0b22336cdfbbbd2bd11af0a676c91eacb542b1b3",
+              "para_id": 303983
+            },
+            {
+              "sha1": "1eed601245d5a4ecb659f77df10e66e3e3a3b113",
+              "para_id": 303945
+            },
+            {
+              "sha1": "1eed601245d5a4ecb659f77df10e66e3e3a3b113",
+              "para_id": 303944
+            },
+            {
+              "sha1": "2950cde13aa24724ceedf509666cbb77845a713b",
+              "para_id": 303926
+            }
+          ]
+        },
+        {
+          "qid": "dev-014",
+          "query": "2017级高等教育学专业硕士培养方案的公共课学分要求是什么？",
+          "semantics": "OR",
+          "hits": 179299,
+          "doc_rank": 1,
+          "docs": 50,
+          "pool": 652,
+          "gold_top5_rank": 1,
+          "hit_any": true,
+          "hit_all": true,
+          "mrr": 0.3333,
+          "top5": [
+            {
+              "sha1": "22d847433b19d6a7fdebe1a407c5d9bbba3371ef",
+              "para_id": 2331865
+            },
+            {
+              "sha1": "f78372071ae19203ed8fcbded5fb3cc3f09eeb07",
+              "para_id": 2331950
+            },
+            {
+              "sha1": "22d847433b19d6a7fdebe1a407c5d9bbba3371ef",
+              "para_id": 2331862
+            },
+            {
+              "sha1": "f78372071ae19203ed8fcbded5fb3cc3f09eeb07",
+              "para_id": 2331947
+            },
+            {
+              "sha1": "72c1df88719f79159cfca8c26c8b4c7734887851",
+              "para_id": 2331982
+            }
+          ]
+        },
+        {
+          "qid": "dev-015",
+          "query": "艺术学院2025年接收推免生的报名方式是什么？",
+          "semantics": "OR",
+          "hits": 185633,
+          "doc_rank": 5,
+          "docs": 50,
+          "pool": 384,
+          "gold_top5_rank": 4,
+          "hit_any": true,
+          "hit_all": true,
+          "mrr": 0.25,
+          "top5": [
+            {
+              "sha1": "40b84a26bb04a4294937f02400f95fd80d75629b",
+              "para_id": 40757
+            },
+            {
+              "sha1": "696f6f4db349c4c9a2376edd6c98fed6c275bdb6",
+              "para_id": 41649
+            },
+            {
+              "sha1": "ad5cb21cd649a3a9984c0f7c071018241ae0b71c",
+              "para_id": 44006
+            },
+            {
+              "sha1": "00458669b7411c854b9016261c186b14a7d0248e",
+              "para_id": 44291
+            },
+            {
+              "sha1": "ad5cb21cd649a3a9984c0f7c071018241ae0b71c",
+              "para_id": 44007
+            }
+          ]
+        },
+        {
+          "qid": "dev-016",
+          "query": "信息学院图灵计算机拔尖班（2024）的选拔对象是哪些人？",
+          "semantics": "OR",
+          "hits": 153880,
+          "doc_rank": 1,
+          "docs": 50,
+          "pool": 292,
+          "gold_top5_rank": 1,
+          "hit_any": true,
+          "hit_all": true,
+          "mrr": 1.0,
+          "top5": [
+            {
+              "sha1": "00bdfe1ed4f4d76bd4167e27bf463149ef88ccf6",
+              "para_id": 410696
+            },
+            {
+              "sha1": "00bdfe1ed4f4d76bd4167e27bf463149ef88ccf6",
+              "para_id": 410693
+            },
+            {
+              "sha1": "59f4752135aeaaee8cd63758bfc7c1cbec31cef2",
+              "para_id": 418269
+            },
+            {
+              "sha1": "59f4752135aeaaee8cd63758bfc7c1cbec31cef2",
+              "para_id": 418266
+            },
+            {
+              "sha1": "d68cb8d107a70a0f141b50cc2344b981d5278699",
+              "para_id": 411324
+            }
+          ]
+        },
+        {
+          "qid": "dev-017",
+          "query": "在职女职工特殊疾病互助保障活动怎么办理？",
+          "semantics": "OR",
+          "hits": 179152,
+          "doc_rank": 1,
+          "docs": 50,
+          "pool": 268,
+          "gold_top5_rank": 1,
+          "hit_any": true,
+          "hit_all": false,
+          "mrr": 0.5,
+          "top5": [
+            {
+              "sha1": "2482a8e585f5acf2825f9d877960fed999847075",
+              "para_id": 332572
+            },
+            {
+              "sha1": "2482a8e585f5acf2825f9d877960fed999847075",
+              "para_id": 332573
+            },
+            {
+              "sha1": "2167eee7cff2d3a355b24054ae6d9c04c09ee50f",
+              "para_id": 338527
+            },
+            {
+              "sha1": "20a2892c6ea7edcead60f6e30b6c79a4d942bbd8",
+              "para_id": 339998
+            },
+            {
+              "sha1": "02768a8c3404fe8eba179259e6bae899ce571851",
+              "para_id": 339522
+            }
+          ]
+        },
+        {
+          "qid": "dev-018",
+          "query": "以同等学力申请硕士学位，课程考试有什么要求？",
+          "semantics": "AND",
+          "hits": 21,
+          "doc_rank": null,
+          "docs": 21,
+          "pool": 378,
+          "gold_top5_rank": null,
+          "hit_any": false,
+          "hit_all": false,
+          "mrr": 0.0,
+          "top5": [
+            {
+              "sha1": "c24bc405f824c127d76c730ad5ab97e9db16fa60",
+              "para_id": 330883
+            },
+            {
+              "sha1": "d9753216ea3b43c04338aee07712d2ec789b7bf7",
+              "para_id": 766896
+            },
+            {
+              "sha1": "2e72d03a6efe731e1f7e8324016e9657fb813ac8",
+              "para_id": 302520
+            },
+            {
+              "sha1": "2e72d03a6efe731e1f7e8324016e9657fb813ac8",
+              "para_id": 302528
+            },
+            {
+              "sha1": "5927c77f18936d5bfa2ed6144337026d21a6c127",
+              "para_id": 3820858
+            }
+          ]
+        }
+      ]
+    },
+    "time": {
+      "cases": [
+        {
+          "case": 1,
+          "query": "中国人民大学2023年接收推免生的报名方式是什么？",
+          "ask_years": [
+            2022,
+            2022,
+            2024,
+            2024,
+            2024
+          ],
+          "search_years": [
+            2022,
+            2022,
+            2024,
+            2024,
+            2023
+          ],
+          "ask_semantics": "OR",
+          "ask_hits": 172136,
+          "ask_pool": 496,
+          "search_semantics": "OR",
+          "search_hits": 172136,
+          "ask_meta_changed": true,
+          "matches_h5j": true
+        },
+        {
+          "case": 2,
+          "query": "2013-2014学年秋季学期选课时间是怎么安排的？",
+          "ask_years": [
+            2013,
+            2016,
+            2013,
+            2013,
+            2022
+          ],
+          "search_years": [
+            2012,
+            2024,
+            2022,
+            2024,
+            2023
+          ],
+          "ask_semantics": "OR",
+          "ask_hits": 166991,
+          "ask_pool": 254,
+          "search_semantics": "OR",
+          "search_hits": 166991,
+          "ask_meta_changed": true,
+          "matches_h5j": true
+        },
+        {
+          "case": 3,
+          "query": "中国人民大学最新本科招生简章在哪里查看？",
+          "ask_years": [
+            2021,
+            2021,
+            null,
+            null,
+            2026
+          ],
+          "search_years": [
+            2021,
+            null,
+            null,
+            2021,
+            2026
+          ],
+          "ask_semantics": "OR",
+          "ask_hits": 89568,
+          "ask_pool": 363,
+          "search_semantics": "OR",
+          "search_hits": 89568,
+          "ask_meta_changed": true,
+          "matches_h5j": true
+        },
+        {
+          "case": 4,
+          "query": "今年商学院EMBA复试报到时间是什么时候？",
+          "ask_years": [
+            2020,
+            2020,
+            2026,
+            2026,
+            2024
+          ],
+          "search_years": [
+            2026,
+            2018,
+            2026,
+            2026,
+            2024
+          ],
+          "ask_semantics": "OR",
+          "ask_hits": 150509,
+          "ask_pool": 480,
+          "search_semantics": "OR",
+          "search_hits": 150509,
+          "ask_meta_changed": true,
+          "matches_h5j": true
+        },
+        {
+          "case": 5,
+          "query": "2020年以前同等学力人员申请硕士学位课程考试有什么要求？",
+          "ask_years": [
+            2018,
+            2018,
+            2021,
+            2025,
+            2025
+          ],
+          "search_years": [
+            2018,
+            null,
+            null,
+            null,
+            null
+          ],
+          "ask_semantics": "OR",
+          "ask_hits": 184388,
+          "ask_pool": 404,
+          "search_semantics": "OR",
+          "search_hits": 184388,
+          "ask_meta_changed": true,
+          "matches_h5j": true
+        },
+        {
+          "case": 6,
+          "query": "2027年秋季学期校历什么时候发布？",
+          "ask_years": [
+            2026,
+            2009,
+            2009,
+            2022,
+            2022
+          ],
+          "search_years": [
+            2026,
+            2022,
+            2022,
+            2009,
+            2023
+          ],
+          "ask_semantics": "OR",
+          "ask_hits": 93327,
+          "ask_pool": 214,
+          "search_semantics": "OR",
+          "search_hits": 93327,
+          "ask_meta_changed": false,
+          "matches_h5j": true
+        },
+        {
+          "case": 7,
+          "query": "中国人民大学高瓴人工智能学院2022年优秀大学生夏令营申请条件是什么？",
+          "ask_years": [
+            2023,
+            2022,
+            2021,
+            2019,
+            2020
+          ],
+          "search_years": [
+            2023,
+            2022,
+            2021,
+            2021,
+            2019
+          ],
+          "ask_semantics": "OR",
+          "ask_hits": 195638,
+          "ask_pool": 290,
+          "search_semantics": "OR",
+          "search_hits": 195638,
+          "ask_meta_changed": true,
+          "matches_h5j": true
+        },
+        {
+          "case": 8,
+          "query": "2019年校级境外交换学习项目面试地点在哪里？",
+          "ask_years": [
+            2024,
+            2024,
+            2023,
+            2023,
+            2023
+          ],
+          "search_years": [
+            null,
+            2024,
+            2024,
+            2023,
+            2023
+          ],
+          "ask_semantics": "OR",
+          "ask_hits": 155820,
+          "ask_pool": 260,
+          "search_semantics": "OR",
+          "search_hits": 155820,
+          "ask_meta_changed": true,
+          "matches_h5j": true
+        },
+        {
+          "case": 9,
+          "query": "目前在职女职工特殊疾病互助保障活动怎么办理？",
+          "ask_years": [
+            2024,
+            null,
+            null,
+            2024,
+            2012
+          ],
+          "search_years": [
+            2024,
+            null,
+            null,
+            null,
+            2012
+          ],
+          "ask_semantics": "OR",
+          "ask_hits": 158838,
+          "ask_pool": 235,
+          "search_semantics": "OR",
+          "search_hits": 158838,
+          "ask_meta_changed": true,
+          "matches_h5j": true
+        },
+        {
+          "case": 10,
+          "query": "历年统计与大数据研究院硕士复试报到安排有什么变化？",
+          "ask_years": [
+            2013,
+            2014,
+            2025,
+            2013,
+            2013
+          ],
+          "search_years": [
+            2013,
+            2013,
+            2014,
+            2025,
+            2024
+          ],
+          "ask_semantics": "OR",
+          "ask_hits": 182051,
+          "ask_pool": 450,
+          "search_semantics": "OR",
+          "search_hits": 182051,
+          "ask_meta_changed": false,
+          "matches_h5j": true
+        }
+      ],
+      "matches_h5j": 10,
+      "pass": true
+    },
+    "entity": {
+      "cases": [
+        {
+          "pair": "口译 vs 笔译",
+          "query": "英语口译专业硕士培养方案",
+          "search_top1_conflict": false,
+          "ask_top1_conflict": false,
+          "search_top5_pure_biyi": [],
+          "ask_top5_pure_biyi": []
+        },
+        {
+          "pair": "博士 vs 硕士",
+          "query": "博士招生简章",
+          "search_top1_conflict": false,
+          "ask_top1_conflict": false,
+          "search_top5_pure_biyi": [],
+          "ask_top5_pure_biyi": []
+        },
+        {
+          "pair": "金融 vs 法律",
+          "query": "金融学专业硕士招生",
+          "search_top1_conflict": false,
+          "ask_top1_conflict": false,
+          "search_top5_pure_biyi": [],
+          "ask_top5_pure_biyi": []
+        },
+        {
+          "pair": "新闻 vs 计算机",
+          "query": "新闻学院本科培养方案",
+          "search_top1_conflict": false,
+          "ask_top1_conflict": false,
+          "search_top5_pure_biyi": [],
+          "ask_top5_pure_biyi": []
+        },
+        {
+          "pair": "会计 vs 统计",
+          "query": "会计学专业硕士招生",
+          "search_top1_conflict": false,
+          "ask_top1_conflict": false,
+          "search_top5_pure_biyi": [],
+          "ask_top5_pure_biyi": []
+        },
+        {
+          "pair": "最新口译 vs 纯笔译",
+          "query": "最新英语口译培养方案",
+          "search_top1_conflict": false,
+          "ask_top1_conflict": false,
+          "search_top5_pure_biyi": [],
+          "ask_top5_pure_biyi": [
+            "2017级攻读英语笔译专业培养方案_中国人民大学外国语学院",
+            "2018级英语笔译专业培养方案_中国人民大学外国语学院"
+          ]
+        }
+      ],
+      "pass": true
+    }
+  },
+  "b": {
+    "top_k": 100,
+    "doc_top_k": 100,
+    "version": "h9-20261125",
+    "dev": {
+      "all18": {
+        "n": 18,
+        "hit_any": 13,
+        "hit_all": 10,
+        "mrr": 0.4768,
+        "fail_qids": [
+          "dev-004",
+          "dev-011",
+          "dev-013",
+          "dev-015",
+          "dev-018"
+        ]
+      },
+      "doc17": {
+        "n": 17,
+        "hit_any": 13,
+        "hit_all": 10,
+        "mrr": 0.5049,
+        "fail_qids": [
+          "dev-004",
+          "dev-011",
+          "dev-013",
+          "dev-015"
+        ]
+      },
+      "doc_recall_at_50": {
+        "hits": 17,
+        "n": 18,
+        "rate": 0.9444,
+        "miss_qids": [
+          "dev-018"
+        ]
+      },
+      "doc_recall_at_100": {
+        "hits": 17,
+        "n": 18,
+        "rate": 0.9444,
+        "miss_qids": [
+          "dev-018"
+        ]
+      },
+      "dev018": {
+        "qid": "dev-018",
+        "query": "以同等学力申请硕士学位，课程考试有什么要求？",
+        "semantics": "AND",
+        "hits": 21,
+        "doc_rank": null,
+        "docs": 21,
+        "pool": 378,
+        "gold_top5_rank": null,
+        "hit_any": false,
+        "hit_all": false,
+        "mrr": 0.0,
+        "top5": [
+          {
+            "sha1": "c24bc405f824c127d76c730ad5ab97e9db16fa60",
+            "para_id": 330883
+          },
+          {
+            "sha1": "d9753216ea3b43c04338aee07712d2ec789b7bf7",
+            "para_id": 766896
+          },
+          {
+            "sha1": "2e72d03a6efe731e1f7e8324016e9657fb813ac8",
+            "para_id": 302520
+          },
+          {
+            "sha1": "2e72d03a6efe731e1f7e8324016e9657fb813ac8",
+            "para_id": 302528
+          },
+          {
+            "sha1": "5927c77f18936d5bfa2ed6144337026d21a6c127",
+            "para_id": 3820858
+          }
+        ]
+      },
+      "per_query": [
+        {
+          "qid": "dev-001",
+          "query": "中国人民大学艺术学院东方女子学堂招生简章对申请者有哪些条件要求？",
+          "semantics": "OR",
+          "hits": 176628,
+          "doc_rank": 1,
+          "docs": 100,
+          "pool": 1019,
+          "gold_top5_rank": 1,
+          "hit_any": true,
+          "hit_all": true,
+          "mrr": 1.0,
+          "top5": [
+            {
+              "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+              "para_id": 40916
+            },
+            {
+              "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+              "para_id": 40915
+            },
+            {
+              "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+              "para_id": 3050807
+            },
+            {
+              "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+              "para_id": 3050805
+            },
+            {
+              "sha1": "6c1ea652003cfa94573d0f05a63b3d21e146d06e",
+              "para_id": 528763
+            }
+          ]
+        },
+        {
+          "qid": "dev-002",
+          "query": "中国人民大学商学院EMBA 2026年硕士复试的报到和抽签时间是怎么安排的？",
+          "semantics": "OR",
+          "hits": 190349,
+          "doc_rank": 1,
+          "docs": 100,
+          "pool": 1265,
+          "gold_top5_rank": 1,
+          "hit_any": true,
+          "hit_all": true,
+          "mrr": 1.0,
+          "top5": [
+            {
+              "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+              "para_id": 2785481
+            },
+            {
+              "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+              "para_id": 2785484
+            },
+            {
+              "sha1": "1b40ab252b0d1c56693075b3042fbe2547ac7808",
+              "para_id": 3779524
+            },
+            {
+              "sha1": "bce88005a04fbae429e1d5920c75de4b5b78cfa5",
+              "para_id": 3778559
+            },
+            {
+              "sha1": "1b40ab252b0d1c56693075b3042fbe2547ac7808",
+              "para_id": 3779526
+            }
+          ]
+        },
+        {
+          "qid": "dev-003",
+          "query": "中国人民大学高瓴人工智能学院2022年优秀大学生夏令营的申请条件是什么？",
+          "semantics": "OR",
+          "hits": 195638,
+          "doc_rank": 4,
+          "docs": 100,
+          "pool": 628,
+          "gold_top5_rank": 3,
+          "hit_any": true,
+          "hit_all": true,
+          "mrr": 0.3333,
+          "top5": [
+            {
+              "sha1": "19af1b7a81c92fd2683f49fefe9f4e4b0bfb0ad0",
+              "para_id": 2715307
+            },
+            {
+              "sha1": "18a4d1f72891b7882e10213e195285aa04a30637",
+              "para_id": 2715091
+            },
+            {
+              "sha1": "060dc4adbf0111c294eece7c04e8ed3d41d53e8a",
+              "para_id": 2715235
+            },
+            {
+              "sha1": "9acad25c57f809bf3e2b779ba7c4620da41937ff",
+              "para_id": 2714814
+            },
+            {
+              "sha1": "b000cb10be5db3a3736af61bbfb6b8cea41b1c53",
+              "para_id": 2714955
+            }
+          ]
+        },
+        {
+          "qid": "dev-004",
+          "query": "劳动人事学院2026年学术型硕士复试各专业分别什么时候报到？",
+          "semantics": "OR",
+          "hits": 179285,
+          "doc_rank": 1,
+          "docs": 100,
+          "pool": 921,
+          "gold_top5_rank": 1,
+          "hit_any": false,
+          "hit_all": false,
+          "mrr": 0.0,
+          "top5": [
+            {
+              "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+              "para_id": 2056202
+            },
+            {
+              "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+              "para_id": 2056209
+            },
+            {
+              "sha1": "242f4f6e028c9674616a520ae7be23be015dd437",
+              "para_id": 2056611
+            },
+            {
+              "sha1": "69b403e40c9377de68faf4bd8a9d1cb409044aff",
+              "para_id": 2056324
+            },
+            {
+              "sha1": "2b8acbe79fc2a14bcdf0398e29f14927cbb754f0",
+              "para_id": 2056342
+            }
+          ]
+        },
+        {
+          "qid": "dev-005",
+          "query": "统计与大数据研究院2026年硕士复试什么时候报到？",
+          "semantics": "OR",
+          "hits": 169800,
+          "doc_rank": 2,
+          "docs": 100,
+          "pool": 1024,
+          "gold_top5_rank": 2,
+          "hit_any": true,
+          "hit_all": true,
+          "mrr": 0.5,
+          "top5": [
+            {
+              "sha1": "384b326a771db82bc099087795d748a37f979e5f",
+              "para_id": 2378294
+            },
+            {
+              "sha1": "0839c9481c33062a3f5ae5efa98790c9867bf2ba",
+              "para_id": 567895
+            },
+            {
+              "sha1": "384b326a771db82bc099087795d748a37f979e5f",
+              "para_id": 2378289
+            },
+            {
+              "sha1": "0839c9481c33062a3f5ae5efa98790c9867bf2ba",
+              "para_id": 567900
+            },
+            {
+              "sha1": "7a899a55344b74dc99517c52ff503c9ee16454f1",
+              "para_id": 2911695
+            }
+          ]
+        },
+        {
+          "qid": "dev-006",
+          "query": "第二十六届中国专利奖北京地区申报材料的截止时间是什么时候？",
+          "semantics": "OR",
+          "hits": 96115,
+          "doc_rank": 1,
+          "docs": 100,
+          "pool": 676,
+          "gold_top5_rank": 1,
+          "hit_any": true,
+          "hit_all": true,
+          "mrr": 1.0,
+          "top5": [
+            {
+              "sha1": "007d317a137ab868fdcf676d638b81872c6e02fb",
+              "para_id": 1968041
+            },
+            {
+              "sha1": "5b979cf58ac081f525cb32c9276a02f769355bb4",
+              "para_id": 1970387
+            },
+            {
+              "sha1": "007d317a137ab868fdcf676d638b81872c6e02fb",
+              "para_id": 1968034
+            },
+            {
+              "sha1": "5b979cf58ac081f525cb32c9276a02f769355bb4",
+              "para_id": 1970388
+            },
+            {
+              "sha1": "0922776e3573c711b9afd9cad4c4c9fb455b2806",
+              "para_id": 1969787
+            }
+          ]
+        },
+        {
+          "qid": "dev-007",
+          "query": "2025-2026学年秋季学期同等学力人员申请硕士学位题库课程考试的考点监督举报电话是多少？",
+          "semantics": "OR",
+          "hits": 169834,
+          "doc_rank": 2,
+          "docs": 100,
+          "pool": 416,
+          "gold_top5_rank": 2,
+          "hit_any": true,
+          "hit_all": false,
+          "mrr": 0.5,
+          "top5": [
+            {
+              "sha1": "1ae4c05954de647ee267310d974c0f9dd0331531",
+              "para_id": 411936
+            },
+            {
+              "sha1": "00bd8ea62afc666c37fde970729014edc8bd75e0",
+              "para_id": 343115
+            },
+            {
+              "sha1": "25c8d0928552e2c964765adc43eb73a04716120f",
+              "para_id": 343128
+            },
+            {
+              "sha1": "6cd5e22c2ed69836ea77dfff96e629fcc6042f20",
+              "para_id": 2903111
+            },
+            {
+              "sha1": "00bd8ea62afc666c37fde970729014edc8bd75e0",
+              "para_id": 343116
+            }
+          ]
+        },
+        {
+          "qid": "dev-008",
+          "query": "第三届“中科杯”全国软件设计大赛的报名流程是什么？",
+          "semantics": "OR",
+          "hits": 188143,
+          "doc_rank": 1,
+          "docs": 100,
+          "pool": 525,
+          "gold_top5_rank": 1,
+          "hit_any": true,
+          "hit_all": true,
+          "mrr": 1.0,
+          "top5": [
+            {
+              "sha1": "0132591e94fdd2e49d548fa21a15cbeddcbe26e8",
+              "para_id": 412929
+            },
+            {
+              "sha1": "b5b645ba8966752f4f520c5ef9e9b86619b5a1a0",
+              "para_id": 419193
+            },
+            {
+              "sha1": "0132591e94fdd2e49d548fa21a15cbeddcbe26e8",
+              "para_id": 412931
+            },
+            {
+              "sha1": "b5b645ba8966752f4f520c5ef9e9b86619b5a1a0",
+              "para_id": 419192
+            },
+            {
+              "sha1": "bc4cbe243004ade1b5c3f0bc65974d08fbb70ef2",
+              "para_id": 409740
+            }
+          ]
+        },
+        {
+          "qid": "dev-009",
+          "query": "2024年秋季第二批校级境外交换学习项目及港澳地区高校交换项目的面试地点在哪里？",
+          "semantics": "OR",
+          "hits": 154606,
+          "doc_rank": 2,
+          "docs": 100,
+          "pool": 503,
+          "gold_top5_rank": 2,
+          "hit_any": true,
+          "hit_all": false,
+          "mrr": 0.5,
+          "top5": [
+            {
+              "sha1": "bf3790ebe02e03eaebcb3ec933cdb44f1a81b481",
+              "para_id": 614496
+            },
+            {
+              "sha1": "01722fe731c591643b29add464dd731e9eb18308",
+              "para_id": 619052
+            },
+            {
+              "sha1": "bf3790ebe02e03eaebcb3ec933cdb44f1a81b481",
+              "para_id": 614498
+            },
+            {
+              "sha1": "01722fe731c591643b29add464dd731e9eb18308",
+              "para_id": 619054
+            },
+            {
+              "sha1": "d5f283a6234008b3a3d14dffb1702a500cf93466",
+              "para_id": 614698
+            }
+          ]
+        },
+        {
+          "qid": "dev-010",
+          "query": "2017级英语口译专业培养方案的公共课和必修课学分要求是什么？",
+          "semantics": "OR",
+          "hits": 185752,
+          "doc_rank": 1,
+          "docs": 100,
+          "pool": 1054,
+          "gold_top5_rank": 1,
+          "hit_any": true,
+          "hit_all": true,
+          "mrr": 0.5,
+          "top5": [
+            {
+              "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+              "para_id": 303736
+            },
+            {
+              "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+              "para_id": 303739
+            },
+            {
+              "sha1": "211778cf87e221dcc9c3be99319744c34bd9b64d",
+              "para_id": 303766
+            },
+            {
+              "sha1": "211778cf87e221dcc9c3be99319744c34bd9b64d",
+              "para_id": 303769
+            },
+            {
+              "sha1": "652ae3c05ca02553fa23bba5b126dcc3ea61ea16",
+              "para_id": 303785
+            }
+          ]
+        },
+        {
+          "qid": "dev-011",
+          "query": "2023-2024学年秋季学期重修、补修等特殊类型选课的时间是怎么安排的？",
+          "semantics": "OR",
+          "hits": 179544,
+          "doc_rank": 4,
+          "docs": 100,
+          "pool": 777,
+          "gold_top5_rank": 4,
+          "hit_any": false,
+          "hit_all": false,
+          "mrr": 0.0,
+          "top5": [
+            {
+              "sha1": "e32b580fc0fa937eec3cf298d490307111874ead",
+              "para_id": 617739
+            },
+            {
+              "sha1": "2f5ff6791a5410e83a2ab949c7634a4eefc9b968",
+              "para_id": 619820
+            },
+            {
+              "sha1": "bf2b0cf4c4af749f499ea43730a376fa7653c820",
+              "para_id": 618045
+            },
+            {
+              "sha1": "042f8365d9878a2a79347fc7d0ca81897c1af9cd",
+              "para_id": 619598
+            },
+            {
+              "sha1": "e32b580fc0fa937eec3cf298d490307111874ead",
+              "para_id": 617740
+            }
+          ]
+        },
+        {
+          "qid": "dev-012",
+          "query": "2017级日语语言文学（日语语言学）专业培养方案的公共课学分要求是什么？",
+          "semantics": "OR",
+          "hits": 181007,
+          "doc_rank": 1,
+          "docs": 100,
+          "pool": 881,
+          "gold_top5_rank": 1,
+          "hit_any": true,
+          "hit_all": true,
+          "mrr": 0.5,
+          "top5": [
+            {
+              "sha1": "064a3bbf4f8312404722a81a7a3c3d0e337f721d",
+              "para_id": 303841
+            },
+            {
+              "sha1": "064a3bbf4f8312404722a81a7a3c3d0e337f721d",
+              "para_id": 303844
+            },
+            {
+              "sha1": "6406937e85157075225b4fc22858f85e67de12d6",
+              "para_id": 303937
+            },
+            {
+              "sha1": "6406937e85157075225b4fc22858f85e67de12d6",
+              "para_id": 303933
+            },
+            {
+              "sha1": "249a883a441b9f4396b82f53a68b8a224835a5f9",
+              "para_id": 303304
+            }
+          ]
+        },
+        {
+          "qid": "dev-013",
+          "query": "2016级俄语语言文学（俄罗斯文学与文化）专业培养方案的公共课学分要求是什么？",
+          "semantics": "OR",
+          "hits": 199518,
+          "doc_rank": 1,
+          "docs": 100,
+          "pool": 867,
+          "gold_top5_rank": 1,
+          "hit_any": false,
+          "hit_all": false,
+          "mrr": 0.0,
+          "top5": [
+            {
+              "sha1": "0b22336cdfbbbd2bd11af0a676c91eacb542b1b3",
+              "para_id": 303981
+            },
+            {
+              "sha1": "0b22336cdfbbbd2bd11af0a676c91eacb542b1b3",
+              "para_id": 303983
+            },
+            {
+              "sha1": "1eed601245d5a4ecb659f77df10e66e3e3a3b113",
+              "para_id": 303945
+            },
+            {
+              "sha1": "1eed601245d5a4ecb659f77df10e66e3e3a3b113",
+              "para_id": 303940
+            },
+            {
+              "sha1": "2950cde13aa24724ceedf509666cbb77845a713b",
+              "para_id": 303926
+            }
+          ]
+        },
+        {
+          "qid": "dev-014",
+          "query": "2017级高等教育学专业硕士培养方案的公共课学分要求是什么？",
+          "semantics": "OR",
+          "hits": 179299,
+          "doc_rank": 1,
+          "docs": 100,
+          "pool": 1168,
+          "gold_top5_rank": 1,
+          "hit_any": true,
+          "hit_all": true,
+          "mrr": 0.25,
+          "top5": [
+            {
+              "sha1": "22d847433b19d6a7fdebe1a407c5d9bbba3371ef",
+              "para_id": 2331865
+            },
+            {
+              "sha1": "f78372071ae19203ed8fcbded5fb3cc3f09eeb07",
+              "para_id": 2331950
+            },
+            {
+              "sha1": "72c1df88719f79159cfca8c26c8b4c7734887851",
+              "para_id": 2331982
+            },
+            {
+              "sha1": "22d847433b19d6a7fdebe1a407c5d9bbba3371ef",
+              "para_id": 2331862
+            },
+            {
+              "sha1": "9a1ee6c45d5155a364d67ca83e3c22cf58a7903d",
+              "para_id": 2332073
+            }
+          ]
+        },
+        {
+          "qid": "dev-015",
+          "query": "艺术学院2025年接收推免生的报名方式是什么？",
+          "semantics": "OR",
+          "hits": 185633,
+          "doc_rank": 5,
+          "docs": 100,
+          "pool": 900,
+          "gold_top5_rank": null,
+          "hit_any": false,
+          "hit_all": false,
+          "mrr": 0.0,
+          "top5": [
+            {
+              "sha1": "40b84a26bb04a4294937f02400f95fd80d75629b",
+              "para_id": 40757
+            },
+            {
+              "sha1": "696f6f4db349c4c9a2376edd6c98fed6c275bdb6",
+              "para_id": 41649
+            },
+            {
+              "sha1": "ad5cb21cd649a3a9984c0f7c071018241ae0b71c",
+              "para_id": 44006
+            },
+            {
+              "sha1": "531df7d795fa222e66a2057279e4b81ba0eba5f1",
+              "para_id": 44448
+            },
+            {
+              "sha1": "ad5cb21cd649a3a9984c0f7c071018241ae0b71c",
+              "para_id": 44007
+            }
+          ]
+        },
+        {
+          "qid": "dev-016",
+          "query": "信息学院图灵计算机拔尖班（2024）的选拔对象是哪些人？",
+          "semantics": "OR",
+          "hits": 153880,
+          "doc_rank": 1,
+          "docs": 100,
+          "pool": 656,
+          "gold_top5_rank": 1,
+          "hit_any": true,
+          "hit_all": true,
+          "mrr": 1.0,
+          "top5": [
+            {
+              "sha1": "00bdfe1ed4f4d76bd4167e27bf463149ef88ccf6",
+              "para_id": 410696
+            },
+            {
+              "sha1": "00bdfe1ed4f4d76bd4167e27bf463149ef88ccf6",
+              "para_id": 410693
+            },
+            {
+              "sha1": "59f4752135aeaaee8cd63758bfc7c1cbec31cef2",
+              "para_id": 418269
+            },
+            {
+              "sha1": "d68cb8d107a70a0f141b50cc2344b981d5278699",
+              "para_id": 411324
+            },
+            {
+              "sha1": "59f4752135aeaaee8cd63758bfc7c1cbec31cef2",
+              "para_id": 418266
+            }
+          ]
+        },
+        {
+          "qid": "dev-017",
+          "query": "在职女职工特殊疾病互助保障活动怎么办理？",
+          "semantics": "OR",
+          "hits": 179152,
+          "doc_rank": 1,
+          "docs": 100,
+          "pool": 558,
+          "gold_top5_rank": 1,
+          "hit_any": true,
+          "hit_all": false,
+          "mrr": 0.5,
+          "top5": [
+            {
+              "sha1": "2482a8e585f5acf2825f9d877960fed999847075",
+              "para_id": 332572
+            },
+            {
+              "sha1": "2482a8e585f5acf2825f9d877960fed999847075",
+              "para_id": 332573
+            },
+            {
+              "sha1": "2167eee7cff2d3a355b24054ae6d9c04c09ee50f",
+              "para_id": 338527
+            },
+            {
+              "sha1": "20a2892c6ea7edcead60f6e30b6c79a4d942bbd8",
+              "para_id": 339998
+            },
+            {
+              "sha1": "02768a8c3404fe8eba179259e6bae899ce571851",
+              "para_id": 339522
+            }
+          ]
+        },
+        {
+          "qid": "dev-018",
+          "query": "以同等学力申请硕士学位，课程考试有什么要求？",
+          "semantics": "AND",
+          "hits": 21,
+          "doc_rank": null,
+          "docs": 21,
+          "pool": 378,
+          "gold_top5_rank": null,
+          "hit_any": false,
+          "hit_all": false,
+          "mrr": 0.0,
+          "top5": [
+            {
+              "sha1": "c24bc405f824c127d76c730ad5ab97e9db16fa60",
+              "para_id": 330883
+            },
+            {
+              "sha1": "d9753216ea3b43c04338aee07712d2ec789b7bf7",
+              "para_id": 766896
+            },
+            {
+              "sha1": "2e72d03a6efe731e1f7e8324016e9657fb813ac8",
+              "para_id": 302520
+            },
+            {
+              "sha1": "2e72d03a6efe731e1f7e8324016e9657fb813ac8",
+              "para_id": 302528
+            },
+            {
+              "sha1": "5927c77f18936d5bfa2ed6144337026d21a6c127",
+              "para_id": 3820858
+            }
+          ]
+        }
+      ]
+    },
+    "time": {
+      "cases": [
+        {
+          "case": 1,
+          "query": "中国人民大学2023年接收推免生的报名方式是什么？",
+          "ask_years": [
+            2022,
+            2022,
+            2024,
+            2024,
+            2024
+          ],
+          "search_years": [
+            2022,
+            2022,
+            2024,
+            2024,
+            2023
+          ],
+          "ask_semantics": "OR",
+          "ask_hits": 172136,
+          "ask_pool": 1002,
+          "search_semantics": "OR",
+          "search_hits": 172136,
+          "ask_meta_changed": true,
+          "matches_h5j": true,
+          "same_as_50": true
+        },
+        {
+          "case": 2,
+          "query": "2013-2014学年秋季学期选课时间是怎么安排的？",
+          "ask_years": [
+            2013,
+            2013,
+            2013,
+            2016,
+            2013
+          ],
+          "search_years": [
+            2012,
+            2024,
+            2022,
+            2024,
+            2023
+          ],
+          "ask_semantics": "OR",
+          "ask_hits": 166991,
+          "ask_pool": 564,
+          "search_semantics": "OR",
+          "search_hits": 166991,
+          "ask_meta_changed": true,
+          "matches_h5j": false,
+          "same_as_50": false
+        },
+        {
+          "case": 3,
+          "query": "中国人民大学最新本科招生简章在哪里查看？",
+          "ask_years": [
+            2021,
+            2021,
+            null,
+            null,
+            2026
+          ],
+          "search_years": [
+            2021,
+            null,
+            null,
+            2021,
+            2026
+          ],
+          "ask_semantics": "OR",
+          "ask_hits": 89568,
+          "ask_pool": 910,
+          "search_semantics": "OR",
+          "search_hits": 89568,
+          "ask_meta_changed": true,
+          "matches_h5j": true,
+          "same_as_50": true
+        },
+        {
+          "case": 4,
+          "query": "今年商学院EMBA复试报到时间是什么时候？",
+          "ask_years": [
+            2020,
+            2020,
+            2026,
+            2026,
+            null
+          ],
+          "search_years": [
+            2026,
+            2018,
+            2026,
+            2026,
+            2024
+          ],
+          "ask_semantics": "OR",
+          "ask_hits": 150509,
+          "ask_pool": 1096,
+          "search_semantics": "OR",
+          "search_hits": 150509,
+          "ask_meta_changed": true,
+          "matches_h5j": false,
+          "same_as_50": false
+        },
+        {
+          "case": 5,
+          "query": "2020年以前同等学力人员申请硕士学位课程考试有什么要求？",
+          "ask_years": [
+            2018,
+            2018,
+            2023,
+            2025,
+            2021
+          ],
+          "search_years": [
+            2018,
+            null,
+            null,
+            null,
+            null
+          ],
+          "ask_semantics": "OR",
+          "ask_hits": 184388,
+          "ask_pool": 701,
+          "search_semantics": "OR",
+          "search_hits": 184388,
+          "ask_meta_changed": true,
+          "matches_h5j": false,
+          "same_as_50": false
+        },
+        {
+          "case": 6,
+          "query": "2027年秋季学期校历什么时候发布？",
+          "ask_years": [
+            2026,
+            2009,
+            2009,
+            2022,
+            2022
+          ],
+          "search_years": [
+            2026,
+            2022,
+            2022,
+            2009,
+            2023
+          ],
+          "ask_semantics": "OR",
+          "ask_hits": 93327,
+          "ask_pool": 466,
+          "search_semantics": "OR",
+          "search_hits": 93327,
+          "ask_meta_changed": false,
+          "matches_h5j": true,
+          "same_as_50": true
+        },
+        {
+          "case": 7,
+          "query": "中国人民大学高瓴人工智能学院2022年优秀大学生夏令营申请条件是什么？",
+          "ask_years": [
+            2023,
+            2021,
+            2022,
+            2019,
+            2020
+          ],
+          "search_years": [
+            2023,
+            2022,
+            2021,
+            2021,
+            2019
+          ],
+          "ask_semantics": "OR",
+          "ask_hits": 195638,
+          "ask_pool": 628,
+          "search_semantics": "OR",
+          "search_hits": 195638,
+          "ask_meta_changed": true,
+          "matches_h5j": false,
+          "same_as_50": false
+        },
+        {
+          "case": 8,
+          "query": "2019年校级境外交换学习项目面试地点在哪里？",
+          "ask_years": [
+            2024,
+            2024,
+            2023,
+            2023,
+            2024
+          ],
+          "search_years": [
+            null,
+            2024,
+            2024,
+            2023,
+            2023
+          ],
+          "ask_semantics": "OR",
+          "ask_hits": 155820,
+          "ask_pool": 553,
+          "search_semantics": "OR",
+          "search_hits": 155820,
+          "ask_meta_changed": true,
+          "matches_h5j": false,
+          "same_as_50": false
+        },
+        {
+          "case": 9,
+          "query": "目前在职女职工特殊疾病互助保障活动怎么办理？",
+          "ask_years": [
+            2024,
+            null,
+            2024,
+            null,
+            2012
+          ],
+          "search_years": [
+            2024,
+            null,
+            null,
+            null,
+            2012
+          ],
+          "ask_semantics": "OR",
+          "ask_hits": 158838,
+          "ask_pool": 538,
+          "search_semantics": "OR",
+          "search_hits": 158838,
+          "ask_meta_changed": true,
+          "matches_h5j": false,
+          "same_as_50": false
+        },
+        {
+          "case": 10,
+          "query": "历年统计与大数据研究院硕士复试报到安排有什么变化？",
+          "ask_years": [
+            2013,
+            2014,
+            2025,
+            2013,
+            2026
+          ],
+          "search_years": [
+            2013,
+            2013,
+            2014,
+            2025,
+            2024
+          ],
+          "ask_semantics": "OR",
+          "ask_hits": 182051,
+          "ask_pool": 835,
+          "search_semantics": "OR",
+          "search_hits": 182051,
+          "ask_meta_changed": false,
+          "matches_h5j": false,
+          "same_as_50": false
+        }
+      ],
+      "matches_h5j": 3,
+      "pass": false,
+      "same_as_50": false
+    },
+    "entity": {
+      "cases": [
+        {
+          "pair": "口译 vs 笔译",
+          "query": "英语口译专业硕士培养方案",
+          "search_top1_conflict": false,
+          "ask_top1_conflict": false,
+          "search_top5_pure_biyi": [],
+          "ask_top5_pure_biyi": []
+        },
+        {
+          "pair": "博士 vs 硕士",
+          "query": "博士招生简章",
+          "search_top1_conflict": false,
+          "ask_top1_conflict": false,
+          "search_top5_pure_biyi": [],
+          "ask_top5_pure_biyi": []
+        },
+        {
+          "pair": "金融 vs 法律",
+          "query": "金融学专业硕士招生",
+          "search_top1_conflict": false,
+          "ask_top1_conflict": false,
+          "search_top5_pure_biyi": [],
+          "ask_top5_pure_biyi": []
+        },
+        {
+          "pair": "新闻 vs 计算机",
+          "query": "新闻学院本科培养方案",
+          "search_top1_conflict": false,
+          "ask_top1_conflict": false,
+          "search_top5_pure_biyi": [],
+          "ask_top5_pure_biyi": []
+        },
+        {
+          "pair": "会计 vs 统计",
+          "query": "会计学专业硕士招生",
+          "search_top1_conflict": false,
+          "ask_top1_conflict": false,
+          "search_top5_pure_biyi": [],
+          "ask_top5_pure_biyi": []
+        },
+        {
+          "pair": "最新口译 vs 纯笔译",
+          "query": "最新英语口译培养方案",
+          "search_top1_conflict": false,
+          "ask_top1_conflict": false,
+          "search_top5_pure_biyi": [],
+          "ask_top5_pure_biyi": [
+            "2017级攻读英语笔译专业培养方案_中国人民大学外国语学院",
+            "2018级英语笔译专业培养方案_中国人民大学外国语学院"
+          ]
+        }
+      ],
+      "pass": true
+    }
+  },
+  "ab_delta": {
+    "hit_any_all18": -1,
+    "hit_all_all18": -1,
+    "mrr_all18": -0.0278,
+    "hit_any_doc17": -1,
+    "mrr_doc17": -0.0294
+  }
+}

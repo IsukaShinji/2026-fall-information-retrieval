@@ -1,0 +1,677 @@
+{
+  "generated_at": "2026-11-28T21:36:08+08:00",
+  "server_sha256": "efdfbb58132256aecf4a5dcc6fde2eb031c8b3d792db820db1c5b31510956eb3",
+  "rule": {
+    "simhash": "exact_equal",
+    "jaccard_min": 0.95,
+    "near_0.8_0.95": "kept"
+  },
+  "h57_03": {
+    "query": "中国人民大学 校际交换生 申请 通知",
+    "http_status": 200,
+    "result_count": 10,
+    "before_top5": [
+      {
+        "rank": 1,
+        "sha1": "32e29f1244b75f899fafe0f6d5f76ab0bf5bd614",
+        "url": "http://sf.ruc.edu.cn/sylm/gg_sy/gg/93ced5697428437f9aec35880e0f737b.htm",
+        "title": "关于选拔2017年秋季派出第二、三批校际交换生（研究生）的通知_中国人民大学财政金融学院"
+      },
+      {
+        "rank": 2,
+        "sha1": "fc75b61ef877c95291933f76287d8f1e23f7c2a0",
+        "url": "http://sf.ruc.edu.cn/sylm/gg_sy/gg/8cad3154081b44ffa48d3198bdff605e.htm",
+        "title": "关于选拔2017年秋季派出第四批校际交换生（研究生）的通知_中国人民大学财政金融学院"
+      },
+      {
+        "rank": 3,
+        "sha1": "1b2049bf1e569627d1953e347d053271e4b89833",
+        "url": "http://grs.ruc.edu.cn/info/1017/3241.htm",
+        "title": "关于2025-2026学年秋季学期选拔赴境外校际交换研究生的通知-中国人民大学研究生院"
+      },
+      {
+        "rank": 4,
+        "sha1": "9dc084916b855a040c8df604698f7eb8117ad31c",
+        "url": "http://grs.ruc.edu.cn/info/1017/3148.htm",
+        "title": "关于2024-2025学年春季学期选拔赴境外校际交换研究生的通知-中国人民大学研究生院"
+      },
+      {
+        "rank": 5,
+        "sha1": "d31ff486323bb4bf9bdaffbac0be82e2061cee5f",
+        "url": "https://gs.ruc.edu.cn/info/1017/3241.htm",
+        "title": "关于2025-2026学年秋季学期选拔赴境外校际交换研究生的通知-中国人民大学研究生院"
+      }
+    ],
+    "after_results": [
+      {
+        "rank": 1,
+        "sha1": "32e29f1244b75f899fafe0f6d5f76ab0bf5bd614",
+        "url": "http://sf.ruc.edu.cn/sylm/gg_sy/gg/93ced5697428437f9aec35880e0f737b.htm",
+        "title": "关于选拔2017年秋季派出第二、三批校际交换生（研究生）的通知_中国人民大学财政金融学院",
+        "score": 43.295482
+      },
+      {
+        "rank": 2,
+        "sha1": "fc75b61ef877c95291933f76287d8f1e23f7c2a0",
+        "url": "http://sf.ruc.edu.cn/sylm/gg_sy/gg/8cad3154081b44ffa48d3198bdff605e.htm",
+        "title": "关于选拔2017年秋季派出第四批校际交换生（研究生）的通知_中国人民大学财政金融学院",
+        "score": 43.270738
+      },
+      {
+        "rank": 3,
+        "sha1": "1b2049bf1e569627d1953e347d053271e4b89833",
+        "url": "http://grs.ruc.edu.cn/info/1017/3241.htm",
+        "title": "关于2025-2026学年秋季学期选拔赴境外校际交换研究生的通知-中国人民大学研究生院",
+        "score": 30.756976
+      },
+      {
+        "rank": 4,
+        "sha1": "9dc084916b855a040c8df604698f7eb8117ad31c",
+        "url": "http://grs.ruc.edu.cn/info/1017/3148.htm",
+        "title": "关于2024-2025学年春季学期选拔赴境外校际交换研究生的通知-中国人民大学研究生院",
+        "score": 30.753524
+      },
+      {
+        "rank": 5,
+        "sha1": "094bc2fd36452f36eeea72c7cc5563981982d75e",
+        "url": "http://grs.ruc.edu.cn/info/1017/3392.htm",
+        "title": "关于2026-2027学年秋季学期选拔赴境外校际交换研究生的通知-中国人民大学研究生院",
+        "score": 30.739725
+      },
+      {
+        "rank": 6,
+        "sha1": "59faa86388a04757d6298cd453ae1ac705b23cde",
+        "url": "http://grs.ruc.edu.cn/info/1017/3322.htm",
+        "title": "关于2025-2026学年春季学期选拔赴境外校际交换研究生的通知-中国人民大学研究生院",
+        "score": 30.700377
+      },
+      {
+        "rank": 7,
+        "sha1": "195362185ad82af86bba34bc6eb711bc1ab65108",
+        "url": "http://grs.ruc.edu.cn/info/1017/3090.htm",
+        "title": "关于2024-2025学年秋季学期选拔赴境外校际交换研究生的通知-中国人民大学研究生院",
+        "score": 30.559588
+      },
+      {
+        "rank": 8,
+        "sha1": "7fff4a1c608be4c92802b0ee750e7b78650d5d39",
+        "url": "http://grs.ruc.edu.cn/info/1017/3258.htm",
+        "title": "关于2025-2026学年秋季学期选拔赴澳门与台湾地区校际交换研究生的通知-中国人民大学研究生院",
+        "score": 30.529377
+      },
+      {
+        "rank": 9,
+        "sha1": "bdc5d5a2fc06500986a4fe24deae8e4dfe988bf2",
+        "url": "https://gs.ruc.edu.cn/info/1017/3258.htm",
+        "title": "关于2025-2026学年秋季学期选拔赴澳门与台湾地区校际交换研究生的通知-中国人民大学研究生院",
+        "score": 30.512938
+      },
+      {
+        "rank": 10,
+        "sha1": "9b5b9e9228690697a0882e7514ca31d90ef15ca7",
+        "url": "http://grs.ruc.edu.cn/info/1017/3332.htm",
+        "title": "关于2025-2026学年春季学期选拔赴澳门与台湾地区校际交换研究生的通知-中国人民大学研究生院",
+        "score": 30.417328
+      }
+    ],
+    "mirror_removed": [
+      {
+        "sha1": "d31ff486323bb4bf9bdaffbac0be82e2061cee5f",
+        "title": "关于2025-2026学年秋季学期选拔赴境外校际交换研究生的通知-中国人民大学研究生院",
+        "url": "https://gs.ruc.edu.cn/info/1017/3241.htm",
+        "duplicate_of_sha1": "1b2049bf1e569627d1953e347d053271e4b89833",
+        "duplicate_of_title": "关于2025-2026学年秋季学期选拔赴境外校际交换研究生的通知-中国人民大学研究生院",
+        "simhash": -1260397894919764496,
+        "jaccard": 1.0
+      }
+    ],
+    "grs_gs_single": true,
+    "search_dedupe": {
+      "candidate_count": 50,
+      "removed": 6,
+      "jaccard_threshold": 0.95,
+      "removed_detail": [
+        {
+          "sha1": "d31ff486323bb4bf9bdaffbac0be82e2061cee5f",
+          "title": "关于2025-2026学年秋季学期选拔赴境外校际交换研究生的通知-中国人民大学研究生院",
+          "url": "https://gs.ruc.edu.cn/info/1017/3241.htm",
+          "duplicate_of_sha1": "1b2049bf1e569627d1953e347d053271e4b89833",
+          "duplicate_of_title": "关于2025-2026学年秋季学期选拔赴境外校际交换研究生的通知-中国人民大学研究生院",
+          "simhash": -1260397894919764496,
+          "jaccard": 1.0
+        },
+        {
+          "sha1": "dae695f175821ec5a43686c5ecca33a0d506931f",
+          "title": "关于2024-2025学年春季学期选拔赴境外校际交换研究生的通知-中国人民大学研究生院",
+          "url": "https://gs.ruc.edu.cn/info/1017/3148.htm",
+          "duplicate_of_sha1": "9dc084916b855a040c8df604698f7eb8117ad31c",
+          "duplicate_of_title": "关于2024-2025学年春季学期选拔赴境外校际交换研究生的通知-中国人民大学研究生院",
+          "simhash": -1258990520036210992,
+          "jaccard": 1.0
+        },
+        {
+          "sha1": "8b3908f55fd89cfdd74a7f203c8a88946c4a8603",
+          "title": "关于2024-2025学年秋季学期选拔赴境外校际交换研究生的通知-中国人民大学研究生院",
+          "url": "https://gs.ruc.edu.cn/info/1017/3090.htm",
+          "duplicate_of_sha1": "195362185ad82af86bba34bc6eb711bc1ab65108",
+          "duplicate_of_title": "关于2024-2025学年秋季学期选拔赴境外校际交换研究生的通知-中国人民大学研究生院",
+          "simhash": -1256738722370523656,
+          "jaccard": 1.0
+        },
+        {
+          "sha1": "67a78757deff9942ad27fc4a6837644e200206be",
+          "title": "关于2026-2027学年秋季学期选拔赴澳门与台湾地区校际交换研究生的通知-中国人民大学研究生院",
+          "url": "https://gs.ruc.edu.cn/info/1017/3393.htm",
+          "duplicate_of_sha1": "13a6b73110bd308568fb343815e96d8abf00d527",
+          "duplicate_of_title": "关于2026-2027学年秋季学期选拔赴澳门与台湾地区校际交换研究生的通知-中国人民大学研究生院",
+          "simhash": -1329076629597580904,
+          "jaccard": 1.0
+        },
+        {
+          "sha1": "a670e1c2b76b86b80d11b3a811684d9df3a96d50",
+          "title": "校际学生交换项目选拔通知（韩国庆北大学） - 通知公告 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/xydt/tzgg/7afe925b8e5e426b9b754ba56286ce95.htm",
+          "duplicate_of_sha1": "0ae15f5bb6283e97ddbdc05117735cb8bbb0ac30",
+          "duplicate_of_title": "校际学生交换项目选拔通知（韩国庆北大学） - 通知公告 - 中国人民大学信息资源管理学院",
+          "simhash": -1778595184608901224,
+          "jaccard": 1.0
+        },
+        {
+          "sha1": "3ba80f67fd373f594e04b1b632dcc15c1d1abf81",
+          "title": "校际学生交换项目选拔通知（韩国庆北大学） - 通知公告 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/publish/irm/xydt/tzgg/7afe925b8e5e426b9b754ba56286ce95.htm",
+          "duplicate_of_sha1": "afaf60b63c6ee5e78e174aa522ef19eefcc04102",
+          "duplicate_of_title": "校际学生交换项目选拔通知（韩国庆北大学） - 通知公告 - 中国人民大学信息资源管理学院",
+          "simhash": -1778522685850483568,
+          "jaccard": 1.0
+        }
+      ]
+    }
+  },
+  "sample5": [
+    {
+      "qid": "dev-007",
+      "query": "2025-2026学年秋季学期同等学力人员申请硕士学位题库课程考试的考点监督举报电话是多少？",
+      "http_status": 200,
+      "result_count": 10,
+      "dedupe_removed": 0,
+      "same_url_kept": {},
+      "same_url_removed_count": 0,
+      "results": [
+        {
+          "rank": 1,
+          "sha1": "1ae4c05954de647ee267310d974c0f9dd0331531",
+          "url": "http://info.ruc.edu.cn/rcpy/tdxl/zsxx5/3c228125ef3b4e119fd96ab229a7dfed.htm",
+          "title": "2025-2026学年秋季学期同等学力人员申请硕士学位题库课程考试考点公告 - 同等学力 - 中国人民大学信息学院",
+          "score": 84.072809
+        },
+        {
+          "rank": 2,
+          "sha1": "00bd8ea62afc666c37fde970729014edc8bd75e0",
+          "url": "http://grs.ruc.edu.cn/info/1068/3285.htm",
+          "title": "2025-2026学年秋季学期同等学力人员申请硕士学位题库课程考试考点公告-中国人民大学研究生院",
+          "score": 83.589899
+        },
+        {
+          "rank": 3,
+          "sha1": "25c8d0928552e2c964765adc43eb73a04716120f",
+          "url": "http://grs.ruc.edu.cn/info/1068/3331.htm",
+          "title": "2025-2026学年春季学期同等学力人员申请硕士学位题库课程考试考点公告-中国人民大学研究生院",
+          "score": 76.038937
+        },
+        {
+          "rank": 4,
+          "sha1": "6cd5e22c2ed69836ea77dfff96e629fcc6042f20",
+          "url": "https://gs.ruc.edu.cn/info/1068/3331.htm",
+          "title": "2025-2026学年春季学期同等学力人员申请硕士学位题库课程考试考点公告-中国人民大学研究生院",
+          "score": 76.003646
+        },
+        {
+          "rank": 5,
+          "sha1": "e85d4d37b4cd0272845372992ad244fd7273e38f",
+          "url": "http://grs.ruc.edu.cn/tdxl/gzdt.htm",
+          "title": "工作动态-中国人民大学研究生院",
+          "score": 75.877072
+        },
+        {
+          "rank": 6,
+          "sha1": "67e9c42b90f93e126a2c6ea671e55cef6237658f",
+          "url": "https://zaizhiyan.rmbs.ruc.edu.cn/web/noticeinfo.php?nid=247",
+          "title": "2025-2026学年秋季学期同等学力人员申请硕士学位题库课程考试考点公告 - 通知公告 - 中国人民大学商学院课程研修班学习平台",
+          "score": 75.377716
+        },
+        {
+          "rank": 7,
+          "sha1": "9119434f64d24c5aed8af03207552a169d42d8cf",
+          "url": "https://gs.ruc.edu.cn/tdxl/gzdt.htm",
+          "title": "工作动态-中国人民大学研究生院",
+          "score": 75.032986
+        },
+        {
+          "rank": 8,
+          "sha1": "7da9988287beb6f1d46930eaa36bdacd9ae75d5b",
+          "url": "https://irm.ruc.edu.cn/xydt/tzgg/94d02ea6e458465393f58b9cd089fda2.htm",
+          "title": "2023—2024学年春季学期同等学力人员申请硕士学位题库课程考试考点公告 - 通知公告 - 中国人民大学信息资源管理学院",
+          "score": 74.299068
+        },
+        {
+          "rank": 9,
+          "sha1": "ecd4a9ef83d0eecc0254be6e2f234d30c5eeacbc",
+          "url": "http://econ.ruc.edu.cn/gdpx1/tdxljw/tzgg11/f42de349ca9d4b55b4dee8c1ce71e902.htm",
+          "title": "中国人民大学经济学院",
+          "score": 74.015744
+        },
+        {
+          "rank": 10,
+          "sha1": "d16465ed274bbc52fbe0cd6e03adba0e29de7147",
+          "url": "http://info.ruc.edu.cn/rcpy/tdxl/zsxx5/index.htm",
+          "title": "学院新闻- 新闻公告 - 中国人民大学信息学院",
+          "score": 73.804594
+        }
+      ],
+      "search_dedupe": {
+        "candidate_count": 50,
+        "removed": 0,
+        "jaccard_threshold": 0.95,
+        "removed_detail": []
+      },
+      "same_url_removed": []
+    },
+    {
+      "qid": "dev-012",
+      "query": "2017级日语语言文学（日语语言学）专业培养方案的公共课学分要求是什么？",
+      "http_status": 200,
+      "result_count": 10,
+      "dedupe_removed": 2,
+      "same_url_kept": {},
+      "same_url_removed_count": 0,
+      "results": [
+        {
+          "rank": 1,
+          "sha1": "064a3bbf4f8312404722a81a7a3c3d0e337f721d",
+          "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/65aae23c6456414bb2075e45d6b44e06.htm",
+          "title": "2017级日语语言文学（日语语言学）专业培养方案_中国人民大学外国语学院",
+          "score": 71.514974
+        },
+        {
+          "rank": 2,
+          "sha1": "6406937e85157075225b4fc22858f85e67de12d6",
+          "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/aa57a8d1ec704023b3c6aaa477d85b76.htm",
+          "title": "2017级日语语言文学（日本文学与文化）专业培养方案_中国人民大学外国语学院",
+          "score": 69.607656
+        },
+        {
+          "rank": 3,
+          "sha1": "d17540b0d8087182d0611b9c5ec75857028d9ddf",
+          "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/6ac30dfd2c2547c68a1a9e08d099d167.htm",
+          "title": "2016级日语语言文学（日语语言学）专业培养方案_中国人民大学外国语学院",
+          "score": 68.397428
+        },
+        {
+          "rank": 4,
+          "sha1": "249a883a441b9f4396b82f53a68b8a224835a5f9",
+          "url": "http://fl.ruc.edu.cn/sy/rcpy/bss/pyfa_b/6c008107bca043dd934bd886e2653797.htm",
+          "title": "2017级日语语言文学专业培养方案_中国人民大学外国语学院",
+          "score": 68.021683
+        },
+        {
+          "rank": 5,
+          "sha1": "5a20bdea2b10d90c983393c6fbd07452e023c075",
+          "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/52c434c2a2674446b25fd214f1b8fe98.htm",
+          "title": "2018级日语语言文学（日语语言学）专业培养方案_中国人民大学外国语学院",
+          "score": 66.82538
+        },
+        {
+          "rank": 6,
+          "sha1": "7243a07b2a8e346c99e806699f3ec99c7c1d8bcb",
+          "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/4bbeb3cc4dae4caf974d5d104fa4c304.htm",
+          "title": "2016级日语语言文学（日本文学与文化）专业培养方案_中国人民大学外国语学院",
+          "score": 66.723053
+        },
+        {
+          "rank": 7,
+          "sha1": "cd1fb8085f0f9c6b8a39693b630e3d1c7161713f",
+          "url": "http://fl.ruc.edu.cn/sy/rcpy/bss/pyfa_b/6ca2079093e54bba897f9303eec2ff80.htm",
+          "title": "2016级日语语言文学专业培养方案_中国人民大学外国语学院",
+          "score": 65.044992
+        },
+        {
+          "rank": 8,
+          "sha1": "0f74fe7eeb75f88a78f8d9476f3645b8bf6593d5",
+          "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/1f175e4b8c8b43ff9a37c8e48d2d0377.htm",
+          "title": "2018级日语语言文学（日本文学与文化）专业培养方案_中国人民大学外国语学院",
+          "score": 64.879355
+        },
+        {
+          "rank": 9,
+          "sha1": "b257d59405aa77cd6db9b2253dfe44b620fae2ac",
+          "url": "http://fl.ruc.edu.cn/sy/rcpy/bss/pyfa_b/bd67edde8a7c4f1f81291d0d11b9c562.htm",
+          "title": "2018级日语语言文学专业培养方案_中国人民大学外国语学院",
+          "score": 61.845381
+        },
+        {
+          "rank": 10,
+          "sha1": "7f6c09bd2e68297efe599ba57a4458fb32f57fa4",
+          "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/index.htm",
+          "title": "培养方案_中国人民大学外国语学院",
+          "score": 57.251951
+        }
+      ],
+      "search_dedupe": {
+        "candidate_count": 50,
+        "removed": 2,
+        "jaccard_threshold": 0.95,
+        "removed_detail": [
+          {
+            "sha1": "8c319a047abde82672656c9317bede74bdb7341f",
+            "title": "2018级日语语言文学（日语语言学）专业培养方案_中国人民大学外国语学院",
+            "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/f5b949a600a146e6b62453a3d41140ca.htm",
+            "duplicate_of_sha1": "5a20bdea2b10d90c983393c6fbd07452e023c075",
+            "duplicate_of_title": "2018级日语语言文学（日语语言学）专业培养方案_中国人民大学外国语学院",
+            "simhash": -1833615502633236837,
+            "jaccard": 1.0,
+            "duplicate_of_url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/52c434c2a2674446b25fd214f1b8fe98.htm"
+          },
+          {
+            "sha1": "3076762b8e4b9f891c90f2ea1814ee55a809d04f",
+            "title": "日语语言文学专业介绍_中国人民大学外国语学院",
+            "url": "http://fl.ruc.edu.cn/sy/zsxx/sss_zs/9d55c0aa923e40dea749190035eaae6e.htm",
+            "duplicate_of_sha1": "a3e5015a25b3b7ebd2f272595b664eea91048023",
+            "duplicate_of_title": "日语语言文学专业介绍_中国人民大学外国语学院",
+            "simhash": -1545700806023393831,
+            "jaccard": 0.995617,
+            "duplicate_of_url": "http://fl.ruc.edu.cn/sy/zsxx/bss_zs/a465ad5ec6b443eaaf42f109c80539a2.htm"
+          }
+        ]
+      },
+      "same_url_removed": []
+    },
+    {
+      "qid": "dev-017",
+      "query": "在职女职工特殊疾病互助保障活动怎么办理？",
+      "http_status": 200,
+      "result_count": 10,
+      "dedupe_removed": 0,
+      "same_url_kept": {},
+      "same_url_removed_count": 0,
+      "results": [
+        {
+          "rank": 1,
+          "sha1": "2482a8e585f5acf2825f9d877960fed999847075",
+          "url": "http://gh.ruc.edu.cn/fwzc/hzbx/hzzcwj/bf87de2ba7b04ab58b8c393125dbc076.htm",
+          "title": "《在职女职工特殊疾病互助保障活动实施细则》_中国人民大学教职工之家",
+          "score": 53.265556
+        },
+        {
+          "rank": 2,
+          "sha1": "2167eee7cff2d3a355b24054ae6d9c04c09ee50f",
+          "url": "http://gh.ruc.edu.cn/tzgg/29fa7b3d85244d5baac9671e8af23775.htm",
+          "title": "关于2018年下半年办理职工互助保险的通知_中国人民大学教职工之家",
+          "score": 52.690445
+        },
+        {
+          "rank": 3,
+          "sha1": "a4b48c6a66010cc35d92db794d9bec92b1f7de24",
+          "url": "http://gh.ruc.edu.cn/fwzc/hzbx/hzzcwj/65da3606b2024be5b45d6ed2d7f07295.htm",
+          "title": "特殊疾病险介绍_中国人民大学教职工之家",
+          "score": 52.097119
+        },
+        {
+          "rank": 4,
+          "sha1": "20a2892c6ea7edcead60f6e30b6c79a4d942bbd8",
+          "url": "http://gh.ruc.edu.cn/tzgg/b6c17b403bd24c72ae1bab896cbc266a.htm",
+          "title": "关于办理2016年下半年职工互助保险的通知_中国人民大学教职工之家",
+          "score": 50.743927
+        },
+        {
+          "rank": 5,
+          "sha1": "5ecff5606e3495c4284a243b30c7359f30cdb7aa",
+          "url": "http://spap.ruc.edu.cn/djgt/ghgz/zcwj/0ddae2759e364752b73718409ad5851f.htm",
+          "title": "政策文件_中国人民大学公共管理学院",
+          "score": 50.324545
+        },
+        {
+          "rank": 6,
+          "sha1": "02768a8c3404fe8eba179259e6bae899ce571851",
+          "url": "http://gh.ruc.edu.cn/tzgg/8800f5bfda294abeb865d67df36e544a.htm",
+          "title": "关于办理职工互助保险的通知_中国人民大学教职工之家",
+          "score": 50.31447
+        },
+        {
+          "rank": 7,
+          "sha1": "a07a767f45242ab3df5d233aa2e6ac9d6a3741dd",
+          "url": "http://gh.ruc.edu.cn/tzgg/b038125f686546cdba95305719872323.htm",
+          "title": "关于办理职工互助保险的通知_中国人民大学教职工之家",
+          "score": 50.114606
+        },
+        {
+          "rank": 8,
+          "sha1": "6a11456d41371eb5e6198e01a59024ae1cb0aa57",
+          "url": "http://gh.ruc.edu.cn/tzgg/1c3c24b81f3a4f8fb97266c705d83bef.htm",
+          "title": "关于办理职工互助保险的通知_中国人民大学教职工之家",
+          "score": 50.029495
+        },
+        {
+          "rank": 9,
+          "sha1": "9da9afbb91c5f79c423e86433a8e1ce819ce7ae0",
+          "url": "http://gh.ruc.edu.cn/ngjs/nxqy/nzgtsjbhzbxjs/bc8c52dac68d46dbb872705c31cb5fa3.htm",
+          "title": "《在职女职工特殊疾病互助保障计划》_中国人民大学教职工之家",
+          "score": 49.934751
+        },
+        {
+          "rank": 10,
+          "sha1": "656baea7ae88a8405fe4361d97202f9d68fb8b72",
+          "url": "http://spap.ruc.edu.cn/dtgh/ghgz/bszn_gh/0ddae2759e364752b73718409ad5851f.htm",
+          "title": "办事指南_中国人民大学公共管理学院",
+          "score": 49.819088
+        }
+      ],
+      "search_dedupe": {
+        "candidate_count": 50,
+        "removed": 0,
+        "jaccard_threshold": 0.95,
+        "removed_detail": []
+      },
+      "same_url_removed": []
+    },
+    {
+      "qid": "dev-009",
+      "query": "2024年秋季第二批校级境外交换学习项目及港澳地区高校交换项目的面试地点在哪里？",
+      "http_status": 200,
+      "result_count": 10,
+      "dedupe_removed": 2,
+      "same_url_kept": {},
+      "same_url_removed_count": 0,
+      "results": [
+        {
+          "rank": 1,
+          "sha1": "bf3790ebe02e03eaebcb3ec933cdb44f1a81b481",
+          "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/jwjlconfig/50c27fd1a7454fdda4a97ba2c0a7a11b.htm",
+          "title": "2024年秋季派出第二批校级境外交换学习项目及港澳地区高校交换学习项目学生面试通知 - 中国人民大学本科生院",
+          "score": 79.06696
+        },
+        {
+          "rank": 2,
+          "sha1": "01722fe731c591643b29add464dd731e9eb18308",
+          "url": "http://jiaowu.ruc.edu.cn/xsym/jwjhxs/tzggjy/f9a385e1383d4eceb96802a09c23d799.htm",
+          "title": "2024年秋季派出第二批校级境外交换学习项目及港澳地区高校交换学习项目学生面试通知 - 中国人民大学本科生院",
+          "score": 78.805626
+        },
+        {
+          "rank": 3,
+          "sha1": "546185012c4424d12d712415388c52e6f5f39437",
+          "url": "http://jiaowu.ruc.edu.cn/xsym/jwjhxs/tzggjy/index3.htm",
+          "title": "通知公告 - 境外学习 - 中国人民大学本科生院",
+          "score": 68.665247
+        },
+        {
+          "rank": 4,
+          "sha1": "f5a55198b94fef902813544f61d696187d4797cd",
+          "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/jwjlconfig/d496624cce084b5cab732998e039bff7.htm",
+          "title": "关于选拔本科生于2024年秋季赴港澳地区高校交换学习的通知 - 中国人民大学本科生院",
+          "score": 57.149958
+        },
+        {
+          "rank": 5,
+          "sha1": "2fedb9489fabd7d96cba5b244150cad799c47f49",
+          "url": "http://jiaowu.ruc.edu.cn/xsym/jwjhxs/tzggjy/098e7d54e4c64b558409ee639d12e491.htm",
+          "title": "关于选拔本科生于2024年秋季赴港澳地区高校交换学习的通知 - 中国人民大学本科生院",
+          "score": 56.955207
+        },
+        {
+          "rank": 6,
+          "sha1": "d5f283a6234008b3a3d14dffb1702a500cf93466",
+          "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/jwjlconfig/d0b94ee122d84b37a465d11480710d13.htm",
+          "title": "2024年春季派出第二批校级境外交换学习项目学生面试通知 - 中国人民大学本科生院",
+          "score": 56.201158
+        },
+        {
+          "rank": 7,
+          "sha1": "e3b911baa85ae03023d5b14754742f3784ca5986",
+          "url": "http://jiaowu.ruc.edu.cn/xsym/jwjhxs/tzggjy/7df484d5dd3e4edbac7513568a37a88b.htm",
+          "title": "2024年春季派出第二批校级境外交换学习项目学生面试通知 - 中国人民大学本科生院",
+          "score": 55.986104
+        },
+        {
+          "rank": 8,
+          "sha1": "7ab217bc2f6358c6da1547dc59e765d5339be02f",
+          "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/jwjlconfig/f5a6c5ee35eb4ae09fc5d0283fd171d9.htm",
+          "title": "选拔本科生于2025年秋季赴港澳地区高校交换学习面试通知 - 中国人民大学本科生院",
+          "score": 55.663665
+        },
+        {
+          "rank": 9,
+          "sha1": "7b25405a84637176f18f3a9149d91b7f46833f95",
+          "url": "http://jiaowu.ruc.edu.cn/xsym/jwjhxs/tzggjy/069f1c6a658e4e899279c26beaa575da.htm",
+          "title": "选拔本科生于2025年秋季赴港澳地区高校交换学习面试通知 - 中国人民大学本科生院",
+          "score": 55.419394
+        },
+        {
+          "rank": 10,
+          "sha1": "7e9befeea4bee8c517caa5ad176d5d0ec6438a38",
+          "url": "http://jiaowu.ruc.edu.cn/xsym/jwjhxs/tzggjy/index1.htm",
+          "title": "通知公告 - 境外学习 - 中国人民大学本科生院",
+          "score": 53.632604
+        }
+      ],
+      "search_dedupe": {
+        "candidate_count": 50,
+        "removed": 2,
+        "jaccard_threshold": 0.95,
+        "removed_detail": [
+          {
+            "sha1": "8b3908f55fd89cfdd74a7f203c8a88946c4a8603",
+            "title": "关于2024-2025学年秋季学期选拔赴境外校际交换研究生的通知-中国人民大学研究生院",
+            "url": "https://gs.ruc.edu.cn/info/1017/3090.htm",
+            "duplicate_of_sha1": "195362185ad82af86bba34bc6eb711bc1ab65108",
+            "duplicate_of_title": "关于2024-2025学年秋季学期选拔赴境外校际交换研究生的通知-中国人民大学研究生院",
+            "simhash": -1256738722370523656,
+            "jaccard": 1.0,
+            "duplicate_of_url": "http://grs.ruc.edu.cn/info/1017/3090.htm"
+          },
+          {
+            "sha1": "d31ff486323bb4bf9bdaffbac0be82e2061cee5f",
+            "title": "关于2025-2026学年秋季学期选拔赴境外校际交换研究生的通知-中国人民大学研究生院",
+            "url": "https://gs.ruc.edu.cn/info/1017/3241.htm",
+            "duplicate_of_sha1": "1b2049bf1e569627d1953e347d053271e4b89833",
+            "duplicate_of_title": "关于2025-2026学年秋季学期选拔赴境外校际交换研究生的通知-中国人民大学研究生院",
+            "simhash": -1260397894919764496,
+            "jaccard": 1.0,
+            "duplicate_of_url": "http://grs.ruc.edu.cn/info/1017/3241.htm"
+          }
+        ]
+      },
+      "same_url_removed": []
+    },
+    {
+      "qid": "dev-016",
+      "query": "信息学院图灵计算机拔尖班（2024）的选拔对象是哪些人？",
+      "http_status": 200,
+      "result_count": 10,
+      "dedupe_removed": 0,
+      "same_url_kept": {},
+      "same_url_removed_count": 0,
+      "results": [
+        {
+          "rank": 1,
+          "sha1": "00bdfe1ed4f4d76bd4167e27bf463149ef88ccf6",
+          "url": "http://info.ruc.edu.cn/rcpy/jygg/0b84caf3123444d59301771f74c0a21d.htm",
+          "title": "信息学院图灵计算机拔尖班选拔办法（2024）  - 人才培养 - 中国人民大学信息学院",
+          "score": 50.108302
+        },
+        {
+          "rank": 2,
+          "sha1": "59f4752135aeaaee8cd63758bfc7c1cbec31cef2",
+          "url": "http://info.ruc.edu.cn/xwgg/xygg/6b636fd6fa9f4e38b228942fefe1258c.htm",
+          "title": "信息学院图灵计算机拔尖班选拔办法（2023级）  - 新闻公告 - 中国人民大学信息学院",
+          "score": 45.885315
+        },
+        {
+          "rank": 3,
+          "sha1": "aa07bce0c032e251a332bf8c92a0ebd436ec118c",
+          "url": "http://info.ruc.edu.cn/xwgg/xygg/c86df89ba2f1467d8926678c27e78b98.htm",
+          "title": "信息学院2023级图灵计算机拔尖班选拔结果公布  - 新闻公告 - 中国人民大学信息学院",
+          "score": 44.731206
+        },
+        {
+          "rank": 4,
+          "sha1": "55061927184c90a4cb9599d85e506a4093410546",
+          "url": "http://info.ruc.edu.cn/xwgg/xygg/c80a5d40061149baa5d8ae13aea8da9d.htm",
+          "title": "信息学院图灵实验班(信息学拔尖人才实验班) 2020级选拔方案  - 新闻公告 - 中国人民大学信息学院",
+          "score": 42.994691
+        },
+        {
+          "rank": 5,
+          "sha1": "5cf0642c05023107c97bc37d0b65a2c1c59a9166",
+          "url": "http://info.ruc.edu.cn/xwgg/xygg/0d3a45b207c347d09c18afef275c2c49.htm",
+          "title": "信息学院图灵实验班(信息学拔尖人才实验班) 选拔办法(2021)  - 新闻公告 - 中国人民大学信息学院",
+          "score": 42.858869
+        },
+        {
+          "rank": 6,
+          "sha1": "3581aa50c29172995a1c9828b6e77579cc396640",
+          "url": "http://info.ruc.edu.cn/xwgg/xygg/e25f74b2341545e4abbaeb878fa40f0e.htm",
+          "title": "信息学院2024年拔尖班及双学位复合型人才培养项目第一阶段选拔结果公示  - 新闻公告 - 中国人民大学信息学院",
+          "score": 40.106509
+        },
+        {
+          "rank": 7,
+          "sha1": "99035bb60af59073816bfde42ba1f481c83d0dc9",
+          "url": "http://info.ruc.edu.cn/xwgg/xygg/5829af11ec9242e08e2a04c76de15e02.htm",
+          "title": "信息学院图灵实验班(信息学拔尖人才实验班)选拔办法(2022)  - 新闻公告 - 中国人民大学信息学院",
+          "score": 39.648271
+        },
+        {
+          "rank": 8,
+          "sha1": "c2ba420892b1fdcb7d4ce5913b611ebd3d886ed1",
+          "url": "http://info.ruc.edu.cn/xwgg/xygg/8e84c01c0e9745d89b568ea9700713f1.htm",
+          "title": "信息学院图灵实验班选拔报名与考试须知  - 新闻公告 - 中国人民大学信息学院",
+          "score": 38.331217
+        },
+        {
+          "rank": 9,
+          "sha1": "bf38fd92adf20e1dc36d49f0d4f0c295418099be",
+          "url": "http://info.ruc.edu.cn/xwgg/xyxw/ef0cf35971134876a44de239a987902a.htm",
+          "title": "图灵班师生前往广州开展实践活动  - 新闻公告 - 中国人民大学信息学院",
+          "score": 37.097038
+        },
+        {
+          "rank": 10,
+          "sha1": "c6e16cfc51a9da1d3c9072fffcd17b44011d2274",
+          "url": "http://info.ruc.edu.cn/rcpy/jygg/index.htm",
+          "title": "教育公告 - 人才培养 - 中国人民大学信息学院",
+          "score": 36.770716
+        }
+      ],
+      "search_dedupe": {
+        "candidate_count": 50,
+        "removed": 0,
+        "jaccard_threshold": 0.95,
+        "removed_detail": []
+      },
+      "same_url_removed": []
+    }
+  ],
+  "same_url_no_false_deletion": true,
+  "all_200": true
+}

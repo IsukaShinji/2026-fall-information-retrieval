@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-11-22T15:54:57.576079+00:00",
+  "note": "build_query + FTS5 search + dedupe + clean_top; fresh TextCache per run; first query excluded from warm stats",
+  "split": {
+    "dev": {
+      "nq": 118,
+      "A": {
+        "first": 2474.674,
+        "p50_warm": 379.078,
+        "p95_warm": 1121.683,
+        "max_warm": 3978.833,
+        "mean_warm": 487.512,
+        "n": 117
+      },
+      "B0": {
+        "first": 1585.16,
+        "p50_warm": 385.619,
+        "p95_warm": 1072.138,
+        "max_warm": 3949.651,
+        "mean_warm": 481.985,
+        "n": 117
+      }
+    },
+    "val": {
+      "nq": 73,
+      "A": {
+        "first": 466.968,
+        "p50_warm": 456.707,
+        "p95_warm": 1989.86,
+        "max_warm": 3784.782,
+        "mean_warm": 689.759,
+        "n": 72
+      },
+      "B0": {
+        "first": 493.943,
+        "p50_warm": 438.216,
+        "p95_warm": 1941.456,
+        "max_warm": 3889.826,
+        "mean_warm": 696.029,
+        "n": 72
+      }
+    }
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "tolerance": 1e-06,
+  "bootstrap_rounds_expected": 10000,
+  "before_path": "~/search3_work/rag/e1/eval_map_v3_result_before.json",
+  "after_path": "~/search3_work/ltr_b_v3_final/eval_map_v3_result.json",
+  "before_sha256": "5f63d8bada1d75c6f9c6320a4f13d71772176eaeb766119f8093f3702f69b4ac",
+  "after_sha256": "5f63d8bada1d75c6f9c6320a4f13d71772176eaeb766119f8093f3702f69b4ac",
+  "before_equals_after": true,
+  "checks": [
+    {
+      "field": "dev.nq",
+      "expected": 113,
+      "actual": 113,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "field": "dev.ndcg10.A",
+      "expected": 0.17707603805313238,
+      "actual": 0.17707603805313238,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "field": "dev.ndcg10.B0",
+      "expected": 0.18286541707538484,
+      "actual": 0.18286541707538484,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "field": "dev.ndcg10.p_two_sided",
+      "expected": 0.11228877112288771,
+      "actual": 0.11228877112288771,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "field": "dev.map10.A",
+      "expected": 0.1180671832810476,
+      "actual": 0.1180671832810476,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "field": "dev.map10.B0",
+      "expected": 0.12223349877479671,
+      "actual": 0.12223349877479671,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "field": "dev.map10.p_two_sided",
+      "expected": 0.04989501049895011,
+      "actual": 0.04989501049895011,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "field": "val.nq",
+      "expected": 73,
+      "actual": 73,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "field": "val.ndcg10.A",
+      "expected": 0.2886236709584361,
+      "actual": 0.2886236709584361,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "field": "val.ndcg10.B0",
+      "expected": 0.2885333143493755,
+      "actual": 0.2885333143493755,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "field": "val.ndcg10.p_two_sided",
+      "expected": 0.9664033596640336,
+      "actual": 0.9664033596640336,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "field": "val.map10.A",
+      "expected": 0.24943737769080235,
+      "actual": 0.24943737769080235,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "field": "val.map10.B0",
+      "expected": 0.24740650141335074,
+      "actual": 0.24740650141335074,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "field": "val.map10.p_two_sided",
+      "expected": 0.5696430356964304,
+      "actual": 0.5696430356964304,
+      "abs_diff": 0.0,
+      "pass": true
+    }
+  ],
+  "all_pass": true,
+  "canonical_result": {
+    "dev": {
+      "nq": 113,
+      "ndcg10": {
+        "A": 0.17707603805313238,
+        "B0": 0.18286541707538484,
+        "delta": 0.005789379022252466,
+        "bootstrap": {
+          "mean_delta": 0.005789379022252466,
+          "ci95": [
+            -0.001244668297595705,
+            0.01392665863993835
+          ],
+          "p_two_sided": 0.11228877112288771,
+          "rounds": 10000,
+          "queried": 113
+        }
+      },
+      "map10": {
+        "A": 0.1180671832810476,
+        "B0": 0.12223349877479671,
+        "delta": 0.004166315493749122,
+        "bootstrap": {
+          "mean_delta": 0.004166315493749122,
+          "ci95": [
+            4.565247928077858e-06,
+            0.008753336142716672
+          ],
+          "p_two_sided": 0.04989501049895011,
+          "rounds": 10000,
+          "queried": 113
+        }
+      }
+    },
+    "val": {
+      "nq": 73,
+      "ndcg10": {
+        "A": 0.2886236709584361,
+        "B0": 0.2885333143493755,
+        "delta": -9.035660906055918e-05,
+        "bootstrap": {
+          "mean_delta": -9.035660906055918e-05,
+          "ci95": [
+            -0.004816864763029517,
+            0.004767455287138588
+          ],
+          "p_two_sided": 0.9664033596640336,
+          "rounds": 10000,
+          "queried": 73
+        }
+      },
+      "map10": {
+        "A": 0.24943737769080235,
+        "B0": 0.24740650141335074,
+        "delta": -0.0020308762774516194,
+        "bootstrap": {
+          "mean_delta": -0.0020308762774516194,
+          "ci95": [
+            -0.009501522070015221,
+            0.004513481191563383
+          ],
+          "p_two_sided": 0.5696430356964304,
+          "rounds": 10000,
+          "queried": 73
+        }
+      }
+    }
+  },
+  "command": "cd ~/search3_work/ltr_b_v3_final && ~/search3_venv/bin/python /mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/工具/search3/eval_map_v3.py"
+}

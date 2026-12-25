@@ -1,0 +1,49 @@
+{
+  "generated_at": "2026-11-28T21:30:40+08:00",
+  "server_sha256": "315f3cd2ee20b26c813c4519fe8e5d7d57da13a9391f8b4f192bbcb95f4ec53f",
+  "query": "中国人民大学 校际交换生 申请 通知",
+  "search_top5_ranks": {
+    "grs": 3,
+    "gs": 5
+  },
+  "items": {
+    "grs": {
+      "sha1": "1b2049bf1e569627d1953e347d053271e4b89833",
+      "url": "http://grs.ruc.edu.cn/info/1017/3241.htm",
+      "title": "关于2025-2026学年秋季学期选拔赴境外校际交换研究生的通知-中国人民大学研究生院",
+      "doc_body_len": 7019,
+      "para_count": 8,
+      "para_chars": 2183,
+      "doc_simhash_signed": -1260397894919764496,
+      "doc_simhash_hex": "0xee822acadda845f0"
+    },
+    "gs": {
+      "sha1": "d31ff486323bb4bf9bdaffbac0be82e2061cee5f",
+      "url": "https://gs.ruc.edu.cn/info/1017/3241.htm",
+      "title": "关于2025-2026学年秋季学期选拔赴境外校际交换研究生的通知-中国人民大学研究生院",
+      "doc_body_len": 7084,
+      "para_count": 8,
+      "para_chars": 2183,
+      "doc_simhash_signed": -1260397894919764496,
+      "doc_simhash_hex": "0xee822acadda845f0"
+    }
+  },
+  "similarity": {
+    "para_text_identical": true,
+    "hamming_distance": 0,
+    "jaccard": 1.0,
+    "doc_similarity": 1.0,
+    "jaccard_basis": "same paragraph-text set (word/char set both 1.0)",
+    "thresholds": {
+      "ask_dedupe_simhash_max_hamming": 10,
+      "ask_dedupe_jaccard_min": 0.8
+    },
+    "would_dedupe_in_ask": true
+  },
+  "diagnosis": {
+    "delta_gt_0_8": false,
+    "search_observed_duplicate": "H57-03 /search top-5 contains both ranks 3 and 5; /search has no mirror-dedupe path",
+    "ask_expected_behavior": "retrieve_for_ask mirror dedupe should keep at most one of the pair",
+    "conclusion": "not_delta_gt_0_8; the /search duplicate is an un-deduped mirror (identical content), not a near-duplicate below threshold"
+  }
+}

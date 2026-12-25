@@ -1,0 +1,52 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, position: 'relative' }} notes={`这部分和作业三是同一套东西，所以我会一起做。\n\nRun A 是基线：标题加权，正文 BM25，同页变体去重，保证 top-10 里不会出现同一个页面的 http 和 https 两个版本。\n\nRun B 是两阶段：先召回前 100，再用标题匹配和 PageRank 先验重排。这里我要强调一句：PageRank 到底有没有用，我不预设，会用消融实验说话。\n\n调参数我用 2022 和 2024 两年的标注，2025 单独留作验证；2023 有个特殊处——同一对查询和网页被多人重复标过，一共 900 对，其中 38 对分数还互相矛盾，我会先做个聚合再使用，不会整年跳过。`}>
+    <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 72, background: '#1E4FA8', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold' }}>检索与排序：先保证可测的基线</Text>
+        <Text style={{ fontSize: 16, color: '#C9D8F0' }}>06 · RETRIEVAL</Text>
+    </Box>
+    <Box style={{ position: 'absolute', left: 60, top: 100, width: 1160, height: 552, flexDirection: 'column' }}>
+        <Box style={{ flexDirection: 'row', gap: 32, alignItems: 'flex-start' }}>
+            <Box style={{ flex: 1, flexDirection: 'column', borderLeft: '4px solid #1E4FA8', paddingLeft: 22 }}>
+                <Text style={{ fontSize: 26, color: '#1E4FA8', fontWeight: 'bold' }}>Run A · BM25 基线</Text>
+                <Box style={{ flexDirection: 'column', gap: 10, marginTop: 16 }}>
+                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.6 }}>· 标题字段加权，正文 BM25</Text>
+                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.6 }}>· 按 canonical / 内容哈希去重</Text>
+                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.6 }}>· top-10 不出现同页变体</Text>
+                </Box>
+            </Box>
+            <Box style={{ flex: 1, flexDirection: 'column', borderLeft: '4px solid #3D7BD9', paddingLeft: 22 }}>
+                <Text style={{ fontSize: 26, color: '#3D7BD9', fontWeight: 'bold' }}>Run B · 二阶段排序</Text>
+                <Box style={{ flexDirection: 'column', gap: 10, marginTop: 16 }}>
+                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.6 }}>· BM25 召回 top-100</Text>
+                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.6 }}>· 标题匹配 + PageRank 先验重排</Text>
+                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.6 }}>· 权重由开发集确定，不做手工猜测</Text>
+                </Box>
+            </Box>
+        </Box>
+        <Box style={{ height: 1, background: '#D6DCE5', marginTop: 36 }} />
+        <Text style={{ fontSize: 20, color: '#1A2230', fontWeight: 'bold', marginTop: 28 }}>训练与验证划分</Text>
+        <Box style={{ flexDirection: 'row', gap: 24, marginTop: 14 }}>
+            <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', padding: 18 }}>
+                <Text style={{ fontSize: 18, color: '#8B97A8' }}>开发集</Text>
+                <Text style={{ fontSize: 22, color: '#1A2230', fontWeight: 'bold', marginTop: 6 }}>2022 + 2024</Text>
+                <Text style={{ fontSize: 18, color: '#4A5568', marginTop: 6, lineHeight: 1.5 }}>调 k1/b、标题权重、PageRank 权重</Text>
+            </Box>
+            <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', padding: 18 }}>
+                <Text style={{ fontSize: 18, color: '#8B97A8' }}>验证集</Text>
+                <Text style={{ fontSize: 22, color: '#1A2230', fontWeight: 'bold', marginTop: 6 }}>2025</Text>
+                <Text style={{ fontSize: 18, color: '#4A5568', marginTop: 6, lineHeight: 1.5 }}>只看不调，用于判断是否过拟合</Text>
+            </Box>
+            <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', padding: 18 }}>
+                <Text style={{ fontSize: 18, color: '#8B97A8' }}>2023 特殊处理</Text>
+                <Text style={{ fontSize: 22, color: '#1A2230', fontWeight: 'bold', marginTop: 6 }}>900 对重复</Text>
+                <Text style={{ fontSize: 18, color: '#4A5568', marginTop: 6, lineHeight: 1.5 }}>先聚合（38 对 rel 冲突）再并入</Text>
+            </Box>
+        </Box>
+        <Box style={{ marginTop: 26, background: '#E8EFF8', borderLeft: '4px solid #1E4FA8', padding: '16px 24px' }}>
+            <Text style={{ fontSize: 20, color: '#1E4FA8', lineHeight: 1.5 }}>指标：nDCG@10、MAP、MRR，同时报告检索 P50 / P95 延迟。</Text>
+        </Box>
+    </Box>
+    <Box style={{ position: 'absolute', left: 60, top: 668, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#8B97A8' }}>增强校园搜索引擎 · 第 10 周 Proposal</Text>
+        <Text style={{ fontSize: 14, color: '#8B97A8' }}>07 / 11</Text>
+    </Box>
+</Slide>

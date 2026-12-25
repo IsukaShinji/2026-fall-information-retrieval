@@ -1,0 +1,63 @@
+{
+  "checked_at": "2026-11-30T10:33:35.583Z",
+  "base": "http://127.0.0.1:8767",
+  "known_with_attachments": [
+    {
+      "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+      "rendered": true,
+      "item_count": 2,
+      "fetch_count": 1,
+      "hosts_rendered": 2,
+      "dom": "<details class=\"attachment-section\" data-sha1=\"04d806d25fec4bb9335304895bbd922d77f40be6\"><summary class=\"attachment-summary\">附件 (2)</summary><ul class=\"attachment-list\"><li class=\"attachment-item\"><a class=\"attachment-link\" href=\"https://emba.rmbs.ruc.edu.cn/docs/2026-03/534b2783b2f94e1782d555d4c0cf4812.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">点击下载</a><span class=\"attachment-ext\">PDF</span></li><li class=\"attachment-item\"><a class=\"attachment-link\" href=\"https://emba.rmbs.ruc.edu.cn/docs/2026-03/4621add8ba8c49d488891d03f5aab021.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">商学院EMBA 2026年全国硕士研究生招生考试复试名单</a><span class=\"attachment-ext\">PDF</span></li></ul></details>",
+      "links_ok": true
+    },
+    {
+      "sha1": "060dc4adbf0111c294eece7c04e8ed3d41d53e8a",
+      "rendered": true,
+      "item_count": 6,
+      "fetch_count": 1,
+      "hosts_rendered": 1,
+      "dom": "<details class=\"attachment-section\" data-sha1=\"060dc4adbf0111c294eece7c04e8ed3d41d53e8a\"><summary class=\"attachment-summary\">附件 (6)</summary><ul class=\"attachment-list\"><li class=\"attachment-item\"><a class=\"attachment-link\" href=\"https://ai.ruc.edu.cn/publish/ai/docs/2022-05/unpub_e9f6b64aef404af08a5503d8c4d35883.doc\" target=\"_blank\" rel=\"noopener noreferrer\">附件1</a><span class=\"attachment-ext\">DOC</span></li><li class=\"attachment-item\"><a class=\"attachment-link\" href=\"https://ai.ruc.edu.cn/publish/ai/docs/2022-05/unpub_2d5c31a623074cb98000e464cc0fc56f.doc\" target=\"_blank\" rel=\"noopener noreferrer\">附件2</a><span class=\"attachment-ext\">DOC</span></li><li class=\"attachment-item\"><a class=\"attachment-link\" href=\"https://ai.ruc.edu.cn/publish/ai/docs/2022-05/unpub_e1cbd208f8ea47f8b4d768180c5589ac.doc\" target=\"_blank\" rel=\"noopener noreferrer\">附件3</a><span class=\"attachment-ext\">DOC</span></li><li class=\"attachment-item\"><a class=\"attachment-link\" href=\"https://ai.ruc.edu.cn/publish/ai/docs/2022-05/unpub_d48f2f729db5471daea84524211b8f37.doc\" target=\"_blank\" rel=\"noopener noreferrer\">中国人民大学高瓴人工智能学院 2022年优秀大学生夏令营申请表</a><span class=\"attachment-ext\">DOC</span></li><li class=\"attachment-item\"><a class=\"attachment-link\" href=\"https://ai.ruc.edu.cn/publish/ai/docs/2022-05/unpub_772d24db2ebe4dcbb6cb894d5bb238fc.doc\" target=\"_blank\" rel=\"noopener noreferrer\">成绩排名证明</a><span class=\"attachment-ext\">DOC</span></li><li class=\"attachment-item\"><a class=\"attachment-link\" href=\"https://ai.ruc.edu.cn/publish/ai/docs/2022-05/unpub_f64e1252bdbb42bdb4b18f0496c54ca1.doc\" target=\"_blank\" rel=\"noopener noreferrer\">专家推荐信</a><span class=\"attachment-ext\">DOC</span></li></ul></details>",
+      "links_ok": true
+    },
+    {
+      "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+      "rendered": true,
+      "item_count": 3,
+      "fetch_count": 1,
+      "hosts_rendered": 1,
+      "dom": "<details class=\"attachment-section\" data-sha1=\"067fe82a1b9d0054046c28c7473d0aef8419298e\"><summary class=\"attachment-summary\">附件 (3)</summary><ul class=\"attachment-list\"><li class=\"attachment-item\"><a class=\"attachment-link\" href=\"http://slhr.ruc.edu.cn/docs/2026-03/c7efa4ec35154a46be66aeb22a166875.docx\" target=\"_blank\" rel=\"noopener noreferrer\">本科应届毕业生报考中国人民大学硕士生承诺书</a><span class=\"attachment-ext\">DOCX</span></li><li class=\"attachment-item\"><a class=\"attachment-link\" href=\"http://slhr.ruc.edu.cn/docs/2026-03/c88e9927e04349fe8808832be1a7e928.doc\" target=\"_blank\" rel=\"noopener noreferrer\">中国人民大学2026年硕士研究生诚信复试承诺书</a><span class=\"attachment-ext\">DOC</span></li><li class=\"attachment-item\"><a class=\"attachment-link\" href=\"http://slhr.ruc.edu.cn/docs/2026-03/cc3f54ca1ca34c5ebb7460b8d3a53f30.doc\" target=\"_blank\" rel=\"noopener noreferrer\">中国人民大学2026年硕士研究生复试考场规则</a><span class=\"attachment-ext\">DOC</span></li></ul></details>",
+      "links_ok": true
+    }
+  ],
+  "known_without_attachments": [
+    {
+      "sha1": "00e25eb5311946a367f66c860d65d40770c3d74f",
+      "rendered": false,
+      "block_present": false,
+      "fetch_count": 1
+    },
+    {
+      "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+      "rendered": false,
+      "block_present": false,
+      "fetch_count": 1
+    },
+    {
+      "sha1": "01b43d41108bc89491523ea1cc4deb3211660fa6",
+      "rendered": false,
+      "block_present": false,
+      "fetch_count": 1
+    }
+  ],
+  "cache_dedupe": {
+    "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+    "fetch_count": 1,
+    "expected": 1
+  },
+  "source_integration": {
+    "result_card_hook": true,
+    "citation_card_hook": true
+  },
+  "pass": true
+}

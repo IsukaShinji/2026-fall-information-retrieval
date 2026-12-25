@@ -1,0 +1,90 @@
+{
+  "mock": {
+    "retry_once": {
+      "content": "mock-ok",
+      "error": null,
+      "attempts": [
+        {
+          "attempt": 1,
+          "http_status": 500,
+          "elapsed_ms": 13.139,
+          "error": "http_500"
+        },
+        {
+          "attempt": 2,
+          "http_status": 200,
+          "elapsed_ms": 0.754,
+          "error": null
+        }
+      ],
+      "pass": true
+    },
+    "no_retry_500": {
+      "content": null,
+      "error": "http_500",
+      "attempts": [
+        {
+          "attempt": 1,
+          "http_status": 500,
+          "elapsed_ms": 0.563,
+          "error": "http_500"
+        }
+      ],
+      "pass": true
+    },
+    "legacy_two_value_return": {
+      "content": "mock-ok",
+      "error": null,
+      "pass": true
+    },
+    "request_counts": {
+      "failonce": 2,
+      "always500": 1,
+      "ok": 1
+    },
+    "status_sequences": {
+      "failonce": [
+        500,
+        200
+      ],
+      "always500": [
+        500
+      ],
+      "ok": [
+        200
+      ]
+    }
+  },
+  "live": {
+    "query": "2013-2014学年第一学期本科生选课的时间安排是什么？",
+    "client_ms": 16936.658,
+    "status": "answered",
+    "reason": null,
+    "generation_ms": 5938.942,
+    "judge_ms": 10484.129,
+    "took_ms": 16923.386,
+    "claims": 9,
+    "citations": 5,
+    "generation_attempts": [
+      {
+        "attempt": 1,
+        "http_status": 200,
+        "elapsed_ms": 5938.806,
+        "error": null
+      }
+    ],
+    "judge_attempts": [
+      {
+        "attempt": 1,
+        "http_status": 200,
+        "elapsed_ms": 10482.905,
+        "error": null
+      }
+    ],
+    "log_record": {},
+    "pass_no_generation_retry": true,
+    "pass_judge_at_most_once": true,
+    "pass_judge_under_31s": true
+  },
+  "pass": true
+}

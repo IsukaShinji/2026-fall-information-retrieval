@@ -1,0 +1,289 @@
+{
+  "run_at": "2026-11-28T10:08:12+0800",
+  "port_main": 8765,
+  "port_degraded": 8766,
+  "warmup": {
+    "rounds": 3,
+    "unique_queries": 7,
+    "requests": 21,
+    "ok": true
+  },
+  "warmup_records": [
+    {
+      "round": 1,
+      "query": "多引用",
+      "http_status": 200,
+      "results": 10,
+      "client_ms": 80.156,
+      "error": null
+    },
+    {
+      "round": 1,
+      "query": "gold doc miss 但答对",
+      "http_status": 200,
+      "results": 10,
+      "client_ms": 252.575,
+      "error": null
+    },
+    {
+      "round": 1,
+      "query": "2021 截止 + 过期 badge",
+      "http_status": 200,
+      "results": 10,
+      "client_ms": 170.786,
+      "error": null
+    },
+    {
+      "round": 1,
+      "query": "历史学年同年份",
+      "http_status": 200,
+      "results": 10,
+      "client_ms": 177.499,
+      "error": null
+    },
+    {
+      "round": 1,
+      "query": "time_sensitive",
+      "http_status": 200,
+      "results": 10,
+      "client_ms": 190.783,
+      "error": null
+    },
+    {
+      "round": 1,
+      "query": "corpus_gap",
+      "http_status": 200,
+      "results": 10,
+      "client_ms": 47.168,
+      "error": null
+    },
+    {
+      "round": 1,
+      "query": "已知排序失败 over-refusal",
+      "http_status": 200,
+      "results": 10,
+      "client_ms": 94.648,
+      "error": null
+    },
+    {
+      "round": 2,
+      "query": "多引用",
+      "http_status": 200,
+      "results": 10,
+      "client_ms": 34.088,
+      "error": null
+    },
+    {
+      "round": 2,
+      "query": "gold doc miss 但答对",
+      "http_status": 200,
+      "results": 10,
+      "client_ms": 149.351,
+      "error": null
+    },
+    {
+      "round": 2,
+      "query": "2021 截止 + 过期 badge",
+      "http_status": 200,
+      "results": 10,
+      "client_ms": 93.12,
+      "error": null
+    },
+    {
+      "round": 2,
+      "query": "历史学年同年份",
+      "http_status": 200,
+      "results": 10,
+      "client_ms": 107.788,
+      "error": null
+    },
+    {
+      "round": 2,
+      "query": "time_sensitive",
+      "http_status": 200,
+      "results": 10,
+      "client_ms": 7.103,
+      "error": null
+    },
+    {
+      "round": 2,
+      "query": "corpus_gap",
+      "http_status": 200,
+      "results": 10,
+      "client_ms": 5.451,
+      "error": null
+    },
+    {
+      "round": 2,
+      "query": "已知排序失败 over-refusal",
+      "http_status": 200,
+      "results": 10,
+      "client_ms": 52.761,
+      "error": null
+    },
+    {
+      "round": 3,
+      "query": "多引用",
+      "http_status": 200,
+      "results": 10,
+      "client_ms": 30.09,
+      "error": null
+    },
+    {
+      "round": 3,
+      "query": "gold doc miss 但答对",
+      "http_status": 200,
+      "results": 10,
+      "client_ms": 134.404,
+      "error": null
+    },
+    {
+      "round": 3,
+      "query": "2021 截止 + 过期 badge",
+      "http_status": 200,
+      "results": 10,
+      "client_ms": 103.741,
+      "error": null
+    },
+    {
+      "round": 3,
+      "query": "历史学年同年份",
+      "http_status": 200,
+      "results": 10,
+      "client_ms": 93.585,
+      "error": null
+    },
+    {
+      "round": 3,
+      "query": "time_sensitive",
+      "http_status": 200,
+      "results": 10,
+      "client_ms": 6.625,
+      "error": null
+    },
+    {
+      "round": 3,
+      "query": "corpus_gap",
+      "http_status": 200,
+      "results": 10,
+      "client_ms": 4.714,
+      "error": null
+    },
+    {
+      "round": 3,
+      "query": "已知排序失败 over-refusal",
+      "http_status": 200,
+      "results": 10,
+      "client_ms": 48.889,
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "index": 1,
+      "qid": "dev-001",
+      "port": 8765,
+      "status": "answered",
+      "reason": null,
+      "citations": 5,
+      "first_pub_date": null,
+      "took_ms": 6250.001,
+      "expected_match": true,
+      "terminal": true
+    },
+    {
+      "index": 2,
+      "qid": "dev-018",
+      "port": 8765,
+      "status": "answered",
+      "reason": null,
+      "citations": 5,
+      "first_pub_date": null,
+      "took_ms": 15020.16,
+      "expected_match": true,
+      "terminal": true
+    },
+    {
+      "index": 3,
+      "qid": "test-007",
+      "port": 8765,
+      "status": "answered",
+      "reason": null,
+      "citations": 5,
+      "first_pub_date": "2021-09-06",
+      "took_ms": 4422.117,
+      "expected_match": true,
+      "terminal": true
+    },
+    {
+      "index": 4,
+      "qid": "test-010",
+      "port": 8765,
+      "status": "answered",
+      "reason": null,
+      "citations": 5,
+      "first_pub_date": "2013-06-05",
+      "took_ms": 30548.212,
+      "expected_match": true,
+      "terminal": true
+    },
+    {
+      "index": 5,
+      "qid": "dev-019",
+      "port": 8765,
+      "status": "refused",
+      "reason": "generator_insufficient",
+      "citations": 5,
+      "first_pub_date": null,
+      "took_ms": 958.646,
+      "expected_match": true,
+      "terminal": true
+    },
+    {
+      "index": 6,
+      "qid": "dev-024",
+      "port": 8765,
+      "status": "refused",
+      "reason": "generator_insufficient",
+      "citations": 5,
+      "first_pub_date": "2025-04-17",
+      "took_ms": 1246.575,
+      "expected_match": true,
+      "terminal": true
+    },
+    {
+      "index": 7,
+      "qid": "dev-004",
+      "port": 8765,
+      "status": "refused",
+      "reason": "generator_insufficient",
+      "citations": 5,
+      "first_pub_date": "2026-03-18",
+      "took_ms": 1393.858,
+      "expected_match": true,
+      "terminal": true
+    },
+    {
+      "index": 8,
+      "qid": "dev-001",
+      "port": 8766,
+      "status": "degraded",
+      "reason": "model_unavailable",
+      "citations": 5,
+      "first_pub_date": null,
+      "took_ms": 257.213,
+      "expected_match": true,
+      "terminal": true
+    }
+  ],
+  "ran": 8,
+  "all_terminal": true,
+  "all_expected": true,
+  "status_differences": [],
+  "g2_path": "rag/g2/demo_run.json",
+  "verdict": "PASS",
+  "explanation_policy": "status differences must be explained in demo_final.md; latency deltas are recorded only",
+  "server_sha256": "3d436cd1626ff11f85d01e0dca366a913ac7c7bb81ba330812d64429c2f76154",
+  "server_version": "h41-20261128",
+  "phase": "H43"
+}

@@ -1,0 +1,15 @@
+{
+  "pass": true,
+  "status_text": "查询无有效词项，请换一种问法",
+  "status_class": "status warn",
+  "answer_heading": "无法处理查询",
+  "answer_panel_hidden": false,
+  "answer_text": [
+    "查询无有效词项，请换一种问法"
+  ],
+  "result_cards": 0,
+  "fetches": [
+    "/ask?q=!!!"
+  ],
+  "degraded_triggered": false
+}

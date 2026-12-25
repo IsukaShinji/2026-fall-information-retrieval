@@ -1,0 +1,62 @@
+{
+    "target":  "http://127.0.0.1:8765/?mode=ask\u0026q=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E5%A4%A7%E5%AD%A6%E8%89%BA%E6%9C%AF%E5%AD%A6%E9%99%A2%E4%B8%9C%E6%96%B9%E5%A5%B3%E5%AD%90%E5%AD%A6%E5%A0%82%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0%E5%AF%B9%E7%94%B3%E8%AF%B7%E8%80%85%E6%9C%89%E5%93%AA%E4%BA%9B%E6%9D%A1%E4%BB%B6%E8%A6%81%E6%B1%82%EF%BC%9F",
+    "search_layout":  {
+                          "innerWidth":  375,
+                          "scrollWidth":  375,
+                          "bodyScrollWidth":  375,
+                          "wrapWidth":  353,
+                          "cardWidth":  353,
+                          "modeRight":  364,
+                          "modeVisible":  true,
+                          "resources":  [
+
+                                        ]
+                      },
+    "interaction_checks":  {
+                               "askState":  {
+                                                "selected":  "true",
+                                                "title":  "让每个结论都能回到原文"
+                                            },
+                               "searchState":  {
+                                                   "selected":  "true",
+                                                   "title":  "先找到网页，再核对原文"
+                                               },
+                               "emptyState":  {
+                                                  "status":  "请输入问题或关键词。",
+                                                  "resultsHidden":  true
+                                              }
+                           },
+    "answer_state":  {
+                         "status":  "已回答 · 5 条证据 · 引用支持率 100%",
+                         "answerHidden":  false,
+                         "heading":  "答案"
+                     },
+    "chip_before":  {
+                        "scrollY":  0,
+                        "chips":  3
+                    },
+    "chip_event":  {
+                       "clicked":  true,
+                       "cite":  "1",
+                       "target":  true,
+                       "before":  0
+                   },
+    "chip_after":  {
+                       "scrollY":  237,
+                       "flash":  true,
+                       "sourceTop":  406.109375,
+                       "modeVisible":  true
+                   },
+    "chip5_event":  {
+                        "clicked":  true,
+                        "cite":  "5",
+                        "target":  true,
+                        "before":  237
+                    },
+    "chip5_after":  {
+                        "scrollY":  1687,
+                        "flash":  true,
+                        "sourceTop":  643.390625
+                    },
+    "screenshot":  "E:\\大学学习\\大三\\大三第一学期\\智能信息检索导论\\rag\\f0\\screenshots\\f0_mobile_375.png"
+}

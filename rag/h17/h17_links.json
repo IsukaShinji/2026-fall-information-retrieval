@@ -1,0 +1,129 @@
+{
+  "generated_at_utc": "2026-11-25T15:18:32.876609+00:00",
+  "policy": {
+    "method": "HEAD",
+    "timeout_s": 2,
+    "allow_redirects": true,
+    "verify_tls": true,
+    "cache_ttl_s": 600,
+    "cache_max": 2000,
+    "implementation": "urllib.request (requests not installed in search3_venv)"
+  },
+  "cases": [
+    {
+      "qid": "dev-001",
+      "n": 1,
+      "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+      "url": "http://art.ruc.edu.cn/info/1020/1190.htm",
+      "probe": {
+        "result": "http_404",
+        "online": false
+      },
+      "page_http": 302,
+      "location": "/archive?sha1=01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+      "branch": "archive",
+      "archive": {
+        "http": 200,
+        "bytes": 4831,
+        "has_note": true,
+        "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+        "visible_paragraphs": 4
+      }
+    },
+    {
+      "qid": "dev-001",
+      "n": 2,
+      "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+      "url": "http://art.ruc.edu.cn/info/1020/1190.htm",
+      "probe": {
+        "result": "http_404",
+        "online": false
+      },
+      "page_http": 302,
+      "location": "/archive?sha1=01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+      "branch": "archive",
+      "archive": {
+        "http": 200,
+        "bytes": 4831,
+        "has_note": true,
+        "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+        "visible_paragraphs": 4
+      }
+    },
+    {
+      "qid": "dev-001",
+      "n": 3,
+      "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+      "url": "https://www1.ruc.edu.cn/news/campus/department/16467.html",
+      "probe": {
+        "result": "ssl_certificate_verify_failed",
+        "online": false,
+        "detail": "certificate has expired"
+      },
+      "page_http": 302,
+      "location": "/archive?sha1=387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+      "branch": "archive",
+      "archive": {
+        "http": 200,
+        "bytes": 13240,
+        "has_note": true,
+        "title": "中国人民大学徐悲鸿艺术学院开办首届“优雅女子学堂”",
+        "visible_paragraphs": 14
+      }
+    },
+    {
+      "qid": "dev-001",
+      "n": 4,
+      "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+      "url": "https://www1.ruc.edu.cn/news/campus/department/16467.html",
+      "probe": {
+        "result": "ssl_certificate_verify_failed",
+        "online": false,
+        "detail": "certificate has expired"
+      },
+      "page_http": 302,
+      "location": "/archive?sha1=387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+      "branch": "archive",
+      "archive": {
+        "http": 200,
+        "bytes": 13240,
+        "has_note": true,
+        "title": "中国人民大学徐悲鸿艺术学院开办首届“优雅女子学堂”",
+        "visible_paragraphs": 14
+      }
+    },
+    {
+      "qid": "dev-001",
+      "n": 5,
+      "sha1": "e2501a34072a017b4e7889afa1e9b30d5843d229",
+      "url": "https://cmst.ruc.edu.cn/publish/jcr/zw/xwgg/tzgg/fc8c7751c879458abfed77eb22541592.htm",
+      "probe": {
+        "result": "http_200",
+        "online": true
+      },
+      "page_http": 302,
+      "location": "https://cmst.ruc.edu.cn/publish/jcr/zw/xwgg/tzgg/fc8c7751c879458abfed77eb22541592.htm",
+      "branch": "online",
+      "archive": {
+        "http": 200,
+        "bytes": 13799,
+        "has_note": true,
+        "title": "通知公告 _中国人民大学新闻学院",
+        "visible_paragraphs": 12
+      }
+    }
+  ],
+  "summary": {
+    "total": 5,
+    "online": 1,
+    "archive": 4
+  },
+  "regression": {
+    "search_dev001_top10_matches_f0": true,
+    "ask_dev001_status": "answered",
+    "ask_dev001_citations": 5,
+    "ask_dev001_answer_chars": 82,
+    "ask_dev001_claims": 3,
+    "ask_dev001_first_url": "http://art.ruc.edu.cn/info/1020/1190.htm"
+  }
+}

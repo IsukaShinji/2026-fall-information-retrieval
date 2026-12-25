@@ -1,0 +1,514 @@
+{
+  "query": "东方女子学堂招生简章",
+  "phrase": "女子学堂招生简章",
+  "factors": {
+    "title": 1.6,
+    "body": 1.1,
+    "none": 0.85
+  },
+  "search_changed": true,
+  "search_meta": {
+    "phrase": "女子学堂招生简章",
+    "docs": 50,
+    "content_docs": 44,
+    "title_hits": 1,
+    "body_hits": 0,
+    "none_hits": 43,
+    "boosted": 1,
+    "downweighted": 43,
+    "changed": true,
+    "candidates": 6
+  },
+  "ask_changed": true,
+  "ask_meta": {
+    "phrase": "女子学堂招生简章",
+    "docs": 50,
+    "content_docs": 44,
+    "title_hits": 1,
+    "body_hits": 0,
+    "none_hits": 43,
+    "boosted": 1,
+    "downweighted": 43,
+    "changed": true,
+    "candidates": 6,
+    "reordered": false
+  },
+  "search_before_top10": [
+    {
+      "rank": 1,
+      "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+      "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+      "score": 34.794736,
+      "page_class": "content_page"
+    },
+    {
+      "rank": 2,
+      "sha1": "6c1ea652003cfa94573d0f05a63b3d21e146d06e",
+      "title": "政坛轶闻 _中国人民大学清史研究所",
+      "score": 24.115819,
+      "page_class": "content_page"
+    },
+    {
+      "rank": 3,
+      "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+      "title": "中国人民大学徐悲鸿艺术学院开办首届“优雅女子学堂”",
+      "score": 21.180213,
+      "page_class": "content_page"
+    },
+    {
+      "rank": 4,
+      "sha1": "82cce96cde65e04f450ded86929035bb39448310",
+      "title": "中国人民大学优雅女子学堂举行2008春季开学典礼",
+      "score": 20.413714,
+      "page_class": "content_page"
+    },
+    {
+      "rank": 5,
+      "sha1": "b003ccf4a18a7ccdd1a5adfe0f17e0406391a637",
+      "title": "思想_前沿新论 _中国人民大学清史研究所",
+      "score": 20.023097,
+      "page_class": "content_page"
+    },
+    {
+      "rank": 6,
+      "sha1": "510672534113ea96b5a08651f1a65fb4bb0efc54",
+      "title": "我院和西安曲江旅游文化集团共建曲江尔雅女子游学院举行揭牌仪式和开学典礼-中国人民大学艺术学院",
+      "score": 19.572833,
+      "page_class": "content_page"
+    },
+    {
+      "rank": 7,
+      "sha1": "91f77402c04248386440f3ef5002fda226c21d47",
+      "title": "文本阅读与研讨 _中国人民大学清史研究所",
+      "score": 19.128172,
+      "page_class": "content_page"
+    },
+    {
+      "rank": 8,
+      "sha1": "2aa95b78cbf9687a535aa727a96aff8168ed563f",
+      "title": "年度热点2 _中国人民大学清史研究所",
+      "score": 18.598035,
+      "page_class": "content_page"
+    },
+    {
+      "rank": 9,
+      "sha1": "0e970d8394704f74ef2bf03770a47eab5eeb8c35",
+      "title": "性别与妇女 _中国人民大学清史研究所",
+      "score": 18.597591,
+      "page_class": "content_page"
+    },
+    {
+      "rank": 10,
+      "sha1": "4343c85e5336cbd8a7ef39201213db48d8200a72",
+      "title": "思想_前沿新论 _中国人民大学清史研究所",
+      "score": 18.207287,
+      "page_class": "content_page"
+    }
+  ],
+  "search_after_top10": [
+    {
+      "rank": 1,
+      "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+      "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+      "score": 55.671578,
+      "page_class": "content_page"
+    },
+    {
+      "rank": 2,
+      "sha1": "6c1ea652003cfa94573d0f05a63b3d21e146d06e",
+      "title": "政坛轶闻 _中国人民大学清史研究所",
+      "score": 20.498446,
+      "page_class": "content_page"
+    },
+    {
+      "rank": 3,
+      "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+      "title": "中国人民大学徐悲鸿艺术学院开办首届“优雅女子学堂”",
+      "score": 18.003181,
+      "page_class": "content_page"
+    },
+    {
+      "rank": 4,
+      "sha1": "82cce96cde65e04f450ded86929035bb39448310",
+      "title": "中国人民大学优雅女子学堂举行2008春季开学典礼",
+      "score": 17.351657,
+      "page_class": "content_page"
+    },
+    {
+      "rank": 5,
+      "sha1": "b003ccf4a18a7ccdd1a5adfe0f17e0406391a637",
+      "title": "思想_前沿新论 _中国人民大学清史研究所",
+      "score": 17.019633,
+      "page_class": "content_page"
+    },
+    {
+      "rank": 6,
+      "sha1": "f84e957ce67830d973acf1eeadf1810e833cf061",
+      "title": "日语系_中国人民大学外国语学院",
+      "score": 16.783825,
+      "page_class": "list_page"
+    },
+    {
+      "rank": 7,
+      "sha1": "510672534113ea96b5a08651f1a65fb4bb0efc54",
+      "title": "我院和西安曲江旅游文化集团共建曲江尔雅女子游学院举行揭牌仪式和开学典礼-中国人民大学艺术学院",
+      "score": 16.636908,
+      "page_class": "content_page"
+    },
+    {
+      "rank": 8,
+      "sha1": "91f77402c04248386440f3ef5002fda226c21d47",
+      "title": "文本阅读与研讨 _中国人民大学清史研究所",
+      "score": 16.258946,
+      "page_class": "content_page"
+    },
+    {
+      "rank": 9,
+      "sha1": "2aa95b78cbf9687a535aa727a96aff8168ed563f",
+      "title": "年度热点2 _中国人民大学清史研究所",
+      "score": 15.808329,
+      "page_class": "content_page"
+    },
+    {
+      "rank": 10,
+      "sha1": "0e970d8394704f74ef2bf03770a47eab5eeb8c35",
+      "title": "性别与妇女 _中国人民大学清史研究所",
+      "score": 15.807952,
+      "page_class": "content_page"
+    }
+  ],
+  "ask_before": [
+    {
+      "n": 1,
+      "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+      "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+      "para_id": 40915
+    },
+    {
+      "n": 2,
+      "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+      "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+      "para_id": 40917
+    },
+    {
+      "n": 3,
+      "sha1": "6c1ea652003cfa94573d0f05a63b3d21e146d06e",
+      "title": "政坛轶闻 _中国人民大学清史研究所",
+      "para_id": 528764
+    },
+    {
+      "n": 4,
+      "sha1": "6c1ea652003cfa94573d0f05a63b3d21e146d06e",
+      "title": "政坛轶闻 _中国人民大学清史研究所",
+      "para_id": 528763
+    },
+    {
+      "n": 5,
+      "sha1": "b003ccf4a18a7ccdd1a5adfe0f17e0406391a637",
+      "title": "思想_前沿新论 _中国人民大学清史研究所",
+      "para_id": 491758
+    }
+  ],
+  "ask_after": [
+    {
+      "n": 1,
+      "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+      "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+      "para_id": 40915
+    },
+    {
+      "n": 2,
+      "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+      "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+      "para_id": 40917
+    },
+    {
+      "n": 3,
+      "sha1": "6c1ea652003cfa94573d0f05a63b3d21e146d06e",
+      "title": "政坛轶闻 _中国人民大学清史研究所",
+      "para_id": 528764
+    },
+    {
+      "n": 4,
+      "sha1": "6c1ea652003cfa94573d0f05a63b3d21e146d06e",
+      "title": "政坛轶闻 _中国人民大学清史研究所",
+      "para_id": 528763
+    },
+    {
+      "n": 5,
+      "sha1": "b003ccf4a18a7ccdd1a5adfe0f17e0406391a637",
+      "title": "思想_前沿新论 _中国人民大学清史研究所",
+      "para_id": 491758
+    }
+  ],
+  "focus": [
+    {
+      "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+      "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+      "page_class": "content_page",
+      "before_rank": 1,
+      "after_rank": 1,
+      "before_score": 34.794736,
+      "after_score": 55.671578,
+      "score_ratio": 1.6
+    },
+    {
+      "sha1": "6c1ea652003cfa94573d0f05a63b3d21e146d06e",
+      "title": "政坛轶闻 _中国人民大学清史研究所",
+      "page_class": "content_page",
+      "before_rank": 2,
+      "after_rank": 2,
+      "before_score": 24.115819,
+      "after_score": 20.498446,
+      "score_ratio": 0.85
+    },
+    {
+      "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+      "title": "中国人民大学徐悲鸿艺术学院开办首届“优雅女子学堂”",
+      "page_class": "content_page",
+      "before_rank": 3,
+      "after_rank": 3,
+      "before_score": 21.180213,
+      "after_score": 18.003181,
+      "score_ratio": 0.85
+    },
+    {
+      "sha1": "82cce96cde65e04f450ded86929035bb39448310",
+      "title": "中国人民大学优雅女子学堂举行2008春季开学典礼",
+      "page_class": "content_page",
+      "before_rank": 4,
+      "after_rank": 4,
+      "before_score": 20.413714,
+      "after_score": 17.351657,
+      "score_ratio": 0.85
+    },
+    {
+      "sha1": "b003ccf4a18a7ccdd1a5adfe0f17e0406391a637",
+      "title": "思想_前沿新论 _中国人民大学清史研究所",
+      "page_class": "content_page",
+      "before_rank": 5,
+      "after_rank": 5,
+      "before_score": 20.023097,
+      "after_score": 17.019633,
+      "score_ratio": 0.85
+    },
+    {
+      "sha1": "91f77402c04248386440f3ef5002fda226c21d47",
+      "title": "文本阅读与研讨 _中国人民大学清史研究所",
+      "page_class": "content_page",
+      "before_rank": 7,
+      "after_rank": 8,
+      "before_score": 19.128172,
+      "after_score": 16.258946,
+      "score_ratio": 0.85
+    },
+    {
+      "sha1": "2aa95b78cbf9687a535aa727a96aff8168ed563f",
+      "title": "年度热点2 _中国人民大学清史研究所",
+      "page_class": "content_page",
+      "before_rank": 8,
+      "after_rank": 9,
+      "before_score": 18.598035,
+      "after_score": 15.808329,
+      "score_ratio": 0.85
+    },
+    {
+      "sha1": "0e970d8394704f74ef2bf03770a47eab5eeb8c35",
+      "title": "性别与妇女 _中国人民大学清史研究所",
+      "page_class": "content_page",
+      "before_rank": 9,
+      "after_rank": 10,
+      "before_score": 18.597591,
+      "after_score": 15.807952,
+      "score_ratio": 0.85
+    },
+    {
+      "sha1": "4343c85e5336cbd8a7ef39201213db48d8200a72",
+      "title": "思想_前沿新论 _中国人民大学清史研究所",
+      "page_class": "content_page",
+      "before_rank": 10,
+      "after_rank": 11,
+      "before_score": 18.207287,
+      "after_score": 15.476194,
+      "score_ratio": 0.85
+    },
+    {
+      "sha1": "2d6316ef7a45c77e3b40950cfde7b72e88e315d5",
+      "title": "清史研究",
+      "page_class": "list_page",
+      "before_rank": 30,
+      "after_rank": 12,
+      "before_score": 15.155109,
+      "after_score": 15.155109,
+      "score_ratio": 1.0
+    },
+    {
+      "sha1": "648fac1fd3d25d0a97a4bbe8a5efef4115d1dfbb",
+      "title": "精英观念与大众文化 _中国人民大学清史研究所",
+      "page_class": "content_page",
+      "before_rank": 11,
+      "after_rank": 13,
+      "before_score": 17.651147,
+      "after_score": 15.003475,
+      "score_ratio": 0.85
+    },
+    {
+      "sha1": "419e9743d0755d424541f6e6fe759bd81ac0ff07",
+      "title": "精英观念与大众文化 _中国人民大学清史研究所",
+      "page_class": "content_page",
+      "before_rank": 12,
+      "after_rank": 14,
+      "before_score": 17.651147,
+      "after_score": 15.003475,
+      "score_ratio": 0.85
+    },
+    {
+      "sha1": "d2f74d3030963d83bda0b6128f52fb052a24b1db",
+      "title": "文化 _中国人民大学清史研究所",
+      "page_class": "content_page",
+      "before_rank": 15,
+      "after_rank": 20,
+      "before_score": 17.02403,
+      "after_score": 14.470425,
+      "score_ratio": 0.85
+    },
+    {
+      "sha1": "a5ea81446bb8575f10f59aa8aa603302fa6f0d93",
+      "title": "精英观念与大众文化 _中国人民大学清史研究所",
+      "page_class": "content_page",
+      "before_rank": 16,
+      "after_rank": 21,
+      "before_score": 17.00746,
+      "after_score": 14.456341,
+      "score_ratio": 0.85
+    },
+    {
+      "sha1": "3e459caed27feebb6fb8f95c1ff6fe679689233e",
+      "title": "思想_前沿新论 _中国人民大学清史研究所",
+      "page_class": "content_page",
+      "before_rank": 18,
+      "after_rank": 22,
+      "before_score": 16.776029,
+      "after_score": 14.259624,
+      "score_ratio": 0.85
+    },
+    {
+      "sha1": "0adc21813d4b3cb4b3bc668463f95a39c5c6fda9",
+      "title": "精英观念与大众文化 _中国人民大学清史研究所",
+      "page_class": "content_page",
+      "before_rank": 20,
+      "after_rank": 25,
+      "before_score": 16.239525,
+      "after_score": 13.803596,
+      "score_ratio": 0.85
+    },
+    {
+      "sha1": "510c487f16534dd900b0ea2ee7ecc8835e8a2e1c",
+      "title": "精英观念与大众文化 _中国人民大学清史研究所",
+      "page_class": "content_page",
+      "before_rank": 21,
+      "after_rank": 26,
+      "before_score": 16.239525,
+      "after_score": 13.803596,
+      "score_ratio": 0.85
+    },
+    {
+      "sha1": "518de854d54f5683abd1f44f1bc093875e6806b7",
+      "title": "社会人口 _中国人民大学清史研究所",
+      "page_class": "content_page",
+      "before_rank": 22,
+      "after_rank": 27,
+      "before_score": 15.752267,
+      "after_score": 13.389427,
+      "score_ratio": 0.85
+    },
+    {
+      "sha1": "abe210c7879aa5221c7c91889923979576a5aedd",
+      "title": "学人聚焦2 _中国人民大学清史研究所",
+      "page_class": "content_page",
+      "before_rank": 23,
+      "after_rank": 28,
+      "before_score": 15.748591,
+      "after_score": 13.386302,
+      "score_ratio": 0.85
+    },
+    {
+      "sha1": "e60986571722a6cbc4ccc71e09f2fc048c159c28",
+      "title": "学院新闻_中国人民大学社会学院",
+      "page_class": "content_page",
+      "before_rank": 25,
+      "after_rank": 30,
+      "before_score": 15.449202,
+      "after_score": 13.131822,
+      "score_ratio": 0.85
+    },
+    {
+      "sha1": "0db7d6ae9a5e7e656f2ca12930df1dbdfad05dbc",
+      "title": "学院新闻_中国人民大学社会学院",
+      "page_class": "content_page",
+      "before_rank": 26,
+      "after_rank": 31,
+      "before_score": 15.315057,
+      "after_score": 13.017798,
+      "score_ratio": 0.85
+    },
+    {
+      "sha1": "e3783c615a1a0d7034d8ed355d1f3a9605df2a11",
+      "title": "思想_前沿新论 _中国人民大学清史研究所",
+      "page_class": "content_page",
+      "before_rank": 27,
+      "after_rank": 32,
+      "before_score": 15.274254,
+      "after_score": 12.983116,
+      "score_ratio": 0.85
+    },
+    {
+      "sha1": "fe24e0e6e274b7cd65e0bdfbb5c4b40d02ddb688",
+      "title": "精英观念与大众文化 _中国人民大学清史研究所",
+      "page_class": "content_page",
+      "before_rank": 28,
+      "after_rank": 33,
+      "before_score": 15.238412,
+      "after_score": 12.95265,
+      "score_ratio": 0.85
+    },
+    {
+      "sha1": "950f96c13a806d3f7781220725f2ea4585c8e425",
+      "title": "学院新闻_中国人民大学社会学院",
+      "page_class": "content_page",
+      "before_rank": 29,
+      "after_rank": 34,
+      "before_score": 15.236335,
+      "after_score": 12.950884,
+      "score_ratio": 0.85
+    },
+    {
+      "sha1": "06a66457ce3b91ae20456aeb2f6dfcb9aaae39e7",
+      "title": "思想_新书评介 _中国人民大学清史研究所",
+      "page_class": "content_page",
+      "before_rank": 34,
+      "after_rank": 38,
+      "before_score": 14.808237,
+      "after_score": 12.587002,
+      "score_ratio": 0.85
+    },
+    {
+      "sha1": "aa431a4bb989d2ac0a9257aedd1ec759dd23a50d",
+      "title": "中国人民大学清史研究所",
+      "page_class": "content_page",
+      "before_rank": 50,
+      "after_rank": 50,
+      "before_score": 14.052731,
+      "after_score": 11.944821,
+      "score_ratio": 0.85
+    }
+  ],
+  "assessment": {
+    "target_rank_before": 1,
+    "target_rank_after": 1,
+    "top5_unchanged": true,
+    "bad_docs_score_down_15pct": true,
+    "list_pages_unchanged": true,
+    "note": "标题短语命中目标文档 ×1.6；其余 content_page ×0.85。未命中文档同乘 0.85，相对次序不变，故 top-5 组成不变；清史/徐悲鸿/新闻学院分数下降 15%。"
+  }
+}

@@ -1,0 +1,389 @@
+{
+  "denominators": {
+    "dev_answerable": 18,
+    "dev_refusal": 6,
+    "answered": 16,
+    "refused": 8,
+    "degraded": 0
+  },
+  "end_to_end": {
+    "answer_rate": 0.8889,
+    "over_refusal": 2,
+    "over_refusal_rate": 0.1111,
+    "refusal_accuracy": 6,
+    "refusal_accuracy_rate": 1.0,
+    "under_refusal": 0,
+    "under_refusal_rate": 0.0,
+    "degraded": 0,
+    "degraded_initial": 0
+  },
+  "citation": {
+    "answered_answers": 16,
+    "pair_count": 53,
+    "support_count": 53,
+    "micro_support_rate": 1.0,
+    "macro_support_rate": 1.0
+  },
+  "answer_shape": {
+    "claim_density": 3.0,
+    "claim_density_definition": "mean claims per answered answer",
+    "claims_per_100_chars": 2.099,
+    "answer_chars": {
+      "mean": 142.938,
+      "p50": 110.5,
+      "max": 430,
+      "n": 16
+    }
+  },
+  "timings_ms": {
+    "all": {
+      "generation": {
+        "mean": 2543.311,
+        "p50": 1772.604,
+        "max": 9386.848,
+        "n": 24
+      },
+      "judge": {
+        "mean": 3124.4,
+        "p50": 2999.495,
+        "max": 10938.682,
+        "n": 24
+      },
+      "total": {
+        "mean": 6538.53,
+        "p50": 6521.685,
+        "max": 16574.899,
+        "n": 24
+      }
+    },
+    "answered": {
+      "generation": {
+        "mean": 3237.351,
+        "p50": 2412.595,
+        "max": 9386.848,
+        "n": 16
+      },
+      "judge": {
+        "mean": 4686.6,
+        "p50": 4193.807,
+        "max": 10938.682,
+        "n": 16
+      },
+      "total": {
+        "mean": 8875.969,
+        "p50": 7920.902,
+        "max": 16574.899,
+        "n": 16
+      }
+    }
+  },
+  "coverage": {
+    "term": {
+      "all18": {
+        "covered": 32,
+        "denominator": 54,
+        "total_points": 54,
+        "coverage_unavailable_points": 0,
+        "rate": 0.5926,
+        "queries_any": 16,
+        "queries_all": 4,
+        "n_queries": 18
+      },
+      "answered": {
+        "covered": 32,
+        "denominator": 48,
+        "total_points": 48,
+        "coverage_unavailable_points": 0,
+        "rate": 0.6667,
+        "queries_any": 16,
+        "queries_all": 4,
+        "n_queries": 16
+      }
+    },
+    "judge": {
+      "all18": {
+        "covered": 22,
+        "denominator": 54,
+        "total_points": 54,
+        "coverage_unavailable_points": 0,
+        "rate": 0.4074,
+        "queries_any": 14,
+        "queries_all": 2,
+        "n_queries": 18
+      },
+      "answered": {
+        "covered": 22,
+        "denominator": 48,
+        "total_points": 48,
+        "coverage_unavailable_points": 0,
+        "rate": 0.4583,
+        "queries_any": 14,
+        "queries_all": 2,
+        "n_queries": 16
+      }
+    },
+    "e1a_paragraph_ceiling": {
+      "hits": 39,
+      "total": 54,
+      "rate": 0.7222
+    },
+    "exceeds_paragraph_ceiling": false,
+    "external_knowledge_triggered": false,
+    "external_knowledge_flag": null,
+    "external_knowledge_rule": "only flag if the E1b term or judge all-18 coverage exceeds the E1a paragraph ceiling; per-point beyond-gold diagnostics are not by themselves external knowledge",
+    "beyond_e1a_gold_top5_candidates": [
+      {
+        "qid": "dev-011",
+        "point_index": 1,
+        "keywords": [
+          "重修",
+          "补修",
+          "数学"
+        ],
+        "term_covered": true,
+        "judge_covered": false,
+        "e1a_top5_covered": false
+      },
+      {
+        "qid": "dev-011",
+        "point_index": 2,
+        "keywords": [
+          "重修",
+          "补修",
+          "数学"
+        ],
+        "term_covered": true,
+        "judge_covered": false,
+        "e1a_top5_covered": false
+      },
+      {
+        "qid": "dev-011",
+        "point_index": 3,
+        "keywords": [
+          "注意",
+          "阶段",
+          "新生"
+        ],
+        "term_covered": true,
+        "judge_covered": false,
+        "e1a_top5_covered": false
+      },
+      {
+        "qid": "dev-017",
+        "point_index": 3,
+        "keywords": [
+          "参加",
+          "活动",
+          "会员"
+        ],
+        "term_covered": true,
+        "judge_covered": false,
+        "e1a_top5_covered": false
+      },
+      {
+        "qid": "dev-018",
+        "point_index": 2,
+        "keywords": [
+          "考试",
+          "学位",
+          "授予"
+        ],
+        "term_covered": true,
+        "judge_covered": false,
+        "e1a_top5_covered": false
+      },
+      {
+        "qid": "dev-018",
+        "point_index": 3,
+        "keywords": [
+          "国家",
+          "组织",
+          "水平"
+        ],
+        "term_covered": true,
+        "judge_covered": true,
+        "e1a_top5_covered": false
+      }
+    ]
+  },
+  "judge_independence": {
+    "model": "deepseek-v4-pro",
+    "level": "same_provider",
+    "self_judge": false,
+    "weighted": "same_provider: report but downweight; main conclusion awaits E2 human kappa or cross-provider review"
+  },
+  "failures": {
+    "dev-001": {
+      "status": "answered",
+      "failure": null,
+      "detail": null
+    },
+    "dev-002": {
+      "status": "answered",
+      "failure": null,
+      "detail": null
+    },
+    "dev-003": {
+      "status": "answered",
+      "failure": null,
+      "detail": null
+    },
+    "dev-004": {
+      "status": "refused",
+      "failure": "over_refusal",
+      "detail": "generator_insufficient"
+    },
+    "dev-005": {
+      "status": "answered",
+      "failure": null,
+      "detail": null
+    },
+    "dev-006": {
+      "status": "answered",
+      "failure": null,
+      "detail": null
+    },
+    "dev-007": {
+      "status": "answered",
+      "failure": null,
+      "detail": null
+    },
+    "dev-008": {
+      "status": "answered",
+      "failure": null,
+      "detail": null
+    },
+    "dev-009": {
+      "status": "answered",
+      "failure": null,
+      "detail": null
+    },
+    "dev-010": {
+      "status": "answered",
+      "failure": null,
+      "detail": null
+    },
+    "dev-011": {
+      "status": "answered",
+      "failure": null,
+      "detail": null
+    },
+    "dev-012": {
+      "status": "answered",
+      "failure": null,
+      "detail": null
+    },
+    "dev-013": {
+      "status": "refused",
+      "failure": "over_refusal",
+      "detail": "generator_insufficient"
+    },
+    "dev-014": {
+      "status": "answered",
+      "failure": null,
+      "detail": null
+    },
+    "dev-015": {
+      "status": "answered",
+      "failure": null,
+      "detail": null
+    },
+    "dev-016": {
+      "status": "answered",
+      "failure": null,
+      "detail": null
+    },
+    "dev-017": {
+      "status": "answered",
+      "failure": null,
+      "detail": null
+    },
+    "dev-018": {
+      "status": "answered",
+      "failure": null,
+      "detail": null
+    },
+    "dev-019": {
+      "status": "refused",
+      "failure": null,
+      "detail": null
+    },
+    "dev-020": {
+      "status": "refused",
+      "failure": null,
+      "detail": null
+    },
+    "dev-021": {
+      "status": "refused",
+      "failure": null,
+      "detail": null
+    },
+    "dev-022": {
+      "status": "refused",
+      "failure": null,
+      "detail": null
+    },
+    "dev-023": {
+      "status": "refused",
+      "failure": null,
+      "detail": null
+    },
+    "dev-024": {
+      "status": "refused",
+      "failure": null,
+      "detail": null
+    }
+  },
+  "failure_counts": {
+    "over_refusal": 2
+  },
+  "diagnostics": {
+    "gold_doc_miss_answered": [
+      "dev-018"
+    ],
+    "gold_doc_miss_refused": [],
+    "answered_with_zero_term_coverage": []
+  },
+  "expected_judge_independence": "same_provider",
+  "all_responses_same_provider": true,
+  "all_judge_models_match": true,
+  "command": "set -a; . ~/.config/rag_llm.env; set +a; F1_BASE_URL=http://127.0.0.1:8766 ~/search3_venv/bin/python /mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/rag/f1/f1_run_v2.py",
+  "doc_db": {
+    "path": "~/search3_work/full_index_v2/full_index_544615_simhash.sqlite",
+    "bytes": 2001960960,
+    "mtime_ns": 1794656831260843071
+  },
+  "para_db": {
+    "path": "~/search3_work/para_index_v1/para.sqlite",
+    "bytes": 8947134464,
+    "mtime_ns": 1795187413924123412
+  },
+  "test_split_read": false,
+  "prompt_version": "v2",
+  "prompt_version_source": "server env RAG_PROMPT_VERSION=v2 (port 8766)",
+  "prompt_rules": [
+    "current date 2026-11-21 injected",
+    "evidence older than 2 years and not marked long-term-valid must carry its year",
+    "current/future scheduling questions with only stale evidence -> insufficient"
+  ],
+  "untouched": {
+    "judge_prompt": true,
+    "scorer": "V2 answer-type 0.15 + cap=2",
+    "retrieval": true,
+    "test_split_read": false,
+    "v1_artifacts": "rag/e1/e1b_answers.jsonl, rag/e1/e1b_metrics.json (unchanged)"
+  },
+  "route_check": {
+    "rows": 24,
+    "statuses": {
+      "answered": 16,
+      "refused": 8,
+      "degraded": 0
+    },
+    "all_dev": true
+  },
+  "experiment_status": "failed_experiment",
+  "retracted": true,
+  "should_not_be_demoed": true,
+  "verdict_reason": "dev-010/dev-018 repetition from per-sentence year prefix; dev-011 hard-answer; answer_rate gain is one under-refusal"
+}

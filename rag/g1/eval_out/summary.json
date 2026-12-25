@@ -1,0 +1,422 @@
+{
+  "tolerance": 1e-06,
+  "checks": 59,
+  "failed": 0,
+  "status": "OK",
+  "failed_checks": [],
+  "all_checks": [
+    {
+      "check": "doc.dev.nq",
+      "actual": 113,
+      "expected": 113,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "doc.dev.ndcg10.A",
+      "actual": 0.17707603805313238,
+      "expected": 0.17707603805313238,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "check": "doc.dev.ndcg10.B0",
+      "actual": 0.18286541707538484,
+      "expected": 0.18286541707538484,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "check": "doc.dev.ndcg10.p",
+      "actual": 0.11228877112288771,
+      "expected": 0.11228877112288771,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "check": "doc.dev.map10.A",
+      "actual": 0.1180671832810476,
+      "expected": 0.1180671832810476,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "check": "doc.dev.map10.B0",
+      "actual": 0.12223349877479671,
+      "expected": 0.12223349877479671,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "check": "doc.dev.map10.p",
+      "actual": 0.04989501049895011,
+      "expected": 0.04989501049895011,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "check": "doc.val.nq",
+      "actual": 73,
+      "expected": 73,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "doc.val.ndcg10.A",
+      "actual": 0.2886236709584361,
+      "expected": 0.2886236709584361,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "check": "doc.val.ndcg10.B0",
+      "actual": 0.2885333143493755,
+      "expected": 0.2885333143493755,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "check": "doc.val.ndcg10.p",
+      "actual": 0.9664033596640336,
+      "expected": 0.9664033596640336,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "check": "doc.val.map10.A",
+      "actual": 0.24943737769080235,
+      "expected": 0.24943737769080235,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "check": "doc.val.map10.B0",
+      "actual": 0.24740650141335074,
+      "expected": 0.24740650141335074,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "check": "doc.val.map10.p",
+      "actual": 0.5696430356964304,
+      "expected": 0.5696430356964304,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "check": "para.all18.n",
+      "actual": 18,
+      "expected": 18,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "para.all18.hit_any",
+      "actual": 14,
+      "expected": 14,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "para.all18.hit_all",
+      "actual": 11,
+      "expected": 11,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "para.all18.mrr",
+      "actual": 0.4861,
+      "expected": 0.4861,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "check": "para.all18.point_recall.hits",
+      "actual": 39,
+      "expected": 39,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "para.all18.point_recall.total",
+      "actual": 54,
+      "expected": 54,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "para.all18.point_recall.value",
+      "actual": 0.7222,
+      "expected": 0.7222,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "check": "para.doc_hit17.n",
+      "actual": 17,
+      "expected": 17,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "para.doc_hit17.hit_any",
+      "actual": 14,
+      "expected": 14,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "para.doc_hit17.hit_all",
+      "actual": 11,
+      "expected": 11,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "para.doc_hit17.mrr",
+      "actual": 0.5147,
+      "expected": 0.5147,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "check": "para.doc_hit17.point_recall.hits",
+      "actual": 39,
+      "expected": 39,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "para.doc_hit17.point_recall.total",
+      "actual": 51,
+      "expected": 51,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "para.doc_hit17.point_recall.value",
+      "actual": 0.7647,
+      "expected": 0.7647,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "check": "para.c1_hit14.n",
+      "actual": 14,
+      "expected": 14,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "para.c1_hit14.hit_any",
+      "actual": 14,
+      "expected": 14,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "para.c1_hit14.hit_all",
+      "actual": 11,
+      "expected": 11,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "para.c1_hit14.mrr",
+      "actual": 0.625,
+      "expected": 0.625,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "check": "para.c1_hit14.point_recall.hits",
+      "actual": 39,
+      "expected": 39,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "para.c1_hit14.point_recall.total",
+      "actual": 42,
+      "expected": 42,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "para.c1_hit14.point_recall.value",
+      "actual": 0.9286,
+      "expected": 0.9286,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "check": "para.doc_recall.hits",
+      "actual": 17,
+      "expected": 17,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "e1b.end_to_end.answer_rate",
+      "actual": 0.8333,
+      "expected": 0.8333,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "check": "e1b.end_to_end.over_refusal",
+      "actual": 3,
+      "expected": 3,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "e1b.end_to_end.refusal_accuracy",
+      "actual": 6,
+      "expected": 6,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "e1b.end_to_end.degraded",
+      "actual": 0,
+      "expected": 0,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "e1b.citation.pair_count",
+      "actual": 51,
+      "expected": 51,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "e1b.citation.support_count",
+      "actual": 51,
+      "expected": 51,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "e1b.coverage.term.all18.covered",
+      "actual": 26,
+      "expected": 26,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "e1b.coverage.term.all18.denominator",
+      "actual": 54,
+      "expected": 54,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "e1b.coverage.judge.all18.covered",
+      "actual": 25,
+      "expected": 25,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "e1b.coverage.judge.all18.denominator",
+      "actual": 54,
+      "expected": 54,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "e1b.answer_shape.claim_density",
+      "actual": 2.867,
+      "expected": 2.867,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "check": "e1b.answer_shape.answer_chars.mean",
+      "actual": 121.933,
+      "expected": 121.933,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "check": "e2a.end_to_end.answer_rate",
+      "actual": 0.6111,
+      "expected": 0.6111,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "check": "e2a.end_to_end.over_refusal",
+      "actual": 6,
+      "expected": 6,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "e2a.end_to_end.refusal_accuracy",
+      "actual": 6,
+      "expected": 6,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "e2a.end_to_end.degraded",
+      "actual": 1,
+      "expected": 1,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "e2a.citation.pair_count",
+      "actual": 44,
+      "expected": 44,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "e2a.citation.support_count",
+      "actual": 44,
+      "expected": 44,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "e2a.coverage.term.all18.points.count",
+      "actual": 14,
+      "expected": 14,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "e2a.coverage.term.all18.points.n",
+      "actual": 49,
+      "expected": 49,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "e2a.coverage.judge.all18.points.count",
+      "actual": 11,
+      "expected": 11,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "e2a.coverage.judge.all18.points.n",
+      "actual": 49,
+      "expected": 49,
+      "abs_diff": 0,
+      "pass": true
+    },
+    {
+      "check": "e2a.answer_shape.claim_density",
+      "actual": 3.0,
+      "expected": 3.0,
+      "abs_diff": 0.0,
+      "pass": true
+    }
+  ]
+}

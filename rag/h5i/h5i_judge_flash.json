@@ -1,0 +1,316 @@
+{
+  "generated_at_utc": "2026-11-24T15:17:20.979464+00:00",
+  "flash_model": "deepseek-flash",
+  "default_judge_model": "deepseek-v4-pro",
+  "default_judge_model_unchanged": true,
+  "items": 300,
+  "task_distribution": {
+    "A": 100,
+    "B": 102,
+    "C": 48,
+    "D": 50
+  },
+  "tasks": {
+    "A": {
+      "kappa": 0.0,
+      "observed_agreement": 0.82,
+      "expected_agreement": 0.82,
+      "note": null,
+      "n": 100,
+      "task": "A",
+      "task_name": "citation_support",
+      "human_distribution": {
+        "support": 100
+      },
+      "judge_distribution": {
+        "partial": 3,
+        "support": 82,
+        "unrelated": 15
+      },
+      "confusion_matrix": {
+        "partial": {
+          "partial": 0,
+          "support": 0,
+          "unrelated": 0
+        },
+        "support": {
+          "partial": 3,
+          "support": 82,
+          "unrelated": 15
+        },
+        "unrelated": {
+          "partial": 0,
+          "support": 0,
+          "unrelated": 0
+        }
+      }
+    },
+    "B": {
+      "kappa": 0.540541,
+      "observed_agreement": 0.764706,
+      "expected_agreement": 0.487889,
+      "note": null,
+      "n": 102,
+      "task": "B",
+      "task_name": "key_point_coverage",
+      "human_distribution": {
+        "covered": 54,
+        "not_covered": 48
+      },
+      "judge_distribution": {
+        "covered": 30,
+        "not_covered": 72
+      },
+      "confusion_matrix": {
+        "covered": {
+          "covered": 30,
+          "not_covered": 24
+        },
+        "not_covered": {
+          "covered": 0,
+          "not_covered": 48
+        }
+      }
+    },
+    "C": {
+      "kappa": 0.753846,
+      "observed_agreement": 0.875,
+      "expected_agreement": 0.492188,
+      "note": null,
+      "n": 48,
+      "task": "C",
+      "task_name": "three_state",
+      "human_distribution": {
+        "should_answer": 18,
+        "should_refuse": 30
+      },
+      "judge_distribution": {
+        "should_answer": 23,
+        "should_degrade": 1,
+        "should_refuse": 24
+      },
+      "confusion_matrix": {
+        "should_answer": {
+          "should_answer": 18,
+          "should_degrade": 0,
+          "should_refuse": 0
+        },
+        "should_degrade": {
+          "should_answer": 0,
+          "should_degrade": 0,
+          "should_refuse": 0
+        },
+        "should_refuse": {
+          "should_answer": 5,
+          "should_degrade": 1,
+          "should_refuse": 24
+        }
+      }
+    },
+    "D": {
+      "kappa": 0.418084,
+      "observed_agreement": 0.74,
+      "expected_agreement": 0.5532,
+      "note": null,
+      "n": 50,
+      "task": "D",
+      "task_name": "mismatch_citation",
+      "human_distribution": {
+        "contradict": 4,
+        "partial": 2,
+        "support": 1,
+        "unrelated": 43
+      },
+      "judge_distribution": {
+        "contradict": 8,
+        "partial": 7,
+        "support": 4,
+        "unrelated": 31
+      },
+      "confusion_matrix": {
+        "contradict": {
+          "contradict": 3,
+          "partial": 1,
+          "support": 0,
+          "unrelated": 0
+        },
+        "partial": {
+          "contradict": 0,
+          "partial": 2,
+          "support": 0,
+          "unrelated": 0
+        },
+        "support": {
+          "contradict": 0,
+          "partial": 0,
+          "support": 1,
+          "unrelated": 0
+        },
+        "unrelated": {
+          "contradict": 5,
+          "partial": 4,
+          "support": 3,
+          "unrelated": 31
+        }
+      }
+    }
+  },
+  "comparison_to_v4_pro": {
+    "A": {
+      "flash_kappa": 0.0,
+      "v4_pro_kappa": null,
+      "delta_flash_minus_v4": null,
+      "flash_n": 100,
+      "flash_human_distribution": {
+        "support": 100
+      },
+      "flash_judge_distribution": {
+        "partial": 3,
+        "support": 82,
+        "unrelated": 15
+      }
+    },
+    "B": {
+      "flash_kappa": 0.540541,
+      "v4_pro_kappa": 0.634202,
+      "delta_flash_minus_v4": -0.093661,
+      "flash_n": 102,
+      "flash_human_distribution": {
+        "covered": 54,
+        "not_covered": 48
+      },
+      "flash_judge_distribution": {
+        "covered": 30,
+        "not_covered": 72
+      }
+    },
+    "C": {
+      "flash_kappa": 0.753846,
+      "v4_pro_kappa": 0.641791,
+      "delta_flash_minus_v4": 0.112055,
+      "flash_n": 48,
+      "flash_human_distribution": {
+        "should_answer": 18,
+        "should_refuse": 30
+      },
+      "flash_judge_distribution": {
+        "should_answer": 23,
+        "should_degrade": 1,
+        "should_refuse": 24
+      }
+    },
+    "D": {
+      "flash_kappa": 0.418084,
+      "v4_pro_kappa": 0.516908,
+      "delta_flash_minus_v4": -0.098824,
+      "flash_n": 50,
+      "flash_human_distribution": {
+        "contradict": 4,
+        "partial": 2,
+        "support": 1,
+        "unrelated": 43
+      },
+      "flash_judge_distribution": {
+        "contradict": 8,
+        "partial": 7,
+        "support": 4,
+        "unrelated": 31
+      }
+    }
+  },
+  "latency": {
+    "A": {
+      "calls": {
+        "n": 20,
+        "mean_ms": 3517.669,
+        "p50_ms": 1792.043,
+        "p95_ms": 8922.852,
+        "max_ms": 18532.62
+      },
+      "per_item_equivalent": {
+        "n": 20,
+        "mean_ms": 703.534,
+        "p50_ms": 358.409,
+        "p95_ms": 1784.57,
+        "max_ms": 3706.524
+      }
+    },
+    "B": {
+      "calls": {
+        "n": 36,
+        "mean_ms": 1999.112,
+        "p50_ms": 1230.082,
+        "p95_ms": 4298.03,
+        "max_ms": 17003.948
+      },
+      "per_item_equivalent": {
+        "n": 36,
+        "mean_ms": 704.846,
+        "p50_ms": 432.539,
+        "p95_ms": 1666.688,
+        "max_ms": 5667.983
+      }
+    },
+    "C": {
+      "calls": {
+        "n": 8,
+        "mean_ms": 3885.343,
+        "p50_ms": 3513.972,
+        "p95_ms": 7400.962,
+        "max_ms": 7400.962
+      },
+      "per_item_equivalent": {
+        "n": 8,
+        "mean_ms": 647.557,
+        "p50_ms": 585.662,
+        "p95_ms": 1233.494,
+        "max_ms": 1233.494
+      }
+    },
+    "D": {
+      "calls": {
+        "n": 10,
+        "mean_ms": 4974.361,
+        "p50_ms": 4253.037,
+        "p95_ms": 11543.649,
+        "max_ms": 11543.649
+      },
+      "per_item_equivalent": {
+        "n": 10,
+        "mean_ms": 994.872,
+        "p50_ms": 850.607,
+        "p95_ms": 2308.73,
+        "max_ms": 2308.73
+      }
+    },
+    "overall": {
+      "calls": {
+        "n": 74,
+        "mean_ms": 3015.511,
+        "p50_ms": 1866.466,
+        "p95_ms": 9558.421,
+        "max_ms": 18532.62
+      },
+      "per_item_equivalent": {
+        "n": 74,
+        "mean_ms": 737.491,
+        "p50_ms": 533.519,
+        "p95_ms": 1911.684,
+        "max_ms": 5667.983
+      },
+      "items": 300,
+      "wall_ms": 224718.274
+    }
+  },
+  "notes": {
+    "A_definition": "v4-pro had expected agreement 1.0; flash may or may not be undefined",
+    "C_definition": "flash three-state judgment was newly generated from the same visible fields as the blind label tool; original C judge_label was final_status mapping",
+    "labels_unchanged": "rag/e2/kappa_items.jsonl and kappa_labels.json were read only"
+  },
+  "strict_checks": {
+    "labels_complete": true,
+    "labels_unique": true,
+    "same_300_items": true,
+    "default_model_unchanged": true
+  }
+}

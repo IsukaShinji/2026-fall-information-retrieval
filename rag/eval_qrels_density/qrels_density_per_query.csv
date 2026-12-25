@@ -1,0 +1,119 @@
+query,in_2022,in_2024,raw_group,mapped_group,raw_rows_2022,raw_pos_2022,raw_rows_2024,raw_pos_2024,mapped_rows_2022,mapped_pos_2022,mapped_rows_2024,mapped_pos_2024,merged_rows,merged_pos,in_dev_eval
+2022年 国家奖学金,True,True,shared,shared,150,76,10,4,50,25,10,4,60,29,True
+2022年中国人民大学高瓴人工智能学院研究生招生人数,True,True,shared,shared,150,43,10,4,36,6,4,2,37,8,True
+2023年春季人大交换项目,True,True,shared,shared,150,60,10,2,28,7,9,2,37,9,True
+2024诺贝尔奖讲座,False,True,2024_new,2024_new,0,0,60,9,0,0,23,6,23,6,True
+Matlab 安装 激活,True,True,shared,shared,150,40,7,2,47,19,6,2,47,19,True
+中国人民大学  王老吉奖学金 申请,True,True,shared,shared,150,118,10,7,46,33,10,7,53,38,True
+中国人民大学 2020级本科生培养计划,True,True,shared,shared,150,71,10,5,37,10,6,4,43,14,True
+中国人民大学 2022 校历,True,True,shared,only_2022_mapped,150,13,10,10,36,2,0,0,36,2,True
+中国人民大学 2022-2023校历,True,True,shared,shared,150,30,10,6,29,6,3,1,31,6,True
+中国人民大学 2022录取分数线,True,True,shared,only_2022_mapped,150,47,10,10,28,6,0,0,28,6,True
+中国人民大学 2023硕士研究生招生目录,True,True,shared,shared,150,67,10,2,62,34,8,1,70,35,True
+中国人民大学 2024 硕士研究生招生简章,False,True,2024_new,2024_new,0,0,60,35,0,0,27,20,27,20,True
+中国人民大学 东区食堂 营业时间,True,True,shared,shared,150,48,9,3,17,0,3,0,19,0,False
+中国人民大学 习总书记,True,True,shared,shared,150,101,10,8,42,28,3,3,45,31,True
+中国人民大学 云计算平台使用教程,True,True,shared,shared,150,7,10,2,47,4,7,2,54,6,True
+中国人民大学 交换,False,True,2024_new,2024_new,0,0,60,25,0,0,20,10,20,10,True
+中国人民大学 交换生 境外学习,True,True,shared,shared,150,54,10,8,36,7,7,5,42,12,True
+中国人民大学 休学,True,True,shared,shared,150,66,10,9,48,24,7,6,52,28,True
+中国人民大学 会议 时间 地点,False,True,2024_new,2024_new,0,0,60,31,0,0,31,17,31,17,True
+中国人民大学 体育课补修,True,True,shared,shared,150,70,9,6,36,10,8,5,44,15,True
+中国人民大学 信息学院 毕业论文 格式,True,True,shared,shared,150,56,10,2,44,10,8,0,52,10,True
+中国人民大学 假期食堂开放时间,True,True,shared,shared,150,28,10,3,27,2,8,1,35,3,True
+中国人民大学 党委书记,True,True,shared,shared,150,32,10,9,35,9,5,5,40,14,True
+中国人民大学 公寓部管理员招聘,True,True,shared,shared,150,60,10,2,25,4,6,0,30,4,True
+中国人民大学 冬奥,True,True,shared,shared,150,83,10,10,48,29,5,5,53,34,True
+中国人民大学 冬奥志愿者,True,True,shared,shared,150,67,10,7,42,20,4,3,46,23,True
+中国人民大学 创新杯,True,True,shared,shared,150,52,10,3,43,10,3,3,46,13,True
+中国人民大学 创新杯 高瓴人工智能学院,True,True,shared,shared,150,69,10,7,44,12,6,4,49,15,True
+中国人民大学 动漫 社团,True,True,shared,shared,150,33,10,3,52,9,4,0,54,9,True
+中国人民大学 双一流学科,False,True,2024_new,2024_new,0,0,60,25,0,0,29,21,29,21,True
+中国人民大学 四川省‘圆梦计划’简章,True,True,shared,shared,150,40,10,7,30,7,1,1,30,7,True
+中国人民大学 国际小学期选课,True,True,shared,shared,150,34,10,1,29,3,10,1,39,4,True
+中国人民大学 图书馆,True,True,shared,shared,150,62,10,8,15,8,9,7,23,15,True
+中国人民大学 图书馆 开放时间 借阅规则,False,True,2024_new,2024_new,0,0,60,22,0,0,26,9,26,9,True
+中国人民大学 图书馆 时间,True,True,shared,shared,150,37,10,3,15,4,7,1,22,5,True
+中国人民大学 境外学习,True,True,shared,shared,150,51,10,9,34,6,9,8,43,14,True
+中国人民大学 大二 转专业要求,True,True,shared,shared,150,25,10,8,41,3,4,4,45,7,True
+中国人民大学 学生助理 招聘,True,True,shared,shared,150,41,10,4,53,16,10,4,63,20,True
+中国人民大学 学科排名,True,True,shared,shared,150,54,10,4,25,4,6,4,31,8,True
+中国人民大学 学部信息,True,True,shared,shared,150,130,10,1,36,29,7,0,43,29,True
+中国人民大学 宿舍楼 位置 设施,False,True,2024_new,2024_new,0,0,60,23,0,0,15,5,15,5,True
+中国人民大学 就业 宣讲会,True,True,shared,shared,150,140,10,6,31,29,7,5,38,34,True
+中国人民大学 延迟毕业 留级,True,True,shared,shared,150,3,10,1,45,1,9,1,51,2,True
+中国人民大学 开学典礼,True,True,shared,shared,150,46,10,8,40,9,8,6,48,15,True
+中国人民大学 强基计划 招生简章,False,True,2024_new,2024_new,0,0,60,18,0,0,16,3,16,3,True
+中国人民大学 志愿服务时数认证,True,True,shared,shared,150,25,10,8,54,12,8,6,61,18,True
+中国人民大学 招生简章 高考,False,True,2024_new,2024_new,0,0,60,33,0,0,14,5,14,5,True
+中国人民大学 教师招聘,True,True,shared,shared,150,32,10,10,48,15,10,10,58,25,True
+中国人民大学 文创,True,True,shared,shared,150,33,10,6,42,6,10,6,49,12,True
+中国人民大学 本科生 选课 高瓴人工智能学院 时间,False,True,2024_new,2024_new,0,0,60,14,0,0,22,5,22,5,True
+中国人民大学 本科生劳动教育,True,True,shared,shared,150,22,10,2,60,6,5,1,65,7,True
+中国人民大学 校历,True,True,shared,shared,150,48,60,28,35,6,12,5,45,9,True
+中国人民大学 校历 调整,False,True,2024_new,2024_new,0,0,60,17,0,0,12,5,12,5,True
+中国人民大学 校长 党委书记,True,True,shared,shared,150,21,10,4,29,1,6,4,35,5,True
+中国人民大学 核酸 时间地点,True,True,shared,shared,150,29,10,6,43,11,4,3,47,14,True
+中国人民大学 毕业 去向 就业 出国 研究生,False,True,2024_new,2024_new,0,0,60,28,0,0,29,20,29,20,True
+中国人民大学 毛佳昕 研究方向,True,True,shared,shared,150,46,10,7,44,10,6,5,46,11,True
+中国人民大学 游泳馆,True,True,shared,shared,150,20,10,3,48,3,5,1,50,4,True
+中国人民大学 理工学部,True,True,shared,shared,150,73,60,30,36,22,15,7,48,27,True
+中国人民大学 研究生 哲学,False,True,2024_new,2024_new,0,0,60,19,0,0,33,17,33,17,True
+中国人民大学 研究生招生,True,True,shared,shared,150,59,10,9,62,26,8,7,70,33,True
+中国人民大学 研究生补助,True,True,shared,shared,150,42,10,8,69,26,10,8,75,31,True
+中国人民大学 社会实践,True,True,shared,shared,150,31,10,2,55,17,9,2,64,19,True
+中国人民大学 社会实践 学分认定,True,True,shared,shared,150,41,10,8,55,18,5,4,57,19,True
+中国人民大学 秋季学期 假期,True,True,shared,shared,150,43,10,1,45,11,7,1,49,11,True
+中国人民大学 立德楼 高瓴人工智能学院,True,True,shared,shared,150,90,10,8,35,15,5,4,40,19,True
+中国人民大学 第二党校,True,True,shared,shared,150,74,10,2,36,10,5,2,41,12,True
+中国人民大学 经济学 研究生导师,False,True,2024_new,2024_new,0,0,60,14,0,0,32,10,32,10,True
+中国人民大学 考试周 期末考试 时间,False,True,2024_new,2024_new,0,0,60,23,0,0,24,10,24,10,True
+中国人民大学 自然科学基金项目 2022,True,True,shared,shared,150,41,10,1,43,12,6,0,49,12,True
+中国人民大学 英语实验班,True,True,shared,shared,150,29,10,0,45,6,8,0,52,6,True
+中国人民大学 补修申请,True,True,shared,shared,150,42,10,0,24,4,2,0,26,4,True
+中国人民大学 课程类别更改,True,True,shared,shared,150,20,10,3,34,1,9,3,43,4,True
+中国人民大学 贫困生补助,True,True,shared,shared,150,58,8,7,63,30,5,4,64,32,True
+中国人民大学 通宵自习室,True,True,shared,shared,150,23,10,3,42,2,4,2,44,4,True
+中国人民大学 通州校区,True,True,shared,shared,150,61,60,34,27,8,8,4,35,12,True
+中国人民大学 食堂 餐厅 营业时间,False,True,2024_new,2024_new,0,0,60,38,0,0,4,0,4,0,False
+中国人民大学 马院院长联系方式,True,True,shared,shared,150,5,10,0,37,0,6,0,43,0,False
+中国人民大学 高瓴人工智能学院 AI之夏 学术沙龙,True,True,shared,shared,150,38,10,10,43,13,8,8,47,17,True
+中国人民大学 高瓴人工智能学院保研细则,True,True,shared,shared,150,41,10,3,45,8,4,2,48,10,True
+中国人民大学 高瓴人工智能学院创建时间,True,True,shared,shared,150,71,10,0,42,12,5,0,47,12,True
+中国人民大学2022-2023校历,True,True,shared,shared,150,7,10,4,25,0,3,1,27,1,True
+中国人民大学2022年录取分数线,True,True,shared,only_2022_mapped,150,41,10,10,27,3,0,0,27,3,True
+中国人民大学2022年新版录取通知书,True,True,shared,shared,150,31,10,0,38,0,10,0,48,0,False
+中国人民大学图书馆  座位预约,True,True,shared,shared,150,30,10,7,18,1,1,0,19,1,True
+中国人民大学地图,False,True,2024_new,2024_new,0,0,60,1,0,0,26,0,26,0,False
+中国人民大学物业 本科生宿舍熄灯时间,True,True,shared,shared,150,18,10,1,32,5,9,1,41,6,True
+中国人民大学高瓴人工智能学院 师资队伍,True,True,shared,shared,150,19,10,4,37,2,3,1,40,3,True
+中国人民大学高礼金融科技双学位实验班招生,True,True,shared,shared,150,72,10,10,54,37,9,9,60,43,True
+习近平总书记访问人大 理工学科 讲话,True,True,shared,shared,150,56,10,1,43,17,2,1,45,18,True
+交换项目,True,True,shared,shared,150,85,10,10,31,10,8,8,37,16,True
+人大 农发 博士后,True,True,shared,shared,150,78,10,2,50,29,8,2,55,30,True
+人大 高瓴 交换 加拿大,True,True,shared,shared,150,49,10,7,32,5,3,1,35,6,True
+人大 高瓴人工智能学院2021年直博工作办法,True,True,shared,shared,150,27,10,2,26,2,5,0,31,2,True
+人大 高瓴人工智能学院neurips2022,True,True,shared,shared,150,25,10,0,39,7,3,0,41,7,True
+人大2022-2023校历,True,True,shared,shared,150,29,10,0,24,3,2,0,26,3,True
+人大博物馆开放时间,True,True,shared,shared,150,40,10,1,66,29,7,1,71,29,True
+优秀毕业生,True,True,shared,shared,150,44,10,5,42,13,9,4,51,17,True
+体制测试 查询入口,True,True,shared,shared,150,14,10,0,51,7,10,0,59,7,True
+便利蜂停电,True,True,shared,shared,150,31,9,2,34,4,3,0,35,4,True
+全国大学生数学建模大赛 国赛 报名 时间,False,True,2024_new,2024_new,0,0,60,18,0,0,26,10,26,10,True
+创新实验 立项结果,True,True,shared,shared,150,65,10,7,40,4,5,3,45,7,True
+夏令营,True,True,shared,shared,150,114,10,10,43,36,5,5,47,40,True
+学术沙龙,True,True,shared,shared,150,93,10,10,53,34,1,1,54,35,True
+学生助管固定岗位名单,False,True,2024_new,2024_new,0,0,60,29,0,0,30,17,30,17,True
+学生返校后的防疫政策,True,True,shared,shared,150,78,10,8,53,25,4,4,56,28,True
+张东刚,True,True,shared,shared,150,72,10,9,35,16,8,7,43,23,True
+报销比例 中国人民大学校医院 校外 口腔科,True,True,shared,shared,150,63,10,0,48,25,9,0,57,25,True
+教室借用,True,True,shared,shared,150,39,10,3,49,5,10,3,57,8,True
+数学建模,True,True,shared,shared,150,63,10,6,63,25,10,6,70,30,True
+智慧教室 使用手册 怎么两个屏幕放同一页内容,False,True,2024_new,2024_new,0,0,60,12,0,0,24,3,24,3,True
+热水洗漱 改造中国人民大学,False,True,2024_new,2024_new,0,0,60,17,0,0,26,13,26,13,True
+知识竞赛,True,True,shared,shared,150,67,10,10,30,14,8,8,36,20,True
+高瓴人工智能学院 信息检索 教师 研究方向,False,True,2024_new,2024_new,0,0,60,29,0,0,16,8,16,8,True
+高瓴人工智能学院 信息检索 论文 研究成果,False,True,2024_new,2024_new,0,0,60,37,0,0,33,22,33,22,True
+高瓴人工智能学院 师资力量,True,True,shared,shared,150,84,10,1,30,8,1,0,31,8,True
+高瓴人工智能学院官网,True,True,shared,shared,150,83,10,9,32,13,1,0,33,13,True
+高瓴人工智能楼 招标,True,True,shared,shared,150,85,10,0,26,10,3,0,28,10,True

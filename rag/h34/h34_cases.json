@@ -1,0 +1,564 @@
+{
+  "cases": [
+    {
+      "qid": "H32-008",
+      "query": "中国人民大学信息学院2018年工程硕士专业学位 （软件工程领域）研究生招生简章 - 新闻公告 - 中国人民大学信息学院",
+      "h32_top1": "教育公告 - 人才培养 - 中国人民大学信息学院",
+      "h33_top1": "教育公告 - 人才培养 - 中国人民大学信息学院",
+      "h34_search": {
+        "http_status": 200,
+        "time_changed": true,
+        "time_meta": {
+          "changed": true,
+          "list_downweighted": 6
+        },
+        "results": [
+          {
+            "rank": 1,
+            "title": "教育公告 - 人才培养 - 中国人民大学信息学院",
+            "title_placeholder": false,
+            "sha1": "7826a5e64dd654d62fc40576dd3214a565f2ca83",
+            "pub_date": null,
+            "count": 5,
+            "total": 856,
+            "avg_len": 171.2,
+            "page_class": "content_page"
+          },
+          {
+            "rank": 2,
+            "title": "中国人民大学信息学院2018年工程硕士专业学位 （软件工程领域）研究生招生简章  - 新闻公告 - 中国人民大学信息学院",
+            "title_placeholder": false,
+            "sha1": "14b1fbe91c43a6fdebbc0f8da36fdd979e6cccb8",
+            "pub_date": "2017-10-12",
+            "count": 31,
+            "total": 8335,
+            "avg_len": 268.871,
+            "page_class": "content_page"
+          },
+          {
+            "rank": 3,
+            "title": "中国人民大学工程硕士专业学位授权点自我评估专家评审会顺利召开-中国人民大学研究生院",
+            "title_placeholder": false,
+            "sha1": "349ae2aef6546b28174efa9b1811fe9575841eb8",
+            "pub_date": "2018-07-03",
+            "count": 5,
+            "total": 1341,
+            "avg_len": 268.2,
+            "page_class": "content_page"
+          },
+          {
+            "rank": 4,
+            "title": "中国人民大学工程硕士专业学位授权点自我评估专家评审会顺利召开  - 新闻公告 - 中国人民大学信息学院",
+            "title_placeholder": false,
+            "sha1": "7a7389c15e7ea112291d2cc872e6f68265f55baa",
+            "pub_date": "2018-07-02",
+            "count": 5,
+            "total": 1243,
+            "avg_len": 248.6,
+            "page_class": "content_page"
+          },
+          {
+            "rank": 5,
+            "title": "国务院学位办专家组考察评估人大申办工程硕士专业学位 程天权书记会见考察组一行",
+            "title_placeholder": false,
+            "sha1": "07ecb45126ff58cd47e882a73b012ea259aca3e2",
+            "pub_date": null,
+            "count": 5,
+            "total": 1025,
+            "avg_len": 205.0,
+            "page_class": "content_page"
+          }
+        ]
+      },
+      "h34_ask_sources": [
+        {
+          "n": 1,
+          "title": "中国人民大学信息学院2018年工程硕士专业学位 （软件工程领域）研究生招生简章  - 新闻公告 - 中国人民大学信息学院",
+          "title_placeholder": false,
+          "sha1": "14b1fbe91c43a6fdebbc0f8da36fdd979e6cccb8",
+          "count": 31,
+          "total": 8335,
+          "avg_len": 268.871,
+          "page_class": "content_page"
+        },
+        {
+          "n": 2,
+          "title": "中国人民大学信息学院2018年工程硕士专业学位 （软件工程领域）研究生招生简章  - 新闻公告 - 中国人民大学信息学院",
+          "title_placeholder": false,
+          "sha1": "14b1fbe91c43a6fdebbc0f8da36fdd979e6cccb8",
+          "count": 31,
+          "total": 8335,
+          "avg_len": 268.871,
+          "page_class": "content_page"
+        },
+        {
+          "n": 3,
+          "title": "教育公告 - 人才培养 - 中国人民大学信息学院",
+          "title_placeholder": false,
+          "sha1": "7826a5e64dd654d62fc40576dd3214a565f2ca83",
+          "count": 5,
+          "total": 856,
+          "avg_len": 171.2,
+          "page_class": "content_page"
+        },
+        {
+          "n": 4,
+          "title": "中国人民大学信息学院2019年工程硕士专业学位 （软件工程领域）研究生招生简章  - 人才培养 - 中国人民大学信息学院",
+          "title_placeholder": false,
+          "sha1": "220205662cb580bea9b9ca3007b73dc9f3a51121",
+          "count": 45,
+          "total": 11528,
+          "avg_len": 256.178,
+          "page_class": "content_page"
+        },
+        {
+          "n": 5,
+          "title": "中国人民大学信息学院2019年工程硕士专业学位 （软件工程领域）研究生招生简章  - 人才培养 - 中国人民大学信息学院",
+          "title_placeholder": false,
+          "sha1": "220205662cb580bea9b9ca3007b73dc9f3a51121",
+          "count": 45,
+          "total": 11528,
+          "avg_len": 256.178,
+          "page_class": "content_page"
+        }
+      ],
+      "h34_ask_meta": {
+        "changed": true,
+        "list_downweighted": 6
+      },
+      "checks": {
+        "diagnostic_consistent": true,
+        "search_titles_nonempty": true,
+        "ask_titles_nonempty": true,
+        "top1_changed_from_h33": false,
+        "top1_is_education_aggregate": true
+      }
+    },
+    {
+      "qid": "H32-021",
+      "query": "2013-2014学年秋季学期选课时间是怎么安排的？",
+      "h32_top1": "课程资源_中国人民大学历史学院",
+      "h33_top1": "关于本科生选课（2024-2025学年秋季学期）的预通知 - 中国人民大学本科生院",
+      "h34_search": {
+        "http_status": 200,
+        "time_changed": true,
+        "time_meta": {
+          "changed": true,
+          "list_downweighted": 2
+        },
+        "results": [
+          {
+            "rank": 1,
+            "title": "关于本科生选课（2024-2025学年秋季学期）的预通知 - 中国人民大学本科生院",
+            "title_placeholder": false,
+            "sha1": "b377013e29c4d3a957d58af07beca27954fd09a4",
+            "pub_date": "2024-06-18",
+            "count": 2,
+            "total": 255,
+            "avg_len": 127.5,
+            "page_class": "list_page"
+          },
+          {
+            "rank": 2,
+            "title": "关于2022-2023学年秋季学期本科生选课的预通知 - 中国人民大学本科生院",
+            "title_placeholder": false,
+            "sha1": "5f0d6f4a676156b22b2c290f08743ce701af72d3",
+            "pub_date": "2022-06-16",
+            "count": 2,
+            "total": 317,
+            "avg_len": 158.5,
+            "page_class": "list_page"
+          },
+          {
+            "rank": 3,
+            "title": "关于本科生选课（2024-2025学年秋季学期）的预通知 - 中国人民大学本科生院",
+            "title_placeholder": false,
+            "sha1": "a90a5019800c54907450f38ad5ec77dfd7a5f67e",
+            "pub_date": "2024-06-18",
+            "count": 2,
+            "total": 255,
+            "avg_len": 127.5,
+            "page_class": "list_page"
+          },
+          {
+            "rank": 4,
+            "title": "关于本科生选课（2023-2024学年秋季学期）  的预通知 - 中国人民大学本科生院",
+            "title_placeholder": false,
+            "sha1": "2310737eb66e4387c51754ad714460570dd0c9da",
+            "pub_date": "2023-06-19",
+            "count": 2,
+            "total": 290,
+            "avg_len": 145.0,
+            "page_class": "list_page"
+          },
+          {
+            "rank": 5,
+            "title": "关于本科生选课（2023-2024学年秋季学期）  的预通知 - 中国人民大学本科生院",
+            "title_placeholder": false,
+            "sha1": "1f1a90b3aa5eb0c5bd3a1d29bd4de58b02a10060",
+            "pub_date": "2023-06-19",
+            "count": 2,
+            "total": 290,
+            "avg_len": 145.0,
+            "page_class": "list_page"
+          }
+        ]
+      },
+      "h34_ask_sources": [
+        {
+          "n": 1,
+          "title": "2013-2014学年第一学期本科生选课通知   - 通知公告 - 中国人民大学信息资源管理学院",
+          "title_placeholder": false,
+          "sha1": "699d7630868c2147683ac612e548e512e7b6b4b9",
+          "count": 4,
+          "total": 2142,
+          "avg_len": 535.5,
+          "page_class": "content_page"
+        },
+        {
+          "n": 2,
+          "title": "课程资源_中国人民大学历史学院",
+          "title_placeholder": false,
+          "sha1": "7b2d150494cc2f8565805c4fb7a0a666e18472d7",
+          "count": 2,
+          "total": 772,
+          "avg_len": 386.0,
+          "page_class": "content_page"
+        },
+        {
+          "n": 3,
+          "title": "2013-2014学年第一学期本科生选课通知   - 通知公告 - 中国人民大学信息资源管理学院",
+          "title_placeholder": false,
+          "sha1": "699d7630868c2147683ac612e548e512e7b6b4b9",
+          "count": 4,
+          "total": 2142,
+          "avg_len": 535.5,
+          "page_class": "content_page"
+        },
+        {
+          "n": 4,
+          "title": "2016-2017学年秋季学期财金学院本科生课表_中国人民大学财政金融学院",
+          "title_placeholder": false,
+          "sha1": "1a95472b8028ba1999754e1d4df2fe8eaf322661",
+          "count": 2,
+          "total": 264,
+          "avg_len": 132.0,
+          "page_class": "list_page"
+        },
+        {
+          "n": 5,
+          "title": "关于2022-2023学年秋季学期本科生选课的预通知 - 中国人民大学本科生院",
+          "title_placeholder": false,
+          "sha1": "5f0d6f4a676156b22b2c290f08743ce701af72d3",
+          "count": 2,
+          "total": 317,
+          "avg_len": 158.5,
+          "page_class": "list_page"
+        }
+      ],
+      "h34_ask_meta": {
+        "changed": true,
+        "list_downweighted": 2
+      },
+      "checks": {
+        "diagnostic_consistent": true,
+        "search_titles_nonempty": true,
+        "ask_titles_nonempty": true,
+        "top1_improved": true
+      }
+    },
+    {
+      "qid": "H32-035",
+      "query": "2026年诺贝尔物理学奖得主是谁？",
+      "h32_top1": "",
+      "h33_top1": "人大重阳网 王衍行评《如何看待人工智能教父关于大规模失业即将到来的判断？》",
+      "h34_search": {
+        "http_status": 200,
+        "time_changed": true,
+        "time_meta": {
+          "changed": true,
+          "list_downweighted": 2
+        },
+        "results": [
+          {
+            "rank": 1,
+            "title": "人大重阳网 王衍行评《如何看待人工智能教父关于大规模失业即将到来的判断？》",
+            "title_placeholder": false,
+            "sha1": "dc5cd886648a5cf0cd7c85621894eb48f4513044",
+            "pub_date": "2025-12-11",
+            "count": 4,
+            "total": 955,
+            "avg_len": 238.75,
+            "page_class": "content_page"
+          },
+          {
+            "rank": 2,
+            "title": "院系",
+            "title_placeholder": false,
+            "sha1": "fe32b9a4a9aab77d78d18446d98a7c23c01bbd65",
+            "pub_date": null,
+            "count": 10,
+            "total": 2024,
+            "avg_len": 202.4,
+            "page_class": "content_page"
+          },
+          {
+            "rank": 3,
+            "title": "[中国科学报]学术谱系如何跳出“近亲繁殖”怪圈",
+            "title_placeholder": false,
+            "sha1": "75297ea5224becff91d475295d45894cbd5245ff",
+            "pub_date": null,
+            "count": 22,
+            "total": 5494,
+            "avg_len": 249.727,
+            "page_class": "content_page"
+          },
+          {
+            "rank": 4,
+            "title": "高瓴人工智能学院文继荣教授获邀参加第六届世界顶尖科学家论坛",
+            "title_placeholder": false,
+            "sha1": "49f2184935c3d833aba37ca7c6bd5e91c187ec91",
+            "pub_date": null,
+            "count": 6,
+            "total": 1411,
+            "avg_len": 235.167,
+            "page_class": "content_page"
+          },
+          {
+            "rank": 5,
+            "title": "无标题",
+            "title_placeholder": true,
+            "sha1": "de643af1826ea2a445c93d3d688c67d8e0ff0cd2",
+            "pub_date": null,
+            "count": 6,
+            "total": 1393,
+            "avg_len": 232.167,
+            "page_class": "content_page"
+          }
+        ]
+      },
+      "h34_ask_sources": [
+        {
+          "n": 1,
+          "title": "人大重阳网 王衍行评《如何看待人工智能教父关于大规模失业即将到来的判断？》",
+          "title_placeholder": false,
+          "sha1": "dc5cd886648a5cf0cd7c85621894eb48f4513044",
+          "count": 4,
+          "total": 955,
+          "avg_len": 238.75,
+          "page_class": "content_page"
+        },
+        {
+          "n": 2,
+          "title": "院系",
+          "title_placeholder": false,
+          "sha1": "fe32b9a4a9aab77d78d18446d98a7c23c01bbd65",
+          "count": 10,
+          "total": 2024,
+          "avg_len": 202.4,
+          "page_class": "content_page"
+        },
+        {
+          "n": 3,
+          "title": "人大重阳网 王衍行评《如何看待人工智能教父关于大规模失业即将到来的判断？》",
+          "title_placeholder": false,
+          "sha1": "dc5cd886648a5cf0cd7c85621894eb48f4513044",
+          "count": 4,
+          "total": 955,
+          "avg_len": 238.75,
+          "page_class": "content_page"
+        },
+        {
+          "n": 4,
+          "title": "无标题",
+          "title_placeholder": true,
+          "sha1": "de643af1826ea2a445c93d3d688c67d8e0ff0cd2",
+          "count": 6,
+          "total": 1393,
+          "avg_len": 232.167,
+          "page_class": "content_page"
+        },
+        {
+          "n": 5,
+          "title": "无标题",
+          "title_placeholder": true,
+          "sha1": "de643af1826ea2a445c93d3d688c67d8e0ff0cd2",
+          "count": 6,
+          "total": 1393,
+          "avg_len": 232.167,
+          "page_class": "content_page"
+        }
+      ],
+      "h34_ask_meta": {
+        "changed": true,
+        "list_downweighted": 2
+      },
+      "checks": {
+        "diagnostic_consistent": true,
+        "search_titles_nonempty": true,
+        "ask_titles_nonempty": true,
+        "no_blank_title_card": true
+      }
+    },
+    {
+      "qid": "H32-048",
+      "query": "历年统计与大数据研究院硕士复试报到安排有什么变化？",
+      "h32_top1": "人才培养_中国人民大学历史系",
+      "h33_top1": "人才培养_中国人民大学历史系",
+      "h34_search": {
+        "http_status": 200,
+        "time_changed": false,
+        "time_meta": {
+          "changed": false,
+          "list_downweighted": 0
+        },
+        "results": [
+          {
+            "rank": 1,
+            "title": "人才培养_中国人民大学历史系",
+            "title_placeholder": false,
+            "sha1": "bde5b112f971100d62dd88421600d12279b1bc1a",
+            "pub_date": "2013-10-25",
+            "count": 7,
+            "total": 1930,
+            "avg_len": 275.714,
+            "page_class": "content_page"
+          },
+          {
+            "rank": 2,
+            "title": "招生信息_中国人民大学历史学院",
+            "title_placeholder": false,
+            "sha1": "6ec965c48dd920a609360ea61f9b97cb31565db6",
+            "pub_date": "2013-10-25",
+            "count": 7,
+            "total": 1626,
+            "avg_len": 232.286,
+            "page_class": "content_page"
+          },
+          {
+            "rank": 3,
+            "title": "2014年信息资源管理学院博士复试时间安排 - 通知公告 - 中国人民大学信息资源管理学院",
+            "title_placeholder": false,
+            "sha1": "7a899a55344b74dc99517c52ff503c9ee16454f1",
+            "pub_date": "2014-04-14",
+            "count": 2,
+            "total": 417,
+            "avg_len": 208.5,
+            "page_class": "list_page"
+          },
+          {
+            "rank": 4,
+            "title": "通知公告_中国人民大学统计学院",
+            "title_placeholder": false,
+            "sha1": "dfbbaabac27fb89297252a2b9f9004296a2a3b2e",
+            "pub_date": "2025-03-19",
+            "count": 11,
+            "total": 2889,
+            "avg_len": 262.636,
+            "page_class": "content_page"
+          },
+          {
+            "rank": 5,
+            "title": "通知公告_中国人民大学统计学院",
+            "title_placeholder": false,
+            "sha1": "4549df8d30c01cf307aff16f89197dc03db00cf8",
+            "pub_date": "2024-03-22",
+            "count": 13,
+            "total": 3079,
+            "avg_len": 236.846,
+            "page_class": "content_page"
+          }
+        ]
+      },
+      "h34_ask_sources": [
+        {
+          "n": 1,
+          "title": "招生信息_中国人民大学历史学院",
+          "title_placeholder": false,
+          "sha1": "6ec965c48dd920a609360ea61f9b97cb31565db6",
+          "count": 7,
+          "total": 1626,
+          "avg_len": 232.286,
+          "page_class": "content_page"
+        },
+        {
+          "n": 2,
+          "title": "2014年信息资源管理学院博士复试时间安排 - 通知公告 - 中国人民大学信息资源管理学院",
+          "title_placeholder": false,
+          "sha1": "7a899a55344b74dc99517c52ff503c9ee16454f1",
+          "count": 2,
+          "total": 417,
+          "avg_len": 208.5,
+          "page_class": "list_page"
+        },
+        {
+          "n": 3,
+          "title": "通知公告_中国人民大学统计学院",
+          "title_placeholder": false,
+          "sha1": "dfbbaabac27fb89297252a2b9f9004296a2a3b2e",
+          "count": 11,
+          "total": 2889,
+          "avg_len": 262.636,
+          "page_class": "content_page"
+        },
+        {
+          "n": 4,
+          "title": "人才培养_中国人民大学历史系",
+          "title_placeholder": false,
+          "sha1": "bde5b112f971100d62dd88421600d12279b1bc1a",
+          "count": 7,
+          "total": 1930,
+          "avg_len": 275.714,
+          "page_class": "content_page"
+        },
+        {
+          "n": 5,
+          "title": "招生信息_中国人民大学历史学院",
+          "title_placeholder": false,
+          "sha1": "6ec965c48dd920a609360ea61f9b97cb31565db6",
+          "count": 7,
+          "total": 1626,
+          "avg_len": 232.286,
+          "page_class": "content_page"
+        }
+      ],
+      "h34_ask_meta": {
+        "changed": false,
+        "list_downweighted": 0
+      },
+      "checks": {
+        "diagnostic_consistent": true,
+        "search_titles_nonempty": true,
+        "ask_titles_nonempty": true
+      }
+    }
+  ],
+  "diagnostic_checks": [
+    {
+      "name": "not_in_window",
+      "query": "1999年校历",
+      "intent": "explicit",
+      "factors": 0,
+      "changed": false,
+      "list_downweighted": 0,
+      "consistent": true
+    },
+    {
+      "name": "not_has_recent",
+      "query": "目前校历",
+      "intent": "current",
+      "factors": 0,
+      "changed": false,
+      "list_downweighted": 0,
+      "consistent": true
+    }
+  ],
+  "summary": {
+    "n": 4,
+    "h32_008_fixed": false,
+    "h32_021_remains_improved": true,
+    "h32_035_no_blank_title": true,
+    "diagnostics_consistent": true,
+    "pass": false
+  }
+}

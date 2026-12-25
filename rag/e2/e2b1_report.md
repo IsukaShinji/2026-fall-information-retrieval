@@ -1,0 +1,15 @@
+# E2b-1 抽样与工具（2026-11-21）
+- 总量 300：A=100、B=102、C=48、D=50；B 从 103 点用 seed=20261121 随机抽减 1 点，排除 `dev-007` point 1。
+- A：dev 51 + test 44 + test-011 重试 5 = 100；judge 标签分布 `{'support': 100}`。
+- B：dev 54 + test 49 = 103，抽减后 102；covered=35，not_covered=67。
+- C：dev 24 + test 24 = 48；包含 test-011 原始 degraded；三态分布 `{'should_answer': 26, 'should_refuse': 21, 'should_degrade': 1}`。
+- D：50 条错配引用，同一答案 top-5 内未被该 claim 引用的段落；v4-pro 重判分布 `{'unrelated': 33, 'contradict': 8, 'partial': 5, 'support': 4}`。
+- D 生产：首轮 10 条/批在第 2 批超时；改为 5 条/批并持久化已完成批次，判据/prompt 未改，50/50 完成。
+- 平衡口径：A+D 合并，judge 正面/负面 = 104/46（2.26:1）；人工标注后的正负比由 `kappa_eval.py` 报。
+- 盲标工具：单文件 `label_tool.html`，数据内联、无 CDN；机器标签默认隐藏，人工选择后才显示；支持 1–4、前后切题、localStorage 续标、导出 `kappa_labels.json`。
+- κ 工具：`kappa_eval.py` 严格校验缺标/重复/未知标签；按 A/B/C/D 分组，A+D 额外二元 support κ；假标签自测分歧 28/300；缺标/重复均返回 rc=2。
+- 自测：`kappa_fake_test.json` 已生成；A/B/C/D 均有数；Edge headless 已在 file:// 实际渲染，Blob 导出 JSON 通过（A-0001/support）。
+- 未重跑 /ask，未改索引/scorer/prompt；所有生成均来自既有 JSONL 与 test-011 重试响应。
+- 人工标注：约 250–300 项，建议分两次；工具可中断续标；`kappa_labels.json` 导出后再跑 `kappa_eval.py`。
+- 已知限制：A 自然 judge 全 support，A 单独 κ 为退化示例；A+D judge 正负 104:46；B 抽减 1 点；人工标注尚未开始。
+- E2b-1.1：仅更新按钮文案与顶部判定说明；items 300 条、导出格式、判定规则未变。

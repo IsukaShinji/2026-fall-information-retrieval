@@ -1,0 +1,211 @@
+{
+  "query": "在职女职工特殊疾病互助保障活动怎么办理？",
+  "status": "answered",
+  "reason": null,
+  "answer": "在职女职工可以通过其所在单位的工会向中国职工保险互助会北京办事处及其授权机构申请参加本活动 [1]。本会只接受由基层工会统一组织职工参加本活动 [1]。参加本活动的女职工不得少于全体女职工的80%；女职工在100人以下的单位要全体参加 [1]。参加本活动会费标准为每人25元（每份）[1]。会员所在单位应提供参加本活动的会员名单，包括姓名、性别、身份证号码、京卡•互助服务卡号码等信息 [1]。在互助保障期内会员最多参加两份本活动 [1]。对已参加活动的单位，本保障期内新增人员参加活动原则上将在下一保障期本单位续保时统一办理 [1]。参加本活动，同一单位必须同等份数 [1]。各分会按照不同险种分别填写参保统计表，参保职工个人信息必须准确无误 [3]。请各分会于交费前将电子版统计表发送到孟老师邮箱，在交费当日提交纸质统计表2份加盖单位公章（不可手填）[3]。校工会汇总后统一交中国职工保险互助会北京办事处办理投保手续 [3]。",
+  "judge_ms": 15080.199,
+  "claims": [
+    {
+      "claim_id": "c1",
+      "text": "在职女职工可以通过其所在单位的工会向中国职工保险互助会北京办事处及其授权机构申请参加本活动 [1]。",
+      "citation_nums": [
+        1
+      ],
+      "supported": true,
+      "support_count": 1,
+      "decisions": [
+        {
+          "pair_id": "c1_n1",
+          "claim_id": "c1",
+          "citation": 1,
+          "label": "support",
+          "source": "judge"
+        }
+      ]
+    },
+    {
+      "claim_id": "c2",
+      "text": "本会只接受由基层工会统一组织职工参加本活动 [1]。",
+      "citation_nums": [
+        1
+      ],
+      "supported": true,
+      "support_count": 1,
+      "decisions": [
+        {
+          "pair_id": "c2_n1",
+          "claim_id": "c2",
+          "citation": 1,
+          "label": "support",
+          "source": "judge"
+        }
+      ]
+    },
+    {
+      "claim_id": "c3",
+      "text": "参加本活动的女职工不得少于全体女职工的80%；女职工在100人以下的单位要全体参加 [1]。",
+      "citation_nums": [
+        1
+      ],
+      "supported": true,
+      "support_count": 1,
+      "decisions": [
+        {
+          "pair_id": "c3_n1",
+          "claim_id": "c3",
+          "citation": 1,
+          "label": "support",
+          "source": "judge"
+        }
+      ]
+    },
+    {
+      "claim_id": "c4",
+      "text": "参加本活动会费标准为每人25元（每份）[1]。",
+      "citation_nums": [
+        1
+      ],
+      "supported": true,
+      "support_count": 1,
+      "decisions": [
+        {
+          "pair_id": "c4_n1",
+          "claim_id": "c4",
+          "citation": 1,
+          "label": "support",
+          "source": "judge"
+        }
+      ]
+    },
+    {
+      "claim_id": "c5",
+      "text": "会员所在单位应提供参加本活动的会员名单，包括姓名、性别、身份证号码、京卡•互助服务卡号码等信息 [1]。",
+      "citation_nums": [
+        1
+      ],
+      "supported": true,
+      "support_count": 1,
+      "decisions": [
+        {
+          "pair_id": "c5_n1",
+          "claim_id": "c5",
+          "citation": 1,
+          "label": "support",
+          "source": "judge"
+        }
+      ]
+    },
+    {
+      "claim_id": "c6",
+      "text": "在互助保障期内会员最多参加两份本活动 [1]。",
+      "citation_nums": [
+        1
+      ],
+      "supported": true,
+      "support_count": 1,
+      "decisions": [
+        {
+          "pair_id": "c6_n1",
+          "claim_id": "c6",
+          "citation": 1,
+          "label": "support",
+          "source": "judge"
+        }
+      ]
+    },
+    {
+      "claim_id": "c7",
+      "text": "对已参加活动的单位，本保障期内新增人员参加活动原则上将在下一保障期本单位续保时统一办理 [1]。",
+      "citation_nums": [
+        1
+      ],
+      "supported": true,
+      "support_count": 1,
+      "decisions": [
+        {
+          "pair_id": "c7_n1",
+          "claim_id": "c7",
+          "citation": 1,
+          "label": "support",
+          "source": "judge"
+        }
+      ]
+    },
+    {
+      "claim_id": "c8",
+      "text": "参加本活动，同一单位必须同等份数 [1]。",
+      "citation_nums": [
+        1
+      ],
+      "supported": true,
+      "support_count": 1,
+      "decisions": [
+        {
+          "pair_id": "c8_n1",
+          "claim_id": "c8",
+          "citation": 1,
+          "label": "support",
+          "source": "judge"
+        }
+      ]
+    },
+    {
+      "claim_id": "c9",
+      "text": "各分会按照不同险种分别填写参保统计表，参保职工个人信息必须准确无误 [3]。",
+      "citation_nums": [
+        3
+      ],
+      "supported": true,
+      "support_count": 1,
+      "decisions": [
+        {
+          "pair_id": "c9_n3",
+          "claim_id": "c9",
+          "citation": 3,
+          "label": "support",
+          "source": "judge"
+        }
+      ]
+    },
+    {
+      "claim_id": "c10",
+      "text": "请各分会于交费前将电子版统计表发送到孟老师邮箱，在交费当日提交纸质统计表2份加盖单位公章（不可手填）[3]。",
+      "citation_nums": [
+        3
+      ],
+      "supported": true,
+      "support_count": 1,
+      "decisions": [
+        {
+          "pair_id": "c10_n3",
+          "claim_id": "c10",
+          "citation": 3,
+          "label": "support",
+          "source": "judge"
+        }
+      ]
+    },
+    {
+      "claim_id": "c11",
+      "text": "校工会汇总后统一交中国职工保险互助会北京办事处办理投保手续 [3]。",
+      "citation_nums": [
+        3
+      ],
+      "supported": true,
+      "support_count": 1,
+      "decisions": [
+        {
+          "pair_id": "c11_n3",
+          "claim_id": "c11",
+          "citation": 3,
+          "label": "support",
+          "source": "judge"
+        }
+      ]
+    }
+  ],
+  "citation_count": 11,
+  "support_count": 11,
+  "citation_support_rate": 1.0,
+  "client_ms": 20001.185
+}

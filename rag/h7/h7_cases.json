@@ -1,0 +1,2103 @@
+{
+  "generated_at_utc": "2026-11-25T11:10:27.826653+00:00",
+  "server_version": "h7-20261125",
+  "cases": [
+    {
+      "pair": "口译 vs 笔译",
+      "query": "英语口译专业硕士培养方案",
+      "search": {
+        "query": "英语口译专业硕士培养方案",
+        "intent": {
+          "type": "none",
+          "years": [],
+          "ranges": [],
+          "is_range": false,
+          "canonical_year": null,
+          "upper": null,
+          "lower": null,
+          "recency": false
+        },
+        "query_entities": {
+          "degree": [
+            "硕士"
+          ],
+          "major": [
+            "口译"
+          ],
+          "college": []
+        },
+        "time_changed": false,
+        "entity_changed": true,
+        "entity_meta": {
+          "query_entities": {
+            "degree": [
+              "硕士"
+            ],
+            "major": [
+              "口译"
+            ],
+            "college": []
+          },
+          "docs": 50,
+          "content_docs": 47,
+          "conflicting": 7,
+          "changed": true,
+          "downweighted": 7,
+          "conflicts": {
+            "7b0b3e9b68b006c6e229c552a9b5c41e729c7cb5": {
+              "major": [
+                "新闻"
+              ]
+            },
+            "92801071cc700f06a0364d460726d33afaa12299": {
+              "major": [
+                "新闻"
+              ]
+            },
+            "fd3221396975923d992c71b6102fc24c604fca1b": {
+              "major": [
+                "新闻"
+              ]
+            },
+            "8724ca6c057b52c71099aba7b67a9862d79d88df": {
+              "major": [
+                "笔译"
+              ]
+            },
+            "6e4e15d451d182b31694f3e5285838e856c94da8": {
+              "degree": [
+                "研究生"
+              ],
+              "major": [
+                "新闻"
+              ]
+            },
+            "02fa16e1ea21cedd24024c293e45503757d3bba1": {
+              "major": [
+                "新闻"
+              ]
+            },
+            "2b5d842d70792ba5c01af443783382d774910404": {
+              "major": [
+                "新闻"
+              ]
+            }
+          }
+        },
+        "before_top5": [
+          {
+            "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+            "title": "2017级攻读英语口译专业培养方案_中国人民大学外国语学院",
+            "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/14879de9d15b4eb18a58516ea6bf7d40.htm",
+            "score": 31.123726,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "213abc4931626639802eabba024cecf8160d25e3",
+            "title": "中国人民大学外国语学院2025年全国优秀大学生“词与世界·Word & World”研学营优秀营员名单_中国人民大学外国语学院",
+            "url": "http://fl.ruc.edu.cn/sy/xwtz/tzgg_s/0d72426d7a47495ebc0868f5e96e6bf0.htm",
+            "score": 31.030732,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "93a5ae93bda29da3cf038d45d9e62105f70b889c",
+            "title": "外国语学院 MTI（翻译专业硕士）研究生首次在2017年海峡两岸口译大赛华北区赛获一等奖_中国人民大学外国语学院",
+            "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/xwdt_s/5ac44880cf6f45d395656db8457383ed.htm",
+            "score": 30.816792,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "211778cf87e221dcc9c3be99319744c34bd9b64d",
+            "title": "2018级英语口译专业培养方案_中国人民大学外国语学院",
+            "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/224dfbc644a04796832470e8c0ad9162.htm",
+            "score": 30.705172,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "26db120c79eeb3347ded4c02675a812de2097e9b",
+            "title": "“译”路扬帆起航｜我院学子在第十四届全国口译大赛中再创佳绩_中国人民大学外国语学院",
+            "url": "http://fl.ruc.edu.cn/sy/xwtz/xwdt_s/42560e825aa9409d887e0574028e013d.htm",
+            "score": 30.604287,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          }
+        ],
+        "after_time_top5": [
+          {
+            "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+            "title": "2017级攻读英语口译专业培养方案_中国人民大学外国语学院",
+            "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/14879de9d15b4eb18a58516ea6bf7d40.htm",
+            "score": 31.123726,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "213abc4931626639802eabba024cecf8160d25e3",
+            "title": "中国人民大学外国语学院2025年全国优秀大学生“词与世界·Word & World”研学营优秀营员名单_中国人民大学外国语学院",
+            "url": "http://fl.ruc.edu.cn/sy/xwtz/tzgg_s/0d72426d7a47495ebc0868f5e96e6bf0.htm",
+            "score": 31.030732,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "93a5ae93bda29da3cf038d45d9e62105f70b889c",
+            "title": "外国语学院 MTI（翻译专业硕士）研究生首次在2017年海峡两岸口译大赛华北区赛获一等奖_中国人民大学外国语学院",
+            "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/xwdt_s/5ac44880cf6f45d395656db8457383ed.htm",
+            "score": 30.816792,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "211778cf87e221dcc9c3be99319744c34bd9b64d",
+            "title": "2018级英语口译专业培养方案_中国人民大学外国语学院",
+            "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/224dfbc644a04796832470e8c0ad9162.htm",
+            "score": 30.705172,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "26db120c79eeb3347ded4c02675a812de2097e9b",
+            "title": "“译”路扬帆起航｜我院学子在第十四届全国口译大赛中再创佳绩_中国人民大学外国语学院",
+            "url": "http://fl.ruc.edu.cn/sy/xwtz/xwdt_s/42560e825aa9409d887e0574028e013d.htm",
+            "score": 30.604287,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          }
+        ],
+        "final_top5": [
+          {
+            "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+            "title": "2017级攻读英语口译专业培养方案_中国人民大学外国语学院",
+            "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/14879de9d15b4eb18a58516ea6bf7d40.htm",
+            "score": 31.123726,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "213abc4931626639802eabba024cecf8160d25e3",
+            "title": "中国人民大学外国语学院2025年全国优秀大学生“词与世界·Word & World”研学营优秀营员名单_中国人民大学外国语学院",
+            "url": "http://fl.ruc.edu.cn/sy/xwtz/tzgg_s/0d72426d7a47495ebc0868f5e96e6bf0.htm",
+            "score": 31.030732,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "93a5ae93bda29da3cf038d45d9e62105f70b889c",
+            "title": "外国语学院 MTI（翻译专业硕士）研究生首次在2017年海峡两岸口译大赛华北区赛获一等奖_中国人民大学外国语学院",
+            "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/xwdt_s/5ac44880cf6f45d395656db8457383ed.htm",
+            "score": 30.816792,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "211778cf87e221dcc9c3be99319744c34bd9b64d",
+            "title": "2018级英语口译专业培养方案_中国人民大学外国语学院",
+            "url": "http://fl.ruc.edu.cn/sy/rcpy/sss/pyfa_s/224dfbc644a04796832470e8c0ad9162.htm",
+            "score": 30.705172,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "26db120c79eeb3347ded4c02675a812de2097e9b",
+            "title": "“译”路扬帆起航｜我院学子在第十四届全国口译大赛中再创佳绩_中国人民大学外国语学院",
+            "url": "http://fl.ruc.edu.cn/sy/xwtz/xwdt_s/42560e825aa9409d887e0574028e013d.htm",
+            "score": 30.604287,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          }
+        ],
+        "top1_conflict": false,
+        "conflict_docs_moved_down": [],
+        "top5_unchanged": true
+      },
+      "ask": {
+        "semantics": "AND",
+        "hits": ">=10",
+        "pool": 344,
+        "citations": 5,
+        "time_meta": {
+          "type": "none",
+          "years": [],
+          "recency": false,
+          "upper": null,
+          "lower": null,
+          "is_range": false,
+          "canonical_year": null,
+          "docs": 0,
+          "content_docs": 0,
+          "eligible": 0,
+          "title_matched": 0,
+          "in_window": 0,
+          "has_recent": false,
+          "downweighted": 0,
+          "changed": false,
+          "reordered": false,
+          "entity_changed": true,
+          "entity_reordered": true,
+          "entity": {
+            "query_entities": {
+              "degree": [
+                "硕士"
+              ],
+              "major": [
+                "口译"
+              ],
+              "college": []
+            },
+            "docs": 50,
+            "content_docs": 47,
+            "conflicting": 7,
+            "changed": true,
+            "downweighted": 7,
+            "conflicts": {
+              "7b0b3e9b68b006c6e229c552a9b5c41e729c7cb5": {
+                "major": [
+                  "新闻"
+                ]
+              },
+              "92801071cc700f06a0364d460726d33afaa12299": {
+                "major": [
+                  "新闻"
+                ]
+              },
+              "fd3221396975923d992c71b6102fc24c604fca1b": {
+                "major": [
+                  "新闻"
+                ]
+              },
+              "8724ca6c057b52c71099aba7b67a9862d79d88df": {
+                "major": [
+                  "笔译"
+                ]
+              },
+              "6e4e15d451d182b31694f3e5285838e856c94da8": {
+                "degree": [
+                  "研究生"
+                ],
+                "major": [
+                  "新闻"
+                ]
+              },
+              "02fa16e1ea21cedd24024c293e45503757d3bba1": {
+                "major": [
+                  "新闻"
+                ]
+              },
+              "2b5d842d70792ba5c01af443783382d774910404": {
+                "major": [
+                  "新闻"
+                ]
+              }
+            },
+            "reordered": true
+          }
+        },
+        "entity_changed": true,
+        "entity_reordered": true,
+        "top5": [
+          {
+            "n": 1,
+            "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+            "title": "2017级攻读英语口译专业培养方案_中国人民大学外国语学院",
+            "pub_date": "2018-12-12",
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "n": 2,
+            "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+            "title": "2017级攻读英语口译专业培养方案_中国人民大学外国语学院",
+            "pub_date": "2018-12-12",
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "n": 3,
+            "sha1": "211778cf87e221dcc9c3be99319744c34bd9b64d",
+            "title": "2018级英语口译专业培养方案_中国人民大学外国语学院",
+            "pub_date": "2018-12-13",
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "n": 4,
+            "sha1": "211778cf87e221dcc9c3be99319744c34bd9b64d",
+            "title": "2018级英语口译专业培养方案_中国人民大学外国语学院",
+            "pub_date": "2018-12-13",
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "n": 5,
+            "sha1": "213abc4931626639802eabba024cecf8160d25e3",
+            "title": "中国人民大学外国语学院2025年全国优秀大学生“词与世界·Word & World”研学营优秀营员名单_中国人民大学外国语学院",
+            "pub_date": "2024-09-14",
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          }
+        ],
+        "top1_conflict": false
+      }
+    },
+    {
+      "pair": "博士 vs 硕士",
+      "query": "博士招生简章",
+      "search": {
+        "query": "博士招生简章",
+        "intent": {
+          "type": "none",
+          "years": [],
+          "ranges": [],
+          "is_range": false,
+          "canonical_year": null,
+          "upper": null,
+          "lower": null,
+          "recency": false
+        },
+        "query_entities": {
+          "degree": [
+            "博士"
+          ],
+          "major": [],
+          "college": []
+        },
+        "time_changed": false,
+        "entity_changed": true,
+        "entity_meta": {
+          "query_entities": {
+            "degree": [
+              "博士"
+            ],
+            "major": [],
+            "college": []
+          },
+          "docs": 50,
+          "content_docs": 35,
+          "conflicting": 1,
+          "changed": true,
+          "downweighted": 1,
+          "conflicts": {
+            "23ee84c64efd04b687fbc9263e248bcc20d9e20e": {
+              "degree": [
+                "硕士",
+                "研究生"
+              ]
+            }
+          }
+        },
+        "before_top5": [
+          {
+            "sha1": "2321441d504877a1640338600fca717cdacd97af",
+            "title": "国际学生-人大研招网",
+            "url": "http://pgs.ruc.edu.cn/gjxs.htm",
+            "score": 9.492506,
+            "page_class": "list_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "e16ee32a4c72eaadbb5b64ed4b8c1d0df62a9e8e",
+            "title": "简章目录-人大研招网",
+            "url": "http://pgs.ruc.edu.cn/gjxs/jzml.htm",
+            "score": 9.490407,
+            "page_class": "list_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "3a5f4c9bd5c2dd0e0c0752ad530e322fd62f6581",
+            "title": "简章目录-人大研招网",
+            "url": "http://pgs.ruc.edu.cn/bszs/jzml/3.htm",
+            "score": 9.471564,
+            "page_class": "list_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "3743ce1e4e71e50ddad710a3c08678494224cb94",
+            "title": "人大研招网",
+            "url": "http://pgs.ruc.edu.cn/",
+            "score": 9.416097,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "35d73e9c591af3e2c11098e15b243aa19e065c10",
+            "title": "中国人民大学2020年“援疆博士师资计划”招生简章-人大研招网",
+            "url": "http://pgs.ruc.edu.cn/info/1044/2229.htm",
+            "score": 9.41335,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          }
+        ],
+        "after_time_top5": [
+          {
+            "sha1": "2321441d504877a1640338600fca717cdacd97af",
+            "title": "国际学生-人大研招网",
+            "url": "http://pgs.ruc.edu.cn/gjxs.htm",
+            "score": 9.492506,
+            "page_class": "list_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "e16ee32a4c72eaadbb5b64ed4b8c1d0df62a9e8e",
+            "title": "简章目录-人大研招网",
+            "url": "http://pgs.ruc.edu.cn/gjxs/jzml.htm",
+            "score": 9.490407,
+            "page_class": "list_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "3a5f4c9bd5c2dd0e0c0752ad530e322fd62f6581",
+            "title": "简章目录-人大研招网",
+            "url": "http://pgs.ruc.edu.cn/bszs/jzml/3.htm",
+            "score": 9.471564,
+            "page_class": "list_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "3743ce1e4e71e50ddad710a3c08678494224cb94",
+            "title": "人大研招网",
+            "url": "http://pgs.ruc.edu.cn/",
+            "score": 9.416097,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "35d73e9c591af3e2c11098e15b243aa19e065c10",
+            "title": "中国人民大学2020年“援疆博士师资计划”招生简章-人大研招网",
+            "url": "http://pgs.ruc.edu.cn/info/1044/2229.htm",
+            "score": 9.41335,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          }
+        ],
+        "final_top5": [
+          {
+            "sha1": "2321441d504877a1640338600fca717cdacd97af",
+            "title": "国际学生-人大研招网",
+            "url": "http://pgs.ruc.edu.cn/gjxs.htm",
+            "score": 9.492506,
+            "page_class": "list_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "e16ee32a4c72eaadbb5b64ed4b8c1d0df62a9e8e",
+            "title": "简章目录-人大研招网",
+            "url": "http://pgs.ruc.edu.cn/gjxs/jzml.htm",
+            "score": 9.490407,
+            "page_class": "list_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "3a5f4c9bd5c2dd0e0c0752ad530e322fd62f6581",
+            "title": "简章目录-人大研招网",
+            "url": "http://pgs.ruc.edu.cn/bszs/jzml/3.htm",
+            "score": 9.471564,
+            "page_class": "list_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "3743ce1e4e71e50ddad710a3c08678494224cb94",
+            "title": "人大研招网",
+            "url": "http://pgs.ruc.edu.cn/",
+            "score": 9.416097,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "35d73e9c591af3e2c11098e15b243aa19e065c10",
+            "title": "中国人民大学2020年“援疆博士师资计划”招生简章-人大研招网",
+            "url": "http://pgs.ruc.edu.cn/info/1044/2229.htm",
+            "score": 9.41335,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          }
+        ],
+        "top1_conflict": false,
+        "conflict_docs_moved_down": [],
+        "top5_unchanged": true
+      },
+      "ask": {
+        "semantics": "AND",
+        "hits": ">=10",
+        "pool": 179,
+        "citations": 5,
+        "time_meta": {
+          "type": "none",
+          "years": [],
+          "recency": false,
+          "upper": null,
+          "lower": null,
+          "is_range": false,
+          "canonical_year": null,
+          "docs": 0,
+          "content_docs": 0,
+          "eligible": 0,
+          "title_matched": 0,
+          "in_window": 0,
+          "has_recent": false,
+          "downweighted": 0,
+          "changed": false,
+          "reordered": false,
+          "entity_changed": true,
+          "entity_reordered": false,
+          "entity": {
+            "query_entities": {
+              "degree": [
+                "博士"
+              ],
+              "major": [],
+              "college": []
+            },
+            "docs": 50,
+            "content_docs": 35,
+            "conflicting": 1,
+            "changed": true,
+            "downweighted": 1,
+            "conflicts": {
+              "23ee84c64efd04b687fbc9263e248bcc20d9e20e": {
+                "degree": [
+                  "硕士",
+                  "研究生"
+                ]
+              }
+            },
+            "reordered": false
+          }
+        },
+        "entity_changed": true,
+        "entity_reordered": false,
+        "top5": [
+          {
+            "n": 1,
+            "sha1": "2321441d504877a1640338600fca717cdacd97af",
+            "title": "国际学生-人大研招网",
+            "pub_date": null,
+            "page_class": "list_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "n": 2,
+            "sha1": "e16ee32a4c72eaadbb5b64ed4b8c1d0df62a9e8e",
+            "title": "简章目录-人大研招网",
+            "pub_date": null,
+            "page_class": "list_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "n": 3,
+            "sha1": "3a5f4c9bd5c2dd0e0c0752ad530e322fd62f6581",
+            "title": "简章目录-人大研招网",
+            "pub_date": null,
+            "page_class": "list_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "n": 4,
+            "sha1": "2321441d504877a1640338600fca717cdacd97af",
+            "title": "国际学生-人大研招网",
+            "pub_date": null,
+            "page_class": "list_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "n": 5,
+            "sha1": "e16ee32a4c72eaadbb5b64ed4b8c1d0df62a9e8e",
+            "title": "简章目录-人大研招网",
+            "pub_date": null,
+            "page_class": "list_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          }
+        ],
+        "top1_conflict": false
+      }
+    },
+    {
+      "pair": "金融 vs 法律",
+      "query": "金融学专业硕士招生",
+      "search": {
+        "query": "金融学专业硕士招生",
+        "intent": {
+          "type": "none",
+          "years": [],
+          "ranges": [],
+          "is_range": false,
+          "canonical_year": null,
+          "upper": null,
+          "lower": null,
+          "recency": false
+        },
+        "query_entities": {
+          "degree": [
+            "硕士"
+          ],
+          "major": [
+            "金融"
+          ],
+          "college": []
+        },
+        "time_changed": false,
+        "entity_changed": true,
+        "entity_meta": {
+          "query_entities": {
+            "degree": [
+              "硕士"
+            ],
+            "major": [
+              "金融"
+            ],
+            "college": []
+          },
+          "docs": 50,
+          "content_docs": 48,
+          "conflicting": 4,
+          "changed": true,
+          "downweighted": 4,
+          "conflicts": {
+            "906662e3dfa5dc02f0692661dfd582d4ee2ac026": {
+              "degree": [
+                "博士",
+                "研究生"
+              ]
+            },
+            "736beb05146563b9ef453ea57eee2c34d6731408": {
+              "degree": [
+                "博士"
+              ]
+            },
+            "0bac794f2d6c905a8e3ccf6a9b5329cda9890566": {
+              "degree": [
+                "博士"
+              ]
+            },
+            "43e95058a633698a74b0b640aa7e37a588157827": {
+              "degree": [
+                "博士"
+              ]
+            }
+          }
+        },
+        "before_top5": [
+          {
+            "sha1": "906662e3dfa5dc02f0692661dfd582d4ee2ac026",
+            "title": "财政金融学院2026年博士研究生“申请—考核”制综合考核笔试成绩公示及进入面试成绩要求_中国人民大学财政金融学院",
+            "url": "http://sf.ruc.edu.cn/sylm/gg_sy/zsgg/f0f45e385e1a45c0960b04949610acc2.htm",
+            "score": 16.596143,
+            "page_class": "content_page",
+            "conflict": true,
+            "conflict_terms": {
+              "degree": [
+                "博士",
+                "研究生"
+              ]
+            },
+            "downweighted": true
+          },
+          {
+            "sha1": "c5af29b910b65cb4e93f546c56abf590f6422c67",
+            "title": "中国人民大学金融学-数据科学与大数据技术实验班选拔办法（2021）  - 新闻公告 - 中国人民大学信息学院",
+            "url": "http://info.ruc.edu.cn/xwgg/xygg/d0176cc6f55a43d28ac53bc828485efe.htm",
+            "score": 16.352324,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "123f82c27b65900d68f5eae843117ee6f8671e53",
+            "title": "【硕博培养】财政金融学院2026年“求是学术-栋梁”初评拟推荐项目公示_中国人民大学财政金融学院",
+            "url": "http://sf.ruc.edu.cn/sylm/gg_sy/yjsjw/6c5913a06fce4fd583e25a90dab1c782.htm",
+            "score": 16.323649,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "69ae0ccd39106241b857e7e948d2e231ec9d1349",
+            "title": "关于2017年中卢银行与金融学双硕士项目推荐人选的公示_中国人民大学财政金融学院",
+            "url": "http://sf.ruc.edu.cn/sylm/gg_sy/gg/6d7d2a9df34b4fc19dfdd7cfe95d7e6a.htm",
+            "score": 16.246917,
+            "page_class": "list_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "96642335e3bedb216654b3b3ab21f094460c9919",
+            "title": "通知公告_中国人民大学公共管理学院",
+            "url": "http://spap.ruc.edu.cn/tzgg/71ae21cffa9b4f8d9ee2e7bdd99ba9c8.htm",
+            "score": 16.235236,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          }
+        ],
+        "after_time_top5": [
+          {
+            "sha1": "906662e3dfa5dc02f0692661dfd582d4ee2ac026",
+            "title": "财政金融学院2026年博士研究生“申请—考核”制综合考核笔试成绩公示及进入面试成绩要求_中国人民大学财政金融学院",
+            "url": "http://sf.ruc.edu.cn/sylm/gg_sy/zsgg/f0f45e385e1a45c0960b04949610acc2.htm",
+            "score": 16.596143,
+            "page_class": "content_page",
+            "conflict": true,
+            "conflict_terms": {
+              "degree": [
+                "博士",
+                "研究生"
+              ]
+            },
+            "downweighted": true
+          },
+          {
+            "sha1": "c5af29b910b65cb4e93f546c56abf590f6422c67",
+            "title": "中国人民大学金融学-数据科学与大数据技术实验班选拔办法（2021）  - 新闻公告 - 中国人民大学信息学院",
+            "url": "http://info.ruc.edu.cn/xwgg/xygg/d0176cc6f55a43d28ac53bc828485efe.htm",
+            "score": 16.352324,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "123f82c27b65900d68f5eae843117ee6f8671e53",
+            "title": "【硕博培养】财政金融学院2026年“求是学术-栋梁”初评拟推荐项目公示_中国人民大学财政金融学院",
+            "url": "http://sf.ruc.edu.cn/sylm/gg_sy/yjsjw/6c5913a06fce4fd583e25a90dab1c782.htm",
+            "score": 16.323649,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "69ae0ccd39106241b857e7e948d2e231ec9d1349",
+            "title": "关于2017年中卢银行与金融学双硕士项目推荐人选的公示_中国人民大学财政金融学院",
+            "url": "http://sf.ruc.edu.cn/sylm/gg_sy/gg/6d7d2a9df34b4fc19dfdd7cfe95d7e6a.htm",
+            "score": 16.246917,
+            "page_class": "list_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "96642335e3bedb216654b3b3ab21f094460c9919",
+            "title": "通知公告_中国人民大学公共管理学院",
+            "url": "http://spap.ruc.edu.cn/tzgg/71ae21cffa9b4f8d9ee2e7bdd99ba9c8.htm",
+            "score": 16.235236,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          }
+        ],
+        "final_top5": [
+          {
+            "sha1": "c5af29b910b65cb4e93f546c56abf590f6422c67",
+            "title": "中国人民大学金融学-数据科学与大数据技术实验班选拔办法（2021）  - 新闻公告 - 中国人民大学信息学院",
+            "url": "http://info.ruc.edu.cn/xwgg/xygg/d0176cc6f55a43d28ac53bc828485efe.htm",
+            "score": 16.352324,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "123f82c27b65900d68f5eae843117ee6f8671e53",
+            "title": "【硕博培养】财政金融学院2026年“求是学术-栋梁”初评拟推荐项目公示_中国人民大学财政金融学院",
+            "url": "http://sf.ruc.edu.cn/sylm/gg_sy/yjsjw/6c5913a06fce4fd583e25a90dab1c782.htm",
+            "score": 16.323649,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "69ae0ccd39106241b857e7e948d2e231ec9d1349",
+            "title": "关于2017年中卢银行与金融学双硕士项目推荐人选的公示_中国人民大学财政金融学院",
+            "url": "http://sf.ruc.edu.cn/sylm/gg_sy/gg/6d7d2a9df34b4fc19dfdd7cfe95d7e6a.htm",
+            "score": 16.246917,
+            "page_class": "list_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "96642335e3bedb216654b3b3ab21f094460c9919",
+            "title": "通知公告_中国人民大学公共管理学院",
+            "url": "http://spap.ruc.edu.cn/tzgg/71ae21cffa9b4f8d9ee2e7bdd99ba9c8.htm",
+            "score": 16.235236,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "5cdcaa403616712da95c5251355338750fd691ef",
+            "title": "中国人民大学财政金融学院2024年硕博连读项目优秀大学生暑期研学营_中国人民大学财政金融学院",
+            "url": "http://sf.ruc.edu.cn/sylm/gg_sy/zsgg/f3d1f631e6224dc9b711b6da9ae9918c.htm",
+            "score": 16.085234,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          }
+        ],
+        "top1_conflict": false,
+        "conflict_docs_moved_down": [
+          {
+            "sha1": "906662e3dfa5dc02f0692661dfd582d4ee2ac026",
+            "title": "财政金融学院2026年博士研究生“申请—考核”制综合考核笔试成绩公示及进入面试成绩要求_中国人民大学财政金融学院",
+            "before_rank": 1,
+            "after_rank": null,
+            "moved_down": true
+          }
+        ],
+        "top5_unchanged": false
+      },
+      "ask": {
+        "semantics": "AND",
+        "hits": ">=10",
+        "pool": 341,
+        "citations": 5,
+        "time_meta": {
+          "type": "none",
+          "years": [],
+          "recency": false,
+          "upper": null,
+          "lower": null,
+          "is_range": false,
+          "canonical_year": null,
+          "docs": 0,
+          "content_docs": 0,
+          "eligible": 0,
+          "title_matched": 0,
+          "in_window": 0,
+          "has_recent": false,
+          "downweighted": 0,
+          "changed": false,
+          "reordered": false,
+          "entity_changed": true,
+          "entity_reordered": true,
+          "entity": {
+            "query_entities": {
+              "degree": [
+                "硕士"
+              ],
+              "major": [
+                "金融"
+              ],
+              "college": []
+            },
+            "docs": 50,
+            "content_docs": 48,
+            "conflicting": 4,
+            "changed": true,
+            "downweighted": 4,
+            "conflicts": {
+              "906662e3dfa5dc02f0692661dfd582d4ee2ac026": {
+                "degree": [
+                  "博士",
+                  "研究生"
+                ]
+              },
+              "736beb05146563b9ef453ea57eee2c34d6731408": {
+                "degree": [
+                  "博士"
+                ]
+              },
+              "0bac794f2d6c905a8e3ccf6a9b5329cda9890566": {
+                "degree": [
+                  "博士"
+                ]
+              },
+              "43e95058a633698a74b0b640aa7e37a588157827": {
+                "degree": [
+                  "博士"
+                ]
+              }
+            },
+            "reordered": true
+          }
+        },
+        "entity_changed": true,
+        "entity_reordered": true,
+        "top5": [
+          {
+            "n": 1,
+            "sha1": "123f82c27b65900d68f5eae843117ee6f8671e53",
+            "title": "【硕博培养】财政金融学院2026年“求是学术-栋梁”初评拟推荐项目公示_中国人民大学财政金融学院",
+            "pub_date": "2026-06-02",
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "n": 2,
+            "sha1": "5cdcaa403616712da95c5251355338750fd691ef",
+            "title": "中国人民大学财政金融学院2024年硕博连读项目优秀大学生暑期研学营_中国人民大学财政金融学院",
+            "pub_date": "2024-06-05",
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "n": 3,
+            "sha1": "69ae0ccd39106241b857e7e948d2e231ec9d1349",
+            "title": "关于2017年中卢银行与金融学双硕士项目推荐人选的公示_中国人民大学财政金融学院",
+            "pub_date": "2017-03-06",
+            "page_class": "list_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "n": 4,
+            "sha1": "c5af29b910b65cb4e93f546c56abf590f6422c67",
+            "title": "中国人民大学金融学-数据科学与大数据技术实验班选拔办法（2021）  - 新闻公告 - 中国人民大学信息学院",
+            "pub_date": "2021-09-06",
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "n": 5,
+            "sha1": "c5af29b910b65cb4e93f546c56abf590f6422c67",
+            "title": "中国人民大学金融学-数据科学与大数据技术实验班选拔办法（2021）  - 新闻公告 - 中国人民大学信息学院",
+            "pub_date": "2021-09-06",
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          }
+        ],
+        "top1_conflict": false
+      }
+    },
+    {
+      "pair": "新闻 vs 计算机",
+      "query": "新闻学院本科培养方案",
+      "search": {
+        "query": "新闻学院本科培养方案",
+        "intent": {
+          "type": "none",
+          "years": [],
+          "ranges": [],
+          "is_range": false,
+          "canonical_year": null,
+          "upper": null,
+          "lower": null,
+          "recency": false
+        },
+        "query_entities": {
+          "degree": [
+            "本科"
+          ],
+          "major": [
+            "新闻"
+          ],
+          "college": [
+            "新闻学院"
+          ]
+        },
+        "time_changed": false,
+        "entity_changed": true,
+        "entity_meta": {
+          "query_entities": {
+            "degree": [
+              "本科"
+            ],
+            "major": [
+              "新闻"
+            ],
+            "college": [
+              "新闻学院"
+            ]
+          },
+          "docs": 50,
+          "content_docs": 27,
+          "conflicting": 18,
+          "changed": true,
+          "downweighted": 18,
+          "conflicts": {
+            "acf83d2c8a58440b04d47328929ac8eaa8dbfe97": {
+              "college": [
+                "法学院"
+              ]
+            },
+            "5a2548ac6c133ec358a0d9f64e372d1429d8ae21": {
+              "major": [
+                "金融"
+              ],
+              "college": [
+                "财政金融学院"
+              ]
+            },
+            "28c7fdc5ee56b54200463a04a2bd3485fdfc90b4": {
+              "college": [
+                "法学院"
+              ]
+            },
+            "5874bbb347f093effdb606ba083a62a90dcbd8ef": {
+              "college": [
+                "商学院"
+              ]
+            },
+            "9d62cff58c83299955987721f5cef3d46024536a": {
+              "major": [
+                "金融"
+              ],
+              "college": [
+                "财政金融学院"
+              ]
+            },
+            "bedc5b5b0833dad7088e63134a05809f4f1b94ae": {
+              "college": [
+                "法学院"
+              ]
+            },
+            "5e310c64cb767efaba0af4c2dddf6b7b3317aea2": {
+              "college": [
+                "法学院"
+              ]
+            },
+            "d175811dd1e6280007ccbbda973a1dd8b66ad0e8": {
+              "college": [
+                "法学院"
+              ]
+            },
+            "98c7d2c89e0876851f12c0c3c786d53cae9e030d": {
+              "college": [
+                "法学院"
+              ]
+            },
+            "fe9da045f693cf1e9cebfc8cd71b00b9125c708c": {
+              "college": [
+                "信息资源管理学院"
+              ]
+            },
+            "1f55e6d927e25b7e3c18664b3f232ea55e414ce3": {
+              "college": [
+                "信息资源管理学院"
+              ]
+            },
+            "dd4577869d281d5c9631696c3be0515cf4d66531": {
+              "degree": [
+                "博士",
+                "研究生"
+              ],
+              "major": [
+                "经济学"
+              ],
+              "college": [
+                "经济学院"
+              ]
+            },
+            "0ffec5d760d8614eb7578ba3b2b448ab18e45e95": {
+              "degree": [
+                "硕士",
+                "研究生"
+              ],
+              "college": [
+                "商学院"
+              ]
+            },
+            "49dc15377e212e6e8a66b4f2c889c55b928ec2c3": {
+              "major": [
+                "人力资源管理"
+              ],
+              "college": [
+                "劳动人事学院"
+              ]
+            },
+            "210c7df023a41838adfc56f67a6360a8a4a96613": {
+              "degree": [
+                "硕士",
+                "研究生"
+              ],
+              "college": [
+                "商学院"
+              ]
+            },
+            "3c52227a0f7d43312ddbf7cb5130873a54ea1278": {
+              "college": [
+                "劳动人事学院"
+              ]
+            },
+            "9188e753072840d3724639e504b30a8b10cdf506": {
+              "college": [
+                "教育学院"
+              ]
+            },
+            "4d67a9af1a0e1d3caf0badefaf2cb07ecbdeefda": {
+              "major": [
+                "金融",
+                "会计",
+                "统计",
+                "经济学",
+                "法学",
+                "工商管理",
+                "人力资源管理",
+                "市场营销",
+                "财务管理"
+              ],
+              "college": [
+                "商学院",
+                "法学院"
+              ]
+            }
+          }
+        },
+        "before_top5": [
+          {
+            "sha1": "acf83d2c8a58440b04d47328929ac8eaa8dbfe97",
+            "title": "法学院本科法学专业培养方案--中国人民大学法学院",
+            "url": "http://law.ruc.edu.cn/article/?id=44443",
+            "score": 13.305644,
+            "page_class": "content_page",
+            "conflict": true,
+            "conflict_terms": {
+              "college": [
+                "法学院"
+              ]
+            },
+            "downweighted": true
+          },
+          {
+            "sha1": "edd7dbd6be3c3b1ecb8b634bb1237b0255a296ef",
+            "title": "本科生1 _中国人民大学新闻学院",
+            "url": "https://cmst.ruc.edu.cn/publish/jcr/zw/jxpy/bks1/index.htm",
+            "score": 13.119948,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "bfef20ef61c9c519fce5da3de8beaaac0ace26ac",
+            "title": "中国人民大学法学院 - 法学院本科法学专业培养方案",
+            "url": "http://law.ruc.edu.cn/home/t/?id=44443",
+            "score": 13.087976,
+            "page_class": "list_page",
+            "conflict": true,
+            "conflict_terms": {
+              "college": [
+                "法学院"
+              ]
+            },
+            "downweighted": false
+          },
+          {
+            "sha1": "124510fbbd91646c20ab0e4d2b6c1ed7c3213bd0",
+            "title": "马克思主义学院-马克思主义学院召开本科人才培养改革专题会议",
+            "url": "http://marx.ruc.edu.cn/sy/xyxw/c56d789791b24c919f5e40a953888c08.htm",
+            "score": 13.069554,
+            "page_class": "list_page",
+            "conflict": true,
+            "conflict_terms": {
+              "college": [
+                "马克思主义学院"
+              ]
+            },
+            "downweighted": false
+          },
+          {
+            "sha1": "5a2548ac6c133ec358a0d9f64e372d1429d8ae21",
+            "title": "财政金融学院启动本科培养方案修订工作_中国人民大学财政金融学院",
+            "url": "http://sf.ruc.edu.cn/sylm/xw/7c5c2568f1fd4311a5189f73f4816872.htm",
+            "score": 13.009215,
+            "page_class": "content_page",
+            "conflict": true,
+            "conflict_terms": {
+              "major": [
+                "金融"
+              ],
+              "college": [
+                "财政金融学院"
+              ]
+            },
+            "downweighted": true
+          }
+        ],
+        "after_time_top5": [
+          {
+            "sha1": "acf83d2c8a58440b04d47328929ac8eaa8dbfe97",
+            "title": "法学院本科法学专业培养方案--中国人民大学法学院",
+            "url": "http://law.ruc.edu.cn/article/?id=44443",
+            "score": 13.305644,
+            "page_class": "content_page",
+            "conflict": true,
+            "conflict_terms": {
+              "college": [
+                "法学院"
+              ]
+            },
+            "downweighted": true
+          },
+          {
+            "sha1": "edd7dbd6be3c3b1ecb8b634bb1237b0255a296ef",
+            "title": "本科生1 _中国人民大学新闻学院",
+            "url": "https://cmst.ruc.edu.cn/publish/jcr/zw/jxpy/bks1/index.htm",
+            "score": 13.119948,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "bfef20ef61c9c519fce5da3de8beaaac0ace26ac",
+            "title": "中国人民大学法学院 - 法学院本科法学专业培养方案",
+            "url": "http://law.ruc.edu.cn/home/t/?id=44443",
+            "score": 13.087976,
+            "page_class": "list_page",
+            "conflict": true,
+            "conflict_terms": {
+              "college": [
+                "法学院"
+              ]
+            },
+            "downweighted": false
+          },
+          {
+            "sha1": "124510fbbd91646c20ab0e4d2b6c1ed7c3213bd0",
+            "title": "马克思主义学院-马克思主义学院召开本科人才培养改革专题会议",
+            "url": "http://marx.ruc.edu.cn/sy/xyxw/c56d789791b24c919f5e40a953888c08.htm",
+            "score": 13.069554,
+            "page_class": "list_page",
+            "conflict": true,
+            "conflict_terms": {
+              "college": [
+                "马克思主义学院"
+              ]
+            },
+            "downweighted": false
+          },
+          {
+            "sha1": "5a2548ac6c133ec358a0d9f64e372d1429d8ae21",
+            "title": "财政金融学院启动本科培养方案修订工作_中国人民大学财政金融学院",
+            "url": "http://sf.ruc.edu.cn/sylm/xw/7c5c2568f1fd4311a5189f73f4816872.htm",
+            "score": 13.009215,
+            "page_class": "content_page",
+            "conflict": true,
+            "conflict_terms": {
+              "major": [
+                "金融"
+              ],
+              "college": [
+                "财政金融学院"
+              ]
+            },
+            "downweighted": true
+          }
+        ],
+        "final_top5": [
+          {
+            "sha1": "edd7dbd6be3c3b1ecb8b634bb1237b0255a296ef",
+            "title": "本科生1 _中国人民大学新闻学院",
+            "url": "https://cmst.ruc.edu.cn/publish/jcr/zw/jxpy/bks1/index.htm",
+            "score": 13.119948,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "bfef20ef61c9c519fce5da3de8beaaac0ace26ac",
+            "title": "中国人民大学法学院 - 法学院本科法学专业培养方案",
+            "url": "http://law.ruc.edu.cn/home/t/?id=44443",
+            "score": 13.087976,
+            "page_class": "list_page",
+            "conflict": true,
+            "conflict_terms": {
+              "college": [
+                "法学院"
+              ]
+            },
+            "downweighted": false
+          },
+          {
+            "sha1": "124510fbbd91646c20ab0e4d2b6c1ed7c3213bd0",
+            "title": "马克思主义学院-马克思主义学院召开本科人才培养改革专题会议",
+            "url": "http://marx.ruc.edu.cn/sy/xyxw/c56d789791b24c919f5e40a953888c08.htm",
+            "score": 13.069554,
+            "page_class": "list_page",
+            "conflict": true,
+            "conflict_terms": {
+              "college": [
+                "马克思主义学院"
+              ]
+            },
+            "downweighted": false
+          },
+          {
+            "sha1": "6b2cb2bfa691fca760e3eaa0618e9780b66311b9",
+            "title": "中国人民大学新闻学院",
+            "url": "http://jcr.ruc.edu.cn/jxxm/ss/ss_gzzd/index.htm",
+            "score": 12.894007,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "04d5d8087a6a6fc1fef861d72e6407e1947e74a4",
+            "title": "本科生1 _中国人民大学新闻学院",
+            "url": "https://cmst.ruc.edu.cn/publish/jcr/zw/jxpy/bks1/index1.htm",
+            "score": 12.876762,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          }
+        ],
+        "top1_conflict": false,
+        "conflict_docs_moved_down": [
+          {
+            "sha1": "acf83d2c8a58440b04d47328929ac8eaa8dbfe97",
+            "title": "法学院本科法学专业培养方案--中国人民大学法学院",
+            "before_rank": 1,
+            "after_rank": null,
+            "moved_down": true
+          },
+          {
+            "sha1": "5a2548ac6c133ec358a0d9f64e372d1429d8ae21",
+            "title": "财政金融学院启动本科培养方案修订工作_中国人民大学财政金融学院",
+            "before_rank": 5,
+            "after_rank": null,
+            "moved_down": true
+          }
+        ],
+        "top5_unchanged": false
+      },
+      "ask": {
+        "semantics": "AND",
+        "hits": ">=10",
+        "pool": 159,
+        "citations": 5,
+        "time_meta": {
+          "type": "none",
+          "years": [],
+          "recency": false,
+          "upper": null,
+          "lower": null,
+          "is_range": false,
+          "canonical_year": null,
+          "docs": 0,
+          "content_docs": 0,
+          "eligible": 0,
+          "title_matched": 0,
+          "in_window": 0,
+          "has_recent": false,
+          "downweighted": 0,
+          "changed": false,
+          "reordered": false,
+          "entity_changed": true,
+          "entity_reordered": true,
+          "entity": {
+            "query_entities": {
+              "degree": [
+                "本科"
+              ],
+              "major": [
+                "新闻"
+              ],
+              "college": [
+                "新闻学院"
+              ]
+            },
+            "docs": 50,
+            "content_docs": 27,
+            "conflicting": 18,
+            "changed": true,
+            "downweighted": 18,
+            "conflicts": {
+              "acf83d2c8a58440b04d47328929ac8eaa8dbfe97": {
+                "college": [
+                  "法学院"
+                ]
+              },
+              "5a2548ac6c133ec358a0d9f64e372d1429d8ae21": {
+                "major": [
+                  "金融"
+                ],
+                "college": [
+                  "财政金融学院"
+                ]
+              },
+              "28c7fdc5ee56b54200463a04a2bd3485fdfc90b4": {
+                "college": [
+                  "法学院"
+                ]
+              },
+              "5874bbb347f093effdb606ba083a62a90dcbd8ef": {
+                "college": [
+                  "商学院"
+                ]
+              },
+              "9d62cff58c83299955987721f5cef3d46024536a": {
+                "major": [
+                  "金融"
+                ],
+                "college": [
+                  "财政金融学院"
+                ]
+              },
+              "bedc5b5b0833dad7088e63134a05809f4f1b94ae": {
+                "college": [
+                  "法学院"
+                ]
+              },
+              "5e310c64cb767efaba0af4c2dddf6b7b3317aea2": {
+                "college": [
+                  "法学院"
+                ]
+              },
+              "d175811dd1e6280007ccbbda973a1dd8b66ad0e8": {
+                "college": [
+                  "法学院"
+                ]
+              },
+              "98c7d2c89e0876851f12c0c3c786d53cae9e030d": {
+                "college": [
+                  "法学院"
+                ]
+              },
+              "fe9da045f693cf1e9cebfc8cd71b00b9125c708c": {
+                "college": [
+                  "信息资源管理学院"
+                ]
+              },
+              "1f55e6d927e25b7e3c18664b3f232ea55e414ce3": {
+                "college": [
+                  "信息资源管理学院"
+                ]
+              },
+              "dd4577869d281d5c9631696c3be0515cf4d66531": {
+                "degree": [
+                  "博士",
+                  "研究生"
+                ],
+                "major": [
+                  "经济学"
+                ],
+                "college": [
+                  "经济学院"
+                ]
+              },
+              "0ffec5d760d8614eb7578ba3b2b448ab18e45e95": {
+                "degree": [
+                  "硕士",
+                  "研究生"
+                ],
+                "college": [
+                  "商学院"
+                ]
+              },
+              "49dc15377e212e6e8a66b4f2c889c55b928ec2c3": {
+                "major": [
+                  "人力资源管理"
+                ],
+                "college": [
+                  "劳动人事学院"
+                ]
+              },
+              "210c7df023a41838adfc56f67a6360a8a4a96613": {
+                "degree": [
+                  "硕士",
+                  "研究生"
+                ],
+                "college": [
+                  "商学院"
+                ]
+              },
+              "3c52227a0f7d43312ddbf7cb5130873a54ea1278": {
+                "college": [
+                  "劳动人事学院"
+                ]
+              },
+              "9188e753072840d3724639e504b30a8b10cdf506": {
+                "college": [
+                  "教育学院"
+                ]
+              },
+              "4d67a9af1a0e1d3caf0badefaf2cb07ecbdeefda": {
+                "major": [
+                  "金融",
+                  "会计",
+                  "统计",
+                  "经济学",
+                  "法学",
+                  "工商管理",
+                  "人力资源管理",
+                  "市场营销",
+                  "财务管理"
+                ],
+                "college": [
+                  "商学院",
+                  "法学院"
+                ]
+              }
+            },
+            "reordered": true
+          }
+        },
+        "entity_changed": true,
+        "entity_reordered": true,
+        "top5": [
+          {
+            "n": 1,
+            "sha1": "edd7dbd6be3c3b1ecb8b634bb1237b0255a296ef",
+            "title": "本科生1 _中国人民大学新闻学院",
+            "pub_date": null,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "n": 2,
+            "sha1": "edd7dbd6be3c3b1ecb8b634bb1237b0255a296ef",
+            "title": "本科生1 _中国人民大学新闻学院",
+            "pub_date": null,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "n": 3,
+            "sha1": "04d5d8087a6a6fc1fef861d72e6407e1947e74a4",
+            "title": "本科生1 _中国人民大学新闻学院",
+            "pub_date": null,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "n": 4,
+            "sha1": "bfef20ef61c9c519fce5da3de8beaaac0ace26ac",
+            "title": "中国人民大学法学院 - 法学院本科法学专业培养方案",
+            "pub_date": null,
+            "page_class": "list_page",
+            "conflict": true,
+            "conflict_terms": {
+              "college": [
+                "法学院"
+              ]
+            },
+            "downweighted": false
+          },
+          {
+            "n": 5,
+            "sha1": "04d5d8087a6a6fc1fef861d72e6407e1947e74a4",
+            "title": "本科生1 _中国人民大学新闻学院",
+            "pub_date": null,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          }
+        ],
+        "top1_conflict": false
+      }
+    },
+    {
+      "pair": "会计 vs 统计",
+      "query": "会计学专业硕士招生",
+      "search": {
+        "query": "会计学专业硕士招生",
+        "intent": {
+          "type": "none",
+          "years": [],
+          "ranges": [],
+          "is_range": false,
+          "canonical_year": null,
+          "upper": null,
+          "lower": null,
+          "recency": false
+        },
+        "query_entities": {
+          "degree": [
+            "硕士"
+          ],
+          "major": [
+            "会计"
+          ],
+          "college": []
+        },
+        "time_changed": false,
+        "entity_changed": true,
+        "entity_meta": {
+          "query_entities": {
+            "degree": [
+              "硕士"
+            ],
+            "major": [
+              "会计"
+            ],
+            "college": []
+          },
+          "docs": 50,
+          "content_docs": 47,
+          "conflicting": 10,
+          "changed": true,
+          "downweighted": 10,
+          "conflicts": {
+            "38c7abcb87e82cf255ca2cc8226bba6d2ad60971": {
+              "degree": [
+                "研究生"
+              ]
+            },
+            "9c7eff67c729227391b91e56c896180c018870b0": {
+              "degree": [
+                "本科"
+              ]
+            },
+            "d4c6c7928c43b504855442cbc203893b639eb0e4": {
+              "degree": [
+                "本科",
+                "研究生"
+              ]
+            },
+            "87a7b173b337c27c74db33ce3f96e205190bf83d": {
+              "major": [
+                "新闻"
+              ]
+            },
+            "732afd058fbf47cd64105600bdaeab7077cbfec8": {
+              "degree": [
+                "本科"
+              ]
+            },
+            "5927c77f18936d5bfa2ed6144337026d21a6c127": {
+              "major": [
+                "法律"
+              ]
+            },
+            "f5b454e4fc86930f477d08a4c1ba27e281bcf0bb": {
+              "major": [
+                "金融",
+                "经济学"
+              ]
+            },
+            "f350d8f56f18c74ce2a2c4dc6f91c2bd1b7d90ba": {
+              "degree": [
+                "本科",
+                "研究生"
+              ]
+            },
+            "f3bf97132aa7b31e34071ce81dbe169d0f49e461": {
+              "degree": [
+                "本科"
+              ]
+            },
+            "0a65667fd738eb66e54235080a8227fb6af28ca9": {
+              "major": [
+                "新闻"
+              ]
+            }
+          }
+        },
+        "before_top5": [
+          {
+            "sha1": "9b5f6ae9c1f01bbe6113752a6eb56d9a350e3207",
+            "title": "招生开放日：企业管理 / 会计学专业 在职课程研修班-活动预告-人大商学院EE中心网站",
+            "url": "https://ee.rmbs.ruc.edu.cn/hdyg/16286056e40448bb8d4374d7ab82d533.htm",
+            "score": 15.417885,
+            "page_class": "list_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "d1de737030416e89a0c49c3405660e545527abd0",
+            "title": "中国人民大学商学院在职课程研修班招生开放日 - 新闻中心 -\r\n        中国人民大学商学院课程研修班学习平台",
+            "url": "https://zaizhiyan.rmbs.ruc.edu.cn/web/newsinfo.php?nid=88",
+            "score": 14.839027,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "5165d269a37586dc7403e498e9664115c279e033",
+            "title": "会计系 - 学系  - 人大商学院 | RMBS",
+            "url": "https://rmbs.ruc.edu.cn/xygk/jgsz/xx/ab635df74add4e8e8e4949f790690215.htm",
+            "score": 13.964918,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "61d2b2cecbbfbe2c833764c4093b9be3acc45f6b",
+            "title": "培训项目搜索",
+            "url": "https://peixun.ruc.edu.cn/index/index/sea/sea_word/%25E4%25BC%259A%25E8%25AE%25A1/special/1.html",
+            "score": 13.897353,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "b927c3e610d11ce17f35121364254e134327dacc",
+            "title": "培训项目搜索",
+            "url": "https://peixun.ruc.edu.cn/index/index/sea/sea_word/%25E4%25BC%259A%25E8%25AE%25A1/special/1.html?sea_type=&sea_word=%E4%BC%9A%E8%AE%A1&structure=&province=&p=1",
+            "score": 13.897353,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          }
+        ],
+        "after_time_top5": [
+          {
+            "sha1": "9b5f6ae9c1f01bbe6113752a6eb56d9a350e3207",
+            "title": "招生开放日：企业管理 / 会计学专业 在职课程研修班-活动预告-人大商学院EE中心网站",
+            "url": "https://ee.rmbs.ruc.edu.cn/hdyg/16286056e40448bb8d4374d7ab82d533.htm",
+            "score": 15.417885,
+            "page_class": "list_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "d1de737030416e89a0c49c3405660e545527abd0",
+            "title": "中国人民大学商学院在职课程研修班招生开放日 - 新闻中心 -\r\n        中国人民大学商学院课程研修班学习平台",
+            "url": "https://zaizhiyan.rmbs.ruc.edu.cn/web/newsinfo.php?nid=88",
+            "score": 14.839027,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "5165d269a37586dc7403e498e9664115c279e033",
+            "title": "会计系 - 学系  - 人大商学院 | RMBS",
+            "url": "https://rmbs.ruc.edu.cn/xygk/jgsz/xx/ab635df74add4e8e8e4949f790690215.htm",
+            "score": 13.964918,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "61d2b2cecbbfbe2c833764c4093b9be3acc45f6b",
+            "title": "培训项目搜索",
+            "url": "https://peixun.ruc.edu.cn/index/index/sea/sea_word/%25E4%25BC%259A%25E8%25AE%25A1/special/1.html",
+            "score": 13.897353,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "b927c3e610d11ce17f35121364254e134327dacc",
+            "title": "培训项目搜索",
+            "url": "https://peixun.ruc.edu.cn/index/index/sea/sea_word/%25E4%25BC%259A%25E8%25AE%25A1/special/1.html?sea_type=&sea_word=%E4%BC%9A%E8%AE%A1&structure=&province=&p=1",
+            "score": 13.897353,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          }
+        ],
+        "final_top5": [
+          {
+            "sha1": "9b5f6ae9c1f01bbe6113752a6eb56d9a350e3207",
+            "title": "招生开放日：企业管理 / 会计学专业 在职课程研修班-活动预告-人大商学院EE中心网站",
+            "url": "https://ee.rmbs.ruc.edu.cn/hdyg/16286056e40448bb8d4374d7ab82d533.htm",
+            "score": 15.417885,
+            "page_class": "list_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "d1de737030416e89a0c49c3405660e545527abd0",
+            "title": "中国人民大学商学院在职课程研修班招生开放日 - 新闻中心 -\r\n        中国人民大学商学院课程研修班学习平台",
+            "url": "https://zaizhiyan.rmbs.ruc.edu.cn/web/newsinfo.php?nid=88",
+            "score": 14.839027,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "5165d269a37586dc7403e498e9664115c279e033",
+            "title": "会计系 - 学系  - 人大商学院 | RMBS",
+            "url": "https://rmbs.ruc.edu.cn/xygk/jgsz/xx/ab635df74add4e8e8e4949f790690215.htm",
+            "score": 13.964918,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "61d2b2cecbbfbe2c833764c4093b9be3acc45f6b",
+            "title": "培训项目搜索",
+            "url": "https://peixun.ruc.edu.cn/index/index/sea/sea_word/%25E4%25BC%259A%25E8%25AE%25A1/special/1.html",
+            "score": 13.897353,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "sha1": "b927c3e610d11ce17f35121364254e134327dacc",
+            "title": "培训项目搜索",
+            "url": "https://peixun.ruc.edu.cn/index/index/sea/sea_word/%25E4%25BC%259A%25E8%25AE%25A1/special/1.html?sea_type=&sea_word=%E4%BC%9A%E8%AE%A1&structure=&province=&p=1",
+            "score": 13.897353,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          }
+        ],
+        "top1_conflict": false,
+        "conflict_docs_moved_down": [],
+        "top5_unchanged": true
+      },
+      "ask": {
+        "semantics": "AND",
+        "hits": ">=10",
+        "pool": 371,
+        "citations": 5,
+        "time_meta": {
+          "type": "none",
+          "years": [],
+          "recency": false,
+          "upper": null,
+          "lower": null,
+          "is_range": false,
+          "canonical_year": null,
+          "docs": 0,
+          "content_docs": 0,
+          "eligible": 0,
+          "title_matched": 0,
+          "in_window": 0,
+          "has_recent": false,
+          "downweighted": 0,
+          "changed": false,
+          "reordered": false,
+          "entity_changed": true,
+          "entity_reordered": false,
+          "entity": {
+            "query_entities": {
+              "degree": [
+                "硕士"
+              ],
+              "major": [
+                "会计"
+              ],
+              "college": []
+            },
+            "docs": 50,
+            "content_docs": 47,
+            "conflicting": 10,
+            "changed": true,
+            "downweighted": 10,
+            "conflicts": {
+              "38c7abcb87e82cf255ca2cc8226bba6d2ad60971": {
+                "degree": [
+                  "研究生"
+                ]
+              },
+              "9c7eff67c729227391b91e56c896180c018870b0": {
+                "degree": [
+                  "本科"
+                ]
+              },
+              "d4c6c7928c43b504855442cbc203893b639eb0e4": {
+                "degree": [
+                  "本科",
+                  "研究生"
+                ]
+              },
+              "87a7b173b337c27c74db33ce3f96e205190bf83d": {
+                "major": [
+                  "新闻"
+                ]
+              },
+              "732afd058fbf47cd64105600bdaeab7077cbfec8": {
+                "degree": [
+                  "本科"
+                ]
+              },
+              "5927c77f18936d5bfa2ed6144337026d21a6c127": {
+                "major": [
+                  "法律"
+                ]
+              },
+              "f5b454e4fc86930f477d08a4c1ba27e281bcf0bb": {
+                "major": [
+                  "金融",
+                  "经济学"
+                ]
+              },
+              "f350d8f56f18c74ce2a2c4dc6f91c2bd1b7d90ba": {
+                "degree": [
+                  "本科",
+                  "研究生"
+                ]
+              },
+              "f3bf97132aa7b31e34071ce81dbe169d0f49e461": {
+                "degree": [
+                  "本科"
+                ]
+              },
+              "0a65667fd738eb66e54235080a8227fb6af28ca9": {
+                "major": [
+                  "新闻"
+                ]
+              }
+            },
+            "reordered": false
+          }
+        },
+        "entity_changed": true,
+        "entity_reordered": false,
+        "top5": [
+          {
+            "n": 1,
+            "sha1": "9b5f6ae9c1f01bbe6113752a6eb56d9a350e3207",
+            "title": "招生开放日：企业管理 / 会计学专业 在职课程研修班-活动预告-人大商学院EE中心网站",
+            "pub_date": "2016-07-23",
+            "page_class": "list_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "n": 2,
+            "sha1": "d1de737030416e89a0c49c3405660e545527abd0",
+            "title": "中国人民大学商学院在职课程研修班招生开放日 - 新闻中心 -\r\n        中国人民大学商学院课程研修班学习平台",
+            "pub_date": null,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "n": 3,
+            "sha1": "9b5f6ae9c1f01bbe6113752a6eb56d9a350e3207",
+            "title": "招生开放日：企业管理 / 会计学专业 在职课程研修班-活动预告-人大商学院EE中心网站",
+            "pub_date": "2016-07-23",
+            "page_class": "list_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "n": 4,
+            "sha1": "d1de737030416e89a0c49c3405660e545527abd0",
+            "title": "中国人民大学商学院在职课程研修班招生开放日 - 新闻中心 -\r\n        中国人民大学商学院课程研修班学习平台",
+            "pub_date": null,
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          },
+          {
+            "n": 5,
+            "sha1": "f61a8930a6795228e00225a9eaa2df2072ab5978",
+            "title": "商学院2026年硕士研究生招生考试考生进入复试的初试成绩基本要求 - 通知公告  - 人大商学院 | RMBS",
+            "pub_date": "2026-03-18",
+            "page_class": "content_page",
+            "conflict": false,
+            "conflict_terms": {},
+            "downweighted": false
+          }
+        ],
+        "top1_conflict": false
+      }
+    }
+  ],
+  "pass": true
+}

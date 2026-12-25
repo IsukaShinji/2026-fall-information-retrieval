@@ -1,0 +1,34 @@
+{
+  "mechanism": "AND threshold 10 -> 30",
+  "and_min": 30,
+  "index": "~/search3_work/full_index_v2/full_index_544615_simhash.sqlite",
+  "queries": 168,
+  "rows": 1680,
+  "queries_with_10_rows": 168,
+  "short_queries": [],
+  "empty_content": 0,
+  "max_content_chars": 32000,
+  "ufffd_removed": 40,
+  "run1_sha256": "a6941c79018601a28b3755971633e090263e6907b8df9257500041e4edf9a33a",
+  "run2_sha256": "9a48c4e12a5b1b318bb1e36767fd6406bd5ea4943426fb9b171f9344ff9a4e52",
+  "run1_matches_frozen": true,
+  "overlap_run1_run2_at10_mean": 0.825595238095238,
+  "identical_sets": 58,
+  "identical_order": 40,
+  "outdir": "rag/run2_and30/build",
+  "mode_counts_10": {
+    "AND": 77,
+    "OR": 91
+  },
+  "or10_queries": 91,
+  "or10_pct": 54.17,
+  "mode_counts_30": {
+    "AND": 56,
+    "OR": 112
+  },
+  "or30_queries": 112,
+  "or30_pct": 66.67,
+  "different_set_queries": 110,
+  "rank_change_queries": 128,
+  "same_set_reordered_queries": 18
+}

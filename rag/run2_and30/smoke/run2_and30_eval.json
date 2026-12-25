@@ -1,0 +1,190 @@
+{
+  "dev": {
+    "nq": 3,
+    "and10": 3,
+    "or10": 0,
+    "and30": 3,
+    "or30": 0,
+    "ndcg10": {
+      "ndcg_a10": 0.30680762370332576,
+      "ndcg_b0": 0.30680762370332576,
+      "ndcg_a30": 0.30680762370332576,
+      "ndcg_b30": 0.30680762370332576
+    },
+    "map10": {
+      "map_a10": 0.11732804232804232,
+      "map_b0": 0.11732804232804232,
+      "map_a30": 0.11732804232804232,
+      "map_b30": 0.11732804232804232
+    },
+    "deltas": {
+      "b30_minus_b0_ndcg": {
+        "nq": 3,
+        "mean": 0.0,
+        "bootstrap": {
+          "mean_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_two_sided": 1.0,
+          "rounds": 10000,
+          "queried": 3
+        }
+      },
+      "b30_minus_a10_ndcg": {
+        "nq": 3,
+        "mean": 0.0,
+        "bootstrap": {
+          "mean_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_two_sided": 1.0,
+          "rounds": 10000,
+          "queried": 3
+        }
+      },
+      "b30_minus_b0_map": {
+        "nq": 3,
+        "mean": 0.0,
+        "bootstrap": {
+          "mean_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_two_sided": 1.0,
+          "rounds": 10000,
+          "queried": 3
+        }
+      },
+      "b30_minus_a10_map": {
+        "nq": 3,
+        "mean": 0.0,
+        "bootstrap": {
+          "mean_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_two_sided": 1.0,
+          "rounds": 10000,
+          "queried": 3
+        }
+      }
+    },
+    "b30_vs_b0": {
+      "better_ndcg": 0,
+      "worse_ndcg": 0,
+      "tied_ndcg": 3
+    },
+    "or_pct10": 0.0,
+    "or_pct30": 0.0
+  },
+  "val": {
+    "nq": 3,
+    "and10": 2,
+    "or10": 1,
+    "and30": 2,
+    "or30": 1,
+    "ndcg10": {
+      "ndcg_a10": 0.3305638113775063,
+      "ndcg_b0": 0.32992344336140594,
+      "ndcg_a30": 0.3305638113775063,
+      "ndcg_b30": 0.32992344336140594
+    },
+    "map10": {
+      "map_a10": 0.2648809523809524,
+      "map_b0": 0.25376984126984126,
+      "map_a30": 0.2648809523809524,
+      "map_b30": 0.25376984126984126
+    },
+    "deltas": {
+      "b30_minus_b0_ndcg": {
+        "nq": 3,
+        "mean": 0.0,
+        "bootstrap": {
+          "mean_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_two_sided": 1.0,
+          "rounds": 10000,
+          "queried": 3
+        }
+      },
+      "b30_minus_a10_ndcg": {
+        "nq": 3,
+        "mean": -0.0006403680161003225,
+        "bootstrap": {
+          "mean_delta": -0.0006403680161003225,
+          "ci95": [
+            -0.0019211040483009673,
+            0.0
+          ],
+          "p_two_sided": 0.5952404759524048,
+          "rounds": 10000,
+          "queried": 3
+        }
+      },
+      "b30_minus_b0_map": {
+        "nq": 3,
+        "mean": 0.0,
+        "bootstrap": {
+          "mean_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_two_sided": 1.0,
+          "rounds": 10000,
+          "queried": 3
+        }
+      },
+      "b30_minus_a10_map": {
+        "nq": 3,
+        "mean": -0.011111111111111127,
+        "bootstrap": {
+          "mean_delta": -0.011111111111111127,
+          "ci95": [
+            -0.03333333333333338,
+            0.0
+          ],
+          "p_two_sided": 0.5952404759524048,
+          "rounds": 10000,
+          "queried": 3
+        }
+      }
+    },
+    "b30_vs_b0": {
+      "better_ndcg": 0,
+      "worse_ndcg": 0,
+      "tied_ndcg": 3
+    },
+    "or_pct10": 33.33,
+    "or_pct30": 33.33
+  },
+  "gate": {
+    "dev_delta": 0.0,
+    "dev_pass": false,
+    "val_delta": 0.0,
+    "val_pass": true,
+    "adopt": false
+  },
+  "baseline_check": {
+    "ok": null,
+    "reason": "limit run"
+  },
+  "config": {
+    "mechanism": "AND threshold 10 -> 30",
+    "baseline_and_min": 10,
+    "variant_and_min": 30,
+    "title_weight": 3.0,
+    "pagerank_alpha": 0.2,
+    "limit": 100,
+    "bootstrap_rounds": 10000
+  }
+}

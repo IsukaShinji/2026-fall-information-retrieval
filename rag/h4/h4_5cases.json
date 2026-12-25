@@ -1,0 +1,864 @@
+{
+  "generated_at_utc": "2026-11-24T11:23:36.907955+00:00",
+  "base_url": "http://127.0.0.1:8765",
+  "env_presence": {
+    "RAG_LLM_API_KEY": "set",
+    "RAG_LLM_BASE_URL": "set",
+    "RAG_LLM_MODEL": "set",
+    "RAG_LLM_JUDGE_MODEL": "set"
+  },
+  "cases": [
+    {
+      "qid": "dev-003",
+      "query": "中国人民大学高瓴人工智能学院2022年优秀大学生夏令营的申请条件是什么？",
+      "http_status": 200,
+      "client_error": null,
+      "client_ms": 7309.332,
+      "status": "answered",
+      "reason": null,
+      "answer": "2022年优秀大学生夏令营的申请条件包括：申请人须是重点院校本科三年级在校生（2023年应届毕业生），其专业排名和综合素质排名均名列前茅[2]；申请人的国家英语六级考试成绩须达到426分以上[2]；在申请专业相关方面有浓厚兴趣，并有较强的研究潜力[2]；申请直博生应有两名该领域副教授及以上职称专家分别推荐[2]。",
+      "citations": 5,
+      "pub_dates": [
+        "2023-06-06",
+        "2022-05-07",
+        "2021-05-13",
+        "2019-05-13",
+        "2020-06-04"
+      ],
+      "top5_years": [
+        2023,
+        2022,
+        2021,
+        2019,
+        2020
+      ],
+      "citation_details": [
+        {
+          "n": 1,
+          "title": "中国人民大学高瓴人工智能学院2023年优秀大学生夏令营招生简章_中国人民大学高瓴人工智能学院",
+          "url": "https://ai.ruc.edu.cn/xwgg/xygg/20230606100.html",
+          "pub_date": "2023-06-06",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "n": 2,
+          "title": "中国人民大学高瓴人工智能学院  2022年优秀大学生夏令营招生简章_中国人民大学高瓴人工智能学院",
+          "url": "https://ai.ruc.edu.cn/xwgg/xygg/20220507001.html",
+          "pub_date": "2022-05-07",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "n": 3,
+          "title": "人大高瓴人工智能学院  2021年优秀大学生夏令营招生简章_中国人民大学高瓴人工智能学院",
+          "url": "https://ai.ruc.edu.cn/xwgg/xygg/20210513001.html",
+          "pub_date": "2021-05-13",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "n": 4,
+          "title": "高瓴人工智能学院2019年优秀大学生夏令营招生简章_中国人民大学高瓴人工智能学院",
+          "url": "https://ai.ruc.edu.cn/xwgg/xygg/20190513001.html",
+          "pub_date": "2019-05-13",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "n": 5,
+          "title": "高瓴人工智能学院2020年优秀大学生夏令营招生简章_中国人民大学高瓴人工智能学院",
+          "url": "https://ai.ruc.edu.cn/xwgg/xygg/20200604001.html",
+          "pub_date": "2020-06-04",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        }
+      ],
+      "claims": 4,
+      "generation_ms": 2115.497,
+      "judge_ms": 3994.421,
+      "total_ms": 7300.753,
+      "time_intent": "explicit",
+      "time_changed": true,
+      "time_reordered": true,
+      "time_meta": {
+        "type": "explicit",
+        "years": [
+          2022
+        ],
+        "recency": false,
+        "docs": 50,
+        "content_docs": 43,
+        "eligible": 28,
+        "title_matched": 2,
+        "in_window": 14,
+        "has_recent": false,
+        "downweighted": 14,
+        "changed": true,
+        "reordered": true
+      },
+      "verification": {
+        "performed": true,
+        "available": true,
+        "claims": [
+          {
+            "claim_id": "c1",
+            "text": "2022年优秀大学生夏令营的申请条件包括：申请人须是重点院校本科三年级在校生（2023年应届毕业生），其专业排名和综合素质排名均名列前茅[2]；",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c1_n2",
+                "claim_id": "c1",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c2",
+            "text": "申请人的国家英语六级考试成绩须达到426分以上[2]；",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c2_n2",
+                "claim_id": "c2",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c3",
+            "text": "在申请专业相关方面有浓厚兴趣，并有较强的研究潜力[2]；",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c3_n2",
+                "claim_id": "c3",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c4",
+            "text": "申请直博生应有两名该领域副教授及以上职称专家分别推荐[2]。",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c4_n2",
+                "claim_id": "c4",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          }
+        ],
+        "citation_count": 4,
+        "support_count": 4,
+        "citation_support_rate": 1.0,
+        "unsupported_claim_ids": [],
+        "judge_model": "deepseek-v4-pro",
+        "self_judge": false,
+        "judged_pair_count": 4,
+        "lexical_unrelated_count": 0
+      },
+      "citation_date_fields_ok": true
+    },
+    {
+      "qid": "case1",
+      "query": "中国人民大学2023年接收推免生的报名方式是什么？",
+      "http_status": 200,
+      "client_error": null,
+      "client_ms": 7114.938,
+      "status": "answered",
+      "reason": null,
+      "answer": "申请人须按教育部规定，并在我校各学院规定的时间内，在我校推免生信息采集系统（具体安排及填报方式见各学院网站通知）和教育部“全国推荐免试攻读研究生信息公开暨管理服务系统”（推免服务系统，网址:http://yz.chsi.com.cn/tm）两个平台填报报考信息、完成网上报名、缴纳报名费、复试费 [1][2]。两个平台填报的信息应当一致 [1][2]。",
+      "citations": 5,
+      "pub_dates": [
+        "2022-09-19",
+        "2022-09-19",
+        "2024-09-26",
+        "2024-09-26",
+        "2024-09-26"
+      ],
+      "top5_years": [
+        2022,
+        2022,
+        2024,
+        2024,
+        2024
+      ],
+      "citation_details": [
+        {
+          "n": 1,
+          "title": "中国人民大学2023年接收优秀应届本科毕业生免试攻读硕士研究生工作办法-人大研招网",
+          "url": "http://pgs.ruc.edu.cn/info/1053/3013.htm",
+          "pub_date": "2022-09-19",
+          "date_source": "P6:attr=date",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "n": 2,
+          "title": "中国人民大学2023年接收优秀应届本科毕业生免试攻读硕士研究生工作办法-人大研招网",
+          "url": "http://pgs.ruc.edu.cn/info/1062/3014.htm",
+          "pub_date": "2022-09-19",
+          "date_source": "P6:attr=date",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "n": 3,
+          "title": "中国人民大学2025年接收优秀应届本科毕业生免试攻读研究生工作办法-人大研招网",
+          "url": "http://pgs.ruc.edu.cn/info/1053/3315.htm",
+          "pub_date": "2024-09-26",
+          "date_source": "P6:attr=date",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "n": 4,
+          "title": "中国人民大学2025年接收优秀应届本科毕业生免试攻读研究生工作办法-人大研招网",
+          "url": "http://pgs.ruc.edu.cn/info/1055/3316.htm",
+          "pub_date": "2024-09-26",
+          "date_source": "P6:attr=date",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "n": 5,
+          "title": "中国人民大学2025年接收优秀应届本科毕业生免试攻读研究生工作办法-人大研招网",
+          "url": "http://pgs.ruc.edu.cn/info/1062/3317.htm",
+          "pub_date": "2024-09-26",
+          "date_source": "P6:attr=date",
+          "date_confidence": "high",
+          "validity": "valid"
+        }
+      ],
+      "claims": 2,
+      "generation_ms": 2750.218,
+      "judge_ms": 3518.251,
+      "total_ms": 7113.374,
+      "time_intent": "explicit",
+      "time_changed": true,
+      "time_reordered": true,
+      "time_meta": {
+        "type": "explicit",
+        "years": [
+          2023
+        ],
+        "recency": false,
+        "docs": 50,
+        "content_docs": 50,
+        "eligible": 45,
+        "title_matched": 2,
+        "in_window": 16,
+        "has_recent": false,
+        "downweighted": 29,
+        "changed": true,
+        "reordered": true
+      },
+      "verification": {
+        "performed": true,
+        "available": true,
+        "claims": [
+          {
+            "claim_id": "c1",
+            "text": "申请人须按教育部规定，并在我校各学院规定的时间内，在我校推免生信息采集系统（具体安排及填报方式见各学院网站通知）和教育部“全国推荐免试攻读研究生信息公开暨管理服务系统”（推免服务系统，网址:http://yz.chsi.com.cn/tm）两个平台填报报考信息、完成网上报名、缴纳报名费、复试费 [1][2]。",
+            "citation_nums": [
+              1,
+              2
+            ],
+            "supported": true,
+            "support_count": 2,
+            "decisions": [
+              {
+                "pair_id": "c1_n1",
+                "claim_id": "c1",
+                "citation": 1,
+                "label": "support",
+                "source": "judge"
+              },
+              {
+                "pair_id": "c1_n2",
+                "claim_id": "c1",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c2",
+            "text": "两个平台填报的信息应当一致 [1][2]。",
+            "citation_nums": [
+              1,
+              2
+            ],
+            "supported": true,
+            "support_count": 2,
+            "decisions": [
+              {
+                "pair_id": "c2_n1",
+                "claim_id": "c2",
+                "citation": 1,
+                "label": "support",
+                "source": "judge"
+              },
+              {
+                "pair_id": "c2_n2",
+                "claim_id": "c2",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          }
+        ],
+        "citation_count": 4,
+        "support_count": 4,
+        "citation_support_rate": 1.0,
+        "unsupported_claim_ids": [],
+        "judge_model": "deepseek-v4-pro",
+        "self_judge": false,
+        "judged_pair_count": 4,
+        "lexical_unrelated_count": 0
+      },
+      "citation_date_fields_ok": true
+    },
+    {
+      "qid": "case4",
+      "query": "今年商学院EMBA复试报到时间是什么时候？",
+      "http_status": 200,
+      "client_error": null,
+      "client_ms": 8581.787,
+      "status": "answered",
+      "reason": null,
+      "answer": "2026年商学院EMBA复试考生应于2026年3月25日或3月26日报到。[3] 每天报到时段为08时00分至08时30分或13时00分至13时30分。[3] 报到地点另行通知。[3]",
+      "citations": 5,
+      "pub_dates": [
+        "2020-07-06",
+        "2020-07-06",
+        "2026-03-18",
+        "2026-03-18",
+        "2024-03-22"
+      ],
+      "top5_years": [
+        2020,
+        2020,
+        2026,
+        2026,
+        2024
+      ],
+      "citation_details": [
+        {
+          "n": 1,
+          "title": "中国人民大学商学院EMBA开学导入系列一《校长第一课》来咯-新闻资讯-中国人民大学商学院EMBA中心官方网站",
+          "url": "https://emba.rmbs.ruc.edu.cn/fk2/xwzx/76545179c5804d55b07daa9a6b05e4ab.htm",
+          "pub_date": "2020-07-06",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "n": 2,
+          "title": "中国人民大学商学院EMBA开学导入系列一《校长第一课》来咯-新闻资讯-中国人民大学商学院EMBA中心官方网站",
+          "url": "https://emba.rmbs.ruc.edu.cn/fk2/xwzx/76545179c5804d55b07daa9a6b05e4ab.htm",
+          "pub_date": "2020-07-06",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "n": 3,
+          "title": "中国人民大学商学院EMBA2026年硕士研究生招生考试复试录取工作方案-招生公告-中国人民大学商学院EMBA中心官方网站",
+          "url": "https://emba.rmbs.ruc.edu.cn/EMBA/zsgg/79fedc4ed9e2409194f4dd452ac638b2.htm",
+          "pub_date": "2026-03-18",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "n": 4,
+          "title": "中国人民大学商学院EMBA2026年硕士研究生招生考试复试录取工作方案-招生公告-中国人民大学商学院EMBA中心官方网站",
+          "url": "https://emba.rmbs.ruc.edu.cn/EMBA/zsgg/79fedc4ed9e2409194f4dd452ac638b2.htm",
+          "pub_date": "2026-03-18",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "n": 5,
+          "title": "中国人民大学商学院EMBA2024年硕士研究生招生考试复试录取工作方案-招生公告-中国人民大学商学院EMBA中心官方网站",
+          "url": "https://emba.rmbs.ruc.edu.cn/EMBA/zsgg/486698dcd43f4f15b69ad3c15807cbf3.htm",
+          "pub_date": "2024-03-22",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        }
+      ],
+      "claims": 3,
+      "generation_ms": 2181.936,
+      "judge_ms": 5590.332,
+      "total_ms": 8580.253,
+      "time_intent": "relative",
+      "time_changed": true,
+      "time_reordered": true,
+      "time_meta": {
+        "type": "relative",
+        "years": [
+          2026
+        ],
+        "recency": true,
+        "docs": 50,
+        "content_docs": 45,
+        "eligible": 45,
+        "title_matched": 0,
+        "in_window": 7,
+        "has_recent": false,
+        "downweighted": 38,
+        "changed": true,
+        "reordered": true
+      },
+      "verification": {
+        "performed": true,
+        "available": true,
+        "claims": [
+          {
+            "claim_id": "c1",
+            "text": "2026年商学院EMBA复试考生应于2026年3月25日或3月26日报到。",
+            "citation_nums": [
+              3
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c1_n3",
+                "claim_id": "c1",
+                "citation": 3,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c2",
+            "text": "每天报到时段为08时00分至08时30分或13时00分至13时30分。",
+            "citation_nums": [
+              3
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c2_n3",
+                "claim_id": "c2",
+                "citation": 3,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c3",
+            "text": "报到地点另行通知。",
+            "citation_nums": [
+              3
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c3_n3",
+                "claim_id": "c3",
+                "citation": 3,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          }
+        ],
+        "citation_count": 3,
+        "support_count": 3,
+        "citation_support_rate": 1.0,
+        "unsupported_claim_ids": [],
+        "judge_model": "deepseek-v4-pro",
+        "self_judge": false,
+        "judged_pair_count": 3,
+        "lexical_unrelated_count": 0
+      },
+      "citation_date_fields_ok": true
+    },
+    {
+      "qid": "case6",
+      "query": "2027年秋季学期校历什么时候发布？",
+      "http_status": 200,
+      "client_error": null,
+      "client_ms": 1877.409,
+      "status": "refused",
+      "reason": "generator_insufficient",
+      "answer": null,
+      "citations": 5,
+      "pub_dates": [
+        "2026-07-22",
+        "2009-04-08",
+        "2009-04-08",
+        "2022-09-23",
+        "2022-09-23"
+      ],
+      "top5_years": [
+        2026,
+        2009,
+        2009,
+        2022,
+        2022
+      ],
+      "citation_details": [
+        {
+          "n": 1,
+          "title": "关于2026—2027学年秋季学期选课第二阶段开放北京外国语大学校际共享课程选课的通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/xsym/xkytkxs/tzggxk/e06bf6c151af49ea8486f9f9cc9d87fc.htm",
+          "pub_date": "2026-07-22",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "n": 2,
+          "title": "转发《关于2008—2009学年第二学期校历调整的通知 - 通知公告 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/publish/irm/xydt/tzgg/a508f094cd01427bbb86b95134c3d3ca.htm",
+          "pub_date": "2009-04-08",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "n": 3,
+          "title": "转发《关于2008—2009学年第二学期校历调整的通知 - 通知公告 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/publish/irm/xydt/tzgg/a508f094cd01427bbb86b95134c3d3ca.htm",
+          "pub_date": "2009-04-08",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "n": 4,
+          "title": "关于调整2022-2023学年秋季学期教学有关工作安排的通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/e4878a2f296949579b452209c0beb946.htm",
+          "pub_date": "2022-09-23",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "n": 5,
+          "title": "关于调整2022-2023学年秋季学期教学有关工作安排的通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/jsym/rcjx/tzggyx/1b36e21b10ff4766a469918fcd2388d1.htm",
+          "pub_date": "2022-09-23",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        }
+      ],
+      "claims": 0,
+      "generation_ms": 1387.234,
+      "judge_ms": 0.0,
+      "total_ms": 1876.06,
+      "time_intent": "explicit",
+      "time_changed": false,
+      "time_reordered": false,
+      "time_meta": {
+        "type": "explicit",
+        "years": [
+          2027
+        ],
+        "recency": false,
+        "docs": 50,
+        "content_docs": 41,
+        "eligible": 30,
+        "title_matched": 0,
+        "in_window": 0,
+        "has_recent": false,
+        "downweighted": 0,
+        "changed": false,
+        "future_guard": true,
+        "reordered": false
+      },
+      "verification": {
+        "performed": false,
+        "available": false,
+        "reason": "generator_insufficient"
+      },
+      "citation_date_fields_ok": true
+    },
+    {
+      "qid": "case9",
+      "query": "目前在职女职工特殊疾病互助保障活动怎么办理？",
+      "http_status": 200,
+      "client_error": null,
+      "client_ms": 7115.41,
+      "status": "answered",
+      "reason": null,
+      "answer": "凡身体健康、能够正常参加所在单位工作、年龄在16至60周岁的在职女职工（含正式职工、合同制职工、聘用期超过一年的临时职工），都可以通过其所在单位的工会向中国职工保险互助会北京办事处及其授权机构申请参加该活动 [5]。为保证会员享有公平的权益，本会只接受由基层工会统一组织职工参加本活动 [5]。参加本活动的女职工不得少于全体女职工的80% [5]。女职工在100人以下的单位要全体参加 [5]。参加本活动时已办理正式退休手续的或非本单位职工不可参加本活动 [5]。",
+      "citations": 5,
+      "pub_dates": [
+        "2024-02-26",
+        null,
+        null,
+        "2024-02-26",
+        "2012-12-09"
+      ],
+      "top5_years": [
+        2024,
+        null,
+        null,
+        2024,
+        2012
+      ],
+      "citation_details": [
+        {
+          "n": 1,
+          "title": "《在职女职工特殊疾病互助保障计划》_中国人民大学教职工之家",
+          "url": "http://gh.ruc.edu.cn/ngjs/nxqy/nzgtsjbhzbxjs/bc8c52dac68d46dbb872705c31cb5fa3.htm",
+          "pub_date": "2024-02-26",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "n": 2,
+          "title": "校工会举办《职工互助保障计划》政策宣传培训会",
+          "url": "https://www1.ruc.edu.cn/news/campus/buchu/12254.html",
+          "pub_date": null,
+          "date_source": null,
+          "date_confidence": null,
+          "validity": "none"
+        },
+        {
+          "n": 3,
+          "title": "政策文件_中国人民大学教职工之家",
+          "url": "http://gh.ruc.edu.cn/fwzc/hzbx/hzzcwj/index.htm",
+          "pub_date": null,
+          "date_source": null,
+          "date_confidence": null,
+          "validity": "none"
+        },
+        {
+          "n": 4,
+          "title": "《在职女职工特殊疾病互助保障计划》_中国人民大学教职工之家",
+          "url": "http://gh.ruc.edu.cn/ngjs/nxqy/nzgtsjbhzbxjs/bc8c52dac68d46dbb872705c31cb5fa3.htm",
+          "pub_date": "2024-02-26",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        },
+        {
+          "n": 5,
+          "title": "《在职女职工特殊疾病互助保障活动实施细则》_中国人民大学教职工之家",
+          "url": "http://gh.ruc.edu.cn/fwzc/hzbx/hzzcwj/bf87de2ba7b04ab58b8c393125dbc076.htm",
+          "pub_date": "2012-12-09",
+          "date_source": "P1:pubdate",
+          "date_confidence": "high",
+          "validity": "valid"
+        }
+      ],
+      "claims": 5,
+      "generation_ms": 3657.034,
+      "judge_ms": 2902.18,
+      "total_ms": 7113.831,
+      "time_intent": "current",
+      "time_changed": true,
+      "time_reordered": true,
+      "time_meta": {
+        "type": "current",
+        "years": [],
+        "recency": true,
+        "docs": 50,
+        "content_docs": 35,
+        "eligible": 31,
+        "title_matched": 0,
+        "in_window": 0,
+        "has_recent": true,
+        "downweighted": 27,
+        "changed": true,
+        "reordered": true
+      },
+      "verification": {
+        "performed": true,
+        "available": true,
+        "claims": [
+          {
+            "claim_id": "c1",
+            "text": "凡身体健康、能够正常参加所在单位工作、年龄在16至60周岁的在职女职工（含正式职工、合同制职工、聘用期超过一年的临时职工），都可以通过其所在单位的工会向中国职工保险互助会北京办事处及其授权机构申请参加该活动 [5]。",
+            "citation_nums": [
+              5
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c1_n5",
+                "claim_id": "c1",
+                "citation": 5,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c2",
+            "text": "为保证会员享有公平的权益，本会只接受由基层工会统一组织职工参加本活动 [5]。",
+            "citation_nums": [
+              5
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c2_n5",
+                "claim_id": "c2",
+                "citation": 5,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c3",
+            "text": "参加本活动的女职工不得少于全体女职工的80% [5]。",
+            "citation_nums": [
+              5
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c3_n5",
+                "claim_id": "c3",
+                "citation": 5,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c4",
+            "text": "女职工在100人以下的单位要全体参加 [5]。",
+            "citation_nums": [
+              5
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c4_n5",
+                "claim_id": "c4",
+                "citation": 5,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c5",
+            "text": "参加本活动时已办理正式退休手续的或非本单位职工不可参加本活动 [5]。",
+            "citation_nums": [
+              5
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c5_n5",
+                "claim_id": "c5",
+                "citation": 5,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          }
+        ],
+        "citation_count": 5,
+        "support_count": 5,
+        "citation_support_rate": 1.0,
+        "unsupported_claim_ids": [],
+        "judge_model": "deepseek-v4-pro",
+        "self_judge": false,
+        "judged_pair_count": 5,
+        "lexical_unrelated_count": 0
+      },
+      "citation_date_fields_ok": true
+    }
+  ],
+  "case6_judgment": {
+    "status": "refused",
+    "reason": "generator_insufficient",
+    "answer": "",
+    "answer_mentions_2026": false,
+    "citation_pub_years": [
+      2026,
+      2009,
+      2009,
+      2022,
+      2022
+    ],
+    "citation_pub_dates": [
+      "2026-07-22",
+      "2009-04-08",
+      "2009-04-08",
+      "2022-09-23",
+      "2022-09-23"
+    ],
+    "future_query_answered": false
+  },
+  "search_cold": {
+    "status": 200,
+    "took_ms": 1807.154,
+    "build_ms": 1332.882,
+    "search_ms": 448.161,
+    "snippet_ms": 19.959,
+    "time_rerank_ms": 0.001,
+    "time_intent": "none",
+    "time_changed": false,
+    "time_reordered": false
+  },
+  "rerun_commands": {
+    "serve": "bash rag/current/run.sh --port 8765",
+    "cases": [
+      "python3 rag/h4/h4_run.py --qid dev-003 --query '中国人民大学高瓴人工智能学院2022年优秀大学生夏令营的申请条件是什么？'",
+      "python3 rag/h4/h4_run.py --qid case1 --query '中国人民大学2023年接收推免生的报名方式是什么？'",
+      "python3 rag/h4/h4_run.py --qid case4 --query '今年商学院EMBA复试报到时间是什么时候？'",
+      "python3 rag/h4/h4_run.py --qid case6 --query '2027年秋季学期校历什么时候发布？'",
+      "python3 rag/h4/h4_run.py --qid case9 --query '目前在职女职工特殊疾病互助保障活动怎么办理？'"
+    ],
+    "cold_search": "Q=$(python3 -c 'import urllib.parse; print(urllib.parse.quote(\"农业经济管理类专业教指委“本科教学质量与教学改革工程”项目的申报截止时间是什么时候？\"))'); curl -sS --max-time 30 \"http://127.0.0.1:8765/search?q=$Q&top=10\"",
+    "freeze": "sha256sum rag/current/server.py rag/current/static/index.html"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "stage": "H36",
+  "delivery_manifests": 72,
+  "delivery_entries": 636,
+  "delivery_ok": 636,
+  "delivery_fail": 0,
+  "comment_lines": 1,
+  "runtime_manifests": 2,
+  "runtime_entries": 6,
+  "runtime_ok": 6,
+  "runtime_fail": 0,
+  "zero_byte_files": 0,
+  "server_sha256": "126a1f57d1228874aa147eb91c7d24eddd1be3d80d38b8b3ee357e779665ea66",
+  "index_sha256": "213357067d542bebc78cde296bcfea98fd964351b924c70b42c548af93ab73c1",
+  "index_runtime_sha256": "213357067d542bebc78cde296bcfea98fd964351b924c70b42c548af93ab73c1",
+  "checks": {
+    "new_manifests": ["rag/h3", "rag/h7_2", "rag/h35"],
+    "filled_entries": {"h7_3": 8, "h5i": 2, "h5j": 1},
+    "removed_zero_file": "rag/e1/eval_map_v3_rerun.stderr",
+    "g2_retry_budget": "generation=1; judge=0; worst=90s+retrieval",
+    "frontend_timeout_ms": 90000,
+    "old_handoff_marked": true,
+    "historical_demo_titles_updated": ["h13", "h19", "h23", "h24"]
+  }
+}

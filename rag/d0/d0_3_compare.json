@@ -1,0 +1,89 @@
+{
+ "queries": 10,
+ "same_url_rank_score": 10,
+ "diff_qids": [],
+ "all_same": true,
+ "per_query": [
+  {
+   "qid": "dev-001",
+   "same_url_rank_score": true,
+   "old_snippet_nonempty": 10,
+   "new_snippet_nonempty": 10,
+   "old_snippet_len_sum": 2000,
+   "new_snippet_len_sum": 1857
+  },
+  {
+   "qid": "dev-002",
+   "same_url_rank_score": true,
+   "old_snippet_nonempty": 10,
+   "new_snippet_nonempty": 10,
+   "old_snippet_len_sum": 2000,
+   "new_snippet_len_sum": 2000
+  },
+  {
+   "qid": "dev-003",
+   "same_url_rank_score": true,
+   "old_snippet_nonempty": 10,
+   "new_snippet_nonempty": 10,
+   "old_snippet_len_sum": 2000,
+   "new_snippet_len_sum": 2000
+  },
+  {
+   "qid": "dev-004",
+   "same_url_rank_score": true,
+   "old_snippet_nonempty": 10,
+   "new_snippet_nonempty": 10,
+   "old_snippet_len_sum": 2000,
+   "new_snippet_len_sum": 2000
+  },
+  {
+   "qid": "dev-005",
+   "same_url_rank_score": true,
+   "old_snippet_nonempty": 10,
+   "new_snippet_nonempty": 10,
+   "old_snippet_len_sum": 2000,
+   "new_snippet_len_sum": 2000
+  },
+  {
+   "qid": "dev-006",
+   "same_url_rank_score": true,
+   "old_snippet_nonempty": 10,
+   "new_snippet_nonempty": 10,
+   "old_snippet_len_sum": 2000,
+   "new_snippet_len_sum": 2000
+  },
+  {
+   "qid": "dev-007",
+   "same_url_rank_score": true,
+   "old_snippet_nonempty": 10,
+   "new_snippet_nonempty": 10,
+   "old_snippet_len_sum": 2000,
+   "new_snippet_len_sum": 2000
+  },
+  {
+   "qid": "dev-008",
+   "same_url_rank_score": true,
+   "old_snippet_nonempty": 10,
+   "new_snippet_nonempty": 10,
+   "old_snippet_len_sum": 2000,
+   "new_snippet_len_sum": 1999
+  },
+  {
+   "qid": "dev-019",
+   "same_url_rank_score": true,
+   "old_snippet_nonempty": 10,
+   "new_snippet_nonempty": 10,
+   "old_snippet_len_sum": 2000,
+   "new_snippet_len_sum": 1956
+  },
+  {
+   "qid": "dev-024",
+   "same_url_rank_score": true,
+   "old_snippet_nonempty": 10,
+   "new_snippet_nonempty": 10,
+   "old_snippet_len_sum": 2000,
+   "new_snippet_len_sum": 2000
+  }
+ ],
+ "snippet_nonempty": true
+}

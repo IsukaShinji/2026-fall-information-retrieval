@@ -1,0 +1,78 @@
+{
+  "query": "东方女子学堂招生简章",
+  "phrase_changed": true,
+  "phrase_meta": {
+    "phrase": "女子学堂招生简章",
+    "docs": 50,
+    "content_docs": 44,
+    "title_hits": 2,
+    "body_hits": 0,
+    "none_hits": 43,
+    "boosted": 2,
+    "downweighted": 43,
+    "changed": true,
+    "candidates": 6
+  },
+  "results": [
+    {
+      "rank": 1,
+      "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+      "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+      "score": 55.671578
+    },
+    {
+      "rank": 2,
+      "sha1": "6c1ea652003cfa94573d0f05a63b3d21e146d06e",
+      "title": "政坛轶闻 _中国人民大学清史研究所",
+      "score": 20.498446
+    },
+    {
+      "rank": 3,
+      "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+      "title": "中国人民大学徐悲鸿艺术学院开办首届“优雅女子学堂”",
+      "score": 18.003181
+    },
+    {
+      "rank": 4,
+      "sha1": "82cce96cde65e04f450ded86929035bb39448310",
+      "title": "中国人民大学优雅女子学堂举行2008春季开学典礼",
+      "score": 17.351657
+    },
+    {
+      "rank": 5,
+      "sha1": "b003ccf4a18a7ccdd1a5adfe0f17e0406391a637",
+      "title": "思想_前沿新论 _中国人民大学清史研究所",
+      "score": 17.019633
+    },
+    {
+      "rank": 6,
+      "sha1": "f84e957ce67830d973acf1eeadf1810e833cf061",
+      "title": "日语系_中国人民大学外国语学院",
+      "score": 16.783825
+    },
+    {
+      "rank": 7,
+      "sha1": "510672534113ea96b5a08651f1a65fb4bb0efc54",
+      "title": "我院和西安曲江旅游文化集团共建曲江尔雅女子游学院举行揭牌仪式和开学典礼-中国人民大学艺术学院",
+      "score": 16.636908
+    },
+    {
+      "rank": 8,
+      "sha1": "91f77402c04248386440f3ef5002fda226c21d47",
+      "title": "文本阅读与研讨 _中国人民大学清史研究所",
+      "score": 16.258946
+    },
+    {
+      "rank": 9,
+      "sha1": "2aa95b78cbf9687a535aa727a96aff8168ed563f",
+      "title": "年度热点2 _中国人民大学清史研究所",
+      "score": 15.808329
+    },
+    {
+      "rank": 10,
+      "sha1": "0e970d8394704f74ef2bf03770a47eab5eeb8c35",
+      "title": "性别与妇女 _中国人民大学清史研究所",
+      "score": 15.807952
+    }
+  ]
+}

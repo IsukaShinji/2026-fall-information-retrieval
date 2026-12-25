@@ -1,0 +1,185 @@
+{
+  "generated_at_utc": "2026-11-28T06:21:19.372309+00:00",
+  "hashes": {
+    "server": {
+      "current": "c09308d1003a537f566e0bd65f52c58f0db07ae663c6994ad623b7ad6224a30c",
+      "runtime": "~/search3_work/rag/app/server.py"
+    },
+    "index": {
+      "current": "f2e1246d31321c1a6ec915e39da7586a0479797eb22ee795a59bd41aa019ab59",
+      "runtime": "~/search3_work/rag/app/static/index.html"
+    },
+    "version": "h41-20261128",
+    "current_sha256sums": "7/7 OK"
+  },
+  "databases": [
+    {
+      "name": "doc",
+      "path": "~/search3_work/full_index_v2/full_index_544615_simhash.sqlite",
+      "mtime": "2026-11-14 19:47:11.260843071 +0800"
+    },
+    {
+      "name": "para",
+      "path": "~/search3_work/para_index_v1/para.sqlite",
+      "mtime": "2026-11-20 23:10:13.924123412 +0800"
+    },
+    {
+      "name": "date",
+      "path": "~/search3_work/date_sidecar_v2/date.sqlite",
+      "mtime": "2026-11-24 13:43:49.478482889 +0800"
+    }
+  ],
+  "metrics": [
+    {
+      "category": "dev 检索",
+      "name": "hit_any@5（doc17）",
+      "current": "14/17",
+      "baseline": "14/17",
+      "change": "0",
+      "status": "pass",
+      "evidence": "rag/answer/h50_dev_eval.json",
+      "note": "17 条有 gold 的 dev"
+    },
+    {
+      "category": "dev 检索",
+      "name": "hit_all@5（doc17）",
+      "current": "11/17",
+      "baseline": "11/17",
+      "change": "0",
+      "status": "pass",
+      "evidence": "rag/answer/h50_dev_eval.json",
+      "note": ""
+    },
+    {
+      "category": "dev 检索",
+      "name": "MRR（doc17）",
+      "current": "0.5343",
+      "baseline": "0.5343",
+      "change": "+0.0000",
+      "status": "pass",
+      "evidence": "rag/answer/h50_dev_eval.json",
+      "note": ""
+    },
+    {
+      "category": "时间专项",
+      "name": "10 条 top-5 与 H47-B/H34 一致",
+      "current": "10/10",
+      "baseline": "10/10",
+      "change": "0",
+      "status": "pass",
+      "evidence": "rag/answer/h50_time_cases.json",
+      "note": "h11_2 自带 H5E 旧基线比较为 false，属既有基线差异；此处用 H47-B/H34 同序口径"
+    },
+    {
+      "category": "F0",
+      "name": "冻结四题逐项一致",
+      "current": "4/4",
+      "baseline": "4/4",
+      "change": "0",
+      "status": "pass",
+      "evidence": "rag/answer/h50_f0_check.json",
+      "note": "dev-001,dev-006,dev-008,dev-024"
+    },
+    {
+      "category": "实体用例",
+      "name": "6 条 top-1 无冲突",
+      "current": "5/6",
+      "baseline": "6/6",
+      "change": "-1",
+      "status": "fail",
+      "evidence": "rag/answer/h50_entity6.json",
+      "note": "最新英语口译培养方案：ask top-1 为“2017级攻读英语笔译专业培养方案”，冲突=true；其余 5 条通过"
+    },
+    {
+      "category": "demo",
+      "name": "8 条终态与预期",
+      "current": "8/8",
+      "baseline": "8/8",
+      "change": "0",
+      "status": "pass",
+      "evidence": "rag/answer/h50_demo/demo_final.json",
+      "note": "8766 degraded；状态差异 0"
+    },
+    {
+      "category": "50 条分层",
+      "name": "异常数（top-1 overlap=no，越低越好）",
+      "current": "8",
+      "baseline": "9",
+      "change": "-1",
+      "status": "pass",
+      "evidence": "rag/answer/h50_sample50.json",
+      "note": "OOC 拒答 10/10；5xx 0"
+    },
+    {
+      "category": "20 条鲁棒性",
+      "name": "200/400 与终态",
+      "current": "200:30 / 400:10",
+      "baseline": "200:30 / 400:10",
+      "change": "0",
+      "status": "pass",
+      "evidence": "rag/answer/h50_robust.json",
+      "note": "5xx 0；crashed 0；bad_400 0"
+    },
+    {
+      "category": "答题",
+      "name": "dev 18 可答 answered",
+      "current": "15/18",
+      "baseline": "16/18",
+      "change": "-1",
+      "status": "fail",
+      "evidence": "rag/answer/h50_dev18.json",
+      "note": "分布：answered 15 / refused 2 / degraded 1；dev-001 verification_unavailable，judge 30158.938ms"
+    },
+    {
+      "category": "答题",
+      "name": "support 率",
+      "current": "1.0000",
+      "baseline": "1.0000",
+      "change": "+0.0000",
+      "status": "pass",
+      "evidence": "rag/answer/h50_dev18.json",
+      "note": "support 52/52"
+    },
+    {
+      "category": "答题",
+      "name": "claims P95（answered）",
+      "current": "8",
+      "baseline": "7",
+      "change": "+1",
+      "status": "pass",
+      "evidence": "rag/answer/h50_dev18.json",
+      "note": "总 claims 47 vs 41，1.5x 门槛内"
+    },
+    {
+      "category": "答题",
+      "name": "judge P95（ms）",
+      "current": "20470.483",
+      "baseline": "21478.037",
+      "change": "-1007.554",
+      "status": "pass",
+      "evidence": "rag/answer/h50_dev18.json",
+      "note": "max 20470.483ms"
+    }
+  ],
+  "failures": [
+    {
+      "name": "6 条 top-1 无冲突",
+      "current": "5/6",
+      "baseline": "6/6",
+      "reason": "最新英语口译培养方案：ask top-1 为“2017级攻读英语笔译专业培养方案”，冲突=true；其余 5 条通过"
+    },
+    {
+      "name": "dev 18 可答 answered",
+      "current": "15/18",
+      "baseline": "16/18",
+      "reason": "分布：answered 15 / refused 2 / degraded 1；dev-001 verification_unavailable，judge 30158.938ms"
+    }
+  ],
+  "verdict": "FAIL",
+  "verdict_text": "最终验收未通过",
+  "notes": [
+    "时间专项使用 H47-B/H34 同序口径；h11_2 自带 H5E 旧基线比较 false 为既有差异。",
+    "demo 的 dev-001 answered；答题统计中 dev-001 因 judge 30s 尾部 degraded，二者为不同次请求。",
+    "H51 复核：h50 的 dev-001 verification_unavailable 为 judge 30s 尾部随机命中；同哈希追加 3 次 dev-001 均 answered，H51 将 judge 超时改为 45s。"
+  ]
+}

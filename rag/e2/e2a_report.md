@@ -1,0 +1,15 @@
+# E2a test 一次性评测（2026-11-21）
+- 结论：24 条全部跑完（test-011 按规则重试 1 次）；门禁 **FAIL**，`degraded=1`（test-011）；未重跑整批，未进入 E2b。
+- 冻结：server `9fb32d8c…` / `d1.3-20261121`；V2 answer-type 0.15 + cap=2 + top-5；生成 `deepseek-flash`；judge `deepseek-v4-pro`；same_provider；freeze SHA-256 `c79df966…`。
+- test：45,859 B，SHA-256 `461f4d68…`，读取时间 `2026-11-21T12:34:09Z`，单次读取；doc/para 索引大小与 mtime 未变。
+- 分母：18 answerable + 6 refusal；11 answered、6 over-refusal、6/6 拒答正确、1 degraded、0 under-refusal。
+- 比例（Wilson 95%）：answer 11/18=61.11% [38.62,79.69]；over-refusal 6/18=33.33% [16.28,56.25]；拒答准确率 6/6=100% [60.97,100]；degraded 1/24=4.17% [0.74,20.24]。
+- 引用：44/44 pair support，micro=100% [91.97,100]；macro=1.0（bootstrap [1.0,1.0]）；judge 同厂商，降权，不作主结论。
+- 覆盖：词项 all18 14/49=28.57% [17.85,42.41]，answered 14/29=48.28%；judge all18 11/49=22.45% [13.02,35.88]，answered 11/29=37.93%。
+- 答案形态：3.00 claim/答案；长度 mean 157.8 / p50 51 / max 931 字符（11 条 answered）。
+- 失败：over-refusal 为 test-004/005/006/013/016/018（均 `generator_insufficient`）；`generation_insufficient` 为 test-003/008（答了但 0 要点）；degraded 为 test-011。
+- test-011：两次请求均在客户端 60 s 超时；服务端随后完成并回写时触发 `BrokenPipeError`，响应未落盘，故无 model/judge 字段；同厂商汇总因此为 false，但其余 23/23 均为 `same_provider`。
+- 诊断：`gold_doc_miss_refused=test-005/006/018`；`gold_doc_miss_answered` 为空；`answered_with_zero_term_coverage=test-003/008`。
+- 时延：answered mean 9.58 s / p50 6.17 s / max 41.04 s；generation max 13.62 s；judge max 26.80 s。
+- 归档：`rag/e2/`；服务已停止；8765/8767 无监听；无 `.tmp/.part` 残留；日志无密钥。
+- 判断：test-011 是固定 60 s 客户端超时造成的传输层丢失，不是检索/评分配置变更；但按既定门禁 E2a 未 PASS，是否授权单条延长超时重试需项目方决定。

@@ -1,0 +1,441 @@
+{
+  "f1_stage": "gold-cleaning + stale-year UI badge; prompt v2 = failed experiment",
+  "verdict": {
+    "deliverables": [
+      "gold_cleaning",
+      "frontend_stale_badge"
+    ],
+    "prompt_v2": "failed_experiment",
+    "prompt_v2_demo_eligible": false,
+    "prompt_v2_in_report_as_improvement": false,
+    "demo_prompt_version": "v1",
+    "report_conclusion": "prompt v2 caused repetition and hard-answering; retracted from demo and report conclusions. Time-staleness defence is kept only as the deterministic frontend badge."
+  },
+  "test_policy": {
+    "test_metrics_version": "v1",
+    "v2_scope": "dev only; queries_test.jsonl not read in F1",
+    "queries_test_read_in_f1": false,
+    "v1_test_source": "~/search3_work/rag/e2/e2a_metrics.json"
+  },
+  "prompt": {
+    "v1": "default (RAG_PROMPT_VERSION unset/v1); test metrics belong to this",
+    "v2": "RAG_PROMPT_VERSION=v2; injects current date and stale-evidence rule",
+    "v2_status": "failed_experiment",
+    "v2_retracted": true,
+    "v2_demo_eligible": false,
+    "v2_rules": [
+      "current date 2026-11-21 injected",
+      "evidence older than 2 years and not marked long-term-valid must carry its year",
+      "current/future scheduling questions with only stale evidence -> insufficient"
+    ],
+    "unchanged": {
+      "judge_prompt": true,
+      "scorer": "V2 answer-type 0.15 + cap=2",
+      "retrieval": true,
+      "test_split_read": false,
+      "v1_artifacts": "rag/e1/e1b_answers.jsonl, rag/e1/e1b_metrics.json (unchanged)"
+    },
+    "judge_prompt_changed": false
+  },
+  "dev_v1": {
+    "answer_rate": 0.8333,
+    "answered": 15,
+    "over_refusal": 3,
+    "refusal_accuracy": 1.0,
+    "under_refusal": 0,
+    "degraded": 0,
+    "support_micro": 1.0,
+    "support_pairs": "51/51",
+    "support_macro": 1.0,
+    "term_coverage_all18": {
+      "covered": 26,
+      "denominator": 54,
+      "total_points": 54,
+      "coverage_unavailable_points": 0,
+      "rate": 0.4815,
+      "queries_any": 14,
+      "queries_all": 3,
+      "n_queries": 18
+    },
+    "term_coverage_answered": {
+      "covered": 26,
+      "denominator": 45,
+      "total_points": 45,
+      "coverage_unavailable_points": 0,
+      "rate": 0.5778,
+      "queries_any": 14,
+      "queries_all": 3,
+      "n_queries": 15
+    },
+    "judge_coverage_all18": {
+      "covered": 25,
+      "denominator": 54,
+      "total_points": 54,
+      "coverage_unavailable_points": 0,
+      "rate": 0.463,
+      "queries_any": 15,
+      "queries_all": 2,
+      "n_queries": 18
+    },
+    "judge_coverage_answered": {
+      "covered": 25,
+      "denominator": 45,
+      "total_points": 45,
+      "coverage_unavailable_points": 0,
+      "rate": 0.5556,
+      "queries_any": 15,
+      "queries_all": 2,
+      "n_queries": 15
+    },
+    "claim_density": 2.867,
+    "answer_chars": {
+      "mean": 121.933,
+      "p50": 81,
+      "max": 444,
+      "n": 15
+    },
+    "failure_counts": {
+      "over_refusal": 3,
+      "generation_insufficient": 1
+    }
+  },
+  "dev_v2_failed_evidence": {
+    "answer_rate": 0.8889,
+    "answered": 16,
+    "over_refusal": 2,
+    "refusal_accuracy": 1.0,
+    "under_refusal": 0,
+    "degraded": 0,
+    "support_micro": 1.0,
+    "support_pairs": "53/53",
+    "support_macro": 1.0,
+    "term_coverage_all18": {
+      "covered": 32,
+      "denominator": 54,
+      "total_points": 54,
+      "coverage_unavailable_points": 0,
+      "rate": 0.5926,
+      "queries_any": 16,
+      "queries_all": 4,
+      "n_queries": 18
+    },
+    "term_coverage_answered": {
+      "covered": 32,
+      "denominator": 48,
+      "total_points": 48,
+      "coverage_unavailable_points": 0,
+      "rate": 0.6667,
+      "queries_any": 16,
+      "queries_all": 4,
+      "n_queries": 16
+    },
+    "judge_coverage_all18": {
+      "covered": 22,
+      "denominator": 54,
+      "total_points": 54,
+      "coverage_unavailable_points": 0,
+      "rate": 0.4074,
+      "queries_any": 14,
+      "queries_all": 2,
+      "n_queries": 18
+    },
+    "judge_coverage_answered": {
+      "covered": 22,
+      "denominator": 48,
+      "total_points": 48,
+      "coverage_unavailable_points": 0,
+      "rate": 0.4583,
+      "queries_any": 14,
+      "queries_all": 2,
+      "n_queries": 16
+    },
+    "claim_density": 3.0,
+    "answer_chars": {
+      "mean": 142.938,
+      "p50": 110.5,
+      "max": 430,
+      "n": 16
+    },
+    "failure_counts": {
+      "over_refusal": 2
+    }
+  },
+  "dev_delta_v2_failed_evidence": {
+    "answer_rate": 0.0556,
+    "answered": 1,
+    "over_refusal": -1,
+    "support_pairs": "53/53",
+    "term_coverage_all18_rate": 0.1111,
+    "judge_coverage_all18_rate": -0.0556,
+    "answer_chars_mean": 21.0,
+    "claim_density": 0.133,
+    "degraded": 0
+  },
+  "dev_delta_notes": [
+    "FAILED EXPERIMENT — v2 is a regression, not an improvement; do not demo or cite it as a result.",
+    "dev-010: same facts split into statement + verbatim repeat (公共课3学分 twice, 必修课23学分 twice); judge 2/3 -> 0/3.",
+    "dev-018: every sentence prefixed with “2017 年的问答显示…/相关问答显示…” as a literal reading of the year rule; judge 2/3 -> 1/3.",
+    "dev-011: v1 refused (correct, evidence insufficient); v2 answered a partial window from another notice (first phase only, missing second phase and drop deadline); judge 0/3.",
+    "Therefore answer_rate 15/18 -> 16/18 is one additional UNDER-refusal, not a gain; over_refusal 3 -> 2 is not an improvement.",
+    "support 53/53 and higher term coverage come from repetition; they are not evidence of better answers."
+  ],
+  "test_v1_reference": {
+    "note": "main run only; 1/24 exceeded the 60 s client budget (test-011) and is kept in the main figures",
+    "end_to_end": {
+      "answer_rate": {
+        "count": 11,
+        "n": 18,
+        "rate": 0.6111,
+        "wilson95": [
+          0.3862,
+          0.7969
+        ]
+      },
+      "over_refusal": {
+        "count": 6,
+        "n": 18,
+        "rate": 0.3333,
+        "wilson95": [
+          0.1628,
+          0.5625
+        ]
+      },
+      "refusal_accuracy": {
+        "count": 6,
+        "n": 6,
+        "rate": 1.0,
+        "wilson95": [
+          0.6097,
+          1.0
+        ]
+      },
+      "under_refusal": {
+        "count": 0,
+        "n": 6,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.3903
+        ]
+      },
+      "degraded": {
+        "count": 1,
+        "n": 24,
+        "rate": 0.0417,
+        "wilson95": [
+          0.0074,
+          0.2024
+        ]
+      },
+      "degraded_initial": 1
+    },
+    "citation": {
+      "answered_answers": 11,
+      "pair_count": 44,
+      "support_count": 44,
+      "micro_support_rate": {
+        "count": 44,
+        "n": 44,
+        "rate": 1.0,
+        "wilson95": [
+          0.9197,
+          1.0
+        ]
+      },
+      "macro_support_rate": {
+        "rate": 1.0,
+        "bootstrap95": [
+          1.0,
+          1.0
+        ],
+        "ci_note": "bootstrap mean CI; macro is not a binomial proportion"
+      }
+    },
+    "coverage_term_all18": {
+      "points": {
+        "count": 14,
+        "n": 49,
+        "rate": 0.2857,
+        "wilson95": [
+          0.1785,
+          0.4241
+        ]
+      },
+      "queries_any": {
+        "count": 9,
+        "n": 18,
+        "rate": 0.5,
+        "wilson95": [
+          0.2903,
+          0.7097
+        ]
+      },
+      "queries_all": {
+        "count": 2,
+        "n": 18,
+        "rate": 0.1111,
+        "wilson95": [
+          0.031,
+          0.328
+        ]
+      },
+      "total_points": 49,
+      "coverage_unavailable_points": 0,
+      "coverage_unavailable": {
+        "count": 0,
+        "n": 49,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0727
+        ]
+      }
+    },
+    "coverage_judge_all18": {
+      "points": {
+        "count": 11,
+        "n": 49,
+        "rate": 0.2245,
+        "wilson95": [
+          0.1302,
+          0.3588
+        ]
+      },
+      "queries_any": {
+        "count": 8,
+        "n": 18,
+        "rate": 0.4444,
+        "wilson95": [
+          0.2456,
+          0.6628
+        ]
+      },
+      "queries_all": {
+        "count": 2,
+        "n": 18,
+        "rate": 0.1111,
+        "wilson95": [
+          0.031,
+          0.328
+        ]
+      },
+      "total_points": 49,
+      "coverage_unavailable_points": 0,
+      "coverage_unavailable": {
+        "count": 0,
+        "n": 49,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0727
+        ]
+      }
+    },
+    "answer_shape": {
+      "claim_density": 3.0,
+      "claim_density_definition": "mean claims per answered answer",
+      "claims_per_100_chars": 1.901,
+      "answer_chars": {
+        "mean": 157.818,
+        "p50": 51,
+        "max": 931,
+        "n": 11
+      }
+    },
+    "retry_supplement": {
+      "qid": "test-011",
+      "answered_on_120s_retry": true,
+      "retry_total_s": 10.93,
+      "supplementary_answer_rate": "12/18 (not the main figure)"
+    }
+  },
+  "coverage_gold_cleaned": {
+    "source": "rag/e2/kappa_items.jsonl B-task (102 points)",
+    "noise_confirmed": 11,
+    "noise_per_rule": {
+      "operation_tip": 2,
+      "promo": 4,
+      "footer": 4,
+      "short_heading": 1
+    },
+    "points_after_clean": 91,
+    "human": {
+      "raw": {
+        "covered": 54,
+        "denominator": 102,
+        "rate": 0.5294
+      },
+      "cleaned": {
+        "covered": 47,
+        "denominator": 91,
+        "rate": 0.5165
+      }
+    },
+    "judge": {
+      "raw": {
+        "covered": 35,
+        "denominator": 102,
+        "rate": 0.3431
+      },
+      "cleaned": {
+        "covered": 35,
+        "denominator": 91,
+        "rate": 0.3846
+      }
+    },
+    "reviewed_not_noise": [
+      "B-0012",
+      "B-0024",
+      "B-0060",
+      "B-0098"
+    ],
+    "borderline_confirm_n": [
+      "B-0067"
+    ]
+  },
+  "frontend_stale_badge": {
+    "rule": "source-card year < 2024 -> yellow \"信息为 N 年前，可能已过期\"",
+    "year_source": "title/url first, fall back to citation text",
+    "verification": "test-007 citations replayed from rag/e2/e2a_answers.jsonl (no /ask call)",
+    "render": {
+      "qid": "test-007",
+      "sources": 5,
+      "stale": [
+        "信息为 5 年前，可能已过期",
+        "信息为 5 年前，可能已过期",
+        "信息为 5 年前，可能已过期",
+        "信息为 12 年前，可能已过期",
+        "信息为 5 年前，可能已过期"
+      ],
+      "years": [
+        "2021 年",
+        "2021 年",
+        "2021 年",
+        "2014 年",
+        "2021 年"
+      ]
+    },
+    "screenshot": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/rag/f1/screenshots/f1_test007_stale.png"
+  },
+  "integrity": {
+    "v1_artifacts_untouched": [
+      "rag/e1/e1b_answers.jsonl",
+      "rag/e1/e1b_metrics.json",
+      "rag/e2/e2a_answers.jsonl",
+      "rag/e2/e2a_metrics.json"
+    ],
+    "indexes_untouched": [
+      "full_index_544615_simhash.sqlite",
+      "para_index_v1/para.sqlite"
+    ],
+    "queries_files_untouched": [
+      "queries_dev.jsonl",
+      "queries_test.jsonl"
+    ],
+    "authoritative_server": "rag/f1/server.py",
+    "authoritative_ui": "rag/f1/static/index.html"
+  },
+  "command_v2_failed_reproduction": "set -a; . ~/.config/rag_llm.env; set +a; F1_BASE_URL=http://127.0.0.1:8766 ~/search3_venv/bin/python /mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/rag/f1/f1_run_v2.py",
+  "command_gold_clean": "python3 rag/f1/f1_gold_clean.py",
+  "command_metrics": "python3 rag/f1/f1_build_metrics.py"
+}

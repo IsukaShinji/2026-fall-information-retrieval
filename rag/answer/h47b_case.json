@@ -1,0 +1,1542 @@
+{
+  "generated_at_utc": "2026-11-28T03:11:20.305539+00:00",
+  "server_version": "h41-20261128",
+  "server_sha256": "52607305999e68859b7f8c8193da16f6233e0f3f4a1cc4fd78b25280bbf683da",
+  "limits": {
+    "before": 16,
+    "after": 60
+  },
+  "factors": {
+    "content": {
+      "same_root": 0.75,
+      "other_root": 0.6,
+      "none": 0.65
+    },
+    "list": {
+      "same_root": 0.85,
+      "other_root": 0.75,
+      "none": 0.8
+    }
+  },
+  "summary": {
+    "queries": 18,
+    "top5_changed_qids": [
+      "dev-001"
+    ],
+    "top5_changed": 1,
+    "dev001_notice_old_rank": 3,
+    "dev001_notice_new_rank": 5,
+    "dev001_notice_sha1": "e2501a34072a017b4e7889afa1e9b30d5843d229",
+    "dev001_fifth_sha1": "e2501a34072a017b4e7889afa1e9b30d5843d229"
+  },
+  "pass": true,
+  "per_query": [
+    {
+      "qid": "dev-001",
+      "query": "中国人民大学艺术学院东方女子学堂招生简章对申请者有哪些条件要求？",
+      "roots": [
+        "艺术学院"
+      ],
+      "root_count": 1,
+      "multi_root": false,
+      "tree_possible": true,
+      "current_top5": [
+        {
+          "rank": 1,
+          "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+          "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院"
+        },
+        {
+          "rank": 2,
+          "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+          "title": "中国人民大学徐悲鸿艺术学院开办首届“优雅女子学堂”"
+        },
+        {
+          "rank": 3,
+          "sha1": "82cce96cde65e04f450ded86929035bb39448310",
+          "title": "中国人民大学优雅女子学堂举行2008春季开学典礼"
+        },
+        {
+          "rank": 4,
+          "sha1": "510672534113ea96b5a08651f1a65fb4bb0efc54",
+          "title": "我院和西安曲江旅游文化集团共建曲江尔雅女子游学院举行揭牌仪式和开学典礼-中国人民大学艺术学院"
+        },
+        {
+          "rank": 5,
+          "sha1": "e2501a34072a017b4e7889afa1e9b30d5843d229",
+          "title": "通知公告 _中国人民大学新闻学院"
+        }
+      ],
+      "before_top5": [
+        {
+          "rank": 1,
+          "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+          "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院"
+        },
+        {
+          "rank": 2,
+          "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+          "title": "中国人民大学徐悲鸿艺术学院开办首届“优雅女子学堂”"
+        },
+        {
+          "rank": 3,
+          "sha1": "e2501a34072a017b4e7889afa1e9b30d5843d229",
+          "title": "通知公告 _中国人民大学新闻学院"
+        },
+        {
+          "rank": 4,
+          "sha1": "e9d652e8e32090b586e4b0aae0bfd6c8ce88b361",
+          "title": "中国人民大学新闻学院"
+        },
+        {
+          "rank": 5,
+          "sha1": "6c1ea652003cfa94573d0f05a63b3d21e146d06e",
+          "title": "政坛轶闻 _中国人民大学清史研究所"
+        }
+      ],
+      "downweighted_in_before_top5": [
+        {
+          "old_rank": 2,
+          "new_rank": 2,
+          "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+          "title": "中国人民大学徐悲鸿艺术学院开办首届“优雅女子学堂”",
+          "page_class": "content_page",
+          "category": "same_root",
+          "factor": 0.75
+        },
+        {
+          "old_rank": 3,
+          "new_rank": 5,
+          "sha1": "e2501a34072a017b4e7889afa1e9b30d5843d229",
+          "title": "通知公告 _中国人民大学新闻学院",
+          "page_class": "content_page",
+          "category": "other_root",
+          "factor": 0.6
+        },
+        {
+          "old_rank": 4,
+          "new_rank": null,
+          "sha1": "e9d652e8e32090b586e4b0aae0bfd6c8ce88b361",
+          "title": "中国人民大学新闻学院",
+          "page_class": "content_page",
+          "category": "other_root",
+          "factor": 0.6
+        },
+        {
+          "old_rank": 5,
+          "new_rank": null,
+          "sha1": "6c1ea652003cfa94573d0f05a63b3d21e146d06e",
+          "title": "政坛轶闻 _中国人民大学清史研究所",
+          "page_class": "content_page",
+          "category": "other_root",
+          "factor": 0.6
+        }
+      ],
+      "gold": [
+        {
+          "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+          "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+          "old_rank": 1,
+          "new_rank": 1,
+          "factor": 1.0,
+          "downweighted": false
+        }
+      ],
+      "top5_changed": true,
+      "new_rank_of_old_docs": {
+        "01ac9e54030043d3d56ab9ef8685b70383fa01d5": 1,
+        "387bf6d03225f0a1f44efc00d7c040977a0e12ca": 2,
+        "e2501a34072a017b4e7889afa1e9b30d5843d229": 5,
+        "e9d652e8e32090b586e4b0aae0bfd6c8ce88b361": null,
+        "6c1ea652003cfa94573d0f05a63b3d21e146d06e": null
+      }
+    },
+    {
+      "qid": "dev-002",
+      "query": "中国人民大学商学院EMBA 2026年硕士复试的报到和抽签时间是怎么安排的？",
+      "roots": [
+        "商学院"
+      ],
+      "root_count": 1,
+      "multi_root": false,
+      "tree_possible": true,
+      "current_top5": [
+        {
+          "rank": 1,
+          "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+          "title": "中国人民大学商学院EMBA2026年硕士研究生招生考试复试录取工作方案-招生公告-中国人民大学商学院EMBA中心官方网站"
+        },
+        {
+          "rank": 2,
+          "sha1": "bce88005a04fbae429e1d5920c75de4b5b78cfa5",
+          "title": "中国人民大学商学院2026年会计硕士（MPAcc）专业学位研究生招生考试复试录取工作方案 - 通知公告  - 人大商学院 | RMBS"
+        },
+        {
+          "rank": 3,
+          "sha1": "1b40ab252b0d1c56693075b3042fbe2547ac7808",
+          "title": "中国人民大学商学院2026年资产评估硕士（MV） 专业学位研究生招生考试复试录取工作方案 - 通知公告  - 人大商学院 | RMBS"
+        },
+        {
+          "rank": 4,
+          "sha1": "e237abae32344e3322dddd356b04c8147cbb2749",
+          "title": "中国人民大学商学院2026年国际商务硕士（MIB）专业学位研究生招生考试复试录取工作方案 - 通知公告  - 人大商学院 | RMBS"
+        },
+        {
+          "rank": 5,
+          "sha1": "318f7dd27337e02dbc01d7319cbf931743cdef10",
+          "title": "中国人民大学商学院2026年学术型硕士研究生招生考试复试录取工作方案 - 通知公告  - 人大商学院 | RMBS"
+        }
+      ],
+      "before_top5": [
+        {
+          "rank": 1,
+          "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+          "title": "中国人民大学商学院EMBA2026年硕士研究生招生考试复试录取工作方案-招生公告-中国人民大学商学院EMBA中心官方网站"
+        },
+        {
+          "rank": 2,
+          "sha1": "bce88005a04fbae429e1d5920c75de4b5b78cfa5",
+          "title": "中国人民大学商学院2026年会计硕士（MPAcc）专业学位研究生招生考试复试录取工作方案 - 通知公告  - 人大商学院 | RMBS"
+        },
+        {
+          "rank": 3,
+          "sha1": "1b40ab252b0d1c56693075b3042fbe2547ac7808",
+          "title": "中国人民大学商学院2026年资产评估硕士（MV） 专业学位研究生招生考试复试录取工作方案 - 通知公告  - 人大商学院 | RMBS"
+        },
+        {
+          "rank": 4,
+          "sha1": "e237abae32344e3322dddd356b04c8147cbb2749",
+          "title": "中国人民大学商学院2026年国际商务硕士（MIB）专业学位研究生招生考试复试录取工作方案 - 通知公告  - 人大商学院 | RMBS"
+        },
+        {
+          "rank": 5,
+          "sha1": "318f7dd27337e02dbc01d7319cbf931743cdef10",
+          "title": "中国人民大学商学院2026年学术型硕士研究生招生考试复试录取工作方案 - 通知公告  - 人大商学院 | RMBS"
+        }
+      ],
+      "downweighted_in_before_top5": [],
+      "gold": [
+        {
+          "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+          "title": "中国人民大学商学院EMBA2026年硕士研究生招生考试复试录取工作方案-招生公告-中国人民大学商学院EMBA中心官方网站",
+          "old_rank": 1,
+          "new_rank": 1,
+          "factor": 1.0,
+          "downweighted": false
+        }
+      ],
+      "top5_changed": false,
+      "new_rank_of_old_docs": {
+        "04d806d25fec4bb9335304895bbd922d77f40be6": 1,
+        "bce88005a04fbae429e1d5920c75de4b5b78cfa5": 2,
+        "1b40ab252b0d1c56693075b3042fbe2547ac7808": 3,
+        "e237abae32344e3322dddd356b04c8147cbb2749": 4,
+        "318f7dd27337e02dbc01d7319cbf931743cdef10": 5
+      }
+    },
+    {
+      "qid": "dev-003",
+      "query": "中国人民大学高瓴人工智能学院2022年优秀大学生夏令营的申请条件是什么？",
+      "roots": [
+        "高瓴人工智能学院"
+      ],
+      "root_count": 1,
+      "multi_root": false,
+      "tree_possible": true,
+      "current_top5": [
+        {
+          "rank": 1,
+          "sha1": "19af1b7a81c92fd2683f49fefe9f4e4b0bfb0ad0",
+          "title": "中国人民大学高瓴人工智能学院2023年优秀大学生夏令营招生简章_中国人民大学高瓴人工智能学院"
+        },
+        {
+          "rank": 2,
+          "sha1": "060dc4adbf0111c294eece7c04e8ed3d41d53e8a",
+          "title": "中国人民大学高瓴人工智能学院  2022年优秀大学生夏令营招生简章_中国人民大学高瓴人工智能学院"
+        },
+        {
+          "rank": 3,
+          "sha1": "18a4d1f72891b7882e10213e195285aa04a30637",
+          "title": "人大高瓴人工智能学院  2021年优秀大学生夏令营招生简章_中国人民大学高瓴人工智能学院"
+        },
+        {
+          "rank": 4,
+          "sha1": "ded57226c4c00ae4f8c612b2fda992d33f75010e",
+          "title": "2021年高瓴人工智能学院优秀大学生夏令营获奖名单_中国人民大学高瓴人工智能学院"
+        },
+        {
+          "rank": 5,
+          "sha1": "225c117a7197f576c71faf4788b5139844c85dcb",
+          "title": "2020年高瓴人工智能学院优秀大学生夏令营营员名单_中国人民大学高瓴人工智能学院"
+        }
+      ],
+      "before_top5": [
+        {
+          "rank": 1,
+          "sha1": "19af1b7a81c92fd2683f49fefe9f4e4b0bfb0ad0",
+          "title": "中国人民大学高瓴人工智能学院2023年优秀大学生夏令营招生简章_中国人民大学高瓴人工智能学院"
+        },
+        {
+          "rank": 2,
+          "sha1": "060dc4adbf0111c294eece7c04e8ed3d41d53e8a",
+          "title": "中国人民大学高瓴人工智能学院  2022年优秀大学生夏令营招生简章_中国人民大学高瓴人工智能学院"
+        },
+        {
+          "rank": 3,
+          "sha1": "18a4d1f72891b7882e10213e195285aa04a30637",
+          "title": "人大高瓴人工智能学院  2021年优秀大学生夏令营招生简章_中国人民大学高瓴人工智能学院"
+        },
+        {
+          "rank": 4,
+          "sha1": "ded57226c4c00ae4f8c612b2fda992d33f75010e",
+          "title": "2021年高瓴人工智能学院优秀大学生夏令营获奖名单_中国人民大学高瓴人工智能学院"
+        },
+        {
+          "rank": 5,
+          "sha1": "225c117a7197f576c71faf4788b5139844c85dcb",
+          "title": "2020年高瓴人工智能学院优秀大学生夏令营营员名单_中国人民大学高瓴人工智能学院"
+        }
+      ],
+      "downweighted_in_before_top5": [],
+      "gold": [
+        {
+          "sha1": "060dc4adbf0111c294eece7c04e8ed3d41d53e8a",
+          "title": "中国人民大学高瓴人工智能学院  2022年优秀大学生夏令营招生简章_中国人民大学高瓴人工智能学院",
+          "old_rank": 2,
+          "new_rank": 2,
+          "factor": 1.0,
+          "downweighted": false
+        }
+      ],
+      "top5_changed": false,
+      "new_rank_of_old_docs": {
+        "19af1b7a81c92fd2683f49fefe9f4e4b0bfb0ad0": 1,
+        "060dc4adbf0111c294eece7c04e8ed3d41d53e8a": 2,
+        "18a4d1f72891b7882e10213e195285aa04a30637": 3,
+        "ded57226c4c00ae4f8c612b2fda992d33f75010e": 4,
+        "225c117a7197f576c71faf4788b5139844c85dcb": 5
+      }
+    },
+    {
+      "qid": "dev-004",
+      "query": "劳动人事学院2026年学术型硕士复试各专业分别什么时候报到？",
+      "roots": [
+        "劳动人事学院"
+      ],
+      "root_count": 1,
+      "multi_root": false,
+      "tree_possible": true,
+      "current_top5": [
+        {
+          "rank": 1,
+          "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+          "title": "中国人民大学劳动人事学院2026年学术型硕士研究生招生考试复试录取工作方案"
+        },
+        {
+          "rank": 2,
+          "sha1": "242f4f6e028c9674616a520ae7be23be015dd437",
+          "title": "中国人民大学劳动人事学院2026年人力资源开发与管理（MHR）专业学位硕士研究生招生考试复试录取工作方案"
+        },
+        {
+          "rank": 3,
+          "sha1": "69b403e40c9377de68faf4bd8a9d1cb409044aff",
+          "title": "中国人民大学劳动人事学院2026年港澳台硕士研究生招生考试复试录取工作方案"
+        },
+        {
+          "rank": 4,
+          "sha1": "62bce75b1bf58d771828103995c894460c67f623",
+          "title": "中国人民大学劳动人事学院"
+        },
+        {
+          "rank": 5,
+          "sha1": "a398b137fa247d133b214c572dbe05b32cbbc7d2",
+          "title": "中国人民大学2026年劳动人事学院硕士复试成绩"
+        }
+      ],
+      "before_top5": [
+        {
+          "rank": 1,
+          "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+          "title": "中国人民大学劳动人事学院2026年学术型硕士研究生招生考试复试录取工作方案"
+        },
+        {
+          "rank": 2,
+          "sha1": "242f4f6e028c9674616a520ae7be23be015dd437",
+          "title": "中国人民大学劳动人事学院2026年人力资源开发与管理（MHR）专业学位硕士研究生招生考试复试录取工作方案"
+        },
+        {
+          "rank": 3,
+          "sha1": "69b403e40c9377de68faf4bd8a9d1cb409044aff",
+          "title": "中国人民大学劳动人事学院2026年港澳台硕士研究生招生考试复试录取工作方案"
+        },
+        {
+          "rank": 4,
+          "sha1": "62bce75b1bf58d771828103995c894460c67f623",
+          "title": "中国人民大学劳动人事学院"
+        },
+        {
+          "rank": 5,
+          "sha1": "a398b137fa247d133b214c572dbe05b32cbbc7d2",
+          "title": "中国人民大学2026年劳动人事学院硕士复试成绩"
+        }
+      ],
+      "downweighted_in_before_top5": [],
+      "gold": [
+        {
+          "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+          "title": "中国人民大学劳动人事学院2026年学术型硕士研究生招生考试复试录取工作方案",
+          "old_rank": 1,
+          "new_rank": 1,
+          "factor": 1.0,
+          "downweighted": false
+        }
+      ],
+      "top5_changed": false,
+      "new_rank_of_old_docs": {
+        "067fe82a1b9d0054046c28c7473d0aef8419298e": 1,
+        "242f4f6e028c9674616a520ae7be23be015dd437": 2,
+        "69b403e40c9377de68faf4bd8a9d1cb409044aff": 3,
+        "62bce75b1bf58d771828103995c894460c67f623": 4,
+        "a398b137fa247d133b214c572dbe05b32cbbc7d2": 5
+      }
+    },
+    {
+      "qid": "dev-005",
+      "query": "统计与大数据研究院2026年硕士复试什么时候报到？",
+      "roots": [],
+      "root_count": 0,
+      "multi_root": false,
+      "tree_possible": false,
+      "current_top5": [
+        {
+          "rank": 1,
+          "sha1": "384b326a771db82bc099087795d748a37f979e5f",
+          "title": "通知公告_中国人民大学统计学院"
+        },
+        {
+          "rank": 2,
+          "sha1": "0839c9481c33062a3f5ae5efa98790c9867bf2ba",
+          "title": "中国人民大学统计与大数据研究院2026年硕士研究生招生考试复试录取工作方案"
+        },
+        {
+          "rank": 3,
+          "sha1": "7a899a55344b74dc99517c52ff503c9ee16454f1",
+          "title": "2014年信息资源管理学院博士复试时间安排 - 通知公告 - 中国人民大学信息资源管理学院"
+        },
+        {
+          "rank": 4,
+          "sha1": "4c1599c9e43c4dad3a5640b44168e5177e7449f3",
+          "title": "统计与大数据研究院2026年硕士研究生招生考试复试分数线"
+        },
+        {
+          "rank": 5,
+          "sha1": "dfbbaabac27fb89297252a2b9f9004296a2a3b2e",
+          "title": "通知公告_中国人民大学统计学院"
+        }
+      ],
+      "before_top5": [
+        {
+          "rank": 1,
+          "sha1": "384b326a771db82bc099087795d748a37f979e5f",
+          "title": "通知公告_中国人民大学统计学院"
+        },
+        {
+          "rank": 2,
+          "sha1": "0839c9481c33062a3f5ae5efa98790c9867bf2ba",
+          "title": "中国人民大学统计与大数据研究院2026年硕士研究生招生考试复试录取工作方案"
+        },
+        {
+          "rank": 3,
+          "sha1": "7a899a55344b74dc99517c52ff503c9ee16454f1",
+          "title": "2014年信息资源管理学院博士复试时间安排 - 通知公告 - 中国人民大学信息资源管理学院"
+        },
+        {
+          "rank": 4,
+          "sha1": "4c1599c9e43c4dad3a5640b44168e5177e7449f3",
+          "title": "统计与大数据研究院2026年硕士研究生招生考试复试分数线"
+        },
+        {
+          "rank": 5,
+          "sha1": "dfbbaabac27fb89297252a2b9f9004296a2a3b2e",
+          "title": "通知公告_中国人民大学统计学院"
+        }
+      ],
+      "downweighted_in_before_top5": [],
+      "gold": [
+        {
+          "sha1": "0839c9481c33062a3f5ae5efa98790c9867bf2ba",
+          "title": "中国人民大学统计与大数据研究院2026年硕士研究生招生考试复试录取工作方案",
+          "old_rank": 2,
+          "new_rank": 2,
+          "factor": 1.0,
+          "downweighted": false
+        }
+      ],
+      "top5_changed": false,
+      "new_rank_of_old_docs": {
+        "384b326a771db82bc099087795d748a37f979e5f": 1,
+        "0839c9481c33062a3f5ae5efa98790c9867bf2ba": 2,
+        "7a899a55344b74dc99517c52ff503c9ee16454f1": 3,
+        "4c1599c9e43c4dad3a5640b44168e5177e7449f3": 4,
+        "dfbbaabac27fb89297252a2b9f9004296a2a3b2e": 5
+      }
+    },
+    {
+      "qid": "dev-006",
+      "query": "第二十六届中国专利奖北京地区申报材料的截止时间是什么时候？",
+      "roots": [],
+      "root_count": 0,
+      "multi_root": false,
+      "tree_possible": false,
+      "current_top5": [
+        {
+          "rank": 1,
+          "sha1": "007d317a137ab868fdcf676d638b81872c6e02fb",
+          "title": "北京市知识产权局关于组织开展第二十六届中国专利奖申报推荐工作的预通知 _中国人民大学科学技术发展部"
+        },
+        {
+          "rank": 2,
+          "sha1": "5b979cf58ac081f525cb32c9276a02f769355bb4",
+          "title": "北京市知识产权局关于组织开展第二十六届中国专利奖申报推荐工作的通知 _中国人民大学科学技术发展部"
+        },
+        {
+          "rank": 3,
+          "sha1": "0922776e3573c711b9afd9cad4c4c9fb455b2806",
+          "title": "国家知识产权局关于评选第二十六届中国专利奖的通知 _中国人民大学科学技术发展部"
+        },
+        {
+          "rank": 4,
+          "sha1": "35a3c955ab38a4e91e0ad7303c6d9d0a9f71114f",
+          "title": "第二十六届中国专利奖评审结果公示 _中国人民大学科学技术发展部"
+        },
+        {
+          "rank": 5,
+          "sha1": "cf127343b99b511eeb37d82c7d6aee7e19cad768",
+          "title": "国家知识产权局关于第二十六届中国专利奖授奖的决定 _中国人民大学科学技术发展部"
+        }
+      ],
+      "before_top5": [
+        {
+          "rank": 1,
+          "sha1": "007d317a137ab868fdcf676d638b81872c6e02fb",
+          "title": "北京市知识产权局关于组织开展第二十六届中国专利奖申报推荐工作的预通知 _中国人民大学科学技术发展部"
+        },
+        {
+          "rank": 2,
+          "sha1": "5b979cf58ac081f525cb32c9276a02f769355bb4",
+          "title": "北京市知识产权局关于组织开展第二十六届中国专利奖申报推荐工作的通知 _中国人民大学科学技术发展部"
+        },
+        {
+          "rank": 3,
+          "sha1": "0922776e3573c711b9afd9cad4c4c9fb455b2806",
+          "title": "国家知识产权局关于评选第二十六届中国专利奖的通知 _中国人民大学科学技术发展部"
+        },
+        {
+          "rank": 4,
+          "sha1": "35a3c955ab38a4e91e0ad7303c6d9d0a9f71114f",
+          "title": "第二十六届中国专利奖评审结果公示 _中国人民大学科学技术发展部"
+        },
+        {
+          "rank": 5,
+          "sha1": "cf127343b99b511eeb37d82c7d6aee7e19cad768",
+          "title": "国家知识产权局关于第二十六届中国专利奖授奖的决定 _中国人民大学科学技术发展部"
+        }
+      ],
+      "downweighted_in_before_top5": [],
+      "gold": [
+        {
+          "sha1": "007d317a137ab868fdcf676d638b81872c6e02fb",
+          "title": "北京市知识产权局关于组织开展第二十六届中国专利奖申报推荐工作的预通知 _中国人民大学科学技术发展部",
+          "old_rank": 1,
+          "new_rank": 1,
+          "factor": 1.0,
+          "downweighted": false
+        }
+      ],
+      "top5_changed": false,
+      "new_rank_of_old_docs": {
+        "007d317a137ab868fdcf676d638b81872c6e02fb": 1,
+        "5b979cf58ac081f525cb32c9276a02f769355bb4": 2,
+        "0922776e3573c711b9afd9cad4c4c9fb455b2806": 3,
+        "35a3c955ab38a4e91e0ad7303c6d9d0a9f71114f": 4,
+        "cf127343b99b511eeb37d82c7d6aee7e19cad768": 5
+      }
+    },
+    {
+      "qid": "dev-007",
+      "query": "2025-2026学年秋季学期同等学力人员申请硕士学位题库课程考试的考点监督举报电话是多少？",
+      "roots": [],
+      "root_count": 0,
+      "multi_root": false,
+      "tree_possible": false,
+      "current_top5": [
+        {
+          "rank": 1,
+          "sha1": "1ae4c05954de647ee267310d974c0f9dd0331531",
+          "title": "2025-2026学年秋季学期同等学力人员申请硕士学位题库课程考试考点公告 - 同等学力 - 中国人民大学信息学院"
+        },
+        {
+          "rank": 2,
+          "sha1": "00bd8ea62afc666c37fde970729014edc8bd75e0",
+          "title": "2025-2026学年秋季学期同等学力人员申请硕士学位题库课程考试考点公告-中国人民大学研究生院"
+        },
+        {
+          "rank": 3,
+          "sha1": "25c8d0928552e2c964765adc43eb73a04716120f",
+          "title": "2025-2026学年春季学期同等学力人员申请硕士学位题库课程考试考点公告-中国人民大学研究生院"
+        },
+        {
+          "rank": 4,
+          "sha1": "6cd5e22c2ed69836ea77dfff96e629fcc6042f20",
+          "title": "2025-2026学年春季学期同等学力人员申请硕士学位题库课程考试考点公告-中国人民大学研究生院"
+        },
+        {
+          "rank": 5,
+          "sha1": "e85d4d37b4cd0272845372992ad244fd7273e38f",
+          "title": "工作动态-中国人民大学研究生院"
+        }
+      ],
+      "before_top5": [
+        {
+          "rank": 1,
+          "sha1": "1ae4c05954de647ee267310d974c0f9dd0331531",
+          "title": "2025-2026学年秋季学期同等学力人员申请硕士学位题库课程考试考点公告 - 同等学力 - 中国人民大学信息学院"
+        },
+        {
+          "rank": 2,
+          "sha1": "00bd8ea62afc666c37fde970729014edc8bd75e0",
+          "title": "2025-2026学年秋季学期同等学力人员申请硕士学位题库课程考试考点公告-中国人民大学研究生院"
+        },
+        {
+          "rank": 3,
+          "sha1": "25c8d0928552e2c964765adc43eb73a04716120f",
+          "title": "2025-2026学年春季学期同等学力人员申请硕士学位题库课程考试考点公告-中国人民大学研究生院"
+        },
+        {
+          "rank": 4,
+          "sha1": "6cd5e22c2ed69836ea77dfff96e629fcc6042f20",
+          "title": "2025-2026学年春季学期同等学力人员申请硕士学位题库课程考试考点公告-中国人民大学研究生院"
+        },
+        {
+          "rank": 5,
+          "sha1": "e85d4d37b4cd0272845372992ad244fd7273e38f",
+          "title": "工作动态-中国人民大学研究生院"
+        }
+      ],
+      "downweighted_in_before_top5": [],
+      "gold": [
+        {
+          "sha1": "00bd8ea62afc666c37fde970729014edc8bd75e0",
+          "title": "2025-2026学年秋季学期同等学力人员申请硕士学位题库课程考试考点公告-中国人民大学研究生院",
+          "old_rank": 2,
+          "new_rank": 2,
+          "factor": 1.0,
+          "downweighted": false
+        }
+      ],
+      "top5_changed": false,
+      "new_rank_of_old_docs": {
+        "1ae4c05954de647ee267310d974c0f9dd0331531": 1,
+        "00bd8ea62afc666c37fde970729014edc8bd75e0": 2,
+        "25c8d0928552e2c964765adc43eb73a04716120f": 3,
+        "6cd5e22c2ed69836ea77dfff96e629fcc6042f20": 4,
+        "e85d4d37b4cd0272845372992ad244fd7273e38f": 5
+      }
+    },
+    {
+      "qid": "dev-008",
+      "query": "第三届“中科杯”全国软件设计大赛的报名流程是什么？",
+      "roots": [],
+      "root_count": 0,
+      "multi_root": false,
+      "tree_possible": false,
+      "current_top5": [
+        {
+          "rank": 1,
+          "sha1": "0132591e94fdd2e49d548fa21a15cbeddcbe26e8",
+          "title": "第三届“中科杯”全国软件设计大赛通知 - 团学风采 - 中国人民大学信息学院"
+        },
+        {
+          "rank": 2,
+          "sha1": "b5b645ba8966752f4f520c5ef9e9b86619b5a1a0",
+          "title": "第二届“中科杯”全国软件设计大赛邀请函  - 新闻公告 - 中国人民大学信息学院"
+        },
+        {
+          "rank": 3,
+          "sha1": "bc4cbe243004ade1b5c3f0bc65974d08fbb70ef2",
+          "title": "首届“中科杯”全国软件设计大赛开始报名 -讲座信息-学术科研-教师科研- 中国人民大学信息学院"
+        },
+        {
+          "rank": 4,
+          "sha1": "36589728d61ec9bc9072a30bdf237c637a679465",
+          "title": "“海云天”杯第三届北京市高校软件设计邀请赛暨清华大学第五届软件设计大赛报名通知 - 团学风采 - 中国人民大学信息学院"
+        },
+        {
+          "rank": 5,
+          "sha1": "96c115b8e73d57b129787bf2905b885efc808171",
+          "title": "学院公告 - 新闻公告 - 中国人民大学信息学院"
+        }
+      ],
+      "before_top5": [
+        {
+          "rank": 1,
+          "sha1": "0132591e94fdd2e49d548fa21a15cbeddcbe26e8",
+          "title": "第三届“中科杯”全国软件设计大赛通知 - 团学风采 - 中国人民大学信息学院"
+        },
+        {
+          "rank": 2,
+          "sha1": "b5b645ba8966752f4f520c5ef9e9b86619b5a1a0",
+          "title": "第二届“中科杯”全国软件设计大赛邀请函  - 新闻公告 - 中国人民大学信息学院"
+        },
+        {
+          "rank": 3,
+          "sha1": "bc4cbe243004ade1b5c3f0bc65974d08fbb70ef2",
+          "title": "首届“中科杯”全国软件设计大赛开始报名 -讲座信息-学术科研-教师科研- 中国人民大学信息学院"
+        },
+        {
+          "rank": 4,
+          "sha1": "36589728d61ec9bc9072a30bdf237c637a679465",
+          "title": "“海云天”杯第三届北京市高校软件设计邀请赛暨清华大学第五届软件设计大赛报名通知 - 团学风采 - 中国人民大学信息学院"
+        },
+        {
+          "rank": 5,
+          "sha1": "96c115b8e73d57b129787bf2905b885efc808171",
+          "title": "学院公告 - 新闻公告 - 中国人民大学信息学院"
+        }
+      ],
+      "downweighted_in_before_top5": [],
+      "gold": [
+        {
+          "sha1": "0132591e94fdd2e49d548fa21a15cbeddcbe26e8",
+          "title": "第三届“中科杯”全国软件设计大赛通知 - 团学风采 - 中国人民大学信息学院",
+          "old_rank": 1,
+          "new_rank": 1,
+          "factor": 1.0,
+          "downweighted": false
+        }
+      ],
+      "top5_changed": false,
+      "new_rank_of_old_docs": {
+        "0132591e94fdd2e49d548fa21a15cbeddcbe26e8": 1,
+        "b5b645ba8966752f4f520c5ef9e9b86619b5a1a0": 2,
+        "bc4cbe243004ade1b5c3f0bc65974d08fbb70ef2": 3,
+        "36589728d61ec9bc9072a30bdf237c637a679465": 4,
+        "96c115b8e73d57b129787bf2905b885efc808171": 5
+      }
+    },
+    {
+      "qid": "dev-009",
+      "query": "2024年秋季第二批校级境外交换学习项目及港澳地区高校交换项目的面试地点在哪里？",
+      "roots": [],
+      "root_count": 0,
+      "multi_root": false,
+      "tree_possible": false,
+      "current_top5": [
+        {
+          "rank": 1,
+          "sha1": "bf3790ebe02e03eaebcb3ec933cdb44f1a81b481",
+          "title": "2024年秋季派出第二批校级境外交换学习项目及港澳地区高校交换学习项目学生面试通知 - 中国人民大学本科生院"
+        },
+        {
+          "rank": 2,
+          "sha1": "01722fe731c591643b29add464dd731e9eb18308",
+          "title": "2024年秋季派出第二批校级境外交换学习项目及港澳地区高校交换学习项目学生面试通知 - 中国人民大学本科生院"
+        },
+        {
+          "rank": 3,
+          "sha1": "546185012c4424d12d712415388c52e6f5f39437",
+          "title": "通知公告 - 境外学习 - 中国人民大学本科生院"
+        },
+        {
+          "rank": 4,
+          "sha1": "f5a55198b94fef902813544f61d696187d4797cd",
+          "title": "关于选拔本科生于2024年秋季赴港澳地区高校交换学习的通知 - 中国人民大学本科生院"
+        },
+        {
+          "rank": 5,
+          "sha1": "2fedb9489fabd7d96cba5b244150cad799c47f49",
+          "title": "关于选拔本科生于2024年秋季赴港澳地区高校交换学习的通知 - 中国人民大学本科生院"
+        }
+      ],
+      "before_top5": [
+        {
+          "rank": 1,
+          "sha1": "bf3790ebe02e03eaebcb3ec933cdb44f1a81b481",
+          "title": "2024年秋季派出第二批校级境外交换学习项目及港澳地区高校交换学习项目学生面试通知 - 中国人民大学本科生院"
+        },
+        {
+          "rank": 2,
+          "sha1": "01722fe731c591643b29add464dd731e9eb18308",
+          "title": "2024年秋季派出第二批校级境外交换学习项目及港澳地区高校交换学习项目学生面试通知 - 中国人民大学本科生院"
+        },
+        {
+          "rank": 3,
+          "sha1": "546185012c4424d12d712415388c52e6f5f39437",
+          "title": "通知公告 - 境外学习 - 中国人民大学本科生院"
+        },
+        {
+          "rank": 4,
+          "sha1": "f5a55198b94fef902813544f61d696187d4797cd",
+          "title": "关于选拔本科生于2024年秋季赴港澳地区高校交换学习的通知 - 中国人民大学本科生院"
+        },
+        {
+          "rank": 5,
+          "sha1": "2fedb9489fabd7d96cba5b244150cad799c47f49",
+          "title": "关于选拔本科生于2024年秋季赴港澳地区高校交换学习的通知 - 中国人民大学本科生院"
+        }
+      ],
+      "downweighted_in_before_top5": [],
+      "gold": [
+        {
+          "sha1": "01722fe731c591643b29add464dd731e9eb18308",
+          "title": "2024年秋季派出第二批校级境外交换学习项目及港澳地区高校交换学习项目学生面试通知 - 中国人民大学本科生院",
+          "old_rank": 2,
+          "new_rank": 2,
+          "factor": 1.0,
+          "downweighted": false
+        }
+      ],
+      "top5_changed": false,
+      "new_rank_of_old_docs": {
+        "bf3790ebe02e03eaebcb3ec933cdb44f1a81b481": 1,
+        "01722fe731c591643b29add464dd731e9eb18308": 2,
+        "546185012c4424d12d712415388c52e6f5f39437": 3,
+        "f5a55198b94fef902813544f61d696187d4797cd": 4,
+        "2fedb9489fabd7d96cba5b244150cad799c47f49": 5
+      }
+    },
+    {
+      "qid": "dev-010",
+      "query": "2017级英语口译专业培养方案的公共课和必修课学分要求是什么？",
+      "roots": [],
+      "root_count": 0,
+      "multi_root": false,
+      "tree_possible": false,
+      "current_top5": [
+        {
+          "rank": 1,
+          "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+          "title": "2017级攻读英语口译专业培养方案_中国人民大学外国语学院"
+        },
+        {
+          "rank": 2,
+          "sha1": "211778cf87e221dcc9c3be99319744c34bd9b64d",
+          "title": "2018级英语口译专业培养方案_中国人民大学外国语学院"
+        },
+        {
+          "rank": 3,
+          "sha1": "652ae3c05ca02553fa23bba5b126dcc3ea61ea16",
+          "title": "2017级攻读英语笔译专业培养方案_中国人民大学外国语学院"
+        },
+        {
+          "rank": 4,
+          "sha1": "60a83a0f893a9d37b9e55a30b6d7747e84f85336",
+          "title": "2017级英语专业培养方案_中国人民大学外国语学院"
+        },
+        {
+          "rank": 5,
+          "sha1": "d07594a1a95b7cd5134db9d71eecec2f9f2daae9",
+          "title": "附件"
+        }
+      ],
+      "before_top5": [
+        {
+          "rank": 1,
+          "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+          "title": "2017级攻读英语口译专业培养方案_中国人民大学外国语学院"
+        },
+        {
+          "rank": 2,
+          "sha1": "211778cf87e221dcc9c3be99319744c34bd9b64d",
+          "title": "2018级英语口译专业培养方案_中国人民大学外国语学院"
+        },
+        {
+          "rank": 3,
+          "sha1": "652ae3c05ca02553fa23bba5b126dcc3ea61ea16",
+          "title": "2017级攻读英语笔译专业培养方案_中国人民大学外国语学院"
+        },
+        {
+          "rank": 4,
+          "sha1": "60a83a0f893a9d37b9e55a30b6d7747e84f85336",
+          "title": "2017级英语专业培养方案_中国人民大学外国语学院"
+        },
+        {
+          "rank": 5,
+          "sha1": "d07594a1a95b7cd5134db9d71eecec2f9f2daae9",
+          "title": "附件"
+        }
+      ],
+      "downweighted_in_before_top5": [],
+      "gold": [
+        {
+          "sha1": "025cce45d528f8c1ecf161d357b7a84fbca4649d",
+          "title": "2017级攻读英语口译专业培养方案_中国人民大学外国语学院",
+          "old_rank": 1,
+          "new_rank": 1,
+          "factor": 1.0,
+          "downweighted": false
+        }
+      ],
+      "top5_changed": false,
+      "new_rank_of_old_docs": {
+        "025cce45d528f8c1ecf161d357b7a84fbca4649d": 1,
+        "211778cf87e221dcc9c3be99319744c34bd9b64d": 2,
+        "652ae3c05ca02553fa23bba5b126dcc3ea61ea16": 3,
+        "60a83a0f893a9d37b9e55a30b6d7747e84f85336": 4,
+        "d07594a1a95b7cd5134db9d71eecec2f9f2daae9": 5
+      }
+    },
+    {
+      "qid": "dev-011",
+      "query": "2023-2024学年秋季学期重修、补修等特殊类型选课的时间是怎么安排的？",
+      "roots": [],
+      "root_count": 0,
+      "multi_root": false,
+      "tree_possible": false,
+      "current_top5": [
+        {
+          "rank": 1,
+          "sha1": "e32b580fc0fa937eec3cf298d490307111874ead",
+          "title": "关于2024-2025学年秋季学期重修补修等特殊类型选课的通知 - 中国人民大学本科生院"
+        },
+        {
+          "rank": 2,
+          "sha1": "2f5ff6791a5410e83a2ab949c7634a4eefc9b968",
+          "title": "关于2024-2025学年秋季学期重修补修等特殊类型选课的通知 - 中国人民大学本科生院"
+        },
+        {
+          "rank": 3,
+          "sha1": "bf2b0cf4c4af749f499ea43730a376fa7653c820",
+          "title": "关于2023-2024学年秋季学期重修补修等特殊类型选课的通知 - 中国人民大学本科生院"
+        },
+        {
+          "rank": 4,
+          "sha1": "042f8365d9878a2a79347fc7d0ca81897c1af9cd",
+          "title": "关于2023-2024学年秋季学期重修补修等特殊类型选课的通知 - 中国人民大学本科生院"
+        },
+        {
+          "rank": 5,
+          "sha1": "eb2d96f051ff69fe8e1ce45cf3e07728909601dd",
+          "title": "【非新生请关注】关于2022-2023学年秋季学期重修补修等特殊类型选课的通知 - 中国人民大学本科生院"
+        }
+      ],
+      "before_top5": [
+        {
+          "rank": 1,
+          "sha1": "e32b580fc0fa937eec3cf298d490307111874ead",
+          "title": "关于2024-2025学年秋季学期重修补修等特殊类型选课的通知 - 中国人民大学本科生院"
+        },
+        {
+          "rank": 2,
+          "sha1": "2f5ff6791a5410e83a2ab949c7634a4eefc9b968",
+          "title": "关于2024-2025学年秋季学期重修补修等特殊类型选课的通知 - 中国人民大学本科生院"
+        },
+        {
+          "rank": 3,
+          "sha1": "bf2b0cf4c4af749f499ea43730a376fa7653c820",
+          "title": "关于2023-2024学年秋季学期重修补修等特殊类型选课的通知 - 中国人民大学本科生院"
+        },
+        {
+          "rank": 4,
+          "sha1": "042f8365d9878a2a79347fc7d0ca81897c1af9cd",
+          "title": "关于2023-2024学年秋季学期重修补修等特殊类型选课的通知 - 中国人民大学本科生院"
+        },
+        {
+          "rank": 5,
+          "sha1": "eb2d96f051ff69fe8e1ce45cf3e07728909601dd",
+          "title": "【非新生请关注】关于2022-2023学年秋季学期重修补修等特殊类型选课的通知 - 中国人民大学本科生院"
+        }
+      ],
+      "downweighted_in_before_top5": [],
+      "gold": [
+        {
+          "sha1": "042f8365d9878a2a79347fc7d0ca81897c1af9cd",
+          "title": "关于2023-2024学年秋季学期重修补修等特殊类型选课的通知 - 中国人民大学本科生院",
+          "old_rank": 4,
+          "new_rank": 4,
+          "factor": 1.0,
+          "downweighted": false
+        }
+      ],
+      "top5_changed": false,
+      "new_rank_of_old_docs": {
+        "e32b580fc0fa937eec3cf298d490307111874ead": 1,
+        "2f5ff6791a5410e83a2ab949c7634a4eefc9b968": 2,
+        "bf2b0cf4c4af749f499ea43730a376fa7653c820": 3,
+        "042f8365d9878a2a79347fc7d0ca81897c1af9cd": 4,
+        "eb2d96f051ff69fe8e1ce45cf3e07728909601dd": 5
+      }
+    },
+    {
+      "qid": "dev-012",
+      "query": "2017级日语语言文学（日语语言学）专业培养方案的公共课学分要求是什么？",
+      "roots": [],
+      "root_count": 0,
+      "multi_root": false,
+      "tree_possible": false,
+      "current_top5": [
+        {
+          "rank": 1,
+          "sha1": "064a3bbf4f8312404722a81a7a3c3d0e337f721d",
+          "title": "2017级日语语言文学（日语语言学）专业培养方案_中国人民大学外国语学院"
+        },
+        {
+          "rank": 2,
+          "sha1": "6406937e85157075225b4fc22858f85e67de12d6",
+          "title": "2017级日语语言文学（日本文学与文化）专业培养方案_中国人民大学外国语学院"
+        },
+        {
+          "rank": 3,
+          "sha1": "d17540b0d8087182d0611b9c5ec75857028d9ddf",
+          "title": "2016级日语语言文学（日语语言学）专业培养方案_中国人民大学外国语学院"
+        },
+        {
+          "rank": 4,
+          "sha1": "249a883a441b9f4396b82f53a68b8a224835a5f9",
+          "title": "2017级日语语言文学专业培养方案_中国人民大学外国语学院"
+        },
+        {
+          "rank": 5,
+          "sha1": "5a20bdea2b10d90c983393c6fbd07452e023c075",
+          "title": "2018级日语语言文学（日语语言学）专业培养方案_中国人民大学外国语学院"
+        }
+      ],
+      "before_top5": [
+        {
+          "rank": 1,
+          "sha1": "064a3bbf4f8312404722a81a7a3c3d0e337f721d",
+          "title": "2017级日语语言文学（日语语言学）专业培养方案_中国人民大学外国语学院"
+        },
+        {
+          "rank": 2,
+          "sha1": "6406937e85157075225b4fc22858f85e67de12d6",
+          "title": "2017级日语语言文学（日本文学与文化）专业培养方案_中国人民大学外国语学院"
+        },
+        {
+          "rank": 3,
+          "sha1": "d17540b0d8087182d0611b9c5ec75857028d9ddf",
+          "title": "2016级日语语言文学（日语语言学）专业培养方案_中国人民大学外国语学院"
+        },
+        {
+          "rank": 4,
+          "sha1": "249a883a441b9f4396b82f53a68b8a224835a5f9",
+          "title": "2017级日语语言文学专业培养方案_中国人民大学外国语学院"
+        },
+        {
+          "rank": 5,
+          "sha1": "5a20bdea2b10d90c983393c6fbd07452e023c075",
+          "title": "2018级日语语言文学（日语语言学）专业培养方案_中国人民大学外国语学院"
+        }
+      ],
+      "downweighted_in_before_top5": [],
+      "gold": [
+        {
+          "sha1": "064a3bbf4f8312404722a81a7a3c3d0e337f721d",
+          "title": "2017级日语语言文学（日语语言学）专业培养方案_中国人民大学外国语学院",
+          "old_rank": 1,
+          "new_rank": 1,
+          "factor": 1.0,
+          "downweighted": false
+        }
+      ],
+      "top5_changed": false,
+      "new_rank_of_old_docs": {
+        "064a3bbf4f8312404722a81a7a3c3d0e337f721d": 1,
+        "6406937e85157075225b4fc22858f85e67de12d6": 2,
+        "d17540b0d8087182d0611b9c5ec75857028d9ddf": 3,
+        "249a883a441b9f4396b82f53a68b8a224835a5f9": 4,
+        "5a20bdea2b10d90c983393c6fbd07452e023c075": 5
+      }
+    },
+    {
+      "qid": "dev-013",
+      "query": "2016级俄语语言文学（俄罗斯文学与文化）专业培养方案的公共课学分要求是什么？",
+      "roots": [],
+      "root_count": 0,
+      "multi_root": false,
+      "tree_possible": false,
+      "current_top5": [
+        {
+          "rank": 1,
+          "sha1": "0b22336cdfbbbd2bd11af0a676c91eacb542b1b3",
+          "title": "2016级俄语语言文学（俄罗斯文学与文化）专业培养方案_中国人民大学外国语学院"
+        },
+        {
+          "rank": 2,
+          "sha1": "1eed601245d5a4ecb659f77df10e66e3e3a3b113",
+          "title": "2016级俄语语言文学（俄语语言学）专业培养方案_中国人民大学外国语学院"
+        },
+        {
+          "rank": 3,
+          "sha1": "2950cde13aa24724ceedf509666cbb77845a713b",
+          "title": "2017级俄语语言文学（俄罗斯文学与文化）专业培养方案_中国人民大学外国语学院"
+        },
+        {
+          "rank": 4,
+          "sha1": "60d617075b6bf6a280bf3b4124b34dba7b66bf91",
+          "title": "2017级俄语语言文学（俄语语言学）专业培养方案_中国人民大学外国语学院"
+        },
+        {
+          "rank": 5,
+          "sha1": "116c89faa91b8b6b84787a4dc5c95bfd017f3b99",
+          "title": "2018级俄语语言文学（俄罗斯文学与文化）专业培养方案_中国人民大学外国语学院"
+        }
+      ],
+      "before_top5": [
+        {
+          "rank": 1,
+          "sha1": "0b22336cdfbbbd2bd11af0a676c91eacb542b1b3",
+          "title": "2016级俄语语言文学（俄罗斯文学与文化）专业培养方案_中国人民大学外国语学院"
+        },
+        {
+          "rank": 2,
+          "sha1": "1eed601245d5a4ecb659f77df10e66e3e3a3b113",
+          "title": "2016级俄语语言文学（俄语语言学）专业培养方案_中国人民大学外国语学院"
+        },
+        {
+          "rank": 3,
+          "sha1": "2950cde13aa24724ceedf509666cbb77845a713b",
+          "title": "2017级俄语语言文学（俄罗斯文学与文化）专业培养方案_中国人民大学外国语学院"
+        },
+        {
+          "rank": 4,
+          "sha1": "60d617075b6bf6a280bf3b4124b34dba7b66bf91",
+          "title": "2017级俄语语言文学（俄语语言学）专业培养方案_中国人民大学外国语学院"
+        },
+        {
+          "rank": 5,
+          "sha1": "116c89faa91b8b6b84787a4dc5c95bfd017f3b99",
+          "title": "2018级俄语语言文学（俄罗斯文学与文化）专业培养方案_中国人民大学外国语学院"
+        }
+      ],
+      "downweighted_in_before_top5": [],
+      "gold": [
+        {
+          "sha1": "0b22336cdfbbbd2bd11af0a676c91eacb542b1b3",
+          "title": "2016级俄语语言文学（俄罗斯文学与文化）专业培养方案_中国人民大学外国语学院",
+          "old_rank": 1,
+          "new_rank": 1,
+          "factor": 1.0,
+          "downweighted": false
+        }
+      ],
+      "top5_changed": false,
+      "new_rank_of_old_docs": {
+        "0b22336cdfbbbd2bd11af0a676c91eacb542b1b3": 1,
+        "1eed601245d5a4ecb659f77df10e66e3e3a3b113": 2,
+        "2950cde13aa24724ceedf509666cbb77845a713b": 3,
+        "60d617075b6bf6a280bf3b4124b34dba7b66bf91": 4,
+        "116c89faa91b8b6b84787a4dc5c95bfd017f3b99": 5
+      }
+    },
+    {
+      "qid": "dev-014",
+      "query": "2017级高等教育学专业硕士培养方案的公共课学分要求是什么？",
+      "roots": [],
+      "root_count": 0,
+      "multi_root": false,
+      "tree_possible": false,
+      "current_top5": [
+        {
+          "rank": 1,
+          "sha1": "22d847433b19d6a7fdebe1a407c5d9bbba3371ef",
+          "title": "2017级攻读硕士学位培养方案（高等教育学专业）-中国人民大学教育学院"
+        },
+        {
+          "rank": 2,
+          "sha1": "f78372071ae19203ed8fcbded5fb3cc3f09eeb07",
+          "title": "2018级攻读硕士学位培养方案（高等教育学专业）-中国人民大学教育学院"
+        },
+        {
+          "rank": 3,
+          "sha1": "e8a062f0215a30407ef4e0286a2ef5b497c91814",
+          "title": "2017级攻读硕士学位培养方案（教育法学专业）-中国人民大学教育学院"
+        },
+        {
+          "rank": 4,
+          "sha1": "872eac5958ea954e92f6813ac6ccc244c26fac66",
+          "title": "2017级攻读硕士学位培养方案（教育经济与管理专业）-中国人民大学教育学院"
+        },
+        {
+          "rank": 5,
+          "sha1": "2cbd5236211f9054e3945b70127b0eda17d8ba29",
+          "title": "2017级攻读硕士学位培养方案（教育行政管理专业）-中国人民大学教育学院"
+        }
+      ],
+      "before_top5": [
+        {
+          "rank": 1,
+          "sha1": "22d847433b19d6a7fdebe1a407c5d9bbba3371ef",
+          "title": "2017级攻读硕士学位培养方案（高等教育学专业）-中国人民大学教育学院"
+        },
+        {
+          "rank": 2,
+          "sha1": "f78372071ae19203ed8fcbded5fb3cc3f09eeb07",
+          "title": "2018级攻读硕士学位培养方案（高等教育学专业）-中国人民大学教育学院"
+        },
+        {
+          "rank": 3,
+          "sha1": "e8a062f0215a30407ef4e0286a2ef5b497c91814",
+          "title": "2017级攻读硕士学位培养方案（教育法学专业）-中国人民大学教育学院"
+        },
+        {
+          "rank": 4,
+          "sha1": "872eac5958ea954e92f6813ac6ccc244c26fac66",
+          "title": "2017级攻读硕士学位培养方案（教育经济与管理专业）-中国人民大学教育学院"
+        },
+        {
+          "rank": 5,
+          "sha1": "2cbd5236211f9054e3945b70127b0eda17d8ba29",
+          "title": "2017级攻读硕士学位培养方案（教育行政管理专业）-中国人民大学教育学院"
+        }
+      ],
+      "downweighted_in_before_top5": [],
+      "gold": [
+        {
+          "sha1": "22d847433b19d6a7fdebe1a407c5d9bbba3371ef",
+          "title": "2017级攻读硕士学位培养方案（高等教育学专业）-中国人民大学教育学院",
+          "old_rank": 1,
+          "new_rank": 1,
+          "factor": 1.0,
+          "downweighted": false
+        }
+      ],
+      "top5_changed": false,
+      "new_rank_of_old_docs": {
+        "22d847433b19d6a7fdebe1a407c5d9bbba3371ef": 1,
+        "f78372071ae19203ed8fcbded5fb3cc3f09eeb07": 2,
+        "e8a062f0215a30407ef4e0286a2ef5b497c91814": 3,
+        "872eac5958ea954e92f6813ac6ccc244c26fac66": 4,
+        "2cbd5236211f9054e3945b70127b0eda17d8ba29": 5
+      }
+    },
+    {
+      "qid": "dev-015",
+      "query": "艺术学院2025年接收推免生的报名方式是什么？",
+      "roots": [
+        "艺术学院"
+      ],
+      "root_count": 1,
+      "multi_root": false,
+      "tree_possible": true,
+      "current_top5": [
+        {
+          "rank": 1,
+          "sha1": "ad5cb21cd649a3a9984c0f7c071018241ae0b71c",
+          "title": "中国人民大学艺术学院2021年接收推荐免试攻读硕士学位研究生工作办法-中国人民大学艺术学院"
+        },
+        {
+          "rank": 2,
+          "sha1": "40b84a26bb04a4294937f02400f95fd80d75629b",
+          "title": "中国人民大学艺术学院2015年接收推荐免试攻读硕士学位研究生办法-中国人民大学艺术学院"
+        },
+        {
+          "rank": 3,
+          "sha1": "696f6f4db349c4c9a2376edd6c98fed6c275bdb6",
+          "title": "中国人民大学艺术学院2015年接收推荐免试攻读硕士学位研究生办法-中国人民大学艺术学院"
+        },
+        {
+          "rank": 4,
+          "sha1": "2dad89f24b1b5e08a5bfd5b179d36b9e9d180c4c",
+          "title": "中国人民大学艺术学院2022年接收优秀应届本科毕业生免试攻读硕士研究生工作办法-中国人民大学艺术学院"
+        },
+        {
+          "rank": 5,
+          "sha1": "00458669b7411c854b9016261c186b14a7d0248e",
+          "title": "中国人民大学艺术学院2025年接收优秀应届本科毕业生免试攻读硕士研究生工作办法-中国人民大学艺术学院"
+        }
+      ],
+      "before_top5": [
+        {
+          "rank": 1,
+          "sha1": "ad5cb21cd649a3a9984c0f7c071018241ae0b71c",
+          "title": "中国人民大学艺术学院2021年接收推荐免试攻读硕士学位研究生工作办法-中国人民大学艺术学院"
+        },
+        {
+          "rank": 2,
+          "sha1": "40b84a26bb04a4294937f02400f95fd80d75629b",
+          "title": "中国人民大学艺术学院2015年接收推荐免试攻读硕士学位研究生办法-中国人民大学艺术学院"
+        },
+        {
+          "rank": 3,
+          "sha1": "696f6f4db349c4c9a2376edd6c98fed6c275bdb6",
+          "title": "中国人民大学艺术学院2015年接收推荐免试攻读硕士学位研究生办法-中国人民大学艺术学院"
+        },
+        {
+          "rank": 4,
+          "sha1": "2dad89f24b1b5e08a5bfd5b179d36b9e9d180c4c",
+          "title": "中国人民大学艺术学院2022年接收优秀应届本科毕业生免试攻读硕士研究生工作办法-中国人民大学艺术学院"
+        },
+        {
+          "rank": 5,
+          "sha1": "00458669b7411c854b9016261c186b14a7d0248e",
+          "title": "中国人民大学艺术学院2025年接收优秀应届本科毕业生免试攻读硕士研究生工作办法-中国人民大学艺术学院"
+        }
+      ],
+      "downweighted_in_before_top5": [],
+      "gold": [
+        {
+          "sha1": "00458669b7411c854b9016261c186b14a7d0248e",
+          "title": "中国人民大学艺术学院2025年接收优秀应届本科毕业生免试攻读硕士研究生工作办法-中国人民大学艺术学院",
+          "old_rank": 5,
+          "new_rank": 5,
+          "factor": 1.0,
+          "downweighted": false
+        }
+      ],
+      "top5_changed": false,
+      "new_rank_of_old_docs": {
+        "ad5cb21cd649a3a9984c0f7c071018241ae0b71c": 1,
+        "40b84a26bb04a4294937f02400f95fd80d75629b": 2,
+        "696f6f4db349c4c9a2376edd6c98fed6c275bdb6": 3,
+        "2dad89f24b1b5e08a5bfd5b179d36b9e9d180c4c": 4,
+        "00458669b7411c854b9016261c186b14a7d0248e": 5
+      }
+    },
+    {
+      "qid": "dev-016",
+      "query": "信息学院图灵计算机拔尖班（2024）的选拔对象是哪些人？",
+      "roots": [
+        "信息学院"
+      ],
+      "root_count": 1,
+      "multi_root": false,
+      "tree_possible": true,
+      "current_top5": [
+        {
+          "rank": 1,
+          "sha1": "00bdfe1ed4f4d76bd4167e27bf463149ef88ccf6",
+          "title": "信息学院图灵计算机拔尖班选拔办法（2024）  - 人才培养 - 中国人民大学信息学院"
+        },
+        {
+          "rank": 2,
+          "sha1": "59f4752135aeaaee8cd63758bfc7c1cbec31cef2",
+          "title": "信息学院图灵计算机拔尖班选拔办法（2023级）  - 新闻公告 - 中国人民大学信息学院"
+        },
+        {
+          "rank": 3,
+          "sha1": "aa07bce0c032e251a332bf8c92a0ebd436ec118c",
+          "title": "信息学院2023级图灵计算机拔尖班选拔结果公布  - 新闻公告 - 中国人民大学信息学院"
+        },
+        {
+          "rank": 4,
+          "sha1": "55061927184c90a4cb9599d85e506a4093410546",
+          "title": "信息学院图灵实验班(信息学拔尖人才实验班) 2020级选拔方案  - 新闻公告 - 中国人民大学信息学院"
+        },
+        {
+          "rank": 5,
+          "sha1": "5cf0642c05023107c97bc37d0b65a2c1c59a9166",
+          "title": "信息学院图灵实验班(信息学拔尖人才实验班) 选拔办法(2021)  - 新闻公告 - 中国人民大学信息学院"
+        }
+      ],
+      "before_top5": [
+        {
+          "rank": 1,
+          "sha1": "00bdfe1ed4f4d76bd4167e27bf463149ef88ccf6",
+          "title": "信息学院图灵计算机拔尖班选拔办法（2024）  - 人才培养 - 中国人民大学信息学院"
+        },
+        {
+          "rank": 2,
+          "sha1": "59f4752135aeaaee8cd63758bfc7c1cbec31cef2",
+          "title": "信息学院图灵计算机拔尖班选拔办法（2023级）  - 新闻公告 - 中国人民大学信息学院"
+        },
+        {
+          "rank": 3,
+          "sha1": "aa07bce0c032e251a332bf8c92a0ebd436ec118c",
+          "title": "信息学院2023级图灵计算机拔尖班选拔结果公布  - 新闻公告 - 中国人民大学信息学院"
+        },
+        {
+          "rank": 4,
+          "sha1": "55061927184c90a4cb9599d85e506a4093410546",
+          "title": "信息学院图灵实验班(信息学拔尖人才实验班) 2020级选拔方案  - 新闻公告 - 中国人民大学信息学院"
+        },
+        {
+          "rank": 5,
+          "sha1": "5cf0642c05023107c97bc37d0b65a2c1c59a9166",
+          "title": "信息学院图灵实验班(信息学拔尖人才实验班) 选拔办法(2021)  - 新闻公告 - 中国人民大学信息学院"
+        }
+      ],
+      "downweighted_in_before_top5": [],
+      "gold": [
+        {
+          "sha1": "00bdfe1ed4f4d76bd4167e27bf463149ef88ccf6",
+          "title": "信息学院图灵计算机拔尖班选拔办法（2024）  - 人才培养 - 中国人民大学信息学院",
+          "old_rank": 1,
+          "new_rank": 1,
+          "factor": 1.0,
+          "downweighted": false
+        }
+      ],
+      "top5_changed": false,
+      "new_rank_of_old_docs": {
+        "00bdfe1ed4f4d76bd4167e27bf463149ef88ccf6": 1,
+        "59f4752135aeaaee8cd63758bfc7c1cbec31cef2": 2,
+        "aa07bce0c032e251a332bf8c92a0ebd436ec118c": 3,
+        "55061927184c90a4cb9599d85e506a4093410546": 4,
+        "5cf0642c05023107c97bc37d0b65a2c1c59a9166": 5
+      }
+    },
+    {
+      "qid": "dev-017",
+      "query": "在职女职工特殊疾病互助保障活动怎么办理？",
+      "roots": [],
+      "root_count": 0,
+      "multi_root": false,
+      "tree_possible": false,
+      "current_top5": [
+        {
+          "rank": 1,
+          "sha1": "2482a8e585f5acf2825f9d877960fed999847075",
+          "title": "《在职女职工特殊疾病互助保障活动实施细则》_中国人民大学教职工之家"
+        },
+        {
+          "rank": 2,
+          "sha1": "2167eee7cff2d3a355b24054ae6d9c04c09ee50f",
+          "title": "关于2018年下半年办理职工互助保险的通知_中国人民大学教职工之家"
+        },
+        {
+          "rank": 3,
+          "sha1": "a4b48c6a66010cc35d92db794d9bec92b1f7de24",
+          "title": "特殊疾病险介绍_中国人民大学教职工之家"
+        },
+        {
+          "rank": 4,
+          "sha1": "20a2892c6ea7edcead60f6e30b6c79a4d942bbd8",
+          "title": "关于办理2016年下半年职工互助保险的通知_中国人民大学教职工之家"
+        },
+        {
+          "rank": 5,
+          "sha1": "5ecff5606e3495c4284a243b30c7359f30cdb7aa",
+          "title": "政策文件_中国人民大学公共管理学院"
+        }
+      ],
+      "before_top5": [
+        {
+          "rank": 1,
+          "sha1": "2482a8e585f5acf2825f9d877960fed999847075",
+          "title": "《在职女职工特殊疾病互助保障活动实施细则》_中国人民大学教职工之家"
+        },
+        {
+          "rank": 2,
+          "sha1": "2167eee7cff2d3a355b24054ae6d9c04c09ee50f",
+          "title": "关于2018年下半年办理职工互助保险的通知_中国人民大学教职工之家"
+        },
+        {
+          "rank": 3,
+          "sha1": "a4b48c6a66010cc35d92db794d9bec92b1f7de24",
+          "title": "特殊疾病险介绍_中国人民大学教职工之家"
+        },
+        {
+          "rank": 4,
+          "sha1": "20a2892c6ea7edcead60f6e30b6c79a4d942bbd8",
+          "title": "关于办理2016年下半年职工互助保险的通知_中国人民大学教职工之家"
+        },
+        {
+          "rank": 5,
+          "sha1": "5ecff5606e3495c4284a243b30c7359f30cdb7aa",
+          "title": "政策文件_中国人民大学公共管理学院"
+        }
+      ],
+      "downweighted_in_before_top5": [],
+      "gold": [
+        {
+          "sha1": "2482a8e585f5acf2825f9d877960fed999847075",
+          "title": "《在职女职工特殊疾病互助保障活动实施细则》_中国人民大学教职工之家",
+          "old_rank": 1,
+          "new_rank": 1,
+          "factor": 1.0,
+          "downweighted": false
+        }
+      ],
+      "top5_changed": false,
+      "new_rank_of_old_docs": {
+        "2482a8e585f5acf2825f9d877960fed999847075": 1,
+        "2167eee7cff2d3a355b24054ae6d9c04c09ee50f": 2,
+        "a4b48c6a66010cc35d92db794d9bec92b1f7de24": 3,
+        "20a2892c6ea7edcead60f6e30b6c79a4d942bbd8": 4,
+        "5ecff5606e3495c4284a243b30c7359f30cdb7aa": 5
+      }
+    },
+    {
+      "qid": "dev-018",
+      "query": "以同等学力申请硕士学位，课程考试有什么要求？",
+      "roots": [],
+      "root_count": 0,
+      "multi_root": false,
+      "tree_possible": false,
+      "current_top5": [
+        {
+          "rank": 1,
+          "sha1": "2a60a2e6f105d926427cb09db3259fe0cbdaf7b3",
+          "title": "中国人民大学心理学系官网psy"
+        },
+        {
+          "rank": 2,
+          "sha1": "c24bc405f824c127d76c730ad5ab97e9db16fa60",
+          "title": "以同等学力申请硕士学位与研究生课程研修班是什么关系？"
+        },
+        {
+          "rank": 3,
+          "sha1": "5927c77f18936d5bfa2ed6144337026d21a6c127",
+          "title": "常见问题 - 中国人民大学商学院课程研修班学习平台"
+        },
+        {
+          "rank": 4,
+          "sha1": "2e72d03a6efe731e1f7e8324016e9657fb813ac8",
+          "title": "中国人民大学接受以研究生毕业同等学力申请硕士学位工作问答_中国人民大学外国语学院"
+        },
+        {
+          "rank": 5,
+          "sha1": "d9753216ea3b43c04338aee07712d2ec789b7bf7",
+          "title": "中国人民大学法学院 - 【政策问答】同等学力申请法学硕士学位政策问答"
+        }
+      ],
+      "before_top5": [
+        {
+          "rank": 1,
+          "sha1": "2a60a2e6f105d926427cb09db3259fe0cbdaf7b3",
+          "title": "中国人民大学心理学系官网psy"
+        },
+        {
+          "rank": 2,
+          "sha1": "c24bc405f824c127d76c730ad5ab97e9db16fa60",
+          "title": "以同等学力申请硕士学位与研究生课程研修班是什么关系？"
+        },
+        {
+          "rank": 3,
+          "sha1": "5927c77f18936d5bfa2ed6144337026d21a6c127",
+          "title": "常见问题 - 中国人民大学商学院课程研修班学习平台"
+        },
+        {
+          "rank": 4,
+          "sha1": "2e72d03a6efe731e1f7e8324016e9657fb813ac8",
+          "title": "中国人民大学接受以研究生毕业同等学力申请硕士学位工作问答_中国人民大学外国语学院"
+        },
+        {
+          "rank": 5,
+          "sha1": "d9753216ea3b43c04338aee07712d2ec789b7bf7",
+          "title": "中国人民大学法学院 - 【政策问答】同等学力申请法学硕士学位政策问答"
+        }
+      ],
+      "downweighted_in_before_top5": [],
+      "gold": [
+        {
+          "sha1": "25b3d48a813df2eeeb57c78e6479e5c3e7833cfb",
+          "title": "国务院学位委员会关于授予具有研究生毕业同等学力人员硕士、博士学位的规定-中国人民大学研究生院",
+          "old_rank": null,
+          "new_rank": null,
+          "factor": 1.0,
+          "downweighted": false
+        }
+      ],
+      "top5_changed": false,
+      "new_rank_of_old_docs": {
+        "2a60a2e6f105d926427cb09db3259fe0cbdaf7b3": 1,
+        "c24bc405f824c127d76c730ad5ab97e9db16fa60": 2,
+        "5927c77f18936d5bfa2ed6144337026d21a6c127": 3,
+        "2e72d03a6efe731e1f7e8324016e9657fb813ac8": 4,
+        "d9753216ea3b43c04338aee07712d2ec789b7bf7": 5
+      }
+    }
+  ]
+}

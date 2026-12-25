@@ -1,0 +1,471 @@
+{
+  "all_pages": {
+    "any_rate": 0.14466546112115733,
+    "high_rate": 0.10216998191681737,
+    "recovered_any": 160,
+    "recovered_high": 113
+  },
+  "by_pr_tier": {
+    "pct_10_50": {
+      "all_high_rate": 0.10158013544018059,
+      "content_expanded_rate": 0.30493273542600896,
+      "content_high_rate": 0.20179372197309417,
+      "content_pages": 223,
+      "content_share": 0.5033860045146726,
+      "expanded_content": 68,
+      "n": 443,
+      "recovered_content": 45
+    },
+    "pct_50_100": {
+      "all_high_rate": 0.11262135922330097,
+      "content_expanded_rate": 0.21865889212827988,
+      "content_high_rate": 0.16909620991253643,
+      "content_pages": 343,
+      "content_share": 0.6660194174757281,
+      "expanded_content": 75,
+      "n": 515,
+      "recovered_content": 58
+    },
+    "top_10pct": {
+      "all_high_rate": 0.06756756756756757,
+      "content_expanded_rate": 0.40476190476190477,
+      "content_high_rate": 0.23809523809523808,
+      "content_pages": 42,
+      "content_share": 0.28378378378378377,
+      "expanded_content": 17,
+      "n": 148,
+      "recovered_content": 10
+    }
+  },
+  "classification": {
+    "content_page": 608,
+    "list_page": 373,
+    "other": 82,
+    "shell": 43
+  },
+  "content_page": {
+    "any_rate": 0.2631578947368421,
+    "count": 608,
+    "high_rate": 0.18585526315789475,
+    "recovered_any": 160,
+    "recovered_high": 113,
+    "residual_no_new_date": 448,
+    "share": 0.5497287522603979
+  },
+  "decision": {
+    "code": "time_downweight_only",
+    "text": "内容页 high 覆盖率 <50%：时间只作降权，不作硬过滤"
+  },
+  "elapsed_sec": 5.374,
+  "generated_at": "2026-11-22T11:25:10+0800",
+  "no_date_total": 1106,
+  "pr_thresholds": {
+    "mid_rank_cutoff": 272307,
+    "mid_threshold": 0.249406,
+    "n": 544615,
+    "top10_rank_cutoff": 54461,
+    "top10_threshold": 0.516367
+  },
+  "priority_candidates": {
+    "P5": 4,
+    "P6": 125,
+    "P8": 119
+  },
+  "priority_hits": {
+    "P5": 1,
+    "P6": 113,
+    "P7": 0,
+    "P8": 59
+  },
+  "seed": 20261122,
+  "shell_check": {
+    "readable": 20,
+    "recommend_recrawl": false,
+    "rows": [
+      {
+        "body_len": 5125,
+        "first_para": "根据学校通知，申请博 士学位论文答辩的人员须符合以下要求：",
+        "first_para_len": 29,
+        "readable": true,
+        "sha1": "f75dca52f3ed5fa67e83fe79f97e688c1ef5c2ba",
+        "shell_suspect": false,
+        "url": "http://econ.ruc.edu.cn/jxgl/xsxyjs/xwgl/d7ae8e2b987345b4b8255eab00ffa1cd.htm"
+      },
+      {
+        "body_len": 568,
+        "first_para": "创新、产业结构与经济增长的<br> 门槛效应分析* × 模态框（Modal）标题 在这里添加一些文本 关闭 关闭 提交更改 取消 确定并提交 × 模态框（Modal）标题 × 主管：中华人民共和国教育部 主办：中国人民大学 ISSN 1000-596X CN 11-1517/F Toggle navigation 首页 期刊介绍 在线期刊 最新录用 当期目录 过刊浏览 阅读排行 下载排行 引用排行",
+        "first_para_len": 200,
+        "readable": true,
+        "sha1": "dadd6b322c2250c5e6f817dc3b1797dd37223ca8",
+        "shell_suspect": false,
+        "url": "http://jjll.ruc.edu.cn/CN/lexeme/showArticleByLexeme.do?articleID=12650"
+      },
+      {
+        "body_len": 1407,
+        "first_para": "5月20日上午，资产管理部领导班子召开党纪学习教育专题研讨会，聚焦《中国共产党纪律处分条例》（以下简称《条例》）等党纪党规开展学习研讨。会议由资产管理部部长舒颖岗主持，部领导班子成员及处级干部刘玉丛、高梅红、丁大鹏参加。",
+        "first_para_len": 110,
+        "readable": true,
+        "sha1": "6482d7d8ab79a4e192b25fbbc37a16d3212174d3",
+        "shell_suspect": false,
+        "url": "https://news.ruc.edu.cn/687472224925126.html"
+      },
+      {
+        "body_len": 3086,
+        "first_para": "Nano Lett. 26 , 6594–6602 (2026)",
+        "first_para_len": 32,
+        "readable": true,
+        "sha1": "ad4f282a96dd07ed2042d76b57b7f8c8f57e1dc8",
+        "shell_suspect": false,
+        "url": "https://g.ruc.edu.cn/pubs/p26-fjj-nl/?et_blog=&paged=29"
+      },
+      {
+        "body_len": 3356,
+        "first_para": "按照教育部研究生招生工作的有关规定，为做好中国人民大学教育学院2022年接收优秀应届本科毕业生免试攻读硕士学位研究生（以下简称推免生）工作，特制定本办法。",
+        "first_para_len": 77,
+        "readable": true,
+        "sha1": "10e77902015efede188a5346ef06ed6d047c2591",
+        "shell_suspect": false,
+        "url": "http://soe.ruc.edu.cn/info/1082/2798.htm"
+      },
+      {
+        "body_len": 1568,
+        "first_para": "7月5日，由中国人民大学新闻与社会发展研究中心新闻伦理与法规研究所、乐施会共同主办的媒介传播视野下的企业社会责任研讨会在中国人民大学新闻学院举行，研讨会首次实现新闻传播学界与业界、行业协会、NGO等就“企业社会责任传播”的相关问题进行研讨，从传播学、媒介伦理学等视角探讨了媒体在推动企业履行社会责任方面的经验与不足，就新闻媒体如何更好地推动企业承担社会责任形成了共识。",
+        "first_para_len": 184,
+        "readable": true,
+        "sha1": "1c8b1647e18cd7036c5d3473bea99e4ace3f308e",
+        "shell_suspect": false,
+        "url": "https://www1.ruc.edu.cn/news/campus/department/19259.html"
+      },
+      {
+        "body_len": 8084,
+        "first_para": "Source: Bloomberg Published: 2018-10-27",
+        "first_para_len": 39,
+        "readable": true,
+        "sha1": "ae66fc7ef59c36ddb137c85c563809b46b5e9499",
+        "shell_suspect": false,
+        "url": "http://rdcy.ruc.edu.cn/yw/LATEST_INSIGHTS/3acf234a3e3c474992695471891505e5.htm"
+      },
+      {
+        "body_len": 2117,
+        "first_para": "人口研究 ›› 1997 , Vol. 21 ›› Issue (5) : 50-53.",
+        "first_para_len": 44,
+        "readable": true,
+        "sha1": "069e829168b9620a2517bf72b9224827ec028d6d",
+        "shell_suspect": false,
+        "url": "https://rkyj.ruc.edu.cn/CN/Y1997/V21/I5/50"
+      },
+      {
+        "body_len": 1530,
+        "first_para": "解决新时代我国社会主要矛盾，要坚持和完善社会主义初级阶段基本经济制度。首先，我国社会主要矛盾发生转化，没有改变对我国社会主义所处历史阶段的判断，我国仍处于并将长期处于社会主义初级阶段的基本国情没有变。公有制经济和非公有制经济在我国经济社会发展中都是不可替代的，要保护各种所有制经济产权和合法利益，保证各种所有制经济依法平等使用生产要素、公开公平公正参与市场竞争、同等受到法律保护，依法监管各种所有制经",
+        "first_para_len": 571,
+        "readable": true,
+        "sha1": "480dea044356714b021ea23a1914139ec206aca3",
+        "shell_suspect": false,
+        "url": "http://econ.ruc.edu.cn/kxyj/xssx/74bf625150ff4abb87b28ed824cd1085.htm"
+      },
+      {
+        "body_len": 4664,
+        "first_para": "第九届高等学校科学研究优秀成果奖（ 人文社会科学）一等奖第一获奖人（ 2024 ）",
+        "first_para_len": 41,
+        "readable": true,
+        "sha1": "c0cc2885d8283910678e092adf6c8cb155a7670b",
+        "shell_suspect": false,
+        "url": "http://ae.ruc.edu.cn/szdw/qzjs/apypx/H/apyhyh/index.htm"
+      },
+      {
+        "body_len": 3960,
+        "first_para": "12月29日下午，中国人民大学2009年优秀博士学位论文获得者及其指导教师表彰大会在逸夫会堂第二会议室举行。校长、校学位评定委员会主席纪宝成教授，常务副校长、研究生院院长袁卫教授，校长助理、研究生院常务副院长吴晓求教授出席大会。中国人民大学2009年获全国、北京市和校级优秀博士学位论文的作者及其指导教师，学校有关部门负责人，各学院主管研究生工作的副院长、研究生教务秘书及学生代表参加大会。大会由研究",
+        "first_para_len": 213,
+        "readable": true,
+        "sha1": "d6a7ae5406ececead48f9d3f762673aa6d2b6fc2",
+        "shell_suspect": false,
+        "url": "https://www1.ruc.edu.cn/news/focus/3561.html"
+      },
+      {
+        "body_len": 3193,
+        "first_para": "10月13日，中国人民大学党委副书记、机关党委书记齐鹏飞在机关党委理论学习中心组（扩大）专题学习会上宣讲中国共产党中国人民大学第十五次党员代表大会精神，通过回顾大会筹备情况、解读党代会报告内容深入阐释大会精神内涵和目标要求，并对机关党委进一步学习贯彻学校第十五次党代会精神作出部署。学校党委委员、党政办主任兼综合服务中心主任、机关党委常务副书记罗建晖主持会议。机关党委委员，学校第十五次党代会代表，各",
+        "first_para_len": 215,
+        "readable": true,
+        "sha1": "d3a9dfba0edb717bc428c993743f36cc4f735f59",
+        "shell_suspect": false,
+        "url": "https://www1.ruc.edu.cn/15dangyuandahui/zonghejujiao/75447.html"
+      },
+      {
+        "body_len": 3354,
+        "first_para": "From Enterprise Successor to Privilege Possessor: The Construction and Development of Media Image of the \"Rich Second Generation\"(2004-2012)",
+        "first_para_len": 140,
+        "readable": true,
+        "sha1": "6002e7bf17e71cb2a050a1087c39cc7ae9816b4a",
+        "shell_suspect": false,
+        "url": "http://cjjc.ruc.edu.cn/EN/Y2013/V35/I10/53"
+      },
+      {
+        "body_len": 2892,
+        "first_para": "报名时间： 2026年01月01日 ～ 2026年12月31日",
+        "first_para_len": 31,
+        "readable": true,
+        "sha1": "a6b9b728e5dbb9775b779b7ec5122ee9351e5ff5",
+        "shell_suspect": false,
+        "url": "https://peixun.ruc.edu.cn/index/index/project_cont/id/3918.html"
+      },
+      {
+        "body_len": 3139,
+        "first_para": "by JiGrp | Oct 23, 2024 | 2024 , Highlighted , 本组论文",
+        "first_para_len": 51,
+        "readable": true,
+        "sha1": "86546006768d80fcd31a9bd3853c617a71a69073",
+        "shell_suspect": false,
+        "url": "https://g.ruc.edu.cn/tag/vibronic-excitation/"
+      },
+      {
+        "body_len": 649,
+        "first_para": "产业集聚与经济增长质量*——基于全球82个国家和地区面板数据的实证分析 × 模态框（Modal）标题 在这里添加一些文本 关闭 关闭 提交更改 取消 确定并提交 × 模态框（Modal）标题 × 主管：中华人民共和国教育部 主办：中国人民大学 ISSN 1000-596X CN 11-1517/F Toggle navigation 首页 期刊介绍 在线期刊 最新录用 当期目录 过刊浏览 阅读排行",
+        "first_para_len": 200,
+        "readable": true,
+        "sha1": "b1e9cbd206c75697b76d641f2eca12f6a16a98d3",
+        "shell_suspect": false,
+        "url": "http://jjll.ruc.edu.cn/CN/lexeme/showArticleByLexeme.do?articleID=13234"
+      },
+      {
+        "body_len": 530,
+        "first_para": "城乡已婚者主要生命阶段家户结构分析 ——以 1982 年以来人口普查数据为基础 × 模态框（Modal）标题 在这里添加一些文本 关闭 关闭 提交更改 取消 确定并提交 × 模态框（Modal）标题 × Toggle navigation 首页 期刊简介 编委会 投稿须知 编辑办公 编辑远程办公 编委远程办公 主编远程办公 期刊订阅 联系我们 English 城乡已婚者主要生命阶段家户结构分析 —",
+        "first_para_len": 200,
+        "readable": true,
+        "sha1": "e43fc3a8531814c5d31ab032d99be55b38467a4e",
+        "shell_suspect": false,
+        "url": "https://rkyj.ruc.edu.cn/CN/lexeme/showArticleByLexeme.do?articleID=3482"
+      },
+      {
+        "body_len": 757,
+        "first_para": "journal6 ›› 1993 , Vol. 0 ›› Issue (1) : 53-61.",
+        "first_para_len": 47,
+        "readable": true,
+        "sha1": "7220a2f28238e26a01281e9bfe530d171399f3ed",
+        "shell_suspect": false,
+        "url": "https://qsyj.ruc.edu.cn/CN/Y1993/V0/I1/53"
+      },
+      {
+        "body_len": 551,
+        "first_para": "城市图书馆的功能定位与运作机制探析——以宁波城市图书馆为例 × 模态框（Modal）标题 在这里添加一些文本 关闭 关闭 提交更改 取消 确定并提交 × 模态框（Modal）标题 × ISSN 1002-0314 CN 11-1448/G3 Toggle navigation 首页 投稿指南 选题指南 论文写作模板 期刊订阅 广告合作 下载中心 版权转让协议 论文写作模板 关于我们 期刊介绍 编委",
+        "first_para_len": 200,
+        "readable": true,
+        "sha1": "e0a663d1997de9dc70a52240ab7cafb1a1246c11",
+        "shell_suspect": false,
+        "url": "http://qbzl.ruc.edu.cn/CN/lexeme/showArticleByLexeme.do?articleID=330"
+      },
+      {
+        "body_len": 5451,
+        "first_para": "原文出处：《史学月刊》 2010 年 5 期",
+        "first_para_len": 22,
+        "readable": true,
+        "sha1": "cc51650b8dbbc3f14d011e9863c908e30ea02425",
+        "shell_suspect": false,
+        "url": "http://iqh.ruc.edu.cn/old/jssxwhsyj/xsqyyllyj/sx_llff/75c12a1f5cbf4b64b1dd617db2d0194d.htm"
+      }
+    ],
+    "sample_n": 20,
+    "shell_suspects": 0
+  },
+  "time_bound": {
+    "crawler_mtime_evidence": {
+      "all": [
+        {
+          "mtime": "2026-10-04T17:00:45.720605+08:00",
+          "mtime_date": "2026-10-04",
+          "mtime_epoch": 1791104445.720605,
+          "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/crawler/data/logs/fix_cms_tiny.log"
+        },
+        {
+          "mtime": "2026-10-04T17:11:57.485245+08:00",
+          "mtime_date": "2026-10-04",
+          "mtime_epoch": 1791105117.4852448,
+          "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/crawler/data/logs/fix_cms_full.log"
+        },
+        {
+          "mtime": "2026-10-04T18:18:33.884208+08:00",
+          "mtime_date": "2026-10-04",
+          "mtime_epoch": 1791109113.8842082,
+          "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/crawler/data/logs/apply_meta_20261004.log"
+        },
+        {
+          "mtime": "2026-10-04T18:40:26.803531+08:00",
+          "mtime_date": "2026-10-04",
+          "mtime_epoch": 1791110426.803531,
+          "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/crawler/data/logs/apply_meta_fast_20261004.log"
+        },
+        {
+          "mtime": "2026-10-04T21:03:45.599042+08:00",
+          "mtime_date": "2026-10-04",
+          "mtime_epoch": 1791119025.599042,
+          "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/crawler/data/logs/fresh_20261004_probe2.log"
+        },
+        {
+          "mtime": "2026-10-04T21:03:59.799139+08:00",
+          "mtime_date": "2026-10-04",
+          "mtime_epoch": 1791119039.799139,
+          "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/crawler/data/logs/fresh_20261004_crawl.log"
+        },
+        {
+          "mtime": "2026-10-04T21:05:22.979141+08:00",
+          "mtime_date": "2026-10-04",
+          "mtime_epoch": 1791119122.9791405,
+          "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/crawler/data/logs/fresh_20261004_probe3.log"
+        },
+        {
+          "mtime": "2026-10-04T21:39:23.996478+08:00",
+          "mtime_date": "2026-10-04",
+          "mtime_epoch": 1791121163.996478,
+          "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/crawler/data/logs/final_20261004_crawl.log"
+        },
+        {
+          "mtime": "2026-10-04T21:44:37.526534+08:00",
+          "mtime_date": "2026-10-04",
+          "mtime_epoch": 1791121477.526534,
+          "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/crawler/data/logs/final_20261004_finalize.log"
+        },
+        {
+          "mtime": "2026-10-04T21:46:16.514113+08:00",
+          "mtime_date": "2026-10-04",
+          "mtime_epoch": 1791121576.5141132,
+          "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/crawler/data/logs/final_20261004_audit_full.log"
+        },
+        {
+          "mtime": "2026-10-04T21:49:43.377861+08:00",
+          "mtime_date": "2026-10-04",
+          "mtime_epoch": 1791121783.3778615,
+          "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/crawler/data/logs/final_20261004_audit2.log"
+        },
+        {
+          "mtime": "2026-10-21T23:48:06.747720+08:00",
+          "mtime_date": "2026-10-21",
+          "mtime_epoch": 1792597686.74772,
+          "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/crawler/data/logs/ta_backfill_20261021.log"
+        },
+        {
+          "mtime": "2026-10-22T09:46:36.060318+08:00",
+          "mtime_date": "2026-10-22",
+          "mtime_epoch": 1792633596.0603182,
+          "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/crawler/data/logs/ta_backfill_20261022.log"
+        },
+        {
+          "mtime": "2026-10-22T09:49:49.330850+08:00",
+          "mtime_date": "2026-10-22",
+          "mtime_epoch": 1792633789.3308496,
+          "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/crawler/data/logs/ta_backfill_20261022_w96.log"
+        },
+        {
+          "mtime": "2026-10-22T11:52:35.906697+08:00",
+          "mtime_date": "2026-10-22",
+          "mtime_epoch": 1792641155.9066973,
+          "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/crawler/data/logs/ta_backfill_20261022_w96_boost.log"
+        },
+        {
+          "mtime": "2026-10-22T12:34:39.678851+08:00",
+          "mtime_date": "2026-10-22",
+          "mtime_epoch": 1792643679.6788507,
+          "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/crawler/data/logs/ta_backfill_20261022_final.log"
+        },
+        {
+          "mtime": "2026-10-23T02:34:09.345856+08:00",
+          "mtime_date": "2026-10-23",
+          "mtime_epoch": 1792694049.3458564,
+          "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/crawler/data/logs/link_graph_recover_20261022.log"
+        },
+        {
+          "mtime": "2026-10-23T08:41:25.202867+08:00",
+          "mtime_date": "2026-10-23",
+          "mtime_epoch": 1792716085.2028668,
+          "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/crawler/data/logs/link_graph_refetch_602_20261023.log"
+        },
+        {
+          "mtime": "2026-10-23T08:56:18.885547+08:00",
+          "mtime_date": "2026-10-23",
+          "mtime_epoch": 1792716978.8855474,
+          "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/crawler/data/logs/link_graph_refetch_25_20261023.log"
+        },
+        {
+          "mtime": "2026-10-23T09:47:30.702396+08:00",
+          "mtime_date": "2026-10-23",
+          "mtime_epoch": 1792720050.7023957,
+          "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/crawler/data/logs/pending_backlog_20261023.log"
+        },
+        {
+          "mtime": "2026-10-23T10:01:07.598085+08:00",
+          "mtime_date": "2026-10-23",
+          "mtime_epoch": 1792720867.5980852,
+          "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/crawler/data/logs/pending_backlog_20261023_0949.log"
+        },
+        {
+          "mtime": "2026-10-23T10:08:44.443215+08:00",
+          "mtime_date": "2026-10-23",
+          "mtime_epoch": 1792721324.4432151,
+          "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/crawler/data/logs/pending_backlog_20261023_1004.log"
+        },
+        {
+          "mtime": "2026-10-23T10:11:35.350652+08:00",
+          "mtime_date": "2026-10-23",
+          "mtime_epoch": 1792721495.3506517,
+          "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/crawler/data/logs/pending_reachable_20261023.log"
+        },
+        {
+          "mtime": "2026-10-23T10:14:05.243840+08:00",
+          "mtime_date": "2026-10-23",
+          "mtime_epoch": 1792721645.2438397,
+          "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/crawler/data/logs/pending_status200_20261023.log"
+        },
+        {
+          "mtime": "2026-10-23T10:17:39.702784+08:00",
+          "mtime_date": "2026-10-23",
+          "mtime_epoch": 1792721859.7027836,
+          "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/crawler/data/logs/pending_status302_in_scope_20261023.log"
+        },
+        {
+          "mtime": "2026-10-23T10:20:06.690360+08:00",
+          "mtime_date": "2026-10-23",
+          "mtime_epoch": 1792722006.6903596,
+          "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/crawler/data/logs/audit_global_20261023_1020.log"
+        },
+        {
+          "mtime": "2026-10-23T10:21:08.979666+08:00",
+          "mtime_date": "2026-10-23",
+          "mtime_epoch": 1792722068.979666,
+          "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/crawler/data/logs/pagerank_global_20261023.log"
+        },
+        {
+          "mtime": "2026-11-14T18:09:11.202070+08:00",
+          "mtime_date": "2026-11-14",
+          "mtime_epoch": 1794650951.20207,
+          "path": "~/search3_work/manifest_full_544615.csv"
+        },
+        {
+          "mtime": "2026-11-14T19:47:11.260843+08:00",
+          "mtime_date": "2026-11-14",
+          "mtime_epoch": 1794656831.260843,
+          "path": "~/search3_work/full_index_v2/full_index_544615_simhash.sqlite"
+        }
+      ],
+      "crawler_log_max": {
+        "mtime": "2026-10-23T10:21:08.979666+08:00",
+        "mtime_date": "2026-10-23",
+        "mtime_epoch": 1792722068.979666,
+        "path": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/crawler/data/logs/pagerank_global_20261023.log"
+      },
+      "proxy_max": {
+        "mtime": "2026-11-14T19:47:11.260843+08:00",
+        "mtime_date": "2026-11-14",
+        "mtime_epoch": 1794656831.260843,
+        "path": "~/search3_work/full_index_v2/full_index_544615_simhash.sqlite"
+      }
+    },
+    "last_crawl_proxy_date": "2026-11-14",
+    "latest_publication": {
+      "date": "2026-10-12",
+      "raw": "2026-10-12",
+      "sample_reason": "random",
+      "sha1": "96c26ffb361779c3d78eea6e73822e7452ed9999",
+      "source": "P1:pubdate",
+      "url": "https://phi.ruc.edu.cn/xwtz/jzxx/d5c3b34dc8734d2e848ae49246504ee8.htm"
+    },
+    "upper_bound_candidate": "2026-10-12"
+  }
+}

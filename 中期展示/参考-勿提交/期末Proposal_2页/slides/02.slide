@@ -1,0 +1,41 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, position: 'relative' }}>
+    <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 76, background: '#1E4FA8', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 56px' }}>
+        <Text style={{ fontSize: 36, color: '#FFFFFF', fontWeight: 'bold' }}>技术路线、评测口径与时间安排</Text>
+        <Text style={{ fontSize: 16, color: '#C9D8F0' }}>HOW · PROVE · WHEN</Text>
+    </Box>
+    <Box style={{ position: 'absolute', left: 56, top: 104, width: 1168, height: 588, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 20, color: '#1E4FA8', fontWeight: 'bold' }}>离线索引（一次性）</Text>
+        <Text style={{ fontSize: 20, color: '#1A2230', marginTop: 10, lineHeight: 1.5 }}>63 万唯一文档（去重后）<span style={{ color: '#B4B2A9' }}> › </span>正文抽取<span style={{ color: '#B4B2A9' }}> › </span>段落切块<span style={{ color: '#B4B2A9' }}> › </span>BM25 倒排<span style={{ color: '#B4B2A9' }}> › </span><span style={{ fontWeight: 'bold' }}>文档表 / 段落表</span></Text>
+        <Box style={{ height: 1, background: '#E5E7EB', marginTop: 20 }} />
+        <Text style={{ fontSize: 20, color: '#1E4FA8', fontWeight: 'bold', marginTop: 20 }}>在线问答（单次查询）</Text>
+        <Text style={{ fontSize: 20, color: '#1A2230', marginTop: 10, lineHeight: 1.5 }}>查询清洗 / 规则改写<span style={{ color: '#B4B2A9' }}> › </span>BM25 召回<span style={{ color: '#B4B2A9' }}> › </span>PageRank 先验融合<span style={{ color: '#B4B2A9' }}> › </span>top-k 段落<span style={{ color: '#B4B2A9' }}> › </span>LLM 生成<span style={{ color: '#B4B2A9' }}> › </span><span style={{ fontWeight: 'bold' }}>逐条引用校验；不支撑则拒答</span></Text>
+        <Box style={{ height: 1, background: '#E5E7EB', marginTop: 20 }} />
+        <Text style={{ fontSize: 20, color: '#1E4FA8', fontWeight: 'bold', marginTop: 20 }}>验证</Text>
+        <Box style={{ flexDirection: 'row', gap: 32, marginTop: 10 }}>
+            <Box style={{ flex: 1, flexDirection: 'column', gap: 8 }}>
+                <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.5 }}>· 作业 3 双 run（提交用）+ PageRank 消融（分析用）</Text>
+                <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.5 }}>· 检索：nDCG@10、MAP；2022+2024 调参、2025 验证</Text>
+            </Box>
+            <Box style={{ flex: 1, flexDirection: 'column', gap: 8 }}>
+                <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.5 }}>· 答案：引用支持率、拒答准确率、忠实度</Text>
+                <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.5 }}>· 人工标 300 条答案-证据对，算人-模型一致性 κ</Text>
+            </Box>
+        </Box>
+        <Text style={{ fontSize: 18, color: '#8B97A8', marginTop: 10, lineHeight: 1.5 }}>168 query 的 qrels 口径待确认；发布前先用历史标注调参。裁判用独立 prompt，κ 低则不以模型裁判作主结论。</Text>
+        <Box style={{ height: 1, background: '#E5E7EB', marginTop: 18 }} />
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10, marginTop: 18 }}>
+            <Text style={{ fontSize: 18, color: '#1A2230', fontWeight: 'bold' }}>W11</Text>
+            <Text style={{ fontSize: 18, color: '#4A5568' }}>1 万页 pilot（解析率/耗时/体积/延迟）</Text>
+            <Text style={{ fontSize: 18, color: '#B4B2A9' }}>›</Text>
+            <Text style={{ fontSize: 18, color: '#1A2230', fontWeight: 'bold' }}>W12</Text>
+            <Text style={{ fontSize: 18, color: '#4A5568' }}>索引 + 双 run（11/20）</Text>
+            <Text style={{ fontSize: 18, color: '#B4B2A9' }}>›</Text>
+            <Text style={{ fontSize: 18, color: '#1A2230', fontWeight: 'bold' }}>W13–14</Text>
+            <Text style={{ fontSize: 18, color: '#4A5568' }}>RAG 与评测</Text>
+            <Text style={{ fontSize: 18, color: '#B4B2A9' }}>›</Text>
+            <Text style={{ fontSize: 18, color: '#1A2230', fontWeight: 'bold' }}>W15–16</Text>
+            <Text style={{ fontSize: 18, color: '#4A5568' }}>收尾</Text>
+        </Box>
+        <Text style={{ fontSize: 18, color: '#8B97A8', marginTop: 14, lineHeight: 1.5 }}>11/20 为作业 3 内部节点，非期末截止。范围：单轮为基线，多轮、向量召回、语义精排为扩展。</Text>
+    </Box>
+</Slide>

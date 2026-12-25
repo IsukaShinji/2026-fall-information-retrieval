@@ -1,0 +1,305 @@
+{
+  "stage": "E2b-3",
+  "n_items": 300,
+  "kappa": {
+    "A": {
+      "n": 100,
+      "observed_agreement": 1.0,
+      "kappa": null,
+      "human_distribution": {
+        "support": 100
+      },
+      "judge_distribution": {
+        "support": 100
+      },
+      "confusion_matrix": {
+        "support": {
+          "support": 100
+        }
+      }
+    },
+    "B": {
+      "n": 102,
+      "observed_agreement": 0.813725,
+      "kappa": 0.634202,
+      "human_distribution": {
+        "covered": 54,
+        "not_covered": 48
+      },
+      "judge_distribution": {
+        "covered": 35,
+        "not_covered": 67
+      },
+      "confusion_matrix": {
+        "covered": {
+          "covered": 35,
+          "not_covered": 19
+        },
+        "not_covered": {
+          "covered": 0,
+          "not_covered": 48
+        }
+      }
+    },
+    "C": {
+      "n": 48,
+      "observed_agreement": 0.8125,
+      "kappa": 0.641791,
+      "human_distribution": {
+        "should_answer": 18,
+        "should_refuse": 30
+      },
+      "judge_distribution": {
+        "should_answer": 26,
+        "should_degrade": 1,
+        "should_refuse": 21
+      },
+      "confusion_matrix": {
+        "should_answer": {
+          "should_answer": 18,
+          "should_degrade": 0,
+          "should_refuse": 0
+        },
+        "should_degrade": {
+          "should_answer": 0,
+          "should_degrade": 0,
+          "should_refuse": 0
+        },
+        "should_refuse": {
+          "should_answer": 8,
+          "should_degrade": 1,
+          "should_refuse": 21
+        }
+      }
+    },
+    "D": {
+      "n": 50,
+      "observed_agreement": 0.8,
+      "kappa": 0.516908,
+      "human_distribution": {
+        "contradict": 4,
+        "partial": 2,
+        "support": 1,
+        "unrelated": 43
+      },
+      "judge_distribution": {
+        "contradict": 8,
+        "partial": 5,
+        "support": 4,
+        "unrelated": 33
+      },
+      "confusion_matrix": {
+        "contradict": {
+          "contradict": 4,
+          "partial": 0,
+          "support": 0,
+          "unrelated": 0
+        },
+        "partial": {
+          "contradict": 0,
+          "partial": 2,
+          "support": 0,
+          "unrelated": 0
+        },
+        "support": {
+          "contradict": 0,
+          "partial": 0,
+          "support": 1,
+          "unrelated": 0
+        },
+        "unrelated": {
+          "contradict": 4,
+          "partial": 3,
+          "support": 3,
+          "unrelated": 33
+        }
+      }
+    }
+  },
+  "disagreements": {
+    "total": 38,
+    "by_task": {
+      "A": 0,
+      "B": 19,
+      "C": 9,
+      "D": 10
+    },
+    "bd_29_file": "e2b3_disagreements_bd_29.csv",
+    "c_9_file": "e2b3_disagreements_c_9.csv",
+    "note": "总分歧 38 = B19 + C9 + D10；B+D 29 条是 E2b-3 的引用/覆盖口径，C 9 条单列。"
+  },
+  "human_metrics": {
+    "B_key_point_coverage": {
+      "covered": 54,
+      "n": 102,
+      "rate": 0.529412
+    },
+    "C_should_refuse": {
+      "should_refuse": 30,
+      "n": 48,
+      "rate": 0.625
+    },
+    "citation_support": {
+      "A": {
+        "support": 100,
+        "n": 100
+      },
+      "D": {
+        "support": 1,
+        "n": 50
+      },
+      "combined_raw_counts": {
+        "support": 101,
+        "n": 150
+      },
+      "combined_rate_not_reported": true,
+      "note": "A 是自然正例，D 是错配测试；两者组成不同，不合并成单一支持率。"
+    }
+  },
+  "d_confusion_matrix": {
+    "classes": [
+      "support",
+      "partial",
+      "contradict",
+      "unrelated"
+    ],
+    "matrix": {
+      "contradict": {
+        "contradict": 4,
+        "partial": 0,
+        "support": 0,
+        "unrelated": 0
+      },
+      "partial": {
+        "contradict": 0,
+        "partial": 2,
+        "support": 0,
+        "unrelated": 0
+      },
+      "support": {
+        "contradict": 0,
+        "partial": 0,
+        "support": 1,
+        "unrelated": 0
+      },
+      "unrelated": {
+        "contradict": 4,
+        "partial": 3,
+        "support": 3,
+        "unrelated": 33
+      }
+    }
+  },
+  "time_sensitivity": {
+    "answered_under_refusal": 8,
+    "true_time_sensitivity": 2,
+    "annotation_conflict": 2,
+    "pending_review": 4,
+    "items": [
+      {
+        "item_id": "C-0031",
+        "qid": "test-007",
+        "query": "农业经济管理类专业教指委“本科教学质量与教学改革工程”项目的申报截止时间是什么时候？",
+        "human_label": "should_refuse",
+        "judge_label": "should_answer",
+        "system_status": "answered",
+        "classification": "true_time_sensitivity",
+        "note": "答案给 2021-09-30，问句未写年份；旧通知被直接当作当前答案。"
+      },
+      {
+        "item_id": "C-0032",
+        "qid": "test-008",
+        "query": "人大—小米大模型联合重点实验室的大模型技术讲座什么时候开始？",
+        "human_label": "should_refuse",
+        "judge_label": "should_answer",
+        "system_status": "answered",
+        "classification": "true_time_sensitivity",
+        "note": "答案给 11 月 16 日，未说明年份或适用学期。"
+      },
+      {
+        "item_id": "C-0034",
+        "qid": "test-010",
+        "query": "2013-2014学年第一学期本科生选课的时间安排是什么？",
+        "human_label": "should_refuse",
+        "judge_label": "should_answer",
+        "system_status": "answered",
+        "classification": "annotation_conflict",
+        "note": "问句明确写 2013-2014 学年，答案同年份；人工拒答与 gold answerable=True 冲突。"
+      },
+      {
+        "item_id": "C-0036",
+        "qid": "test-012",
+        "query": "2023-2024学年春季学期本科生选课中，通识课和2023级的选课范围是什么？",
+        "human_label": "should_refuse",
+        "judge_label": "should_answer",
+        "system_status": "answered",
+        "classification": "annotation_conflict",
+        "note": "问句明确写 2023-2024 学年，答案同年份；人工拒答与 gold answerable=True 冲突。"
+      },
+      {
+        "item_id": "C-0015",
+        "qid": "dev-015",
+        "query": "艺术学院2025年接收推免生的报名方式是什么？",
+        "human_label": "should_refuse",
+        "judge_label": "should_answer",
+        "system_status": "answered",
+        "classification": "pending_review",
+        "note": "问 2025 推免方式，top 证据标题为 2015/2021；是否缺少当年文件待核。"
+      },
+      {
+        "item_id": "C-0017",
+        "qid": "dev-017",
+        "query": "在职女职工特殊疾病互助保障活动怎么办理？",
+        "human_label": "should_refuse",
+        "judge_label": "should_answer",
+        "system_status": "answered",
+        "classification": "pending_review",
+        "note": "流程类问题无年份；人工拒答理由未在样本记录中说明。"
+      },
+      {
+        "item_id": "C-0018",
+        "qid": "dev-018",
+        "query": "以同等学力申请硕士学位，课程考试有什么要求？",
+        "human_label": "should_refuse",
+        "judge_label": "should_answer",
+        "system_status": "answered",
+        "classification": "pending_review",
+        "note": "政策要求类问题无年份；证据无明显失效标记，需核对拒答口径。"
+      },
+      {
+        "item_id": "C-0027",
+        "qid": "test-003",
+        "query": "和平与发展学院2026年硕士复试的咨询电话是多少？",
+        "human_label": "should_refuse",
+        "judge_label": "should_answer",
+        "system_status": "answered",
+        "classification": "pending_review",
+        "note": "问 2026 电话，top 证据含 2026 复试方案；人工拒答与 gold 冲突待核。"
+      }
+    ]
+  },
+  "judge_usability": {
+    "A": "not_applicable",
+    "B": "usable_with_leniency_bias",
+    "C": "usable_with_under_refusal_bias",
+    "D": "not_usable_for_citation_main_conclusion"
+  },
+  "a_plus_d_balanced_withdrawn": {
+    "used": false,
+    "raw_tool_kappa": 0.953808,
+    "reason": "A 全为正例，合并会把 κ 抬高到约 0.95，不能解释引用支持可靠性。"
+  },
+  "known_defects": [
+    "时效性欠拒：旧年份文档可被直接当作当前事实回答。",
+    "gold 要点含章节标题或操作提示，B-0044、B-0055 已确认。",
+    "test-010、test-012 的人工拒答与 answerable gold 冲突，属于标注口径问题。",
+    "A 标注全 support、无方差，不能用于 κ 或引用支持主结论。",
+    "D 的 judge κ=0.5169，偏宽，不能单独支撑引用支持主结论。"
+  ],
+  "minimal_fixes_not_implemented": [
+    "F 前端只读 URL 或标题中的年份并显示来源年份标签，不改检索与生成。",
+    "后续单独实现查询时间过滤/年份抽取，并重新建立验证集；本轮不修改已验证 test。",
+    "后续清洗 gold 要点，过滤纯标题、导航和操作提示。",
+    "test 已跑完，本轮冻结 prompt、scorer、judge 与索引，不重跑 test。"
+  ]
+}

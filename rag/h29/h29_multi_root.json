@@ -1,0 +1,377 @@
+{
+  "mode": "read-only",
+  "server_version": "h29-20261126",
+  "queries": [
+    {
+      "query": "艺术学院和新闻学院的招生",
+      "query_chars": 12,
+      "query_info": {
+        "root": null,
+        "roots": [
+          "新闻学院",
+          "艺术学院"
+        ],
+        "multi_root": true,
+        "matched_nodes": [
+          "新闻学院",
+          "艺术学院"
+        ],
+        "node": null,
+        "kind": null,
+        "node_id": null,
+        "query_chars": 12
+      },
+      "multi_root": true,
+      "tree_meta": {
+        "query_chars": 12,
+        "eligible": true,
+        "root": null,
+        "roots": [
+          "新闻学院",
+          "艺术学院"
+        ],
+        "multi_root": true,
+        "matched_nodes": [
+          "新闻学院",
+          "艺术学院"
+        ],
+        "query_node": null,
+        "kind": null,
+        "docs": 0,
+        "content_docs": 0,
+        "exact": 0,
+        "same_root": 0,
+        "other_root": 0,
+        "no_unit": 0,
+        "same_root_content": 0,
+        "same_root_list": 0,
+        "other_root_content": 0,
+        "other_root_list": 0,
+        "no_unit_content": 0,
+        "no_unit_list": 0,
+        "downweighted": 0,
+        "changed": false,
+        "skipped": "multi_root"
+      },
+      "all_top10_factors_one": true,
+      "all_top50_factors_one": true,
+      "top5": [
+        {
+          "rank": 1,
+          "title": "艺术学院2009年美术专业招生考试工作圆满结束(2009.2.17)-中国人民大学艺术学院",
+          "sha1": "ad8aea3cbeb2d4c0b812cf25088f06f9bc9da9f9",
+          "score": 16.809437,
+          "page_class": "content_page",
+          "tree_factor": 1.0,
+          "doc_title_roots": [
+            "艺术学院"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "硕博招生-中国人民大学艺术学院",
+          "sha1": "e1fc36316e24018b4bab9c04ee491454d4996780",
+          "score": 16.793048,
+          "page_class": "content_page",
+          "tree_factor": 1.0,
+          "doc_title_roots": [
+            "艺术学院"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "中国人民大学艺术学院拟接收2021年硕士研究生招生调剂公告-中国人民大学艺术学院",
+          "sha1": "9d96f25dc6c8188ec607aebaf7070c6eb60c81e3",
+          "score": 16.653918,
+          "page_class": "content_page",
+          "tree_factor": 1.0,
+          "doc_title_roots": [
+            "艺术学院"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "艺术学院关于2021年全国硕士研究生招生考试初试成绩复查工作的通知-中国人民大学艺术学院",
+          "sha1": "3eb5ef377e405cb7055bb2a9c5ad05d9fac4eb47",
+          "score": 16.604723,
+          "page_class": "content_page",
+          "tree_factor": 1.0,
+          "doc_title_roots": [
+            "艺术学院"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "艺术学院关于2025年硕士研究生招生考试初试成绩复核工作的通知-中国人民大学艺术学院",
+          "sha1": "b03fc990a0eb2bd0dd16abe8155156ce01d811e8",
+          "score": 16.571567,
+          "page_class": "content_page",
+          "tree_factor": 1.0,
+          "doc_title_roots": [
+            "艺术学院"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "金融和法律的就业",
+      "query_chars": 8,
+      "query_info": {
+        "root": null,
+        "roots": [
+          "法学院",
+          "财政金融学院"
+        ],
+        "multi_root": true,
+        "matched_nodes": [],
+        "node": null,
+        "kind": null,
+        "node_id": null,
+        "query_chars": 8
+      },
+      "multi_root": true,
+      "tree_meta": {
+        "query_chars": 8,
+        "eligible": true,
+        "root": null,
+        "roots": [
+          "法学院",
+          "财政金融学院"
+        ],
+        "multi_root": true,
+        "matched_nodes": [],
+        "query_node": null,
+        "kind": null,
+        "docs": 0,
+        "content_docs": 0,
+        "exact": 0,
+        "same_root": 0,
+        "other_root": 0,
+        "no_unit": 0,
+        "same_root_content": 0,
+        "same_root_list": 0,
+        "other_root_content": 0,
+        "other_root_list": 0,
+        "no_unit_content": 0,
+        "no_unit_list": 0,
+        "downweighted": 0,
+        "changed": false,
+        "skipped": "multi_root"
+      },
+      "all_top10_factors_one": true,
+      "all_top50_factors_one": true,
+      "top5": [
+        {
+          "rank": 1,
+          "title": "人大重阳网 崔震海：新业态从业者增多，需补齐法律短板保障用工权益",
+          "sha1": "9fd68816b0af47590aaba995f9c5e1fe66b48c00",
+          "score": 10.477257,
+          "page_class": "content_page",
+          "tree_factor": 1.0,
+          "doc_title_roots": []
+        },
+        {
+          "rank": 2,
+          "title": "中国人民大学经济学院",
+          "sha1": "60a9e297f88f84daeca0f1dbdf8a5e3735f9df34",
+          "score": 10.078147,
+          "page_class": "content_page",
+          "tree_factor": 1.0,
+          "doc_title_roots": [
+            "经济学院"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "中国人民大学数学学院",
+          "sha1": "86a5041b0f559f3fbb42acd84ec13fed6014049e",
+          "score": 9.867059,
+          "page_class": "content_page",
+          "tree_factor": 1.0,
+          "doc_title_roots": []
+        },
+        {
+          "rank": 4,
+          "title": "院系",
+          "sha1": "6a4909098cab23a46029e8f6bcc2e042acedbd5e",
+          "score": 9.635435,
+          "page_class": "content_page",
+          "tree_factor": 1.0,
+          "doc_title_roots": []
+        },
+        {
+          "rank": 5,
+          "title": "中国人民大学举办2022年法律行业全职/暑期实习专场招聘会",
+          "sha1": "3e151e0805427a8676283d768746e67a8984ee62",
+          "score": 9.577995,
+          "page_class": "content_page",
+          "tree_factor": 1.0,
+          "doc_title_roots": []
+        }
+      ]
+    },
+    {
+      "query": "博士或硕士的报考",
+      "query_chars": 8,
+      "query_info": null,
+      "multi_root": false,
+      "tree_meta": {
+        "changed": false,
+        "downweighted": 0
+      },
+      "all_top10_factors_one": true,
+      "all_top50_factors_one": true,
+      "top5": [
+        {
+          "rank": 1,
+          "title": "中国人民大学2026年面向港澳台地区招收研究生招生简章-人大研招网",
+          "sha1": "6ca1112d45ec37fb77c342321d740134ff89bb4b",
+          "score": 15.819752,
+          "page_class": "content_page",
+          "tree_factor": 1.0,
+          "doc_title_roots": []
+        },
+        {
+          "rank": 2,
+          "title": "中国人民大学2026年面向港澳台地区招收研究生招生简章-人大研招网",
+          "sha1": "2a0aa0103d419388e6e271da2b6bba6a50fc37b1",
+          "score": 15.815237,
+          "page_class": "content_page",
+          "tree_factor": 1.0,
+          "doc_title_roots": []
+        },
+        {
+          "rank": 3,
+          "title": "中国人民大学2025年面向港澳台地区招收研究生招生简章-人大研招网",
+          "sha1": "767a1720217d18a3ef7420d057fce02ca5341c97",
+          "score": 15.545647,
+          "page_class": "content_page",
+          "tree_factor": 1.0,
+          "doc_title_roots": []
+        },
+        {
+          "rank": 4,
+          "title": "中国人民大学2025年面向港澳台地区招收研究生招生简章-人大研招网",
+          "sha1": "7265563c0c0f2d14f9c17eba1366028b31c44b2b",
+          "score": 15.539879,
+          "page_class": "content_page",
+          "tree_factor": 1.0,
+          "doc_title_roots": []
+        },
+        {
+          "rank": 5,
+          "title": "中国人民大学2024年博士研究生招生简章-人大研招网",
+          "sha1": "ea00cf6c733ac7ddcee1603fbc7cdd701e02277f",
+          "score": 15.496886,
+          "page_class": "content_page",
+          "tree_factor": 1.0,
+          "doc_title_roots": []
+        }
+      ]
+    },
+    {
+      "query": "东方女子学堂招生简章",
+      "query_chars": 10,
+      "query_info": {
+        "root": "艺术学院",
+        "roots": [
+          "艺术学院"
+        ],
+        "multi_root": false,
+        "matched_nodes": [
+          "东方女子学堂"
+        ],
+        "node": "东方女子学堂",
+        "kind": "child",
+        "node_id": "艺术学院:东方女子学堂",
+        "query_chars": 10
+      },
+      "multi_root": false,
+      "tree_meta": {
+        "query_chars": 10,
+        "eligible": true,
+        "root": "艺术学院",
+        "roots": [
+          "艺术学院"
+        ],
+        "multi_root": false,
+        "matched_nodes": [
+          "东方女子学堂"
+        ],
+        "query_node": "东方女子学堂",
+        "kind": "child",
+        "docs": 50,
+        "content_docs": 44,
+        "exact": 1,
+        "same_root": 6,
+        "other_root": 31,
+        "no_unit": 12,
+        "same_root_content": 5,
+        "same_root_list": 1,
+        "other_root_content": 26,
+        "other_root_list": 5,
+        "no_unit_content": 12,
+        "no_unit_list": 0,
+        "downweighted": 49,
+        "changed": true
+      },
+      "all_top10_factors_one": false,
+      "all_top50_factors_one": false,
+      "top5": [
+        {
+          "rank": 1,
+          "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+          "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+          "score": 55.671578,
+          "page_class": "content_page",
+          "tree_factor": 1.0,
+          "doc_title_roots": [
+            "艺术学院"
+          ]
+        },
+        {
+          "rank": 2,
+          "title": "中国人民大学徐悲鸿艺术学院开办首届“优雅女子学堂”",
+          "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+          "score": 13.502386,
+          "page_class": "content_page",
+          "tree_factor": 0.75,
+          "doc_title_roots": [
+            "艺术学院"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "中国人民大学优雅女子学堂举行2008春季开学典礼",
+          "sha1": "82cce96cde65e04f450ded86929035bb39448310",
+          "score": 13.013743,
+          "page_class": "content_page",
+          "tree_factor": 0.75,
+          "doc_title_roots": []
+        },
+        {
+          "rank": 4,
+          "title": "日语系_中国人民大学外国语学院",
+          "sha1": "f84e957ce67830d973acf1eeadf1810e833cf061",
+          "score": 12.587869,
+          "page_class": "list_page",
+          "tree_factor": 0.75,
+          "doc_title_roots": [
+            "外国语学院"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "我院和西安曲江旅游文化集团共建曲江尔雅女子游学院举行揭牌仪式和开学典礼-中国人民大学艺术学院",
+          "sha1": "510672534113ea96b5a08651f1a65fb4bb0efc54",
+          "score": 12.477681,
+          "page_class": "content_page",
+          "tree_factor": 0.75,
+          "doc_title_roots": [
+            "艺术学院"
+          ]
+        }
+      ]
+    }
+  ]
+}

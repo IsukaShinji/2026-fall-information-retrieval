@@ -1,0 +1,13 @@
+# H1 发布时间 sidecar
+- 结论：544,615 行；high 296,030（54.36%）；quick_check=ok；失败 1（0.00%）。
+- 置信分层：high 296,030；medium 9,539；low 1,085；none 237,961。
+- 与 H0 随机层 49.65% 比较：H1 high 率 54.36%，差 +4.71pp；H1 与 H0 随机层差 >3pp；H1 在 content_page 上加入 P5–P8 扩抽，且全量页面分类分布不同于 H0 随机层，按此归因，不调整规则。
+- 与 H0 全样本扩抽粗估 56.35% 比较：差 -1.99pp；该粗估分母仍含列表页。
+- 已标日期 306,654/544,615；2020 前 164,201/306,654（53.55%）；as_of 前最大选中日期 2026-11-20（疑似事件日期，> 抓取截止 2026-10-23，不可作发布上界）| https://peixun.ruc.edu.cn/index/index/project_cont/id/4368.html。
+- 异常：pub_date > as_of 的 13 条单列（by source {"P1:dc.date": 8, "P8:body_near_title": 5}；by year {"2026": 3, "2027": 10}）；其中原始最大候选 2027-11-18（> as_of），与 2026-11-20 分开，不得直接当发布时间。
+- 页面分类：{"content_page": 364288, "list_page": 144696, "other": 24815, "shell": 10816}；各类 high：{"content_page": {"high": 242329, "high_rate": 0.66521268886156, "n": 364288}, "list_page": {"high": 51804, "high_rate": 0.3580195720683364, "n": 144696}, "other": {"high": 1355, "high_rate": 0.05460407011887971, "n": 24815}, "shell": {"high": 542, "high_rate": 0.05011094674556213, "n": 10816}}。
+- 冲突：59,565/544,615（10.94%）；extractor_version=h0_5。
+- 抽取优先级：P2 > P1 > P6 > P7 > P5 > P8 > P4 > P3；P7 说明：P7 未在任务给定优先级中，H1 作为 high 元数据置于 P6 后；实际命中数见 priority_hits。
+- 运行：1259.2s；432.51 docs/s；DB 186,159,104 B；失败清单见 h1_stats.json。
+- 重跑：`~/search3_venv/bin/python ~/search3_work/date_sidecar_v1/h1_build.py`
+- 修订（2026-11-24）：本报告 selected 数字为 v1 快照；H1.2 已按 candidates_json 重选，最终口径以 `~/search3_work/date_sidecar_v2/date.sqlite`（归档 `rag/h1_2/`）为准。

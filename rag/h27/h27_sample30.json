@@ -1,0 +1,2310 @@
+{
+  "meta": {
+    "source": "~/search3_work/manifest_full_544615.csv",
+    "seed": 20261127,
+    "count": 30,
+    "query_source": "manifest title"
+  },
+  "items": [
+    {
+      "query": "人大重阳网 特朗普明显不给莫迪面子，印度做出这个决定！",
+      "manifest_sha1": "44ecdf08ecba0953fb5b7c77f2c1da6b616a2c8a",
+      "manifest_url": "http://rdcy.ruc.edu.cn/zw/jszy/lxc/lxcgrzl/47e74796a8f649749ffa9a86b2794353.htm",
+      "semantics": "OR",
+      "expr": "\"重阳\" OR \"特朗普\" OR \"明显\" OR \"给\" OR \"莫迪\" OR \"面子\" OR \"，\" OR \"印度\" OR \"做出\" OR \"这个\" OR \"决定\" OR \"！\"",
+      "used": [
+        "重阳",
+        "特朗普",
+        "明显",
+        "给",
+        "莫迪",
+        "面子",
+        "，",
+        "印度",
+        "做出",
+        "这个",
+        "决定",
+        "！"
+      ],
+      "hits": 195398,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "44ecdf08ecba0953fb5b7c77f2c1da6b616a2c8a",
+          "url": "http://rdcy.ruc.edu.cn/zw/jszy/lxc/lxcgrzl/47e74796a8f649749ffa9a86b2794353.htm",
+          "title": "人大重阳网 特朗普明显不给莫迪面子，印度做出这个决定！",
+          "score": 58.582121
+        },
+        {
+          "rank": 2,
+          "sha1": "2004007814ff789300b0b9fb778f3a8e12990c65",
+          "url": "http://rdcy.ruc.edu.cn/zw/xw/jrgd/5f60206858934412a43978b75a878041.htm",
+          "title": "人大重阳网 特朗普明显不给莫迪面子，印度做出这个决定！",
+          "score": 58.530761
+        },
+        {
+          "rank": 3,
+          "sha1": "74bb574222b610a14ffa183e333cea1705b2ced8",
+          "url": "http://rdcy.ruc.edu.cn/zw/xw/jrgz/11c80279f47b4ce2a3913b4f04fabbe9.htm",
+          "title": "人大重阳网 特朗普明显不给莫迪面子，印度做出这个决定！",
+          "score": 58.530761
+        },
+        {
+          "rank": 4,
+          "sha1": "b4e23dc5f6a2d4836a3e0fabd59bc113a929dcdb",
+          "url": "http://rdcy.ruc.edu.cn/zw/jszy/lxc/lxcgrzl/index2.htm",
+          "title": "人大重阳网 个人专栏",
+          "score": 41.740214
+        },
+        {
+          "rank": 5,
+          "sha1": "208fd7f3d5975264937a91164234ac6fb6a1366a",
+          "url": "http://rdcy.ruc.edu.cn/zw/xw/jrgd/8da0c5ca4a2e45fca086c1245ede39d6.htm",
+          "title": "人大重阳网 张敬伟：莫迪与特朗普“熊抱”的外交隐喻",
+          "score": 41.463959
+        }
+      ],
+      "central_terms": [
+        "重阳",
+        "特朗普",
+        "明显",
+        "莫迪",
+        "面子",
+        "印度",
+        "做出",
+        "这个",
+        "决定"
+      ],
+      "title_overlap": [
+        9,
+        9,
+        9,
+        1,
+        3
+      ],
+      "off_target": false,
+      "off_target_reason": null
+    },
+    {
+      "query": "经济媒介化：回到马克思主义政治经济学的生产话语",
+      "manifest_sha1": "dc7ec05e5ebe98cc31b8b5699d8ca8a348257274",
+      "manifest_url": "http://cjjc.ruc.edu.cn/CN/Y2023/V45/I11/6",
+      "semantics": "AND",
+      "expr": "\"经济\" \"媒介\" \"化\" \"：\" \"回到\" \"马克思主义\" \"政治经济学\" \"的\" \"生产\" \"话语\"",
+      "used": [
+        "经济",
+        "媒介",
+        "化",
+        "：",
+        "回到",
+        "马克思主义",
+        "政治经济学",
+        "的",
+        "生产",
+        "话语"
+      ],
+      "hits": 19,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "844b9abf38c8b71502b8a0cce9c391497c13f87f",
+          "url": "http://cjjc.ruc.edu.cn/CN/lexeme/showArticleByLexeme.do?articleID=1374",
+          "title": "经济媒介化：回到马克思主义政治经济学的生产话语",
+          "score": 44.877837
+        },
+        {
+          "rank": 2,
+          "sha1": "75a0c0472ab4c6ab961520c6e8783c022f4768a6",
+          "url": "http://cjjc.ruc.edu.cn/EN/lexeme/showArticleByLexeme.do?articleID=1374",
+          "title": "经济媒介化：回到马克思主义政治经济学的生产话语",
+          "score": 44.173677
+        },
+        {
+          "rank": 3,
+          "sha1": "dc7ec05e5ebe98cc31b8b5699d8ca8a348257274",
+          "url": "http://cjjc.ruc.edu.cn/CN/Y2023/V45/I11/6",
+          "title": "经济媒介化：回到马克思主义政治经济学的生产话语",
+          "score": 41.578507
+        },
+        {
+          "rank": 4,
+          "sha1": "3e6b226377d979b2dfb835055f2c2f78890c5369",
+          "url": "http://cjjc.ruc.edu.cn/CN/Y2023/V45/I11",
+          "title": "国际新闻界",
+          "score": 32.630632
+        },
+        {
+          "rank": 5,
+          "sha1": "5aa41ecaa4c7063ce22c25a1ac1d9d997f32df23",
+          "url": "http://cjjc.ruc.edu.cn/EN/Y2023/V45/I11/6",
+          "title": "Economic Mediatization: Back to Production Discourse of Marxist Political Economy",
+          "score": 27.859677
+        }
+      ],
+      "central_terms": [
+        "经济",
+        "媒介",
+        "回到",
+        "马克思主义",
+        "政治经济学",
+        "生产",
+        "话语"
+      ],
+      "title_overlap": [
+        7,
+        7,
+        7,
+        0,
+        0
+      ],
+      "off_target": false,
+      "off_target_reason": null
+    },
+    {
+      "query": "人大重阳网 美式失败主义：蓬佩奥演讲定下反华战略基调",
+      "manifest_sha1": "cbb38a32d7c0d75451586e0383a9174d8e3915fc",
+      "manifest_url": "http://rdcy.ruc.edu.cn/zw/hxly/hxlydggx/3c5886c062ca4454a42a09bf5f8476c5.htm",
+      "semantics": "OR",
+      "expr": "\"重阳\" OR \"美式\" OR \"失败主义\" OR \"：\" OR \"蓬佩奥\" OR \"演讲\" OR \"定下\" OR \"反华\" OR \"战略\" OR \"基调\"",
+      "used": [
+        "重阳",
+        "美式",
+        "失败主义",
+        "：",
+        "蓬佩奥",
+        "演讲",
+        "定下",
+        "反华",
+        "战略",
+        "基调"
+      ],
+      "hits": 160543,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "a50cccc68379f0b9592812820d96c65af7c81123",
+          "url": "http://rdcy.ruc.edu.cn/zw/xw/jrgz/bfc8e01e79144680bc8eed8b34fe3cc1.htm",
+          "title": "人大重阳网 美式失败主义：蓬佩奥演讲定下反华战略基调",
+          "score": 86.677449
+        },
+        {
+          "rank": 2,
+          "sha1": "cbb38a32d7c0d75451586e0383a9174d8e3915fc",
+          "url": "http://rdcy.ruc.edu.cn/zw/hxly/hxlydggx/3c5886c062ca4454a42a09bf5f8476c5.htm",
+          "title": "人大重阳网 美式失败主义：蓬佩奥演讲定下反华战略基调",
+          "score": 86.669886
+        },
+        {
+          "rank": 3,
+          "sha1": "6b1c0b04ac3fbe8577b4837b1bd28ddf894a2206",
+          "url": "http://rdcy.ruc.edu.cn/zw/hxly/hxlydggx/index17.htm",
+          "title": "人大重阳网",
+          "score": 61.941646
+        },
+        {
+          "rank": 4,
+          "sha1": "316ceeca121de02bf54b22b47de39e5f25700428",
+          "url": "http://rdcy.ruc.edu.cn/zw/xw/jrgz/index69.htm",
+          "title": "人大重阳网",
+          "score": 41.736461
+        },
+        {
+          "rank": 5,
+          "sha1": "e77bedec509034277e7a953e0cc52b5fbb0af00d",
+          "url": "http://rdcy.ruc.edu.cn/zw/xw/jrgz/7dfff4e71ba8466ea36d80683a3ff221.htm",
+          "title": "人大重阳网 张敬伟：蓬佩奧給拜登政府留下反华负遗产",
+          "score": 29.755075
+        }
+      ],
+      "central_terms": [
+        "重阳",
+        "美式",
+        "失败主义",
+        "蓬佩奥",
+        "演讲",
+        "定下",
+        "反华",
+        "战略",
+        "基调"
+      ],
+      "title_overlap": [
+        9,
+        9,
+        1,
+        1,
+        2
+      ],
+      "off_target": false,
+      "off_target_reason": null
+    },
+    {
+      "query": "工业和信息化部等八部门关于印发 《汽车数据出境安全指引 （2026版）》 的通知 _中国人民大学科学技术发展部",
+      "manifest_sha1": "7f5e1542bfb04096220b52c6172a426465c86eca",
+      "manifest_url": "http://se-office.ruc.edu.cn/glbf/czb/8b339a5edb2a463f85212752064a8777.blk.htm",
+      "semantics": "OR",
+      "expr": "\"工业\" OR \"信息化\" OR \"部等\" OR \"八\" OR \"印发\" OR \"《\" OR \"汽车\" OR \"出境\" OR \"安全\" OR \"指引\" OR \"（\" OR \"2026\" OR \"版\" OR \"）\" OR \"》\" OR \"_\" OR \"科学技术\" OR \"发展部\"",
+      "used": [
+        "工业",
+        "信息化",
+        "部等",
+        "八",
+        "印发",
+        "《",
+        "汽车",
+        "出境",
+        "安全",
+        "指引",
+        "（",
+        "2026",
+        "版",
+        "）",
+        "》",
+        "_",
+        "科学技术",
+        "发展部"
+      ],
+      "hits": 182555,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "7f5e1542bfb04096220b52c6172a426465c86eca",
+          "url": "http://se-office.ruc.edu.cn/glbf/czb/8b339a5edb2a463f85212752064a8777.blk.htm",
+          "title": "工业和信息化部等八部门关于印发 《汽车数据出境安全指引 （2026版）》 的通知 _中国人民大学科学技术发展部",
+          "score": 100.47976
+        },
+        {
+          "rank": 2,
+          "sha1": "d2a628490907ee8c291b12bc4c9f587b0072f162",
+          "url": "http://se-office.ruc.edu.cn/glbf/czb/index37.blk.htm",
+          "title": "中国人民大学科学技术发展部",
+          "score": 82.136472
+        },
+        {
+          "rank": 3,
+          "sha1": "f22916b7a457d95ddb26e496376e406f62877580",
+          "url": "http://se-office.ruc.edu.cn/glbf/czb/610c29a456754d9f9eea07a6be1f7ce5.blk.htm",
+          "title": "工业和信息化部等七部门关于印发 《加力推进石化化工行业老旧装置更新改造行动方案 （2026— 2029年）》 的通知 _中国人民大学科学技术发展部",
+          "score": 59.254829
+        },
+        {
+          "rank": 4,
+          "sha1": "2b7dd501ddb5766f2c3776f531a2bdda7ef56708",
+          "url": "http://se-office.ruc.edu.cn/glbf/czb/a8635b2a2a044ec1bd3bdc0252cab3d2.blk.htm",
+          "title": "工业和信息化部等三部门召开智能网联汽车道路测试与示范应用工作会议 _中国人民大学科学技术发展部",
+          "score": 58.884279
+        },
+        {
+          "rank": 5,
+          "sha1": "9e9a6ac9bdf92dea8266e71d7dfd73d9edf9a1c0",
+          "url": "http://se-office.ruc.edu.cn/glbf/czb/index36.blk.htm",
+          "title": "中国人民大学科学技术发展部",
+          "score": 57.813465
+        }
+      ],
+      "central_terms": [
+        "工业",
+        "信息化",
+        "部等",
+        "部门",
+        "关于",
+        "印发",
+        "汽车",
+        "数据",
+        "出境",
+        "安全",
+        "指引",
+        "2026"
+      ],
+      "title_overlap": [
+        15,
+        2,
+        10,
+        7,
+        2
+      ],
+      "off_target": false,
+      "off_target_reason": null
+    },
+    {
+      "query": "国际学院副院长陈甬军教授接受苏州电视台采访 解读苏州“三区三城”目标",
+      "manifest_sha1": "fe5409b18dc518298311dd8e7213795a28c2528d",
+      "manifest_url": "https://www1.ruc.edu.cn/news/campus/department/17151.html",
+      "semantics": "OR",
+      "expr": "\"陈甬军\" OR \"接受\" OR \"苏州\" OR \"电视台\" OR \"采访\" OR \"解读\" OR \"苏州\" OR \"“\" OR \"三区\" OR \"三城\" OR \"”\" OR \"目标\"",
+      "used": [
+        "陈甬军",
+        "接受",
+        "苏州",
+        "电视台",
+        "采访",
+        "解读",
+        "苏州",
+        "“",
+        "三区",
+        "三城",
+        "”",
+        "目标"
+      ],
+      "hits": 145558,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "fe5409b18dc518298311dd8e7213795a28c2528d",
+          "url": "https://www1.ruc.edu.cn/news/campus/department/17151.html",
+          "title": "国际学院副院长陈甬军教授接受苏州电视台采访 解读苏州“三区三城”目标",
+          "score": 85.326387
+        },
+        {
+          "rank": 2,
+          "sha1": "f13716b98851339570ddaf518b3be97f8c493e15",
+          "url": "https://www1.ruc.edu.cn/news/campus/department/p/1147.html",
+          "title": "院系",
+          "score": 70.375236
+        },
+        {
+          "rank": 3,
+          "sha1": "014e7cfd67b5a2c483f961699fb4a7eb53290071",
+          "url": "http://sc.ruc.edu.cn/news/current/index456.htm",
+          "title": "中国人民大学苏州校区",
+          "score": 69.319954
+        },
+        {
+          "rank": 4,
+          "sha1": "1735679a2ad0f2ae3a930de5642315d3bd46b17a",
+          "url": "https://www1.ruc.edu.cn/news/campus/department/17114.html",
+          "title": "国际学院陈甬军教授接受苏州电视台采访 解读中央经济工作会议",
+          "score": 52.403297
+        },
+        {
+          "rank": 5,
+          "sha1": "b04151f351ee549990b9cfb0b865ac675576fc3e",
+          "url": "http://sc.ruc.edu.cn/news/current/index447.htm",
+          "title": "中国人民大学苏州校区",
+          "score": 47.390297
+        }
+      ],
+      "central_terms": [
+        "国际",
+        "学院",
+        "院长",
+        "陈甬军",
+        "教授",
+        "接受",
+        "苏州",
+        "电视台",
+        "采访",
+        "解读",
+        "苏州",
+        "三区"
+      ],
+      "title_overlap": [
+        13,
+        0,
+        1,
+        9,
+        1
+      ],
+      "off_target": false,
+      "off_target_reason": null
+    },
+    {
+      "query": "我院召开“第三届计算经济学研究与应用”研讨会_中国人民大学高瓴人工智能学院",
+      "manifest_sha1": "f403dca975c201917668972a50402ee89ffb03dc",
+      "manifest_url": "https://ai.ruc.edu.cn/xwgg/xyxw/20241115001.html",
+      "semantics": "OR",
+      "expr": "\"我院\" OR \"“\" OR \"计算\" OR \"经济学\" OR \"应用\" OR \"”\" OR \"_\" OR \"高瓴\" OR \"人工智能\"",
+      "used": [
+        "我院",
+        "“",
+        "计算",
+        "经济学",
+        "应用",
+        "”",
+        "_",
+        "高瓴",
+        "人工智能"
+      ],
+      "hits": 144008,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "200594695a7b8b7c751f975ce44ea9cfcb1e585a",
+          "url": "https://ai.ruc.edu.cn/xwgg/xyxw/20220812001.html",
+          "title": "CCF计算经济学专业组正式成立，我院祁琦长聘副教授任秘书长_中国人民大学高瓴人工智能学院",
+          "score": 33.345016
+        },
+        {
+          "rank": 2,
+          "sha1": "1aafdc3cdd9a84ea8b916499746943893e0d3af1",
+          "url": "https://ai.ruc.edu.cn/xwgg/xyxw/20231114002.html",
+          "title": "我院召开“第二届计算经济学研究与应用”研讨会_中国人民大学高瓴人工智能学院",
+          "score": 32.806067
+        },
+        {
+          "rank": 3,
+          "sha1": "6c26586417bd8e43844044561b7590a993675b3a",
+          "url": "https://ai.ruc.edu.cn/xwgg/xyxw/20220628002.html",
+          "title": "我院召开“计算经济学研究与应用”研讨会_中国人民大学高瓴人工智能学院",
+          "score": 32.780037
+        },
+        {
+          "rank": 4,
+          "sha1": "f403dca975c201917668972a50402ee89ffb03dc",
+          "url": "https://ai.ruc.edu.cn/xwgg/xyxw/20241115001.html",
+          "title": "我院召开“第三届计算经济学研究与应用”研讨会_中国人民大学高瓴人工智能学院",
+          "score": 32.412333
+        },
+        {
+          "rank": 5,
+          "sha1": "27f2d88aec63b45fe5afa5830c1337510c10b36c",
+          "url": "https://ai.ruc.edu.cn/xwgg/xyxw/745fe0b8c1b84679a0c8f0157958a04e.htm",
+          "title": "高瓴人工智能学院2022年度十件大事_中国人民大学高瓴人工智能学院",
+          "score": 31.089021
+        }
+      ],
+      "central_terms": [
+        "我院",
+        "召开",
+        "第三届",
+        "计算",
+        "经济学",
+        "研究",
+        "应用",
+        "研讨会",
+        "高瓴",
+        "人工智能",
+        "学院"
+      ],
+      "title_overlap": [
+        6,
+        10,
+        10,
+        11,
+        3
+      ],
+      "off_target": false,
+      "off_target_reason": null
+    },
+    {
+      "query": "浙江大学互联网金融研究院北京分院揭牌仪式隆重举行",
+      "manifest_sha1": "22e3f0480766929cb15816b5028f26512b05cda1",
+      "manifest_url": "http://www.imi.ruc.edu.cn/IMIdt/IMIyw/9fbe63fcd96f4d3da0f2502adae08ad5.htm",
+      "semantics": "OR",
+      "expr": "\"浙江大学\" OR \"互联网\" OR \"金融\" OR \"分院\" OR \"揭牌\" OR \"仪式\" OR \"隆重举行\"",
+      "used": [
+        "浙江大学",
+        "互联网",
+        "金融",
+        "分院",
+        "揭牌",
+        "仪式",
+        "隆重举行"
+      ],
+      "hits": 168132,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "22e3f0480766929cb15816b5028f26512b05cda1",
+          "url": "http://www.imi.ruc.edu.cn/IMIdt/IMIyw/9fbe63fcd96f4d3da0f2502adae08ad5.htm",
+          "title": "国际货币网│International Monetary Institute",
+          "score": 51.046436
+        },
+        {
+          "rank": 2,
+          "sha1": "011eb229bd181269d3b05340d120639149f219c1",
+          "url": "http://www.imi.ruc.edu.cn/IMIdt/IMIyw/index4.htm",
+          "title": "国际货币网│International Monetary Institute",
+          "score": 45.804419
+        },
+        {
+          "rank": 3,
+          "sha1": "f7cbd4dbd6ebe665d63e6269a7ecee4fa9ecec59",
+          "url": "http://www.imi.ruc.edu.cn/IMIdt/index32.htm",
+          "title": "国际货币网│International Monetary Institute",
+          "score": 45.767904
+        },
+        {
+          "rank": 4,
+          "sha1": "019e01c9c386b7c39e2a46b558655d4c21df4359",
+          "url": "http://www.imi.ruc.edu.cn/IMIdt/IMIyw/66470f226f5a4658a9247c09a392854e.htm",
+          "title": "国际货币网│International Monetary Institute",
+          "score": 44.220938
+        },
+        {
+          "rank": 5,
+          "sha1": "a0098a94f3e45c08ff353a7b4d9ab84f96b36665",
+          "url": "http://www.imi.ruc.edu.cn/mtIMI/3ab09978a51a40aea2d9785bcfabf346.htm",
+          "title": "国际货币网│International Monetary Institute",
+          "score": 39.327471
+        }
+      ],
+      "central_terms": [
+        "浙江大学",
+        "互联网",
+        "金融",
+        "研究院",
+        "北京",
+        "分院",
+        "揭牌",
+        "仪式",
+        "隆重举行"
+      ],
+      "title_overlap": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "off_target": true,
+      "off_target_reason": "no_shared_central_term"
+    },
+    {
+      "query": "技术的“自然选择”——莱文森媒介进化论批评",
+      "manifest_sha1": "072b66caeaa994b031052af3a9b536749487e82b",
+      "manifest_url": "http://cjjc.ruc.edu.cn/CN/Y2013/V35/I2/77",
+      "semantics": "OR",
+      "expr": "\"技术\" OR \"“\" OR \"自然选择\" OR \"”\" OR \"—\" OR \"—\" OR \"莱文\" OR \"森\" OR \"媒介\" OR \"进化论\" OR \"批评\"",
+      "used": [
+        "技术",
+        "“",
+        "自然选择",
+        "”",
+        "—",
+        "—",
+        "莱文",
+        "森",
+        "媒介",
+        "进化论",
+        "批评"
+      ],
+      "hits": 144119,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "072b66caeaa994b031052af3a9b536749487e82b",
+          "url": "http://cjjc.ruc.edu.cn/CN/Y2013/V35/I2/77",
+          "title": "技术的“自然选择”——莱文森媒介进化论批评",
+          "score": 74.36181
+        },
+        {
+          "rank": 2,
+          "sha1": "5d3e8708922965808416414ed94018d0f3199ae4",
+          "url": "http://cjjc.ruc.edu.cn/CN/lexeme/showArticleByLexeme.do?articleID=118",
+          "title": "技术的“自然选择”——莱文森媒介进化论批评",
+          "score": 74.192
+        },
+        {
+          "rank": 3,
+          "sha1": "6afe92906aa66d43a68b9d53ac62973310afc4de",
+          "url": "http://cjjc.ruc.edu.cn/EN/lexeme/showArticleByLexeme.do?articleID=118",
+          "title": "技术的“自然选择”——莱文森媒介进化论批评",
+          "score": 73.090013
+        },
+        {
+          "rank": 4,
+          "sha1": "20bd87af35e2f72409f5069205cf118c1570b95d",
+          "url": "http://cjjc.ruc.edu.cn/CN/Y2013/V35/I2",
+          "title": "国际新闻界",
+          "score": 41.681909
+        },
+        {
+          "rank": 5,
+          "sha1": "d0883bb63c771c671b83e9c56c4e5bad9e6622b5",
+          "url": "http://cjjc.ruc.edu.cn/CN/Y2021/V43/I7/25",
+          "title": "技术“遮蔽”的空间：媒介环境学派“空间观”初探",
+          "score": 37.165495
+        }
+      ],
+      "central_terms": [
+        "技术",
+        "自然选择",
+        "莱文",
+        "媒介",
+        "进化论",
+        "批评"
+      ],
+      "title_overlap": [
+        6,
+        6,
+        6,
+        0,
+        2
+      ],
+      "off_target": false,
+      "off_target_reason": null
+    },
+    {
+      "query": "共谋发展新篇 携手逐光前行—商学院EMBA2025年班委座谈会顺利召开-精彩活动-中国人民大学商学院EMBA中心官方网站",
+      "manifest_sha1": "91ae9e2d27c402981744418dfc587f818751aa1d",
+      "manifest_url": "https://emba.rmbs.ruc.edu.cn/zds/hd/jchd/6318ed484c864140a7d496c361153db2.htm",
+      "semantics": "OR",
+      "expr": "\"共谋\" OR \"新篇\" OR \"携手\" OR \"逐光\" OR \"前行\" OR \"—\" OR \"商学院\" OR \"EMBA2025\" OR \"班委\" OR \"座谈会\" OR \"顺利\" OR \"-\" OR \"精彩\" OR \"-\" OR \"商学院\" OR \"EMBA\" OR \"官方网站\"",
+      "used": [
+        "共谋",
+        "新篇",
+        "携手",
+        "逐光",
+        "前行",
+        "—",
+        "商学院",
+        "EMBA2025",
+        "班委",
+        "座谈会",
+        "顺利",
+        "-",
+        "精彩",
+        "-",
+        "商学院",
+        "EMBA",
+        "官方网站"
+      ],
+      "hits": 127845,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "91ae9e2d27c402981744418dfc587f818751aa1d",
+          "url": "https://emba.rmbs.ruc.edu.cn/zds/hd/jchd/6318ed484c864140a7d496c361153db2.htm",
+          "title": "共谋发展新篇 携手逐光前行—商学院EMBA2025年班委座谈会顺利召开-精彩活动-中国人民大学商学院EMBA中心官方网站",
+          "score": 132.596609
+        },
+        {
+          "rank": 2,
+          "sha1": "35b9c861d45576d6ea8ba6a1d2d397afc57a1e29",
+          "url": "https://emba.rmbs.ruc.edu.cn/zds/hd/jchd/index.htm",
+          "title": "精彩活动-中国人民大学商学院EMBA中心官方网站",
+          "score": 106.781754
+        },
+        {
+          "rank": 3,
+          "sha1": "0d861f823d6d7f091835149b1e0cdde742b5cd4d",
+          "url": "https://emba.rmbs.ruc.edu.cn/fk2/xwzx/index2.htm",
+          "title": "新闻资讯-中国人民大学商学院EMBA中心官方网站",
+          "score": 102.512908
+        },
+        {
+          "rank": 4,
+          "sha1": "18da9c2a8df3a5a75122980c7740b9fcbc7e72ac",
+          "url": "https://emba.rmbs.ruc.edu.cn/zds/hd/jchd/6d71229787c540998838d8e3fc2f031e.htm",
+          "title": "“健康同行，卓越共赢” 人大商学院EMBA 2024级趣味运动会圆满落幕-精彩活动-中国人民大学商学院EMBA中心官方网站",
+          "score": 97.050059
+        },
+        {
+          "rank": 5,
+          "sha1": "4f8009673fb67789e92bc139bd32539e471a9074",
+          "url": "https://emba.rmbs.ruc.edu.cn/zds/hd/xshd/index.htm",
+          "title": "学术活动-中国人民大学商学院EMBA中心官方网站",
+          "score": 73.507611
+        }
+      ],
+      "central_terms": [
+        "共谋",
+        "发展",
+        "新篇",
+        "携手",
+        "逐光",
+        "前行",
+        "商学院",
+        "EMBA2025",
+        "班委",
+        "座谈会",
+        "顺利",
+        "召开"
+      ],
+      "title_overlap": [
+        17,
+        6,
+        4,
+        6,
+        4
+      ],
+      "off_target": false,
+      "off_target_reason": null
+    },
+    {
+      "query": "重点实验室张峰博士论文被国际系统领域顶会USENIX ATC 2020接收-新闻资讯-数据工程与知识工程教育部重点实验室",
+      "manifest_sha1": "17167f95f18c4f9921baa2a7759fa6bcffc393bd",
+      "manifest_url": "http://deke.ruc.edu.cn/xwzx/b7c53cdca8dd4947834915c8db92cee5.htm",
+      "semantics": "OR",
+      "expr": "\"实验室\" OR \"张峰\" OR \"博士论文\" OR \"顶会\" OR \"USENIX\" OR \"ATC\" OR \"2020\" OR \"接收\" OR \"-\" OR \"新闻资讯\" OR \"-\" OR \"工程\" OR \"知识\" OR \"工程\" OR \"实验室\"",
+      "used": [
+        "实验室",
+        "张峰",
+        "博士论文",
+        "顶会",
+        "USENIX",
+        "ATC",
+        "2020",
+        "接收",
+        "-",
+        "新闻资讯",
+        "-",
+        "工程",
+        "知识",
+        "工程",
+        "实验室"
+      ],
+      "hits": 199374,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "17167f95f18c4f9921baa2a7759fa6bcffc393bd",
+          "url": "http://deke.ruc.edu.cn/xwzx/b7c53cdca8dd4947834915c8db92cee5.htm",
+          "title": "重点实验室张峰博士论文被国际系统领域顶会USENIX ATC 2020接收-新闻资讯-数据工程与知识工程教育部重点实验室",
+          "score": 123.926991
+        },
+        {
+          "rank": 2,
+          "sha1": "7030422d96f7e4e5ef92402cd2e344da911badc8",
+          "url": "http://info.ruc.edu.cn/xwgg/xyxw/8542be2e9c0e4f22b713e39a84dd0e77.htm",
+          "title": "重点实验室张峰博士论文被国际系统领域顶会USENIX ATC 2020接收  - 新闻公告 - 中国人民大学信息学院",
+          "score": 111.408422
+        },
+        {
+          "rank": 3,
+          "sha1": "d1d5a4c954d833b1ef63cff9362f87e25a19fc41",
+          "url": "http://deke.ruc.edu.cn/xwzx/index4.htm",
+          "title": "新闻资讯-数据工程与知识工程教育部重点实验室",
+          "score": 93.517293
+        },
+        {
+          "rank": 4,
+          "sha1": "318547d6f5a6ec5c6720a45d31fdea40b18b283a",
+          "url": "http://info.ruc.edu.cn/xwgg/xyxw/index30.htm",
+          "title": "学院新闻 - 新闻公告 - 中国人民大学信息学院",
+          "score": 78.032937
+        },
+        {
+          "rank": 5,
+          "sha1": "38f28e963b2bb8678c7973464365959843afd6de",
+          "url": "http://deke.ruc.edu.cn/xwzx/bd68ac0c151142b8b5dd7e81a2496405.htm",
+          "title": "中国人民大学—腾讯协同创新实验室数据库前沿技术研讨会暨联合实验室年会举办-新闻资讯-数据工程与知识工程教育部重点实验室",
+          "score": 69.518214
+        }
+      ],
+      "central_terms": [
+        "重点",
+        "实验室",
+        "张峰",
+        "博士论文",
+        "国际",
+        "系统",
+        "领域",
+        "顶会",
+        "USENIX",
+        "ATC",
+        "2020",
+        "接收"
+      ],
+      "title_overlap": [
+        17,
+        12,
+        7,
+        0,
+        7
+      ],
+      "off_target": false,
+      "off_target_reason": null
+    },
+    {
+      "query": "[人民网]范志勇：疫后经济“重启”需要一次总需求的大推动-中国人民大学国家发展与战略研究院",
+      "manifest_sha1": "d9e06354cfd7ab444b9ba9bafa21fe603b2b0f27",
+      "manifest_url": "http://nads.ruc.edu.cn/zkdt/xzgd/d5aad5b9e2c4426d90343d2b09d6baf5.htm",
+      "semantics": "OR",
+      "expr": "\"[\" OR \"人民网\" OR \"]\" OR \"范志\" OR \"勇\" OR \"：\" OR \"疫后\" OR \"“\" OR \"重启\" OR \"”\" OR \"一次\" OR \"总需求\" OR \"推动\" OR \"-\"",
+      "used": [
+        "[",
+        "人民网",
+        "]",
+        "范志",
+        "勇",
+        "：",
+        "疫后",
+        "“",
+        "重启",
+        "”",
+        "一次",
+        "总需求",
+        "推动",
+        "-"
+      ],
+      "hits": 181051,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "bc889214ba8fab1bb1f48a41b1dc8d8d86ad83a0",
+          "url": "https://www1.ruc.edu.cn/news/media/49716.html",
+          "title": "[人民网]范志勇：疫后经济“重启”需要一次总需求的大推动",
+          "score": 59.296731
+        },
+        {
+          "rank": 2,
+          "sha1": "d9e06354cfd7ab444b9ba9bafa21fe603b2b0f27",
+          "url": "http://nads.ruc.edu.cn/zkdt/xzgd/d5aad5b9e2c4426d90343d2b09d6baf5.htm",
+          "title": "[人民网]范志勇：疫后经济“重启”需要一次总需求的大推动-中国人民大学国家发展与战略研究院",
+          "score": 58.005854
+        },
+        {
+          "rank": 3,
+          "sha1": "8715e26bc31a5c841a89fba615141505a5b94b33",
+          "url": "http://ier.ruc.edu.cn/zxdt/index160.htm",
+          "title": "中国宏观经济论坛（CMF）",
+          "score": 46.885105
+        },
+        {
+          "rank": 4,
+          "sha1": "7a5583f3fc06ae0ce47dd8da90bb665760633e49",
+          "url": "http://nads.ruc.edu.cn/zkdt/xzgd/index191.htm",
+          "title": "中国人民大学国家发展与战略研究院",
+          "score": 45.395444
+        },
+        {
+          "rank": 5,
+          "sha1": "95c804f52c7c654989cbfbdc62fbe26c7ed258f9",
+          "url": "http://econ.ruc.edu.cn/kxyj/xssx/index36.htm",
+          "title": "中国人民大学经济学院",
+          "score": 42.240431
+        }
+      ],
+      "central_terms": [
+        "人民网",
+        "范志",
+        "疫后",
+        "经济",
+        "重启",
+        "需要",
+        "一次",
+        "总需求",
+        "推动",
+        "国家",
+        "发展",
+        "战略"
+      ],
+      "title_overlap": [
+        9,
+        13,
+        0,
+        4,
+        1
+      ],
+      "off_target": false,
+      "off_target_reason": null
+    },
+    {
+      "query": "财政权力配置对地方举债的影响研究",
+      "manifest_sha1": "d0d9e733c5016649364b1e1099f109144b376fd9",
+      "manifest_url": "http://xuebao.ruc.edu.cn/CN/lexeme/showArticleByLexeme.do?articleID=13128",
+      "semantics": "AND",
+      "expr": "\"财政\" \"权力\" \"配置\" \"对\" \"地方\" \"举债\" \"的\" \"影响\" \"研究\"",
+      "used": [
+        "财政",
+        "权力",
+        "配置",
+        "对",
+        "地方",
+        "举债",
+        "的",
+        "影响",
+        "研究"
+      ],
+      "hits": 62,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "d0d9e733c5016649364b1e1099f109144b376fd9",
+          "url": "http://xuebao.ruc.edu.cn/CN/lexeme/showArticleByLexeme.do?articleID=13128",
+          "title": "财政权力配置对地方举债的影响研究",
+          "score": 37.599283
+        },
+        {
+          "rank": 2,
+          "sha1": "b45a7180c86612a772f8481141a56bee3243da0d",
+          "url": "http://xuebao.ruc.edu.cn/EN/lexeme/showArticleByLexeme.do?articleID=13128",
+          "title": "财政权力配置对地方举债的影响研究",
+          "score": 37.079484
+        },
+        {
+          "rank": 3,
+          "sha1": "224c63e53d6b598f4dc51176c3c6e367c0ccb9e9",
+          "url": "http://xuebao.ruc.edu.cn/CN/Y2021/V35/I5/56",
+          "title": "财政权力配置对地方举债的影响研究",
+          "score": 36.411088
+        },
+        {
+          "rank": 4,
+          "sha1": "3eb0d45e8988b45de88efc8f471865f4df3476d8",
+          "url": "http://rdcy.ruc.edu.cn/zw/jszy/lby/lbygrzl/055f546d8dff4fc388b43db9d8067e2e.htm",
+          "title": "人大重阳网 吕冰洋等：财政权力配置对地方举债的影响研究",
+          "score": 33.748664
+        },
+        {
+          "rank": 5,
+          "sha1": "4cdcdbb8f4d11a9ddc1a610d871e66764ef58cff",
+          "url": "http://rdcy.ruc.edu.cn/zw/xw/jrgd/5265e07638874d89b939e8755850b2d4.htm",
+          "title": "人大重阳网 吕冰洋等：财政权力配置对地方举债的影响研究",
+          "score": 33.741725
+        }
+      ],
+      "central_terms": [
+        "财政",
+        "权力",
+        "配置",
+        "地方",
+        "举债",
+        "影响",
+        "研究"
+      ],
+      "title_overlap": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "off_target": false,
+      "off_target_reason": null
+    },
+    {
+      "query": "人大重阳网",
+      "manifest_sha1": "5e2e9f921e4232b604a4ab3d7275a8967dfc5c39",
+      "manifest_url": "http://rdcy.ruc.edu.cn/zw/sp/spzxsp/index43.htm",
+      "semantics": "AND",
+      "expr": "\"重阳\" \"网\"",
+      "used": [
+        "重阳",
+        "网"
+      ],
+      "hits": 64822,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "d35fd3934e3a78ab9579e3a847a3cc590fabb853",
+          "url": "http://rdcy.ruc.edu.cn/zw/xw/tzgg/tzggtzgg/533e736b3d304a92a803550c494a397e.htm",
+          "title": "人大重阳网 【重要通知】人大重阳网域名调适",
+          "score": 6.034938
+        },
+        {
+          "rank": 2,
+          "sha1": "60f8d1aaa1740c9da9d16b52fb645cfdc9eacd18",
+          "url": "http://rdcy.ruc.edu.cn/zw/xw/jrgz/3f19548fd255459babf30177ec2a4585.htm",
+          "title": "人大重阳网 外文局财经小组一行访问人大重阳",
+          "score": 6.016571
+        },
+        {
+          "rank": 3,
+          "sha1": "b7a7ef049714b3f01a5ffaa8a5cd9f270c72b974",
+          "url": "http://rdcy.ruc.edu.cn/zw/zw_sy/jdlbt/9f19242e9a3a45d09bfedf29be333e2b.htm",
+          "title": "人大重阳网 外文局财经小组一行访问人大重阳",
+          "score": 6.016571
+        },
+        {
+          "rank": 4,
+          "sha1": "0d10ffb2dc4f2f64084e319631d7e1776f989c5d",
+          "url": "http://rdcy.ruc.edu.cn/zw/jszy/rdcy/grzl_rdcy/5f64d550b87b4fbf800f37b13609daf1.htm",
+          "title": "人大重阳网 人大重阳祝您端午安康",
+          "score": 6.010691
+        },
+        {
+          "rank": 5,
+          "sha1": "ec0c9c7360acdc568cb9ee63e0b575fd299ca1f5",
+          "url": "http://rdcy.ruc.edu.cn/zw/jszy/rdcy/grzl_rdcy/f620f659e03442e19b6b0adf9235eb25.htm",
+          "title": "人大重阳网 人大重阳祝您2023新年快乐！",
+          "score": 6.007005
+        }
+      ],
+      "central_terms": [
+        "重阳"
+      ],
+      "title_overlap": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "off_target": false,
+      "off_target_reason": null
+    },
+    {
+      "query": "[中国社会科学网]“土地要素市场化配置与权益实现”学术研讨会举办",
+      "manifest_sha1": "3984c548c47986fdc67e2f7f6967e0ce2ca5f7a4",
+      "manifest_url": "https://www1.ruc.edu.cn/news/media/51249.html",
+      "semantics": "AND",
+      "expr": "\"[\" \"中国\" \"社会科学\" \"网\" \"]\" \"“\" \"土地要素\" \"市场化\" \"配置\" \"与\" \"权益\" \"实现\" \"”\" \"学术\" \"研讨会\" \"举办\"",
+      "used": [
+        "[",
+        "中国",
+        "社会科学",
+        "网",
+        "]",
+        "“",
+        "土地要素",
+        "市场化",
+        "配置",
+        "与",
+        "权益",
+        "实现",
+        "”",
+        "学术",
+        "研讨会",
+        "举办"
+      ],
+      "hits": 10,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "3984c548c47986fdc67e2f7f6967e0ce2ca5f7a4",
+          "url": "https://www1.ruc.edu.cn/news/media/51249.html",
+          "title": "[中国社会科学网]“土地要素市场化配置与权益实现”学术研讨会举办",
+          "score": 47.199232
+        },
+        {
+          "rank": 2,
+          "sha1": "1e5ec77c9816ba1e15dddbc91a38007e1ba0a7c4",
+          "url": "http://spap.ruc.edu.cn/kxyj/xsjz/d54de8a825f44901b52300dfa5173d6b.htm",
+          "title": "学术讲座_中国人民大学公共管理学院",
+          "score": 42.271981
+        },
+        {
+          "rank": 3,
+          "sha1": "e6099d5288cc8046be966c450297368a1aefa4da",
+          "url": "http://spap.ruc.edu.cn/kxyj/xsjz/9db07a37e5274254886a7ff0429d101f.htm",
+          "title": "学术讲座_中国人民大学公共管理学院",
+          "score": 31.366763
+        },
+        {
+          "rank": 4,
+          "sha1": "46d70d1f95d3506fe136db546f3d28e773b2b6e1",
+          "url": "http://spap.ruc.edu.cn/kxyj/xsjz/index.htm",
+          "title": "学术讲座_中国人民大学公共管理学院",
+          "score": 31.215058
+        },
+        {
+          "rank": 5,
+          "sha1": "66837ee8bc542737d9068ee82b93bc2175cab787",
+          "url": "http://spap.ruc.edu.cn/xshd/index.htm",
+          "title": "学术活动_中国人民大学公共管理学院",
+          "score": 28.236101
+        }
+      ],
+      "central_terms": [
+        "中国",
+        "社会科学",
+        "土地要素",
+        "市场化",
+        "配置",
+        "权益",
+        "实现",
+        "学术",
+        "研讨会",
+        "举办"
+      ],
+      "title_overlap": [
+        10,
+        1,
+        1,
+        1,
+        0
+      ],
+      "off_target": false,
+      "off_target_reason": null
+    },
+    {
+      "query": "中国人民大学校友企业家协会成立 校友企业家论坛举行",
+      "manifest_sha1": "17c4a5c6874a8032a6817ba5e0e1b7d6d945cd98",
+      "manifest_url": "https://www1.ruc.edu.cn/news/index/shuju/detail/94967.html",
+      "semantics": "AND",
+      "expr": "\"校友\" \"企业家\" \"协会\" \"成立\" \"校友\" \"企业家\" \"论坛\" \"举行\"",
+      "used": [
+        "校友",
+        "企业家",
+        "协会",
+        "成立",
+        "校友",
+        "企业家",
+        "论坛",
+        "举行"
+      ],
+      "hits": 152,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "8f058332c58e55287f481ea9cdb64ae80113ae7f",
+          "url": "https://www1.ruc.edu.cn/news/focus/94569.html",
+          "title": "中国人民大学校友企业家协会成立 校友企业家论坛举行",
+          "score": 29.61459
+        },
+        {
+          "rank": 2,
+          "sha1": "17c4a5c6874a8032a6817ba5e0e1b7d6d945cd98",
+          "url": "https://www1.ruc.edu.cn/news/index/shuju/detail/94967.html",
+          "title": "中国人民大学校友企业家协会成立 校友企业家论坛举行",
+          "score": 29.61459
+        },
+        {
+          "rank": 3,
+          "sha1": "a75c4a33d843810d8c608ed94612003d757fead1",
+          "url": "https://www1.ruc.edu.cn/news/redian/detail/94577.html",
+          "title": "中国人民大学校友企业家协会成立 校友企业家论坛举行",
+          "score": 29.61459
+        },
+        {
+          "rank": 4,
+          "sha1": "776ed313f46410707f0393c7a2296fd10e124efe",
+          "url": "https://www1.ruc.edu.cn/news/tui/detail/94575.html",
+          "title": "中国人民大学校友企业家协会成立 校友企业家论坛举行",
+          "score": 29.61459
+        },
+        {
+          "rank": 5,
+          "sha1": "3b76b7f012ba6511a3a46fbf2202c18a457675cb",
+          "url": "https://www1.ruc.edu.cn/cn/about/news/detail/94571.html",
+          "title": "中国人民大学校友企业家协会成立 校友企业家论坛举行",
+          "score": 29.264792
+        }
+      ],
+      "central_terms": [
+        "校友",
+        "企业家",
+        "协会",
+        "成立",
+        "校友",
+        "企业家",
+        "论坛",
+        "举行"
+      ],
+      "title_overlap": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "off_target": false,
+      "off_target_reason": null
+    },
+    {
+      "query": "日内瓦大学孔子学院举办“中欧信息和传播技术及其管理”工作坊",
+      "manifest_sha1": "aff91e02c4571edb48819187c631d958154cf0cf",
+      "manifest_url": "https://www1.ruc.edu.cn/news/campus/wide-angle/34730.html",
+      "semantics": "OR",
+      "expr": "\"日内瓦大学\" OR \"孔子\" OR \"“\" OR \"中欧\" OR \"传播\" OR \"及其\" OR \"”\" OR \"工作坊\"",
+      "used": [
+        "日内瓦大学",
+        "孔子",
+        "“",
+        "中欧",
+        "传播",
+        "及其",
+        "”",
+        "工作坊"
+      ],
+      "hits": 122326,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "aff91e02c4571edb48819187c631d958154cf0cf",
+          "url": "https://www1.ruc.edu.cn/news/campus/wide-angle/34730.html",
+          "title": "日内瓦大学孔子学院举办“中欧信息和传播技术及其管理”工作坊",
+          "score": 45.197835
+        },
+        {
+          "rank": 2,
+          "sha1": "f9465f8a974c7e3b4d835cfad4b6a1688445475a",
+          "url": "http://io.ruc.edu.cn/xwzx/xwsd/dd901d814ae14479a506134d9819d659.htm",
+          "title": "中国人民大学国际交流合作部|港澳台办公室",
+          "score": 41.770697
+        },
+        {
+          "rank": 3,
+          "sha1": "af0341424027f1b1702288411e09aa8a01949a60",
+          "url": "http://io.ruc.edu.cn/xwzx/xwsd/index133.htm",
+          "title": "中国人民大学国际交流合作部|港澳台办公室",
+          "score": 40.107208
+        },
+        {
+          "rank": 4,
+          "sha1": "070885de40efad0b226ff1b8b565c22c1a835f4a",
+          "url": "https://www1.ruc.edu.cn/news/campus/wide-angle/p/67.html",
+          "title": "广角",
+          "score": 35.474459
+        },
+        {
+          "rank": 5,
+          "sha1": "00d8e480f3b2e3af5febd2f7f1a19f3c97f6402a",
+          "url": "http://io.ruc.edu.cn/xwzx/xwsd/index131.htm",
+          "title": "中国人民大学国际交流合作部|港澳台办公室",
+          "score": 33.331207
+        }
+      ],
+      "central_terms": [
+        "日内瓦大学",
+        "孔子",
+        "学院",
+        "举办",
+        "中欧",
+        "信息",
+        "传播",
+        "技术",
+        "及其",
+        "管理",
+        "工作坊"
+      ],
+      "title_overlap": [
+        11,
+        0,
+        0,
+        0,
+        0
+      ],
+      "off_target": false,
+      "off_target_reason": null
+    },
+    {
+      "query": "关于国有经济产权改革指导思想研究",
+      "manifest_sha1": "13a807ab558631bcd44a7a82c8a0f70355393695",
+      "manifest_url": "http://jjll.ruc.edu.cn/CN/lexeme/showArticleByLexeme.do?articleID=10940",
+      "semantics": "AND",
+      "expr": "\"关于\" \"国有经济\" \"产权\" \"改革\" \"指导思想\" \"研究\"",
+      "used": [
+        "关于",
+        "国有经济",
+        "产权",
+        "改革",
+        "指导思想",
+        "研究"
+      ],
+      "hits": 40,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "871ac3064020476c0514a1d8ce99de81225decbe",
+          "url": "http://jjll.ruc.edu.cn/CN/Y1994/V/I4/8",
+          "title": "关于国有经济产权改革指导思想研究",
+          "score": 31.405105
+        },
+        {
+          "rank": 2,
+          "sha1": "13a807ab558631bcd44a7a82c8a0f70355393695",
+          "url": "http://jjll.ruc.edu.cn/CN/lexeme/showArticleByLexeme.do?articleID=10940",
+          "title": "关于国有经济产权改革指导思想研究",
+          "score": 31.350962
+        },
+        {
+          "rank": 3,
+          "sha1": "e5f28b3e92b8c714b530e34ec238c2a8af9bf43a",
+          "url": "http://econ.ruc.edu.cn/kxyj/xssx/c490444eea0340d1a2886bac3dc2d5e9.htm",
+          "title": "中国人民大学经济学院",
+          "score": 23.608654
+        },
+        {
+          "rank": 4,
+          "sha1": "32b20738b2af8c330362053f93ae4c68adbdb7d6",
+          "url": "http://econ.ruc.edu.cn/kxyj/mtjj/c490444eea0340d1a2886bac3dc2d5e9.htm",
+          "title": "中国人民大学经济学院",
+          "score": 23.495406
+        },
+        {
+          "rank": 5,
+          "sha1": "0583942bead07da9fcb65423691902a11843bf98",
+          "url": "http://rise.ruc.edu.cn/sylm/xzgd/44be51a9c4d249388c285a38cc12f76e.htm",
+          "title": "国有经济研究院",
+          "score": 18.878533
+        }
+      ],
+      "central_terms": [
+        "关于",
+        "国有经济",
+        "产权",
+        "改革",
+        "指导思想",
+        "研究"
+      ],
+      "title_overlap": [
+        6,
+        6,
+        0,
+        0,
+        1
+      ],
+      "off_target": false,
+      "off_target_reason": null
+    },
+    {
+      "query": "人大重阳网 怎样看中印边界谈判新进展",
+      "manifest_sha1": "11debbba6a49c1feff917b099723813bd11ed704",
+      "manifest_url": "http://rdcy.ruc.edu.cn/zw/jszy/dg/dggrzl/4b9c51d3c61a4903a4b8d8143265ae6c.htm",
+      "semantics": "OR",
+      "expr": "\"重阳\" OR \"网\" OR \"怎样\" OR \"看中\" OR \"印\" OR \"边界谈判\" OR \"新进展\"",
+      "used": [
+        "重阳",
+        "网",
+        "怎样",
+        "看中",
+        "印",
+        "边界谈判",
+        "新进展"
+      ],
+      "hits": 167775,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "11debbba6a49c1feff917b099723813bd11ed704",
+          "url": "http://rdcy.ruc.edu.cn/zw/jszy/dg/dggrzl/4b9c51d3c61a4903a4b8d8143265ae6c.htm",
+          "title": "人大重阳网 怎样看中印边界谈判新进展",
+          "score": 54.883857
+        },
+        {
+          "rank": 2,
+          "sha1": "4198a2c88697d4d4d46cf3e34e59c463bb010514",
+          "url": "http://rdcy.ruc.edu.cn/zw/jszy/dg/dggrzl/index7.htm",
+          "title": "人大重阳网 个人专栏",
+          "score": 40.118481
+        },
+        {
+          "rank": 3,
+          "sha1": "590cf7f3a1cc9c47a7eaf7831dc061a3c944028e",
+          "url": "http://rdcy.ruc.edu.cn/zw/zl/index53.htm",
+          "title": "人大重阳网",
+          "score": 37.49629
+        },
+        {
+          "rank": 4,
+          "sha1": "b97c8d8b0fe8df3be82f47ca7ea93c98a766adbb",
+          "url": "http://rdcy.ruc.edu.cn/zw/jszy/dg/dggrzl/68d651bd0ada4e5faac05e0c8f3bfa90.htm",
+          "title": "人大重阳网 丁刚：中印边界自卫反击战60年，边界谈判为何那么难？",
+          "score": 31.126941
+        },
+        {
+          "rank": 5,
+          "sha1": "8c4fe792909d680a03b37d1918a2269aa1d2a403",
+          "url": "http://rdcy.ruc.edu.cn/zw/jszy/zr/zrgrzl/9ca2348561504fb494db284e7b15a5a8.htm",
+          "title": "人大重阳网 中印制定出解决边界问题的算法",
+          "score": 25.981574
+        }
+      ],
+      "central_terms": [
+        "重阳",
+        "怎样",
+        "看中",
+        "边界谈判",
+        "新进展"
+      ],
+      "title_overlap": [
+        5,
+        1,
+        1,
+        2,
+        1
+      ],
+      "off_target": false,
+      "off_target_reason": null
+    },
+    {
+      "query": "武汉疫情防控的几点思考",
+      "manifest_sha1": "ef1f43033d4ee08aa61cbfb5711da19ae77642d1",
+      "manifest_url": "http://src.ruc.edu.cn/CN/Y2020/V8/I2/8",
+      "semantics": "AND",
+      "expr": "\"武汉\" \"疫情\" \"防控\" \"的\" \"几点\" \"思考\"",
+      "used": [
+        "武汉",
+        "疫情",
+        "防控",
+        "的",
+        "几点",
+        "思考"
+      ],
+      "hits": 31,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "60f83b4735671d49fa5443bea374407baacafc42",
+          "url": "http://src.ruc.edu.cn/CN/lexeme/showArticleByLexeme.do?articleID=370",
+          "title": "武汉疫情防控的几点思考",
+          "score": 35.526787
+        },
+        {
+          "rank": 2,
+          "sha1": "ef1f43033d4ee08aa61cbfb5711da19ae77642d1",
+          "url": "http://src.ruc.edu.cn/CN/Y2020/V8/I2/8",
+          "title": "武汉疫情防控的几点思考",
+          "score": 34.235084
+        },
+        {
+          "rank": 3,
+          "sha1": "aec7e9e4c72405c9c9eaaf77eaec712383700372",
+          "url": "https://marx.ruc.edu.cn/sy/xyxw/4990efaea0cd4fd5adb390051a5022f9.htm",
+          "title": "马克思主义学院-中国人民大学马克思主义学院中共党史支部暨“双带头人”教师党支部书记工作室开展“积极学讲话、主动抗疫情”线上主题党日活动",
+          "score": 26.151021
+        },
+        {
+          "rank": 4,
+          "sha1": "00449dbc3ecf07deaa5b300bd0cc2faa895e90e5",
+          "url": "http://sociologyol.ruc.edu.cn/shxyj/tjyd/e821fcb2f15a453cba2e1b96d87186c6.htm",
+          "title": "推荐阅读_社会学视野网",
+          "score": 24.775163
+        },
+        {
+          "rank": 5,
+          "sha1": "c741149a46819e26baeaf326be646e74b3a93f67",
+          "url": "http://edp.ruc.edu.cn/jsgd/52a28aa9ce9a418f9a0bc5a6cdf5f4b1.htm",
+          "title": "教授观点",
+          "score": 21.88449
+        }
+      ],
+      "central_terms": [
+        "武汉",
+        "疫情",
+        "防控",
+        "几点",
+        "思考"
+      ],
+      "title_overlap": [
+        5,
+        5,
+        1,
+        0,
+        0
+      ],
+      "off_target": false,
+      "off_target_reason": null
+    },
+    {
+      "query": "中国宏观经济论坛（CMF）",
+      "manifest_sha1": "dd8aefdd15d8c76ed8d86f70560a09b30f8d5b7c",
+      "manifest_url": "http://ier.ruc.edu.cn/ltzj/hgjjydsjfxh/2022n/2022n4y/hyyc54/4480a903f9c04339a1d903c7db2d53e9.htm",
+      "semantics": "AND",
+      "expr": "\"中国\" \"宏观经济\" \"论坛\" \"（\" \"CMF\" \"）\"",
+      "used": [
+        "中国",
+        "宏观经济",
+        "论坛",
+        "（",
+        "CMF",
+        "）"
+      ],
+      "hits": 9271,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "8ca50eff78203f9d650c2689bb26d2588210bd4f",
+          "url": "http://ier.ruc.edu.cn/spzq/index9.htm",
+          "title": "中国宏观经济论坛（CMF）",
+          "score": 12.910111
+        },
+        {
+          "rank": 2,
+          "sha1": "042e9c294a1d60774d7818512048207e8ba35dc8",
+          "url": "http://ier.ruc.edu.cn/spzq/index5.htm",
+          "title": "中国宏观经济论坛（CMF）",
+          "score": 12.908167
+        },
+        {
+          "rank": 3,
+          "sha1": "b214b8e279789498d7d2c8d0b27546b8caf9fffa",
+          "url": "http://ier.ruc.edu.cn/xcsp/index5.htm",
+          "title": "中国宏观经济论坛（CMF）",
+          "score": 12.908167
+        },
+        {
+          "rank": 4,
+          "sha1": "f75078e4a29eb031e84ebc46df05fbb23a05a12e",
+          "url": "http://ier.ruc.edu.cn/spzq/index7.htm",
+          "title": "中国宏观经济论坛（CMF）",
+          "score": 12.90702
+        },
+        {
+          "rank": 5,
+          "sha1": "c082056958e9b86cd602b15f740de35411e0ce70",
+          "url": "http://ier.ruc.edu.cn/spzq/index6.htm",
+          "title": "中国宏观经济论坛（CMF）",
+          "score": 12.906203
+        }
+      ],
+      "central_terms": [
+        "中国",
+        "宏观经济",
+        "论坛",
+        "CMF"
+      ],
+      "title_overlap": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "off_target": false,
+      "off_target_reason": null
+    },
+    {
+      "query": "党委书记兼常务副院长郑晓华赴新加坡工作访问(2009.4.10)-中国人民大学艺术学院",
+      "manifest_sha1": "9edafb980ba23579529b6f18e4071e59c7969efe",
+      "manifest_url": "http://art.ruc.edu.cn/info/1058/2872.htm",
+      "semantics": "OR",
+      "expr": "\"党委书记\" OR \"兼\" OR \"常务副\" OR \"郑晓华\" OR \"赴\" OR \"新加坡\" OR \"访问\" OR \"(\" OR \"2009.4\" OR \".\" OR \")\" OR \"-\" OR \"艺术\"",
+      "used": [
+        "党委书记",
+        "兼",
+        "常务副",
+        "郑晓华",
+        "赴",
+        "新加坡",
+        "访问",
+        "(",
+        "2009.4",
+        ".",
+        ")",
+        "-",
+        "艺术"
+      ],
+      "hits": 182790,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "9edafb980ba23579529b6f18e4071e59c7969efe",
+          "url": "http://art.ruc.edu.cn/info/1058/2872.htm",
+          "title": "党委书记兼常务副院长郑晓华赴新加坡工作访问(2009.4.10)-中国人民大学艺术学院",
+          "score": 69.335842
+        },
+        {
+          "rank": 2,
+          "sha1": "f408429cfe0e75302517ec7d27007e48843ec62f",
+          "url": "http://art.ruc.edu.cn/gjjl/wsxw/3.htm",
+          "title": "外事新闻-中国人民大学艺术学院",
+          "score": 56.475512
+        },
+        {
+          "rank": 3,
+          "sha1": "2fc2e8619a73f9bdb4901ef5901f7012d7e88663",
+          "url": "http://art.ruc.edu.cn/info/1058/2871.htm",
+          "title": "伦敦国王大学艺术人文学院Dr.Ralph来我院访问(2009.3.2)-中国人民大学艺术学院",
+          "score": 50.576594
+        },
+        {
+          "rank": 4,
+          "sha1": "d47aff3ea84ace768b8092a3f83a6c570b2c2806",
+          "url": "http://art.ruc.edu.cn/info/1019/2394.htm",
+          "title": "艺术学院二期书法高研班赴港毕业展暨访学活动圆满结束-中国人民大学艺术学院",
+          "score": 45.77469
+        },
+        {
+          "rank": 5,
+          "sha1": "f17403c309ba0e0daf7a783f54acad6fc91dc888",
+          "url": "http://art.ruc.edu.cn/info/1019/2344.htm",
+          "title": "党委书记兼常务副院长郑晓华赴美国普林斯顿等大学访问-中国人民大学艺术学院",
+          "score": 45.657751
+        }
+      ],
+      "central_terms": [
+        "党委书记",
+        "常务副",
+        "院长",
+        "郑晓华",
+        "新加坡",
+        "工作",
+        "访问",
+        "2009.4",
+        "10",
+        "艺术",
+        "学院"
+      ],
+      "title_overlap": [
+        11,
+        2,
+        3,
+        2,
+        7
+      ],
+      "off_target": false,
+      "off_target_reason": null
+    },
+    {
+      "query": "人大重阳网 中国人民大学智库建设成果丰硕 重阳金融研究院入选“全球智库150强”",
+      "manifest_sha1": "30ad063a7382fc3d09821694a3634afb99e45310",
+      "manifest_url": "http://rdcy.ruc.edu.cn/zw/zw_sy/jdlbt/45e1453d463242ed8a50e2b5bbb42f30.htm",
+      "semantics": "AND",
+      "expr": "\"重阳\" \"网\" \"智库\" \"建设\" \"成果\" \"丰硕\" \"重阳\" \"金融\" \"研究院\" \"入选\" \"“\" \"全球\" \"智库\" \"150\" \"强\" \"”\"",
+      "used": [
+        "重阳",
+        "网",
+        "智库",
+        "建设",
+        "成果",
+        "丰硕",
+        "重阳",
+        "金融",
+        "研究院",
+        "入选",
+        "“",
+        "全球",
+        "智库",
+        "150",
+        "强",
+        "”"
+      ],
+      "hits": 10,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "73659df9cd054bd47e02c48e0508cc059da46bee",
+          "url": "http://rdcy.ruc.edu.cn/zw/xw/jrgz/a749442bb1214708b06f6c3519295917.htm",
+          "title": "人大重阳网 中国人民大学智库建设成果丰硕 重阳金融研究院入选“全球智库150强”",
+          "score": 51.217931
+        },
+        {
+          "rank": 2,
+          "sha1": "30ad063a7382fc3d09821694a3634afb99e45310",
+          "url": "http://rdcy.ruc.edu.cn/zw/zw_sy/jdlbt/45e1453d463242ed8a50e2b5bbb42f30.htm",
+          "title": "人大重阳网 中国人民大学智库建设成果丰硕 重阳金融研究院入选“全球智库150强”",
+          "score": 51.217931
+        },
+        {
+          "rank": 3,
+          "sha1": "7348ebfed006ccf710630786f128a0b56ec62c1e",
+          "url": "https://www1.ruc.edu.cn/news/communication/29304.html",
+          "title": "中国人民大学智库建设成果丰硕 重阳金融研究院入选“全球智库150强”",
+          "score": 49.104392
+        },
+        {
+          "rank": 4,
+          "sha1": "ccc3c79879e888c008cacd1df1a485a8e85af524",
+          "url": "https://www1.ruc.edu.cn/news/focus/29303.html",
+          "title": "中国人民大学智库建设成果丰硕 重阳金融研究院入选“全球智库150强”",
+          "score": 49.104392
+        },
+        {
+          "rank": 5,
+          "sha1": "dcd6bf12862b355dacf224d3a8b28d520784c883",
+          "url": "http://rdcy.ruc.edu.cn/zw/zw_sy/jdlbt/index145.htm",
+          "title": "人大重阳网",
+          "score": 43.447814
+        }
+      ],
+      "central_terms": [
+        "重阳",
+        "智库",
+        "建设",
+        "成果",
+        "丰硕",
+        "重阳",
+        "金融",
+        "研究院",
+        "入选",
+        "全球",
+        "智库",
+        "150"
+      ],
+      "title_overlap": [
+        10,
+        10,
+        10,
+        10,
+        1
+      ],
+      "off_target": false,
+      "off_target_reason": null
+    },
+    {
+      "query": "中国人民大学教师参加学习贯彻习近平总书记在纪念五四运动100周年大会上的重要讲话精神座谈会并发言",
+      "manifest_sha1": "c7072b6c6211d89750435f400e961f1f57e1d3f4",
+      "manifest_url": "https://www1.ruc.edu.cn/news/focus/45038.html",
+      "semantics": "OR",
+      "expr": "\"贯彻\" OR \"总书记\" OR \"纪念\" OR \"五四运动\" OR \"100\" OR \"周年\" OR \"重要讲话\" OR \"精神\" OR \"座谈会\" OR \"发言\"",
+      "used": [
+        "贯彻",
+        "总书记",
+        "纪念",
+        "五四运动",
+        "100",
+        "周年",
+        "重要讲话",
+        "精神",
+        "座谈会",
+        "发言"
+      ],
+      "hits": 180122,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "c7072b6c6211d89750435f400e961f1f57e1d3f4",
+          "url": "https://www1.ruc.edu.cn/news/focus/45038.html",
+          "title": "中国人民大学教师参加学习贯彻习近平总书记在纪念五四运动100周年大会上的重要讲话精神座谈会并发言",
+          "score": 58.536586
+        },
+        {
+          "rank": 2,
+          "sha1": "71980dd007aad5f4fd4d0caa44c26b34a997b6d8",
+          "url": "https://www1.ruc.edu.cn/news/media/45042.html",
+          "title": "[中国青年报]中央宣传部、教育部、共青团中央，全国青联、全国学联、全国少工委召开座谈会学习贯彻习近平总书记在纪念五四运动100周年大会上的重要讲话精神",
+          "score": 53.778371
+        },
+        {
+          "rank": 3,
+          "sha1": "b41ef6c1860f0b9402d30c71a6f27959ceb85fe5",
+          "url": "https://www1.ruc.edu.cn/news/focus/45037.html",
+          "title": "中国人民大学师生热议习近平总书记在纪念五四运动100周年大会上的重要讲话",
+          "score": 52.338274
+        },
+        {
+          "rank": 4,
+          "sha1": "9afd35e038f15d497055b058a51d76a0535cc76f",
+          "url": "https://www1.ruc.edu.cn/news/campus/department/45083.html",
+          "title": "苏州校区召开党委理论学习中心组（扩大）会议 学习习近平总书记在纪念五四运动100周年大会上的重要讲话精神",
+          "score": 50.515933
+        },
+        {
+          "rank": 5,
+          "sha1": "f3f8dcdd47d4167e63cf92776e6e744f820066d3",
+          "url": "https://www1.ruc.edu.cn/news/focus/p/451.html",
+          "title": "要闻",
+          "score": 50.092156
+        }
+      ],
+      "central_terms": [
+        "教师",
+        "参加",
+        "学习",
+        "贯彻",
+        "习近平",
+        "总书记",
+        "纪念",
+        "五四运动",
+        "100",
+        "周年",
+        "大会",
+        "重要讲话"
+      ],
+      "title_overlap": [
+        15,
+        12,
+        8,
+        10,
+        0
+      ],
+      "off_target": false,
+      "off_target_reason": null
+    },
+    {
+      "query": "教学与研究",
+      "manifest_sha1": "63c9fd70198322e6b0fa463202647b5e18b0d44d",
+      "manifest_url": "http://jxyyj.ruc.edu.cn/CN/volumn/volumn_2024.shtml",
+      "semantics": "AND",
+      "expr": "\"教学\" \"与\" \"研究\"",
+      "used": [
+        "教学",
+        "与",
+        "研究"
+      ],
+      "hits": 76061,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "f032ac6f6789ef76fa5684976bb9da1ce328bb88",
+          "url": "http://law.ruc.edu.cn/lab/ShowClass.asp?unit=%BD%CC%D1%A7%CD%C5%B6%D3",
+          "title": "中国人民大学法学实践实验教学中心",
+          "score": 3.337952
+        },
+        {
+          "rank": 2,
+          "sha1": "0c07b2ddb4f5ed4a42840e12c259d27aab1cacd9",
+          "url": "http://ctd.ruc.edu.cn/web/teachertrainingdetail.php?id=46&type=1",
+          "title": "教师教学发展中心举办2015新教师教学培训第4讲 毛基业教授分享“案例教学的组织实施”-新教师培训（教学准入制度）- 教学发展 - 教师教学发展中心",
+          "score": 3.337188
+        },
+        {
+          "rank": 3,
+          "sha1": "3776d6c1b709523ac8180aef18c30662f35d0f04",
+          "url": "http://ctd.ruc.edu.cn/web/teachertrainingdetail.php?id=54&type=1",
+          "title": "教师教学发展中心应邀参加山东省第三届教学促进与教师发展年会-新教师培训（教学准入制度）- 教学发展 - 教师教学发展中心",
+          "score": 3.335799
+        },
+        {
+          "rank": 4,
+          "sha1": "2f707f668f09d5add06599eac1a1ccbb7433aa7a",
+          "url": "http://ctd.ruc.edu.cn/web/teachertrainingdetail.php?id=51&type=1",
+          "title": "中国人民大学教师教学发展中心成功 举办2015教学研习营-新教师培训（教学准入制度）- 教学发展 - 教师教学发展中心",
+          "score": 3.334788
+        },
+        {
+          "rank": 5,
+          "sha1": "9e4c194503ce9f545a05ce4233ac933a42e5fdf7",
+          "url": "http://ctd.ruc.edu.cn/web/teachertrainingdetail.php?id=94&type=1",
+          "title": "中国人民大学2023年新教师教学能力提升培训系列课程之数字素养与智慧教学（一）:智慧教学体系介绍与实践训练顺利举办-新教师培训（教学准入制度）- 教学发展 - 教师教学发展中心",
+          "score": 3.334228
+        }
+      ],
+      "central_terms": [
+        "教学",
+        "研究"
+      ],
+      "title_overlap": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "off_target": false,
+      "off_target_reason": null
+    },
+    {
+      "query": "郭伯威：一文看懂为啥要“电价改革”，居民电价会涨吗？",
+      "manifest_sha1": "b0c2b580def1b48082290c76138fc8066bfa00fa",
+      "manifest_url": "http://ae.ruc.edu.cn/xwzx/mtsd/628505ddcd104561aa03187782b7b93d.htm",
+      "semantics": "OR",
+      "expr": "\"郭伯威\" OR \"：\" OR \"一文\" OR \"看\" OR \"懂\" OR \"为啥\" OR \"“\" OR \"电价\" OR \"改革\" OR \"”\" OR \"，\" OR \"居民\" OR \"电价\" OR \"会涨\" OR \"吗\" OR \"？\"",
+      "used": [
+        "郭伯威",
+        "：",
+        "一文",
+        "看",
+        "懂",
+        "为啥",
+        "“",
+        "电价",
+        "改革",
+        "”",
+        "，",
+        "居民",
+        "电价",
+        "会涨",
+        "吗",
+        "？"
+      ],
+      "hits": 155876,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "4c3641d8ec9bcc055b29a17f89d48ea009091329",
+          "url": "http://ae.ruc.edu.cn/xwzx/mtsd/index14.htm",
+          "title": "中国人民大学应用经济学院",
+          "score": 88.84794
+        },
+        {
+          "rank": 2,
+          "sha1": "b0c2b580def1b48082290c76138fc8066bfa00fa",
+          "url": "http://ae.ruc.edu.cn/xwzx/mtsd/628505ddcd104561aa03187782b7b93d.htm",
+          "title": "中国人民大学应用经济学院",
+          "score": 76.787061
+        },
+        {
+          "rank": 3,
+          "sha1": "9d7fcbd69b4f3332f18d252b2984177785fbb59c",
+          "url": "http://cjjjd.ruc.edu.cn/zkcg/ztyjbg/d9ed46541cc84932bb609cd8c96fa609.htm",
+          "title": "专题研究报告_长江经济带研究院",
+          "score": 41.742594
+        },
+        {
+          "rank": 4,
+          "sha1": "546f6b4ca57a066dbbc3caae94ce10a72c3b8ed0",
+          "url": "http://ae.ruc.edu.cn/xwzx/xydt/80edeefb1b5a496dbbf0f433aa25dfd0.htm",
+          "title": "中国人民大学应用经济学院",
+          "score": 40.921077
+        },
+        {
+          "rank": 5,
+          "sha1": "4861a37eed8ae6d09de9f841cf3d056b1dd5fc4c",
+          "url": "http://rdcy.ruc.edu.cn/zw/xw/jrgd/a684934249874ee9b46db160a785d49b.htm",
+          "title": "人大重阳网 郑新业：电改再评估 电力部门任务存不可能三角",
+          "score": 39.458892
+        }
+      ],
+      "central_terms": [
+        "郭伯威",
+        "一文",
+        "为啥",
+        "电价",
+        "改革",
+        "居民",
+        "电价",
+        "会涨"
+      ],
+      "title_overlap": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "off_target": true,
+      "off_target_reason": "no_shared_central_term"
+    },
+    {
+      "query": "学术讲座_中国人民大学公共管理学院",
+      "manifest_sha1": "d35c07133ac62a09d36e772ba2c000efb8e3ab4c",
+      "manifest_url": "http://spap.ruc.edu.cn/kxyj/xsjz/221a5f6200d844cb95bbb1506e6aad1c.htm",
+      "semantics": "AND",
+      "expr": "\"学术\" \"讲座\" \"_\" \"公共\" \"管理\" \"学院\"",
+      "used": [
+        "学术",
+        "讲座",
+        "_",
+        "公共",
+        "管理",
+        "学院"
+      ],
+      "hits": 6314,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "6578b95a080ccd8b577f43369da85fbf032acd7e",
+          "url": "http://spap.ruc.edu.cn/kxyj/xsjz/519a3383c90646c594f29ddccdd8e1bd.htm",
+          "title": "学术讲座_中国人民大学公共管理学院",
+          "score": 9.816266
+        },
+        {
+          "rank": 2,
+          "sha1": "57336e82d089d637874cf54e2217d28fa902647e",
+          "url": "http://spap.ruc.edu.cn/kxyj/xsjz/b01f88aa6c504b2591dc7e8292ed7d8b.htm",
+          "title": "学术讲座_中国人民大学公共管理学院",
+          "score": 9.799797
+        },
+        {
+          "rank": 3,
+          "sha1": "ba64c931292e7f3e8864e4ee3f53ba93aa5ba01d",
+          "url": "http://spap.ruc.edu.cn/kxyj/xsjz/82d5f86a0c904bbf8dba6549c5996386.htm",
+          "title": "学术讲座_中国人民大学公共管理学院",
+          "score": 9.793777
+        },
+        {
+          "rank": 4,
+          "sha1": "98cc00a1d198e573ae898427985bfcda18b84bb3",
+          "url": "http://spap.ruc.edu.cn/kxyj/xsjz/0cc7efbf84984f5ca8801923312f2d8d.htm",
+          "title": "学术讲座_中国人民大学公共管理学院",
+          "score": 9.779519
+        },
+        {
+          "rank": 5,
+          "sha1": "b1510cdc7f44b8d9ef0f71ecd129bbc4bebe73b7",
+          "url": "http://spap.ruc.edu.cn/kxyj/xsjz/7b70489546a94a10bfe4241d8154c1e8.htm",
+          "title": "学术讲座_中国人民大学公共管理学院",
+          "score": 9.760169
+        }
+      ],
+      "central_terms": [
+        "学术",
+        "讲座",
+        "公共",
+        "管理",
+        "学院"
+      ],
+      "title_overlap": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "off_target": false,
+      "off_target_reason": null
+    },
+    {
+      "query": "人大重阳网 张敬伟：黔驴技穷，美对华掀起汇率战损耗美国软硬实力",
+      "manifest_sha1": "9e2935b84afd33eb42406c511cde226f39acf451",
+      "manifest_url": "http://rdcy.ruc.edu.cn/zw/zw_sy/jptj/73c6b4f482d14ae3820926a36470014a.htm",
+      "semantics": "OR",
+      "expr": "\"重阳\" OR \"网\" OR \"张敬伟\" OR \"：\" OR \"黔驴技穷\" OR \"，\" OR \"美\" OR \"对华\" OR \"掀起\" OR \"汇率\" OR \"战\" OR \"损耗\" OR \"美国\" OR \"软硬\" OR \"实力\"",
+      "used": [
+        "重阳",
+        "网",
+        "张敬伟",
+        "：",
+        "黔驴技穷",
+        "，",
+        "美",
+        "对华",
+        "掀起",
+        "汇率",
+        "战",
+        "损耗",
+        "美国",
+        "软硬",
+        "实力"
+      ],
+      "hits": 197896,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "4157572efcc3257fa187d84f8afee8aacf82bc1e",
+          "url": "http://rdcy.ruc.edu.cn/zw/xw/jrgd/1da6fd6aa91b493fa531362a7361f9a1.htm",
+          "title": "人大重阳网 张敬伟：黔驴技穷，美对华掀起汇率战损耗美国软硬实力",
+          "score": 100.4575
+        },
+        {
+          "rank": 2,
+          "sha1": "bd85fbfc3f2efbe4637da20f90a225c48ab605b2",
+          "url": "http://rdcy.ruc.edu.cn/zw/xw/jrgz/067832f8ea2b424abf579c0b2a5c6d3c.htm",
+          "title": "人大重阳网 张敬伟：黔驴技穷，美对华掀起汇率战损耗美国软硬实力",
+          "score": 100.4575
+        },
+        {
+          "rank": 3,
+          "sha1": "9e2935b84afd33eb42406c511cde226f39acf451",
+          "url": "http://rdcy.ruc.edu.cn/zw/zw_sy/jptj/73c6b4f482d14ae3820926a36470014a.htm",
+          "title": "人大重阳网 张敬伟：黔驴技穷，美对华掀起汇率战损耗美国软硬实力",
+          "score": 100.4575
+        },
+        {
+          "rank": 4,
+          "sha1": "fef3969e9c084df5b7e5409cfccc0139395f4a5d",
+          "url": "http://rdcy.ruc.edu.cn/zw/zw_sy/jptj/index92.htm",
+          "title": "人大重阳网",
+          "score": 74.213909
+        },
+        {
+          "rank": 5,
+          "sha1": "b2d9d7df616a71b94198d062ffe5312a9faec31b",
+          "url": "http://rdcy.ruc.edu.cn/zw/xw/jrgz/index146.htm",
+          "title": "人大重阳网",
+          "score": 57.839562
+        }
+      ],
+      "central_terms": [
+        "重阳",
+        "张敬伟",
+        "黔驴技穷",
+        "对华",
+        "掀起",
+        "汇率",
+        "损耗",
+        "美国",
+        "软硬",
+        "实力"
+      ],
+      "title_overlap": [
+        10,
+        10,
+        10,
+        1,
+        1
+      ],
+      "off_target": false,
+      "off_target_reason": null
+    },
+    {
+      "query": "人大重阳网",
+      "manifest_sha1": "83364f03d1e61579f8155ad41ad9e162f927a03d",
+      "manifest_url": "http://rdcy.ruc.edu.cn/zw/yjcg/yjcgyjbg/yjbgyjbg/index2.htm",
+      "semantics": "AND",
+      "expr": "\"重阳\" \"网\"",
+      "used": [
+        "重阳",
+        "网"
+      ],
+      "hits": 64822,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "d35fd3934e3a78ab9579e3a847a3cc590fabb853",
+          "url": "http://rdcy.ruc.edu.cn/zw/xw/tzgg/tzggtzgg/533e736b3d304a92a803550c494a397e.htm",
+          "title": "人大重阳网 【重要通知】人大重阳网域名调适",
+          "score": 6.034938
+        },
+        {
+          "rank": 2,
+          "sha1": "60f8d1aaa1740c9da9d16b52fb645cfdc9eacd18",
+          "url": "http://rdcy.ruc.edu.cn/zw/xw/jrgz/3f19548fd255459babf30177ec2a4585.htm",
+          "title": "人大重阳网 外文局财经小组一行访问人大重阳",
+          "score": 6.016571
+        },
+        {
+          "rank": 3,
+          "sha1": "b7a7ef049714b3f01a5ffaa8a5cd9f270c72b974",
+          "url": "http://rdcy.ruc.edu.cn/zw/zw_sy/jdlbt/9f19242e9a3a45d09bfedf29be333e2b.htm",
+          "title": "人大重阳网 外文局财经小组一行访问人大重阳",
+          "score": 6.016571
+        },
+        {
+          "rank": 4,
+          "sha1": "0d10ffb2dc4f2f64084e319631d7e1776f989c5d",
+          "url": "http://rdcy.ruc.edu.cn/zw/jszy/rdcy/grzl_rdcy/5f64d550b87b4fbf800f37b13609daf1.htm",
+          "title": "人大重阳网 人大重阳祝您端午安康",
+          "score": 6.010691
+        },
+        {
+          "rank": 5,
+          "sha1": "ec0c9c7360acdc568cb9ee63e0b575fd299ca1f5",
+          "url": "http://rdcy.ruc.edu.cn/zw/jszy/rdcy/grzl_rdcy/f620f659e03442e19b6b0adf9235eb25.htm",
+          "title": "人大重阳网 人大重阳祝您2023新年快乐！",
+          "score": 6.007005
+        }
+      ],
+      "central_terms": [
+        "重阳"
+      ],
+      "title_overlap": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "off_target": false,
+      "off_target_reason": null
+    },
+    {
+      "query": "【白鲨在线】聂辉华：重塑公务员队伍的激励体系 ---兼论央地关系的改善",
+      "manifest_sha1": "7d12cfab00fd2518a642053c83f1f50f726c10b9",
+      "manifest_url": "http://econ.ruc.edu.cn/kxyj/xssx/7c510684eeab44f5888323f5f69c2b1b.htm",
+      "semantics": "OR",
+      "expr": "\"【\" OR \"白鲨\" OR \"】\" OR \"聂辉华\" OR \"：\" OR \"重塑\" OR \"公务员\" OR \"队伍\" OR \"激励\" OR \"体系\" OR \"---\" OR \"兼论央地\" OR \"改善\"",
+      "used": [
+        "【",
+        "白鲨",
+        "】",
+        "聂辉华",
+        "：",
+        "重塑",
+        "公务员",
+        "队伍",
+        "激励",
+        "体系",
+        "---",
+        "兼论央地",
+        "改善"
+      ],
+      "hits": 150552,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "5eb051c99eb925a81b871c4af0c0fc0d29c1e853",
+          "url": "http://econ.ruc.edu.cn/kxyj/xssx/index92.htm",
+          "title": "中国人民大学经济学院",
+          "score": 57.296886
+        },
+        {
+          "rank": 2,
+          "sha1": "72e3d363b396fced6635d3a969aaf432b0e0e459",
+          "url": "http://cjjjd.ruc.edu.cn/zkcg/zcjb/da50ec5318854aa98b47b4221acc56e5.htm",
+          "title": "政策简报_长江经济带研究院",
+          "score": 56.450019
+        },
+        {
+          "rank": 3,
+          "sha1": "7d12cfab00fd2518a642053c83f1f50f726c10b9",
+          "url": "http://econ.ruc.edu.cn/kxyj/xssx/7c510684eeab44f5888323f5f69c2b1b.htm",
+          "title": "中国人民大学经济学院",
+          "score": 46.038063
+        },
+        {
+          "rank": 4,
+          "sha1": "eed516a7fdddfd5e2f398422cafa9aa626dbe340",
+          "url": "http://nads.ruc.edu.cn/zkdt/xzgd/de128c6d88424b65a46b07313a40d23d.htm",
+          "title": "[界面]聂辉华：重塑公务员队伍激励体系迫在眉睫-中国人民大学国家发展与战略研究院",
+          "score": 39.805218
+        },
+        {
+          "rank": 5,
+          "sha1": "e69d732b9ae88120dc1e189eb818618f99c0347d",
+          "url": "http://econ.ruc.edu.cn/kxyj/xssx/be39686366b84f2c8060e47fe61ee6f2.htm",
+          "title": "中国人民大学经济学院",
+          "score": 30.896543
+        }
+      ],
+      "central_terms": [
+        "白鲨",
+        "在线",
+        "聂辉华",
+        "重塑",
+        "公务员",
+        "队伍",
+        "激励",
+        "体系",
+        "兼论央地",
+        "关系",
+        "改善"
+      ],
+      "title_overlap": [
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      "off_target": false,
+      "off_target_reason": null
+    },
+    {
+      "query": "041 基于中国自主知识体系建构的工商管理学科课程思政廿年探索",
+      "manifest_sha1": "ecc4163578d002d5441f9f0d5e1155d5885033db",
+      "manifest_url": "http://jxcgj.ruc.edu.cn/jxcg/041/916df6fd2a2c4eac9f3c0af01ad830ee.htm",
+      "semantics": "OR",
+      "expr": "\"041\" OR \"基于\" OR \"自主\" OR \"知识\" OR \"建构\" OR \"工商管理学\" OR \"科\" OR \"思政\" OR \"廿年\" OR \"探索\"",
+      "used": [
+        "041",
+        "基于",
+        "自主",
+        "知识",
+        "建构",
+        "工商管理学",
+        "科",
+        "思政",
+        "廿年",
+        "探索"
+      ],
+      "hits": 178210,
+      "top5": [
+        {
+          "rank": 1,
+          "sha1": "ecc4163578d002d5441f9f0d5e1155d5885033db",
+          "url": "http://jxcgj.ruc.edu.cn/jxcg/041/916df6fd2a2c4eac9f3c0af01ad830ee.htm",
+          "title": "教务处-国家级教学成果奖展示网站",
+          "score": 57.50667
+        },
+        {
+          "rank": 2,
+          "sha1": "ff25eb5caef8170432bfd668defefb2c52f08cad",
+          "url": "http://jxcgj.ruc.edu.cn/",
+          "title": "教务处-国家级教学成果奖展示网站",
+          "score": 56.815763
+        },
+        {
+          "rank": 3,
+          "sha1": "803ba24368caa803621b99507c8672b008a5f492",
+          "url": "https://rmbs.ruc.edu.cn/xwzx/xydt/index55.htm",
+          "title": "学院动态 - 人大商学院 | RMBS",
+          "score": 42.955021
+        },
+        {
+          "rank": 4,
+          "sha1": "a7c1a8d0516152c0e8e17d2a646a5e560031cf5e",
+          "url": "https://www1.ruc.edu.cn/news/focus/72347.html",
+          "title": "建构中国自主知识体系工商管理学科联盟成立 第一届联盟论坛圆满落幕",
+          "score": 40.651871
+        },
+        {
+          "rank": 5,
+          "sha1": "6ba27a88f3c7d1c765b9dfe88afa25af720bd9ec",
+          "url": "https://rmbs.ruc.edu.cn/xwzx/xydt/54fdefc30d574a2b9e2dfb2fea51e626.htm",
+          "title": "系列报道(一) | 第二届建构中国自主知识体系工商管理学科联盟论坛：“发展新质生产力，推动企业高质量发展”主题报告 - 学院动态  - 人大商学院 | RMBS",
+          "score": 40.542733
+        }
+      ],
+      "central_terms": [
+        "041",
+        "基于",
+        "中国",
+        "自主",
+        "知识",
+        "体系",
+        "建构",
+        "工商管理学",
+        "课程",
+        "思政",
+        "廿年",
+        "探索"
+      ],
+      "title_overlap": [
+        0,
+        0,
+        0,
+        6,
+        6
+      ],
+      "off_target": false,
+      "off_target_reason": null
+    }
+  ],
+  "off_target_count": 2
+}

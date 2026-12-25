@@ -1,0 +1,365 @@
+{
+  "generated_at": "2026-11-28T21:16:40+0800",
+  "base_url": "http://127.0.0.1:8765",
+  "queries": [
+    {
+      "qid": "H57-01",
+      "query": "中国人民大学 推免生 接收 报名通知",
+      "search": {
+        "http_status": 200,
+        "semantics": "AND",
+        "took_ms": 77.796,
+        "client_ms": 80.397,
+        "error": null,
+        "top5": [
+          {
+            "rank": 1,
+            "title": "中国人民大学和平与发展学院2027年推免生接收工作报名通知_中国人民大学和平与发展学院",
+            "url": "http://pd.ruc.edu.cn/zspy/zsxm/8753e0cda27143efa836a3f834ea5861.htm",
+            "sha1": "92c3506aaec09582a669d8ed90cf96d2d4ca29d9",
+            "pub_date": "2026-06-23",
+            "date_source": "P1:pubdate",
+            "date_confidence": "high",
+            "validity": "valid",
+            "snippet": "中国人民大学和平与发展学院2027年推免生接收工作报名通知\n| 日期：2026-06-23 | 访问量：\n中国人民大学和平与发展学院\n2027年推免生接收工作报名通知\n一、 学院介绍\n中国人民大学和平与发展学院深入学习贯彻习近平总书记关于教育的重要论述和全国教育大会精神，持续学习贯彻习近平强军思想和习近平总书记在学校考察调研时重要讲话精神，始终践行“为党育人、为国育才”的初心使命，赓续陕北公学重视"
+          },
+          {
+            "rank": 2,
+            "title": "中国人民大学教育学院2027年推免生接收工作报名通知-中国人民大学教育学院",
+            "url": "http://soe.ruc.edu.cn/info/1130/3890.htm",
+            "sha1": "11c45b71ae4a97803b72d481fb55528993737968",
+            "pub_date": "2026-06-30",
+            "date_source": "P6:attr=time",
+            "date_confidence": "high",
+            "validity": "valid",
+            "snippet": "中国人民大学教育学院2027年推免生接收工作报名通知 日期：2026.06.30 一、学院介绍 中国人民大学的教育学科发端于延安时期的陕北公学，为新中国教育事业的发展做出了不可磨灭的贡献。2011年，学校在原教育研究所与高等教育研究室基础上组建教育学院。十余年来，学院深耕教育政策研究与治理人才培养，为国家党政机关、高等院校、科研院所及各类教育管理机构输送了大批高素质专业人才，赢得了广泛的社会赞誉。"
+          },
+          {
+            "rank": 3,
+            "title": "中国人民大学外国语学院2026年推免生接收工作报名通知_中国人民大学外国语学院",
+            "url": "http://fl.ruc.edu.cn/sy/xwtz/tzgg_s/4249b8639fb74814ac3a6b005c6b2e9c.htm",
+            "sha1": "64a7cecd83e0e47cc8726699ec01c17da4103f5b",
+            "pub_date": "2025-06-17",
+            "date_source": "P1:pubdate",
+            "date_confidence": "high",
+            "validity": "valid",
+            "snippet": "中国人民大学外国语学院2026年推免生接收工作报名通知\n日期： 2025-06-17\n一、学院介绍\n1.深厚的历史底蕴： 外国语学院成立于2001年，源于1937年的陕北公学，传承了华北联合大学和华北大学的红色血脉。学院与中国人民大学共同成长，和新中国外语教育同向而行。学院外国语言文学学科在最近三次教育部学科评估中逐次进步一个等级，目前位于全国第一梯队。2023年入选中国人民大学“强优学科”。\n2"
+          },
+          {
+            "rank": 4,
+            "title": "中国人民大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法-人大研招网",
+            "url": "http://pgs.ruc.edu.cn/info/1062/3625.htm",
+            "sha1": "175448693faa90f991cb0e646b0971ba1d79d9dc",
+            "pub_date": "2026-09-15",
+            "date_source": "P6:attr=date",
+            "date_confidence": "high",
+            "validity": "valid",
+            "snippet": "中国人民大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法 时间：2026-09-15 18:45:18 来源： 点击： 按照教育部研究生招生工作的有关规定，为做好中国人民大学 202 7 年接收优秀应届本科毕业生免试攻读硕士、博士学位研究生（以下简称推免生）工作，特制定本办法。 一、基本概念与要求 （一）有关定义 1. 推荐免试是指依据国家有关政策，对部分高等学校按规定推荐的本校优秀应届"
+          },
+          {
+            "rank": 5,
+            "title": "中国人民大学2026年接收优秀应届本科毕业生免试攻读研究生工作办法-人大研招网",
+            "url": "http://pgs.ruc.edu.cn/info/1062/3473.htm",
+            "sha1": "2036d4cfe68fd19f850917b48e9da59bed608694",
+            "pub_date": "2025-09-11",
+            "date_source": "P6:attr=date",
+            "date_confidence": "high",
+            "validity": "valid",
+            "snippet": "中国人民大学2026年接收优秀应届本科毕业生免试攻读研究生工作办法 时间：2025-09-11 14:24:29 来源： 点击： 按照教育部研究生招生工作的有关规定，为做好中国人民大学 2026 年接收优秀应届本科毕业生免试攻读硕士、博士学位研究生（以下简称推免生）工作，特制定本办法。 一、基本概念与要求 （一）有关定义 1. 推荐免试是指依据国家有关政策，对部分高等学校按规定推荐的本校优秀应届本"
+          }
+        ]
+      },
+      "ask": {
+        "http_status": 200,
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "first_pub_date": "2025-06-30",
+        "took_ms": 21445.358,
+        "client_ms": 21446.666,
+        "error": null,
+        "claims": 0,
+        "generation_ms": 9550.423,
+        "judge_ms": 11716.968
+      }
+    },
+    {
+      "qid": "H57-02",
+      "query": "高瓴人工智能学院 教师 研究方向",
+      "search": {
+        "http_status": 200,
+        "semantics": "AND",
+        "took_ms": 144.205,
+        "client_ms": 145.434,
+        "error": null,
+        "top5": [
+          {
+            "rank": 1,
+            "title": "“智能信息检索与挖掘”年度研究进展研讨会在我院召开_中国人民大学高瓴人工智能学院",
+            "url": "https://ai.ruc.edu.cn/xwgg/xyxw/20200814001.html",
+            "sha1": "689c4a12d9f3479bfde07519a2997e0d0cba2bf7",
+            "pub_date": "2020-08-14",
+            "date_source": "P1:pubdate",
+            "date_confidence": "high",
+            "validity": "valid",
+            "snippet": "“智能信息检索与挖掘”年度研究进展研讨会在我院召开\n发布时间：2020-08-14\n8月11日，北京智源人工智能研究院 “智能信息检索与挖掘”年度研究进展研讨会暨个人智能信息助手建设工作推进会在中国人民大学高瓴人工智能学院召开 。“智能信息检索与挖掘”研究方向首席科学家、高瓴人工智能学院执行院长文继荣教授出席，来自清华大学、北京大学、中科院等高校和科研院所的13位专家学者参加会议。会议由研究方向项"
+          },
+          {
+            "rank": 2,
+            "title": "高瓴人工智能学院专职研究员招聘启事_中国人民大学高瓴人工智能学院",
+            "url": "https://ai.ruc.edu.cn/xwgg/xygg/20191030001.html",
+            "sha1": "69a7027049f5b554c011aafc44afdab7e8abcf96",
+            "pub_date": "2019-10-30",
+            "date_source": "P1:pubdate",
+            "date_confidence": "high",
+            "validity": "valid",
+            "snippet": "高瓴人工智能学院专职研究员招聘启事\n发布时间：2019-10-30\n高瓴人工智能学院是中国人民大学下属学院，承担学校人工智能学科的规划与建设，开展本学科和相关交叉学科领域的本、硕、博人才培养和科学研究工作。学院由高瓴资本创始人兼首席执行官、中国人民大学校友张磊先生捐资支持建设。\n为进一步提升科研水平，高瓴人工智能学院文继荣院长团队“计算机智能读写项目”和“AI与交叉学科应用项目”拟面向海内外招聘专"
+          },
+          {
+            "rank": 3,
+            "title": "博士后队伍_中国人民大学高瓴人工智能学院",
+            "url": "https://ai.ruc.edu.cn/szdw/bshdw/index.htm",
+            "sha1": "a4c63ac00fc59d800b71d02ae012c796f42b9aa2",
+            "pub_date": null,
+            "date_source": null,
+            "date_confidence": null,
+            "validity": "none",
+            "snippet": "中国人民大学交叉科学研究院/高瓴人工智能学院博士后，合作导师为文继荣教授。2014年本科毕业于清华大学汽车工程系，2017年获中国人民大学法学硕士学位，2020年获哈佛大学法学硕士学位，2022年获中...\n郑艳萍 博士后\n郑艳萍于2024年6月获得中国人民大学高瓴人工智能学院人工智能专业博士学位，于2023年3月至9月在澳大利亚联邦科学与工业研究组织（CSIRO, DATA61）担任访问科学家，"
+          },
+          {
+            "rank": 4,
+            "title": "专任教师_中国人民大学高瓴人工智能学院",
+            "url": "https://ai.ruc.edu.cn/szdw/zrjs/index.htm",
+            "sha1": "2c23051cd3e93538adabe364010d6c4ec83ce77a",
+            "pub_date": null,
+            "date_source": null,
+            "date_confidence": null,
+            "validity": "none",
+            "snippet": "专任教师 （按照来校时间排序）\n文继荣 长聘教授\n文继荣，中国人民大学高瓴人工智能学院执行院长，国家高层次人才特聘专家。“大模型与智慧治理”北京市重点实验室主任，担任新一代智能搜索与推荐教育部工程研究中心主任。2018年入选首批“北京市卓越青年科学家...\n卢志武 长聘教授\n卢志武博士，中国人民大学高瓴人工智能学院长聘教授，博士生导师。2005年毕业于北京大学数学科学学院信息科学系，获理学硕士学位"
+          },
+          {
+            "rank": 5,
+            "title": "高瓴人工智能学院“AI学术市集”顺利举办_中国人民大学高瓴人工智能学院",
+            "url": "https://ai.ruc.edu.cn/xwgg/xyxw/20230427101.html",
+            "sha1": "da4b7dd7cb8df59b33393e53833601ae8f01a899",
+            "pub_date": "2023-04-27",
+            "date_source": "P1:pubdate",
+            "date_confidence": "high",
+            "validity": "valid",
+            "snippet": "高瓴人工智能学院“AI学术市集”顺利举办\n发布时间：2023-04-27\n4月22日，“AI学术市集”在高瓴人工智能楼18层顺利举办。本次活动旨在帮助同学们深入了解中国人民大学高瓴人工智能学院的发展情况和学科研究内容，共同展望未来的广阔发展前景。本次活动得到了学院全体师生的倾力支持，近百位人大学子积极参与。\nPOSTER展\n“AI学术市集”Poster展板陈列在高瓴人工智能楼走廊，展示了学院各位老"
+          }
+        ]
+      },
+      "ask": {
+        "http_status": 200,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "first_pub_date": "2026-04-23",
+        "took_ms": 2655.914,
+        "client_ms": 2656.907,
+        "error": null,
+        "claims": 0,
+        "generation_ms": 2420.054,
+        "judge_ms": 0.0
+      }
+    },
+    {
+      "qid": "H57-03",
+      "query": "中国人民大学 校际交换生 申请 通知",
+      "search": {
+        "http_status": 200,
+        "semantics": "AND",
+        "took_ms": 53.335,
+        "client_ms": 54.33,
+        "error": null,
+        "top5": [
+          {
+            "rank": 1,
+            "title": "关于选拔2017年秋季派出第二、三批校际交换生（研究生）的通知_中国人民大学财政金融学院",
+            "url": "http://sf.ruc.edu.cn/sylm/gg_sy/gg/93ced5697428437f9aec35880e0f737b.htm",
+            "sha1": "32e29f1244b75f899fafe0f6d5f76ab0bf5bd614",
+            "pub_date": "2017-02-28",
+            "date_source": "P1:pubdate",
+            "date_confidence": "high",
+            "validity": "valid",
+            "snippet": "关于选拔2017年秋季派出第二、三批校际交换生（研究生）的通知\n各学院：\n依据学校工作安排及外方申请截止时间的要求，现开展2017年秋季派出第二、三批校际交换生项目（研究生）的选拔工作，具体要求如下：\n1．派出学校、选拔批次及各项目具体要求等详见附件1 。\n2．学生向学院提交申请材料 （3月3日前，具体以各学院要求为准）：\n（1）登录研究生服务平台（http://portal.ruc.edu.cn"
+          },
+          {
+            "rank": 2,
+            "title": "关于选拔2017年秋季派出第四批校际交换生（研究生）的通知_中国人民大学财政金融学院",
+            "url": "http://sf.ruc.edu.cn/sylm/gg_sy/gg/8cad3154081b44ffa48d3198bdff605e.htm",
+            "sha1": "fc75b61ef877c95291933f76287d8f1e23f7c2a0",
+            "pub_date": "2017-03-13",
+            "date_source": "P1:pubdate",
+            "date_confidence": "high",
+            "validity": "valid",
+            "snippet": "关于选拔2017年秋季派出第四批校际交换生（研究生）的通知\n各学院 ：\n依据学校工作安排及外方申请截止时间的要求，现开展2017年秋季派出第四批校际交换生项目（研究生）的选拔工作，具体要求如下：\n1． 派出学校具体要求等详见附件1 。\n2． 学生向学院提交申请材料 （ 具体时间要求以各学院为准 ）：\n（1）登录研究生服务平台（http://portal.ruc.edu.cn/ypy/），选择“出国"
+          },
+          {
+            "rank": 3,
+            "title": "关于2025-2026学年秋季学期选拔赴境外校际交换研究生的通知-中国人民大学研究生院",
+            "url": "http://grs.ruc.edu.cn/info/1017/3241.htm",
+            "sha1": "1b2049bf1e569627d1953e347d053271e4b89833",
+            "pub_date": "2025-09-08",
+            "date_source": "P6:attr=time",
+            "date_confidence": "high",
+            "validity": "valid",
+            "snippet": "关于2025-2026学年秋季学期选拔赴境外校际交换研究生的通知\n时间： 2025-09-08 14:58:35 来源： 点击：\n各学院（系）：\n依据学校本学期工作安排及校际交换协议院校的要求，研究生院协同国际交流合作部现启动 202 5 -202 6 学年秋季学期研究生境外校际交换生项目的校内选拔工作，本学期选拔分批次进行，具体要求如下：\n一、 选拔要求\n（一）我校基本学制内全日制在校研究生。\n"
+          },
+          {
+            "rank": 4,
+            "title": "关于2024-2025学年春季学期选拔赴境外校际交换研究生的通知-中国人民大学研究生院",
+            "url": "http://grs.ruc.edu.cn/info/1017/3148.htm",
+            "sha1": "9dc084916b855a040c8df604698f7eb8117ad31c",
+            "pub_date": "2025-02-25",
+            "date_source": "P6:attr=time",
+            "date_confidence": "high",
+            "validity": "valid",
+            "snippet": "关于2024-2025学年春季学期选拔赴境外校际交换研究生的通知\n时间： 2025-02-25 09:47:30 来源： 点击：\n各学院 （ 系） 、各位研究生：\n依据学校本学期工作安排及校际交换协议院校的要求，研究生院协同国际 合作与 交流处 现启动 20 2 4 -202 5 学 年 春季 学期研究生境外校际交换生项目的校内选拔工作，本学期选拔分批次进行，具体要求如下：\n一、 选拔要求\n（一）"
+          },
+          {
+            "rank": 5,
+            "title": "关于2025-2026学年秋季学期选拔赴境外校际交换研究生的通知-中国人民大学研究生院",
+            "url": "https://gs.ruc.edu.cn/info/1017/3241.htm",
+            "sha1": "d31ff486323bb4bf9bdaffbac0be82e2061cee5f",
+            "pub_date": "2025-09-08",
+            "date_source": "P6:attr=time",
+            "date_confidence": "high",
+            "validity": "valid",
+            "snippet": "关于2025-2026学年秋季学期选拔赴境外校际交换研究生的通知\n时间： 2025-09-08 14:58:35 来源： 点击：\n各学院（系）：\n依据学校本学期工作安排及校际交换协议院校的要求，研究生院协同国际交流合作部现启动 202 5 -202 6 学年秋季学期研究生境外校际交换生项目的校内选拔工作，本学期选拔分批次进行，具体要求如下：\n一、 选拔要求\n（一）我校基本学制内全日制在校研究生。\n"
+          }
+        ]
+      },
+      "ask": {
+        "http_status": 200,
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "first_pub_date": "2017-03-13",
+        "took_ms": 28496.214,
+        "client_ms": 28497.224,
+        "error": null,
+        "claims": 0,
+        "generation_ms": 5734.137,
+        "judge_ms": 22674.333
+      }
+    },
+    {
+      "qid": "H57-04",
+      "query": "中国人民大学 本科生 奖学金 评审条件",
+      "search": {
+        "http_status": 200,
+        "semantics": "AND",
+        "took_ms": 244.825,
+        "client_ms": 245.669,
+        "error": null,
+        "top5": [
+          {
+            "rank": 1,
+            "title": "高瓴人工智能学院2025年本科生综合类奖学金评审通知_中国人民大学高瓴人工智能学院",
+            "url": "https://ai.ruc.edu.cn/xwgg/xygg/20250919001.html",
+            "sha1": "0dc0e0271482f0f9f84def05382838842984d226",
+            "pub_date": "2025-09-19",
+            "date_source": "P1:pubdate",
+            "date_confidence": "high",
+            "validity": "valid",
+            "snippet": "高瓴人工智能学院2025年本科生综合类奖学金评审通知\n发布时间：2025-09-19\n为更好服务同学成长成才，及时助力同学升学就业，深化奖励荣誉体系改革，切实提高立德树人成效，学校现启动相关荣誉奖励评审工作。中国人民大学高瓴人工智能学院2025年本科生综合类奖学金评审工作安排如下：\n一、奖项介绍\n本年度综合类奖学金评选包括国家奖学金、本科生国家励志奖学金和捐赠类奖学金。\n（一）综合类奖学金（国家奖"
+          },
+          {
+            "rank": 2,
+            "title": "关于启动2012-2013学年吴玉章奖学金、 宝钢奖学金评审工作的通知 - 通知公告 - 中国人民大学信息资源管理学院",
+            "url": "https://irm.ruc.edu.cn/xydt/tzgg/29604ebf80e947b4a8872bd1e15aee1c.htm",
+            "sha1": "fc1d2dba8a92a2216bad4fac969b933ea9c6c41c",
+            "pub_date": "2013-09-18",
+            "date_source": "P1:pubdate",
+            "date_confidence": "high",
+            "validity": "valid",
+            "snippet": "关于启动2012-2013学年吴玉章奖学金、 宝钢奖学金评审工作的通知\n2013.09.18\n根据我校学生奖励评审工作总体安排， 2012-2013 学年吴玉章奖学金、宝钢奖学金评审工作正式启动，现将有关事项通知如下：\n一、奖项简介\n吴玉章奖学金由吴玉章基金委员会在我校设立，旨在鼓励学生德智体美全面发展，表彰专业基础扎实、学术上有所成就的研究生和熟练掌握专业知识、有一定科研能力、积极参加社会活动的"
+          },
+          {
+            "rank": 3,
+            "title": "通知公告_中国人民大学哲学院",
+            "url": "https://phi.ruc.edu.cn/xwtz/tzgg/6ed478495ed7402cb9466eb5201c2697.htm",
+            "sha1": "528c3e3c84dc30293cbe589f572c31b0a446a10c",
+            "pub_date": "2022-10-18",
+            "date_source": "P1:pubdate",
+            "date_confidence": "high",
+            "validity": "valid",
+            "snippet": "2022年哲学院本科生学习优秀奖学金、学习进步奖学金评审细则\n今年，学校正在对学生奖励荣誉体系进行系统改革，根据整体安排，拟率先启动本科生学习优秀和学习进步奖学金的评审工作。其他学生奖励评审另行通知。\n（一）奖励介绍\n本科生学习优秀和学习进步奖学金由学校统筹各方面资金设立，主要奖励在学习方面表现突出和进步明显的学生。2022年，本科生学习优秀奖学金分为特等、一等、二等、三等四个等级，奖励人数原则上"
+          },
+          {
+            "rank": 4,
+            "title": "通知公告_中国人民大学哲学院",
+            "url": "https://phi.ruc.edu.cn/xwtz/tzgg/a0b454101c724d04bd73034424693460.htm",
+            "sha1": "bb431338cfd24731b84fd4fc6f22267a8c2f945c",
+            "pub_date": "2025-09-24",
+            "date_source": "P1:pubdate",
+            "date_confidence": "high",
+            "validity": "valid",
+            "snippet": "哲学院关于开展2025年本科生综合类奖学金（捐赠类）评审工作的通知\n各位同学：\n为更好服务同学成长成才，及时助力同学升学就业，深化学生荣誉奖励体系改革，切实提高立德树人成效，根据学校学生奖励荣誉评审总体安排，即日起启动综合类奖学金奖项评审工作，相关要求通知如下：\n一、奖项介绍\n（一）本科生综合类奖学金（捐赠类）\n京东特等奖学金、“京东·求是未来学者”学生科研创新奖学金 两项奖学金奖励标准均为100"
+          },
+          {
+            "rank": 5,
+            "title": "中国人民大学经济学院",
+            "url": "http://econ.ruc.edu.cn/dtjs/dtdt/693db1fd23154f39a82810f40091acad.htm",
+            "sha1": "0eadb014078b7e6a4ca2c2baf66d28e6fab9d396",
+            "pub_date": "2022-09-26",
+            "date_source": "P6:attr=time",
+            "date_confidence": "high",
+            "validity": "valid",
+            "snippet": "经济学院本科各班： 根据财政部、教育部相关政策文件和《中国人民大学学生奖励管理办法（修订）》，现就我校2022年本科生国家奖学金、本科生国家励志奖学金评审工作通知如下： 一、奖励介绍 本科生国家奖学金和国家励志奖学金由中央政府出资设立，主要奖励勤奋学习、努力进取，在德智体美劳等方面全面发展的学生。其中国家励志奖学金面向家庭经济困难学生评选。本科生国家奖学金奖励标准为8000元/人，本科生国家励志奖"
+          }
+        ]
+      },
+      "ask": {
+        "http_status": 200,
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "first_pub_date": "2022-09-26",
+        "took_ms": 22795.475,
+        "client_ms": 22796.644,
+        "error": null,
+        "claims": 0,
+        "generation_ms": 7210.75,
+        "judge_ms": 15319.784
+      }
+    }
+  ],
+  "summary": {
+    "answered": 3,
+    "refused": 1,
+    "degraded": 0,
+    "refused_reasons": {"generator_insufficient": 1},
+    "manual_causes": {"answered": 3, "chunk_boundary": 1, "corpus_gap": 0, "unsupported": 0}
+  },
+  "manual_assessment": [
+    {
+      "qid": "H57-01",
+      "status": "answered",
+      "attribution": "answered",
+      "note": "top-5 为 2025–2026 推免报名通知与校级办法，内容直接覆盖问题。"
+    },
+    {
+      "qid": "H57-02",
+      "status": "refused",
+      "attribution": "generator_insufficient",
+      "manual_cause": "chunk_boundary",
+      "top5_contains_answerable_content": true,
+      "note": "top-5 第 4 条“专任教师”页含赵鑫“信息检索与自然语言处理”、窦志成“智能信息检索、智能体、大模型检索增强”等研究方向；第 3 条博士后页也含研究方向。拒答不是语料缺口，而是引用/切片未覆盖这些方向段。"
+    },
+    {
+      "qid": "H57-03",
+      "status": "answered",
+      "attribution": "answered",
+      "note": "top-5 含 2017 与 2024–2026 校际交换通知；其中 grs/gs 为镜像重复，不影响 answered。"
+    },
+    {
+      "qid": "H57-04",
+      "status": "answered",
+      "attribution": "answered",
+      "note": "top-5 含 2025 高瓴综合类奖学金、2022 哲学院细则与 2022 经济学院国家奖学金通知，可覆盖评审条件。"
+    }
+  ]
+}

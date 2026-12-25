@@ -1,0 +1,15 @@
+# H1.2 发布时间重选（date_sidecar_v2）
+- 结论：544,615 行；quick_check=ok；v1 未改=True；候选级 high 296,030/544,615（54.36%）；选中 high 53.27%。
+- 日期：已选 304,083；none 240,532；2020 前 161,649/304,083（53.16%）；validity valid 304,073 / suspect_future 10 / none 240,532。主结论是 2012 年从 15,569 降至 8,049（-48%）、2000–2010 各年 +400–500；`pre_2020` 绝对数减少主要因 R3 将 2,567 条“1990s→2012”迁移日拦成 none，不代表历史日期回退。
+- 规则：p1_url_consensus 28,425；p1_url_year_corrected 127；p1_url_mismatch_suspect 0；p2_journal_url_year 899；journal_url_year_alt 1；r3_p2_conflict_none 2,567；p2_journal_fallback 2,147；priority 269,499。
+- B（H1.1 同分母 10,187 页）：脏 URL 年口径 463/2,037（22.73%，v1 22.83%）；净口径 16/983（1.63%，v1 同为 1.63%）。22.83% 是 40 位 sha/文件名里的 20xx 假年份，不是选中日期错。
+- B 全库净口径：v1 5,482/31,786（17.25%）→ v2 150/30,747（0.49%）；改善来自 journal 迁移日拦截。
+- cjjc：manifest 6,761；选中 2,334，范围 2012-11-01–2026-06-01；净口径不一致 0/2299（0.00%）；v1 的 8 条 2027 已按 URL 年重选，见 stats。
+- libproxy：manifest 144；选中 67；净口径不一致 0/0。
+- 冲突：59,565/544,615（10.94%，与 v1 同候选集口径）；晚于抓取截止 10 条保留 suspect_future。
+- 长尾 P6：32 页逐条看 candidates_json 上下文；pubtime/publishdate/newstime/conttime/paperdate 保持 high，dates/ydate/timebox/msodate/publicationcontent/pubs 降 medium，starttime 排除。
+- R3 守卫：journal 无 P1 且 P2 年与卷期年冲突时不用 P2（否则把 1995 年文章标成 2012 迁移日），拦下 2,567 条。
+- page_class：v1 未逐行存，v2 不伪造；H2 的 content_page 谓词应在检索候选上按需分类。
+- 运行：19.5s；27974.3 docs/s；DB 198,447,104 B；sha256 a375c2120882c815…。
+- 文件：`h1_2_stats.json`、`h1_2_report.md`、`h1_2_build.py`、`date.sqlite`。
+- 重跑：`~/search3_venv/bin/python ~/search3_work/date_sidecar_v2/h1_2_build.py`

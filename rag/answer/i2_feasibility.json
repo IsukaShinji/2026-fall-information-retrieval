@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "generated_at": "2026-11-29T13:50:00+0800",
+    "mode": "read_only",
+    "servers_started": false,
+    "models_downloaded": false,
+    "test_jsonl_read": false,
+    "code_changed": false
+  },
+  "environment": {
+    "nproc": 22,
+    "cpu": "Intel(R) Core(TM) Ultra 9 185H",
+    "threads_per_core": 2,
+    "cores_per_socket": 11,
+    "sockets": 1,
+    "avx2": true,
+    "avx512": false,
+    "ram_gb": 11,
+    "swap_gb": 4,
+    "gpu": null,
+    "nvidia_smi": "command not found",
+    "disk_free": {
+      "root": "894G",
+      "mnt_e": "221G"
+    },
+    "python": "3.12.3",
+    "packages": {
+      "torch": "MISSING",
+      "transformers": "MISSING",
+      "sentence_transformers": "MISSING",
+      "onnxruntime": "MISSING",
+      "faiss": "MISSING"
+    },
+    "hf_hub_present": false,
+    "models_dir_present": false,
+    "local_weight_files_found": []
+  },
+  "blocked": true,
+  "blocking_reason": "本地无 reranker 模型权重，且无 torch/transformers/onnxruntime 推理栈；任务禁止下载/安装。",
+  "download_request": {
+    "primary": {
+      "model": "BAAI/bge-reranker-v2-m3",
+      "params": "568M",
+      "weights_gb_approx": 2.3,
+      "license": "Apache-2.0",
+      "why": "中英多语 reranker，中文校园语料适配较好"
+    },
+    "minimal": {
+      "model": "BAAI/bge-reranker-base",
+      "params": "278M",
+      "weights_gb_approx": 1.1,
+      "license": "MIT",
+      "why": "更小的中文可用基线"
+    },
+    "runtime": {
+      "packages": [
+        "torch (CPU)",
+        "transformers"
+      ],
+      "download_gb_approx": "2-3"
+    },
+    "not_recommended": {
+      "model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "weights_gb_approx": 0.09,
+      "license": "Apache-2.0",
+      "why": "英文 MS MARCO 训练，中文校园查询不匹配"
+    }
+  },
+  "upper_bounds": null,
+  "upper_bounds_note": "按 §1“无本地 reranker 即停止”规则未进入 §2；未用猜测替代 para.sqlite 实测。",
+  "latency": null,
+  "latency_note": "按 §1 停手规则未做 §3 微基准；无模型/无可测对象。",
+  "answer": "当前两者都不做：不是判定“不划算”，而是本地缺模型无法测量；先批准下载并完成 §2 上限复核，再决定 50 对文档级重排或约 40 对 top-5 文档内段落重排。",
+  "next_step": "用户批准模型与运行时下载后，先只读复核 17 条 miss 的三档上限，再做 batch 1/8/32、seq 512 微基准。"
+}

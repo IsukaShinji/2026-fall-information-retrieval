@@ -1,0 +1,211 @@
+{
+  "generated_at_utc": "2026-11-25T12:01:49.548557+00:00",
+  "query": "以同等学力申请硕士学位，课程考试有什么要求？",
+  "mode": "read-only",
+  "index": "~/search3_work/full_index_v2/full_index_544615_simhash.sqlite",
+  "tokenization": {
+    "original": [
+      "以",
+      "同等学力",
+      "申请",
+      "硕士学位",
+      "，",
+      "课程",
+      "考试",
+      "有",
+      "什么",
+      "要求",
+      "？"
+    ],
+    "domain_stop": [
+      "中国人民大学",
+      "人大"
+    ],
+    "used": [
+      "以",
+      "同等学力",
+      "申请",
+      "硕士学位",
+      "，",
+      "课程",
+      "考试",
+      "有",
+      "什么",
+      "要求",
+      "？"
+    ]
+  },
+  "question_word": {
+    "term": "什么",
+    "df_all": 53070,
+    "df_body_ge_50": 53070
+  },
+  "token_df": [
+    {
+      "term": "以",
+      "df_all": 221970,
+      "df_body_ge_50": 221970
+    },
+    {
+      "term": "同等学力",
+      "df_all": 54499,
+      "df_body_ge_50": 54495
+    },
+    {
+      "term": "申请",
+      "df_all": 51573,
+      "df_body_ge_50": 51568
+    },
+    {
+      "term": "硕士学位",
+      "df_all": 14801,
+      "df_body_ge_50": 14801
+    },
+    {
+      "term": "，",
+      "df_all": 0,
+      "df_body_ge_50": 0
+    },
+    {
+      "term": "课程",
+      "df_all": 120068,
+      "df_body_ge_50": 120056
+    },
+    {
+      "term": "考试",
+      "df_all": 15071,
+      "df_body_ge_50": 15070
+    },
+    {
+      "term": "有",
+      "df_all": 207354,
+      "df_body_ge_50": 207353
+    },
+    {
+      "term": "什么",
+      "df_all": 53070,
+      "df_body_ge_50": 53070
+    },
+    {
+      "term": "要求",
+      "df_all": 108771,
+      "df_body_ge_50": 108771
+    },
+    {
+      "term": "？",
+      "df_all": 0,
+      "df_body_ge_50": 0
+    }
+  ],
+  "and": {
+    "expr": "\"以\" \"同等学力\" \"申请\" \"硕士学位\" \"，\" \"课程\" \"考试\" \"有\" \"什么\" \"要求\" \"？\"",
+    "count": 21,
+    "probe_limit_9": {
+      "limit": 9,
+      "count": 9,
+      "capped": true
+    },
+    "probe_limit_10": {
+      "limit": 10,
+      "count": 10,
+      "capped": true
+    },
+    "threshold": 10,
+    "chosen": true,
+    "reached_or_fallback": false
+  },
+  "or": {
+    "expr": "\"以\" OR \"同等学力\" OR \"申请\" OR \"硕士学位\" OR \"，\" OR \"课程\" OR \"考试\" OR \"有\" OR \"什么\" OR \"要求\" OR \"？\"",
+    "count": 350342
+  },
+  "gold": {
+    "url": "https://gs.ruc.edu.cn/info/1025/1130.htm",
+    "doc_id": 401000,
+    "sha1": "25b3d48a813df2eeeb57c78e6479e5c3e7833cfb",
+    "title": "国务院学位委员会关于授予具有研究生毕业同等学力人员硕士、博士学位的规定-中国人民大学研究生院",
+    "body_len": 15659,
+    "term_presence": [
+      {
+        "term": "以",
+        "present": false
+      },
+      {
+        "term": "同等学力",
+        "present": true
+      },
+      {
+        "term": "申请",
+        "present": true
+      },
+      {
+        "term": "硕士学位",
+        "present": true
+      },
+      {
+        "term": "，",
+        "present": false
+      },
+      {
+        "term": "课程",
+        "present": true
+      },
+      {
+        "term": "考试",
+        "present": true
+      },
+      {
+        "term": "有",
+        "present": true
+      },
+      {
+        "term": "什么",
+        "present": false
+      },
+      {
+        "term": "要求",
+        "present": true
+      },
+      {
+        "term": "？",
+        "present": false
+      }
+    ],
+    "missing_terms": [
+      "以",
+      "，",
+      "什么",
+      "？"
+    ],
+    "blocking_missing_terms": [
+      "以",
+      "什么"
+    ],
+    "zero_df_missing_terms": [
+      "，",
+      "？"
+    ],
+    "and_rank_top_1000": null,
+    "and_returned": 21,
+    "diagnostic_without_function_words": {
+      "removed": [
+        "以",
+        "什么",
+        "，",
+        "？"
+      ],
+      "expr": "\"同等学力\" \"申请\" \"硕士学位\" \"课程\" \"考试\" \"有\" \"要求\"",
+      "count": 839,
+      "gold_rank_top_1000": 51,
+      "returned": 839
+    }
+  },
+  "conclusion": {
+    "function_word_blocks_and": true,
+    "reason": "gold 缺“以”和“什么”；AND 仍有 21 篇（>=10），fast_query 保持 AND，不进入 OR 兜底",
+    "secondary_boundary": "去掉“以/什么”后 gold 仅第 51 名，仍被 top-50 截断，重排无法补回"
+  },
+  "known_boundaries": [
+    "top-50 截断后重排无法补回：重排只处理 Q.search 的 top-50。",
+    "/search 使用 Q.search + with_final(alpha=0.0)，仅按 sha1 去重；作业3 使用 simhash+jaccard dedupe、clean_top 与 alpha=0.2。"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "runs": {
+    "A": {
+      "file": "~/search3_work/deliverables_v3_20261114_submit/run_A.xlsx",
+      "rows": 1680,
+      "header": [
+        "id",
+        "query",
+        "rank",
+        "URL",
+        "content"
+      ],
+      "id_ok": true,
+      "rank_ok": true,
+      "urls_ok": 1680,
+      "urls_missing": 0,
+      "empty_content": 0,
+      "over_max": 0,
+      "content_prefix_mismatch": 0,
+      "replacement_chars": 0,
+      "forbidden_content_rows": 0,
+      "same_sha1_dups": 0,
+      "near_dup_pairs": 0,
+      "query_count": 168
+    },
+    "B": {
+      "file": "~/search3_work/deliverables_v3_20261114_submit/run_B.xlsx",
+      "rows": 1680,
+      "header": [
+        "id",
+        "query",
+        "rank",
+        "URL",
+        "content"
+      ],
+      "id_ok": true,
+      "rank_ok": true,
+      "urls_ok": 1680,
+      "urls_missing": 0,
+      "empty_content": 0,
+      "over_max": 0,
+      "content_prefix_mismatch": 0,
+      "replacement_chars": 0,
+      "forbidden_content_rows": 0,
+      "same_sha1_dups": 0,
+      "near_dup_pairs": 0,
+      "query_count": 168
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,524 @@
+{
+  "generated_at_utc": "2026-11-25T12:12:51.340796+00:00",
+  "server_version": "h9-20261125",
+  "checks": [
+    {
+      "qid": "dev-001",
+      "query": "中国人民大学艺术学院东方女子学堂招生简章对申请者有哪些条件要求？",
+      "entities": {
+        "degree": [],
+        "major": [],
+        "college": [
+          "艺术学院"
+        ]
+      },
+      "entity_changed": false,
+      "entity_meta": {
+        "query_entities": {
+          "degree": [],
+          "major": [],
+          "college": [
+            "艺术学院"
+          ]
+        },
+        "docs": 0,
+        "content_docs": 0,
+        "conflicting": 0,
+        "changed": false,
+        "downweighted": 0,
+        "conflicts": {},
+        "skipped": "college_only"
+      },
+      "got": [
+        {
+          "rank": 1,
+          "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+          "score": 45.796339
+        },
+        {
+          "rank": 2,
+          "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+          "score": 35.200895
+        },
+        {
+          "rank": 3,
+          "sha1": "e2501a34072a017b4e7889afa1e9b30d5843d229",
+          "score": 29.190659
+        },
+        {
+          "rank": 4,
+          "sha1": "e9d652e8e32090b586e4b0aae0bfd6c8ce88b361",
+          "score": 28.810923
+        },
+        {
+          "rank": 5,
+          "sha1": "6c1ea652003cfa94573d0f05a63b3d21e146d06e",
+          "score": 26.049594
+        },
+        {
+          "rank": 6,
+          "sha1": "82cce96cde65e04f450ded86929035bb39448310",
+          "score": 25.826314
+        },
+        {
+          "rank": 7,
+          "sha1": "510672534113ea96b5a08651f1a65fb4bb0efc54",
+          "score": 25.576807
+        },
+        {
+          "rank": 8,
+          "sha1": "b003ccf4a18a7ccdd1a5adfe0f17e0406391a637",
+          "score": 24.864089
+        },
+        {
+          "rank": 9,
+          "sha1": "6c770c2990318759e7b6a42f3248a0b32076e2d7",
+          "score": 23.113651
+        },
+        {
+          "rank": 10,
+          "sha1": "83f82df805bbb8b935fba5133ef9a7ff9a885411",
+          "score": 22.620209
+        }
+      ],
+      "expected": [
+        {
+          "rank": 1,
+          "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+          "score": 45.796339
+        },
+        {
+          "rank": 2,
+          "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+          "score": 35.200895
+        },
+        {
+          "rank": 3,
+          "sha1": "e2501a34072a017b4e7889afa1e9b30d5843d229",
+          "score": 29.190659
+        },
+        {
+          "rank": 4,
+          "sha1": "e9d652e8e32090b586e4b0aae0bfd6c8ce88b361",
+          "score": 28.810923
+        },
+        {
+          "rank": 5,
+          "sha1": "6c1ea652003cfa94573d0f05a63b3d21e146d06e",
+          "score": 26.049594
+        },
+        {
+          "rank": 6,
+          "sha1": "82cce96cde65e04f450ded86929035bb39448310",
+          "score": 25.826314
+        },
+        {
+          "rank": 7,
+          "sha1": "510672534113ea96b5a08651f1a65fb4bb0efc54",
+          "score": 25.576807
+        },
+        {
+          "rank": 8,
+          "sha1": "b003ccf4a18a7ccdd1a5adfe0f17e0406391a637",
+          "score": 24.864089
+        },
+        {
+          "rank": 9,
+          "sha1": "6c770c2990318759e7b6a42f3248a0b32076e2d7",
+          "score": 23.113651
+        },
+        {
+          "rank": 10,
+          "sha1": "83f82df805bbb8b935fba5133ef9a7ff9a885411",
+          "score": 22.620209
+        }
+      ],
+      "identical": true
+    },
+    {
+      "qid": "dev-006",
+      "query": "第二十六届中国专利奖北京地区申报材料的截止时间是什么时候？",
+      "entities": {
+        "degree": [],
+        "major": [],
+        "college": []
+      },
+      "entity_changed": false,
+      "entity_meta": {
+        "query_entities": {
+          "degree": [],
+          "major": [],
+          "college": []
+        },
+        "docs": 0,
+        "content_docs": 0,
+        "conflicting": 0,
+        "changed": false,
+        "downweighted": 0,
+        "conflicts": {}
+      },
+      "got": [
+        {
+          "rank": 1,
+          "sha1": "007d317a137ab868fdcf676d638b81872c6e02fb",
+          "score": 54.497395
+        },
+        {
+          "rank": 2,
+          "sha1": "5b979cf58ac081f525cb32c9276a02f769355bb4",
+          "score": 53.476005
+        },
+        {
+          "rank": 3,
+          "sha1": "0922776e3573c711b9afd9cad4c4c9fb455b2806",
+          "score": 44.257507
+        },
+        {
+          "rank": 4,
+          "sha1": "35a3c955ab38a4e91e0ad7303c6d9d0a9f71114f",
+          "score": 39.668033
+        },
+        {
+          "rank": 5,
+          "sha1": "cf127343b99b511eeb37d82c7d6aee7e19cad768",
+          "score": 39.48569
+        },
+        {
+          "rank": 6,
+          "sha1": "9cf73654dde0aa70e560fea7a18b826dc63ead1d",
+          "score": 39.084213
+        },
+        {
+          "rank": 7,
+          "sha1": "517402bd0df6ac588ed94c4f72f37aee62571d3d",
+          "score": 36.775674
+        },
+        {
+          "rank": 8,
+          "sha1": "bcd809965e9603c0a72f58c5ed9dab47467e3dfa",
+          "score": 36.727751
+        },
+        {
+          "rank": 9,
+          "sha1": "3e23fcee945098e54694374e94e5366a67fa37a9",
+          "score": 30.236037
+        },
+        {
+          "rank": 10,
+          "sha1": "4557068a7e6573d45f76653b194736337987da01",
+          "score": 28.729667
+        }
+      ],
+      "expected": [
+        {
+          "rank": 1,
+          "sha1": "007d317a137ab868fdcf676d638b81872c6e02fb",
+          "score": 54.497395
+        },
+        {
+          "rank": 2,
+          "sha1": "5b979cf58ac081f525cb32c9276a02f769355bb4",
+          "score": 53.476005
+        },
+        {
+          "rank": 3,
+          "sha1": "0922776e3573c711b9afd9cad4c4c9fb455b2806",
+          "score": 44.257507
+        },
+        {
+          "rank": 4,
+          "sha1": "35a3c955ab38a4e91e0ad7303c6d9d0a9f71114f",
+          "score": 39.668033
+        },
+        {
+          "rank": 5,
+          "sha1": "cf127343b99b511eeb37d82c7d6aee7e19cad768",
+          "score": 39.48569
+        },
+        {
+          "rank": 6,
+          "sha1": "9cf73654dde0aa70e560fea7a18b826dc63ead1d",
+          "score": 39.084213
+        },
+        {
+          "rank": 7,
+          "sha1": "517402bd0df6ac588ed94c4f72f37aee62571d3d",
+          "score": 36.775674
+        },
+        {
+          "rank": 8,
+          "sha1": "bcd809965e9603c0a72f58c5ed9dab47467e3dfa",
+          "score": 36.727751
+        },
+        {
+          "rank": 9,
+          "sha1": "3e23fcee945098e54694374e94e5366a67fa37a9",
+          "score": 30.236037
+        },
+        {
+          "rank": 10,
+          "sha1": "4557068a7e6573d45f76653b194736337987da01",
+          "score": 28.729667
+        }
+      ],
+      "identical": true
+    },
+    {
+      "qid": "dev-008",
+      "query": "第三届“中科杯”全国软件设计大赛的报名流程是什么？",
+      "entities": {
+        "degree": [],
+        "major": [],
+        "college": []
+      },
+      "entity_changed": false,
+      "entity_meta": {
+        "query_entities": {
+          "degree": [],
+          "major": [],
+          "college": []
+        },
+        "docs": 0,
+        "content_docs": 0,
+        "conflicting": 0,
+        "changed": false,
+        "downweighted": 0,
+        "conflicts": {}
+      },
+      "got": [
+        {
+          "rank": 1,
+          "sha1": "0132591e94fdd2e49d548fa21a15cbeddcbe26e8",
+          "score": 55.759815
+        },
+        {
+          "rank": 2,
+          "sha1": "b5b645ba8966752f4f520c5ef9e9b86619b5a1a0",
+          "score": 52.0797
+        },
+        {
+          "rank": 3,
+          "sha1": "bc4cbe243004ade1b5c3f0bc65974d08fbb70ef2",
+          "score": 50.88606
+        },
+        {
+          "rank": 4,
+          "sha1": "36589728d61ec9bc9072a30bdf237c637a679465",
+          "score": 40.704893
+        },
+        {
+          "rank": 5,
+          "sha1": "96c115b8e73d57b129787bf2905b885efc808171",
+          "score": 40.585162
+        },
+        {
+          "rank": 6,
+          "sha1": "53bd305f6d9aca2599aa6a03403373407336aadd",
+          "score": 40.268344
+        },
+        {
+          "rank": 7,
+          "sha1": "a4396d13b2580b46c8db20f8670be98a7fa4a2da",
+          "score": 36.982583
+        },
+        {
+          "rank": 8,
+          "sha1": "763ff2eda6e2e242877eddf85bbfe9e3b9fde606",
+          "score": 36.552508
+        },
+        {
+          "rank": 9,
+          "sha1": "a94d118d88db944d807569f1a07a2f0226de8f2a",
+          "score": 35.494774
+        },
+        {
+          "rank": 10,
+          "sha1": "82ff36ba31724dedb412fd1c0f13f8dc83b0b25f",
+          "score": 35.061297
+        }
+      ],
+      "expected": [
+        {
+          "rank": 1,
+          "sha1": "0132591e94fdd2e49d548fa21a15cbeddcbe26e8",
+          "score": 55.759815
+        },
+        {
+          "rank": 2,
+          "sha1": "b5b645ba8966752f4f520c5ef9e9b86619b5a1a0",
+          "score": 52.0797
+        },
+        {
+          "rank": 3,
+          "sha1": "bc4cbe243004ade1b5c3f0bc65974d08fbb70ef2",
+          "score": 50.88606
+        },
+        {
+          "rank": 4,
+          "sha1": "36589728d61ec9bc9072a30bdf237c637a679465",
+          "score": 40.704893
+        },
+        {
+          "rank": 5,
+          "sha1": "96c115b8e73d57b129787bf2905b885efc808171",
+          "score": 40.585162
+        },
+        {
+          "rank": 6,
+          "sha1": "53bd305f6d9aca2599aa6a03403373407336aadd",
+          "score": 40.268344
+        },
+        {
+          "rank": 7,
+          "sha1": "a4396d13b2580b46c8db20f8670be98a7fa4a2da",
+          "score": 36.982583
+        },
+        {
+          "rank": 8,
+          "sha1": "763ff2eda6e2e242877eddf85bbfe9e3b9fde606",
+          "score": 36.552508
+        },
+        {
+          "rank": 9,
+          "sha1": "a94d118d88db944d807569f1a07a2f0226de8f2a",
+          "score": 35.494774
+        },
+        {
+          "rank": 10,
+          "sha1": "82ff36ba31724dedb412fd1c0f13f8dc83b0b25f",
+          "score": 35.061297
+        }
+      ],
+      "identical": true
+    },
+    {
+      "qid": "dev-024",
+      "query": "智能信息检索导论 教学大纲 考核方式",
+      "entities": {
+        "degree": [],
+        "major": [],
+        "college": []
+      },
+      "entity_changed": false,
+      "entity_meta": {
+        "query_entities": {
+          "degree": [],
+          "major": [],
+          "college": []
+        },
+        "docs": 0,
+        "content_docs": 0,
+        "conflicting": 0,
+        "changed": false,
+        "downweighted": 0,
+        "conflicts": {}
+      },
+      "got": [
+        {
+          "rank": 1,
+          "sha1": "976f9d238d384217b15f104de1071611ff9f422e",
+          "score": 29.31246
+        },
+        {
+          "rank": 2,
+          "sha1": "c87c2bfcd5d1d8c0648bb3a6ffc3adcb22976ca8",
+          "score": 28.188389
+        },
+        {
+          "rank": 3,
+          "sha1": "6fbe9dbbf6f60b0c8747edbd382d095c1bb62728",
+          "score": 28.101447
+        },
+        {
+          "rank": 4,
+          "sha1": "6c8ecefa92e8ff2f2114f5279299519d4602be21",
+          "score": 28.060525
+        },
+        {
+          "rank": 5,
+          "sha1": "66a763600c3370b2f165ee0cae0221584379de6a",
+          "score": 26.26475
+        },
+        {
+          "rank": 6,
+          "sha1": "6dee2725c89a197b9918f5d1195c53961f5e4bcc",
+          "score": 26.232998
+        },
+        {
+          "rank": 7,
+          "sha1": "19abcf3b1c92b04f8abdc2d0e25aa59060f94e8e",
+          "score": 25.913239
+        },
+        {
+          "rank": 8,
+          "sha1": "eb17b58ecbea2171e121615b2faaf579e8b41adb",
+          "score": 25.570065
+        },
+        {
+          "rank": 9,
+          "sha1": "26adf9403cf41522bf26a36d64e63396406daea0",
+          "score": 25.564568
+        },
+        {
+          "rank": 10,
+          "sha1": "cc085a410d3650488a43f0dcb1fdf6271c055e1d",
+          "score": 24.720476
+        }
+      ],
+      "expected": [
+        {
+          "rank": 1,
+          "sha1": "976f9d238d384217b15f104de1071611ff9f422e",
+          "score": 29.31246
+        },
+        {
+          "rank": 2,
+          "sha1": "c87c2bfcd5d1d8c0648bb3a6ffc3adcb22976ca8",
+          "score": 28.188389
+        },
+        {
+          "rank": 3,
+          "sha1": "6fbe9dbbf6f60b0c8747edbd382d095c1bb62728",
+          "score": 28.101447
+        },
+        {
+          "rank": 4,
+          "sha1": "6c8ecefa92e8ff2f2114f5279299519d4602be21",
+          "score": 28.060525
+        },
+        {
+          "rank": 5,
+          "sha1": "66a763600c3370b2f165ee0cae0221584379de6a",
+          "score": 26.26475
+        },
+        {
+          "rank": 6,
+          "sha1": "6dee2725c89a197b9918f5d1195c53961f5e4bcc",
+          "score": 26.232998
+        },
+        {
+          "rank": 7,
+          "sha1": "19abcf3b1c92b04f8abdc2d0e25aa59060f94e8e",
+          "score": 25.913239
+        },
+        {
+          "rank": 8,
+          "sha1": "eb17b58ecbea2171e121615b2faaf579e8b41adb",
+          "score": 25.570065
+        },
+        {
+          "rank": 9,
+          "sha1": "26adf9403cf41522bf26a36d64e63396406daea0",
+          "score": 25.564568
+        },
+        {
+          "rank": 10,
+          "sha1": "cc085a410d3650488a43f0dcb1fdf6271c055e1d",
+          "score": 24.720476
+        }
+      ],
+      "identical": true
+    }
+  ],
+  "pass": true
+}

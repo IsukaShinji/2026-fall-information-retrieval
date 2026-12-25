@@ -1,0 +1,33 @@
+{
+ "total": 400,
+ "gold": 18,
+ "boundary": 20,
+ "random": 362,
+ "empty_paras": 0,
+ "max_len": 1996,
+ "paras": 2833,
+ "boundary_review": {
+  "samples": 20,
+  "pass": 20,
+  "table_breaks": 0,
+  "list_breaks": 0,
+  "max_len": 1591
+ },
+ "para_len": {
+  "n": 2833,
+  "p50": 252,
+  "p90": 399,
+  "p95": 600,
+  "max": 1996,
+  "over400": 278,
+  "over600": 103
+ },
+ "db": {
+  "docs": 400,
+  "paras": 2833,
+  "fts": 2833,
+  "offset_mismatch": 0,
+  "max_len": 1996,
+  "empty": 0
+ }
+}

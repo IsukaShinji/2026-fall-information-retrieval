@@ -1,0 +1,23 @@
+{
+  "generated_at_utc": "2026-11-24T14:49:56.418582+00:00",
+  "server_version": "h5g-20261124",
+  "checks": [
+    {
+      "check": "visible_early_exit_clears_downweighted",
+      "pass": true,
+      "changed": false,
+      "downweighted": 0,
+      "visible_in_window": true
+    },
+    {
+      "check": "positive_bm25_uses_division",
+      "pass": true,
+      "scores": {
+        "c": -2.0,
+        "b": -0.8,
+        "a": 1.25
+      }
+    }
+  ],
+  "pass": true
+}

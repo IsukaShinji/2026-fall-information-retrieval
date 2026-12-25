@@ -1,0 +1,228 @@
+{
+ "base": "http://127.0.0.1:8765",
+ "health": {
+  "status": "ok",
+  "doc_count": 544615,
+  "index_path": "~/search3_work/full_index_v2/full_index_544615_simhash.sqlite",
+  "version": "d1.2b-20261121"
+ },
+ "answerable_qids": [
+  "dev-001",
+  "dev-002",
+  "dev-003",
+  "dev-005",
+  "dev-006"
+ ],
+ "excluded_known_c1_miss": [
+  "dev-004",
+  "dev-011",
+  "dev-013"
+ ],
+ "offline_cases": {
+  "split_citations": [
+   [
+    1
+   ],
+   [
+    2
+   ],
+   []
+  ],
+  "guard_hit": true,
+  "guard_miss": false,
+  "missing_judge_claim": "judge_missing_claim",
+  "fabricated_partial": "unsupported_claim",
+  "fabricated_rate": 0.0
+ },
+ "offline_checks": {
+  "split_three_claims": true,
+  "citation_numbers": true,
+  "lexical_guard_hit": true,
+  "lexical_guard_miss": true,
+  "missing_claim_detected": true,
+  "missing_claim_degraded": true,
+  "judge_timeout_degraded": true,
+  "fabricated_partial_refused": true
+ },
+ "answers": [
+  {
+   "qid": "dev-001",
+   "http_status": 200,
+   "status": "answered",
+   "reason": null,
+   "citation_nums": [
+    1,
+    1,
+    1
+   ],
+   "claim_count": 3,
+   "judged_pair_count": 3,
+   "all_support": true,
+   "citation_support_rate": 1.0,
+   "citation_mapping_ok": true,
+   "self_judge": true,
+   "generation_ms": 1769.244,
+   "judge_ms": 761.362,
+   "took_ms": 4235.153,
+   "client_ms": 4237.151,
+   "valid": true
+  },
+  {
+   "qid": "dev-002",
+   "http_status": 200,
+   "status": "answered",
+   "reason": null,
+   "citation_nums": [
+    1,
+    1
+   ],
+   "claim_count": 2,
+   "judged_pair_count": 2,
+   "all_support": true,
+   "citation_support_rate": 1.0,
+   "citation_mapping_ok": true,
+   "self_judge": true,
+   "generation_ms": 2460.215,
+   "judge_ms": 1254.828,
+   "took_ms": 5657.848,
+   "client_ms": 5661.234,
+   "valid": true
+  },
+  {
+   "qid": "dev-003",
+   "http_status": 200,
+   "status": "answered",
+   "reason": null,
+   "citation_nums": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "claim_count": 4,
+   "judged_pair_count": 4,
+   "all_support": true,
+   "citation_support_rate": 1.0,
+   "citation_mapping_ok": true,
+   "self_judge": true,
+   "generation_ms": 1510.256,
+   "judge_ms": 719.163,
+   "took_ms": 3335.685,
+   "client_ms": 3338.41,
+   "valid": true
+  },
+  {
+   "qid": "dev-005",
+   "http_status": 200,
+   "status": "answered",
+   "reason": null,
+   "citation_nums": [
+    2,
+    2
+   ],
+   "claim_count": 2,
+   "judged_pair_count": 2,
+   "all_support": true,
+   "citation_support_rate": 1.0,
+   "citation_mapping_ok": true,
+   "self_judge": true,
+   "generation_ms": 1092.653,
+   "judge_ms": 1220.094,
+   "took_ms": 3372.87,
+   "client_ms": 3379.742,
+   "valid": true
+  },
+  {
+   "qid": "dev-006",
+   "http_status": 200,
+   "status": "answered",
+   "reason": null,
+   "citation_nums": [
+    1,
+    2
+   ],
+   "claim_count": 1,
+   "judged_pair_count": 2,
+   "all_support": true,
+   "citation_support_rate": 1.0,
+   "citation_mapping_ok": true,
+   "self_judge": true,
+   "generation_ms": 1611.219,
+   "judge_ms": 806.038,
+   "took_ms": 3267.262,
+   "client_ms": 3269.218,
+   "valid": true
+  }
+ ],
+ "refusals": [
+  {
+   "qid": "dev-019",
+   "http_status": 200,
+   "status": "refused",
+   "reason": "generator_insufficient",
+   "answer": null,
+   "evidence_count": 5,
+   "verification_performed": false,
+   "judge_ms": 0.0,
+   "generation_ms": 796.07,
+   "took_ms": 2012.327,
+   "client_ms": 2014.622,
+   "valid": true
+  },
+  {
+   "qid": "dev-024",
+   "http_status": 200,
+   "status": "refused",
+   "reason": "generator_insufficient",
+   "answer": null,
+   "evidence_count": 5,
+   "verification_performed": false,
+   "judge_ms": 0.0,
+   "generation_ms": 1017.923,
+   "took_ms": 1765.124,
+   "client_ms": 1767.704,
+   "valid": true
+  }
+ ],
+ "bad_base": {
+  "ready": true,
+  "http_status": 200,
+  "status": "degraded",
+  "reason": "model_unavailable",
+  "answer": null,
+  "evidence_count": 5,
+  "search_status": 200,
+  "verification_performed": false,
+  "client_ms": 2597.699
+ },
+ "timings_ms": {
+  "generation_ms": {
+   "mean": 1688.717,
+   "max": 2460.215,
+   "n": 5
+  },
+  "judge_ms": {
+   "mean": 952.297,
+   "max": 1254.828,
+   "n": 5
+  },
+  "total_ms": {
+   "mean": 3973.764,
+   "max": 5657.848,
+   "n": 5
+  }
+ },
+ "checks": {
+  "health_200": true,
+  "offline_state_machine": true,
+  "five_answered": true,
+  "five_support_rate_1": true,
+  "two_refused_before_judge": true,
+  "bad_base_degraded": true,
+  "bad_base_evidence_5": true,
+  "bad_search_200": true,
+  "logs_no_key": true,
+  "logs_no_authorization": true
+ },
+ "pass": true
+}

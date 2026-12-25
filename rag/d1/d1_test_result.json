@@ -1,0 +1,186 @@
+{
+ "base": "http://127.0.0.1:8765",
+ "health": {
+  "status": "ok",
+  "doc_count": 544615,
+  "index_path": "~/search3_work/full_index_v2/full_index_544615_simhash.sqlite",
+  "version": "d1.1-20261121"
+ },
+ "answerable_qids": [
+  "dev-001",
+  "dev-002",
+  "dev-003",
+  "dev-005",
+  "dev-006"
+ ],
+ "excluded_known_c1_miss": [
+  "dev-004",
+  "dev-011",
+  "dev-013"
+ ],
+ "answers": [
+  {
+   "qid": "dev-001",
+   "http_status": 200,
+   "status": "answered",
+   "answer_preview": "申请者需遵守国家法律、法规，品德端正，无不良嗜好，容貌端正[1]；需具备高中及以上学历，年龄为16-24周岁[1]；条件优秀者可适当放宽学历要求[1]。",
+   "answer_len": 76,
+   "citation_nums": [
+    1,
+    1,
+    1
+   ],
+   "evidence_count": 5,
+   "citation_mapping_ok": true,
+   "mapping_errors": [],
+   "valid": true,
+   "client_ms": 2447.729,
+   "took_ms": 2446.571
+  },
+  {
+   "qid": "dev-002",
+   "http_status": 200,
+   "status": "answered",
+   "answer_preview": "中国人民大学商学院EMBA 2026年硕士复试考生应于2026年3月25日或3月26日进行线下报到，每天的报到时段为08:00—08:30或13:00—13:30，报到地点另行通知 [1]。报到时，考生应按学院考务人员指导完成抽签，确定复试分组和复试顺序 [1]。",
+   "answer_len": 132,
+   "citation_nums": [
+    1,
+    1
+   ],
+   "evidence_count": 5,
+   "citation_mapping_ok": true,
+   "mapping_errors": [],
+   "valid": true,
+   "client_ms": 3265.359,
+   "took_ms": 3257.105
+  },
+  {
+   "qid": "dev-003",
+   "http_status": 200,
+   "status": "answered",
+   "answer_preview": "中国人民大学高瓴人工智能学院2022年优秀大学生夏令营的申请条件为：申请人须是重点院校本科三年级在校生（2023年应届毕业生），其专业排名和综合素质排名均名列前茅；申请人的国家英语六级考试成绩须达到426分以上；在申请专业相关方面有浓厚兴趣，并有较强的研究潜力；申请直博生应有两名该领域副教授及以上职称专家分别推荐 [4]。",
+   "answer_len": 162,
+   "citation_nums": [
+    4
+   ],
+   "evidence_count": 5,
+   "citation_mapping_ok": true,
+   "mapping_errors": [],
+   "valid": true,
+   "client_ms": 2279.158,
+   "took_ms": 2277.8
+  },
+  {
+   "qid": "dev-005",
+   "http_status": 200,
+   "status": "answered",
+   "answer_preview": "统计与大数据研究院2026年硕士复试考生应于2026年3月27日9:00至10:00到达指定地点进行线下报到，报到地点另行通知 [2]。",
+   "answer_len": 68,
+   "citation_nums": [
+    2
+   ],
+   "evidence_count": 5,
+   "citation_mapping_ok": true,
+   "mapping_errors": [],
+   "valid": true,
+   "client_ms": 1875.421,
+   "took_ms": 1874.549
+  },
+  {
+   "qid": "dev-006",
+   "http_status": 200,
+   "status": "answered",
+   "answer_preview": "第二十六届中国专利奖北京地区申报材料受理截止日期为2025年12月5日，以快递寄出日为准 [1][2]。",
+   "answer_len": 52,
+   "citation_nums": [
+    1,
+    2
+   ],
+   "evidence_count": 5,
+   "citation_mapping_ok": true,
+   "mapping_errors": [],
+   "valid": true,
+   "client_ms": 1752.819,
+   "took_ms": 1751.68
+  }
+ ],
+ "refusal": {
+  "qid": "dev-024",
+  "query": "智能信息检索导论 教学大纲 考核方式",
+  "http_status": 200,
+  "status": "degraded",
+  "answer_preview": "",
+  "evidence_count": 5,
+  "took_ms": 1038.67,
+  "client_ms": 1039.829
+ },
+ "errors": {
+  "empty_q": {
+   "status": 400,
+   "code": "bad_request"
+  },
+  "blank_q": {
+   "status": 400,
+   "code": "bad_request"
+  },
+  "long_q": {
+   "status": 400,
+   "code": "bad_request"
+  },
+  "unknown": {
+   "status": 404,
+   "code": "not_found"
+  }
+ },
+ "bad_base": {
+  "ready": true,
+  "http_status": 200,
+  "status": "degraded",
+  "answer": null,
+  "evidence_count": 5,
+  "search_status": 200,
+  "client_ms": 1210.628
+ },
+ "timings_ms_answerable": {
+  "retrieval_ms": {
+   "mean": 531.491,
+   "max": 687.625,
+   "n": 5
+  },
+  "llm_ms": {
+   "mean": 1789.95,
+   "max": 2569.392,
+   "n": 5
+  },
+  "parse_ms": {
+   "mean": 0.015,
+   "max": 0.019,
+   "n": 5
+  }
+ },
+ "proxy_bad_base": {
+  "HTTP_PROXY": "set",
+  "HTTPS_PROXY": "set",
+  "ALL_PROXY": "set",
+  "NO_PROXY": "set",
+  "http_proxy": "set",
+  "https_proxy": "set",
+  "all_proxy": "set",
+  "no_proxy": "set"
+ },
+ "checks": {
+  "health_200": true,
+  "five_answered": true,
+  "citation_mapping": true,
+  "refusal_recorded": true,
+  "bad_base_degraded": true,
+  "bad_search_200": true,
+  "empty_q_400": true,
+  "blank_q_400": true,
+  "long_q_400": true,
+  "unknown_404": true,
+  "logs_no_key": true,
+  "logs_no_authorization": true
+ },
+ "pass": true
+}

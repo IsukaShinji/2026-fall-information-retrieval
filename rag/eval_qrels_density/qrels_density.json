@@ -1,0 +1,145 @@
+{
+  "generated_at": "2026-11-22T15:35:17.226316+00:00",
+  "sources": {
+    "2022": "2022秋标注.xlsx",
+    "2024": "2024秋标注.xlsx",
+    "2025": "2025秋标注.xlsx"
+  },
+  "raw_query_overlap": {
+    "2022": 95,
+    "2024": 118,
+    "2025": 73,
+    "2022_and_2024": 95,
+    "2022_only": 0,
+    "2024_new": 23,
+    "2025_and_2022": 0,
+    "2025_and_2024": 1
+  },
+  "raw_positive": {
+    "2022": {
+      "queries": 95,
+      "zero_positive": 0,
+      "eval_queries": 95,
+      "median": 46,
+      "mean": 50.6737,
+      "min": 3,
+      "max": 140,
+      "le3": 1,
+      "le5": 2
+    },
+    "2024": {
+      "queries": 118,
+      "zero_positive": 10,
+      "eval_queries": 108,
+      "median": 7.0,
+      "mean": 9.75,
+      "min": 1,
+      "max": 38,
+      "le3": 32,
+      "le5": 41
+    },
+    "2025": {
+      "queries": 73,
+      "zero_positive": 0,
+      "eval_queries": 73,
+      "median": 74,
+      "mean": 73.1507,
+      "min": 10,
+      "max": 182,
+      "le3": 0,
+      "le5": 0
+    }
+  },
+  "raw_positive_mean_all_queries": {
+    "2022": 50.6737,
+    "2024": 8.9237,
+    "2025": 73.1507
+  },
+  "group_definition": {
+    "json_dev_groups": "mapped dict membership: query has >=1 mapped row in that year",
+    "csv_raw_group": "raw xlsx query string membership",
+    "csv_mapped_group": "mapped_rows_2022 / mapped_rows_2024 > 0"
+  },
+  "mapped": {
+    "2022": {
+      "raw_rows": 14250,
+      "mapped_rows": 4126,
+      "mapping_rate": 0.2895,
+      "queries_in_dict": 95
+    },
+    "2024": {
+      "raw_rows": 2472,
+      "mapped_rows": 1156,
+      "mapping_rate": 0.4676,
+      "queries_in_dict": 115
+    },
+    "2025": {
+      "raw_rows": 11941,
+      "mapped_rows": 8262,
+      "mapping_rate": 0.6919,
+      "queries_in_dict": 73
+    }
+  },
+  "dev": {
+    "merged_queries": 118,
+    "eval_queries": 113,
+    "dropped": 5,
+    "queries": 118,
+    "zero_positive": 5,
+    "median": 12,
+    "mean": 14.2566,
+    "min": 1,
+    "max": 43,
+    "le3": 11,
+    "le5": 24,
+    "groups": {
+      "shared": {
+        "mapped_queries": 92,
+        "queries": 92,
+        "zero_positive": 3,
+        "eval_queries": 89,
+        "median": 12,
+        "mean": 15.3258,
+        "min": 1,
+        "max": 43,
+        "le3": 7,
+        "le5": 16
+      },
+      "2022_only": {
+        "mapped_queries": 3,
+        "queries": 3,
+        "zero_positive": 0,
+        "eval_queries": 3,
+        "median": 3,
+        "mean": 3.6667,
+        "min": 2,
+        "max": 6,
+        "le3": 2,
+        "le5": 2
+      },
+      "2024_new": {
+        "mapped_queries": 23,
+        "queries": 23,
+        "zero_positive": 2,
+        "eval_queries": 21,
+        "median": 10,
+        "mean": 11.2381,
+        "min": 3,
+        "max": 22,
+        "le3": 2,
+        "le5": 6
+      }
+    }
+  },
+  "val_2025": {
+    "queries": 73,
+    "zero_positive": 0,
+    "eval_queries": 73,
+    "median": 42,
+    "mean": 44.3288,
+    "min": 1,
+    "max": 149,
+    "le3": 1,
+    "le5": 2
+  }
+}

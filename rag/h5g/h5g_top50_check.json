@@ -1,0 +1,170 @@
+{
+  "generated_at_utc": "2026-11-24T14:45:06.352536+00:00",
+  "server_version": "h5g-20261124",
+  "baseline_version": "h5f-20261124",
+  "query_count": 20,
+  "failed": [],
+  "pass": true,
+  "checks": [
+    {
+      "qid": "dev-001",
+      "query": "中国人民大学艺术学院东方女子学堂招生简章对申请者有哪些条件要求？",
+      "n_expected": 50,
+      "n_got": 50,
+      "first_diff": null,
+      "identical": true
+    },
+    {
+      "qid": "dev-002",
+      "query": "中国人民大学商学院EMBA 2026年硕士复试的报到和抽签时间是怎么安排的？",
+      "n_expected": 50,
+      "n_got": 50,
+      "first_diff": null,
+      "identical": true
+    },
+    {
+      "qid": "dev-003",
+      "query": "中国人民大学高瓴人工智能学院2022年优秀大学生夏令营的申请条件是什么？",
+      "n_expected": 50,
+      "n_got": 50,
+      "first_diff": null,
+      "identical": true
+    },
+    {
+      "qid": "dev-004",
+      "query": "劳动人事学院2026年学术型硕士复试各专业分别什么时候报到？",
+      "n_expected": 50,
+      "n_got": 50,
+      "first_diff": null,
+      "identical": true
+    },
+    {
+      "qid": "dev-005",
+      "query": "统计与大数据研究院2026年硕士复试什么时候报到？",
+      "n_expected": 50,
+      "n_got": 50,
+      "first_diff": null,
+      "identical": true
+    },
+    {
+      "qid": "dev-006",
+      "query": "第二十六届中国专利奖北京地区申报材料的截止时间是什么时候？",
+      "n_expected": 50,
+      "n_got": 50,
+      "first_diff": null,
+      "identical": true
+    },
+    {
+      "qid": "dev-007",
+      "query": "2025-2026学年秋季学期同等学力人员申请硕士学位题库课程考试的考点监督举报电话是多少？",
+      "n_expected": 50,
+      "n_got": 50,
+      "first_diff": null,
+      "identical": true
+    },
+    {
+      "qid": "dev-008",
+      "query": "第三届“中科杯”全国软件设计大赛的报名流程是什么？",
+      "n_expected": 50,
+      "n_got": 50,
+      "first_diff": null,
+      "identical": true
+    },
+    {
+      "qid": "dev-019",
+      "query": "2030年中国人民大学本科招生简章什么时候发布？",
+      "n_expected": 50,
+      "n_got": 50,
+      "first_diff": null,
+      "identical": true
+    },
+    {
+      "qid": "dev-024",
+      "query": "智能信息检索导论 教学大纲 考核方式",
+      "n_expected": 50,
+      "n_got": 50,
+      "first_diff": null,
+      "identical": true
+    },
+    {
+      "qid": "time-1",
+      "query": "中国人民大学2023年接收推免生的报名方式是什么？",
+      "n_expected": 50,
+      "n_got": 50,
+      "first_diff": null,
+      "identical": true
+    },
+    {
+      "qid": "time-2",
+      "query": "2013-2014学年秋季学期选课时间是怎么安排的？",
+      "n_expected": 50,
+      "n_got": 50,
+      "first_diff": null,
+      "identical": true
+    },
+    {
+      "qid": "time-3",
+      "query": "中国人民大学最新本科招生简章在哪里查看？",
+      "n_expected": 50,
+      "n_got": 50,
+      "first_diff": null,
+      "identical": true
+    },
+    {
+      "qid": "time-4",
+      "query": "今年商学院EMBA复试报到时间是什么时候？",
+      "n_expected": 50,
+      "n_got": 50,
+      "first_diff": null,
+      "identical": true
+    },
+    {
+      "qid": "time-5",
+      "query": "2020年以前同等学力人员申请硕士学位课程考试有什么要求？",
+      "n_expected": 50,
+      "n_got": 50,
+      "first_diff": null,
+      "identical": true
+    },
+    {
+      "qid": "time-6",
+      "query": "2027年秋季学期校历什么时候发布？",
+      "n_expected": 50,
+      "n_got": 50,
+      "first_diff": null,
+      "identical": true
+    },
+    {
+      "qid": "time-7",
+      "query": "中国人民大学高瓴人工智能学院2022年优秀大学生夏令营申请条件是什么？",
+      "n_expected": 50,
+      "n_got": 50,
+      "first_diff": null,
+      "identical": true
+    },
+    {
+      "qid": "time-8",
+      "query": "2019年校级境外交换学习项目面试地点在哪里？",
+      "n_expected": 50,
+      "n_got": 50,
+      "first_diff": null,
+      "identical": true
+    },
+    {
+      "qid": "time-9",
+      "query": "目前在职女职工特殊疾病互助保障活动怎么办理？",
+      "n_expected": 50,
+      "n_got": 50,
+      "first_diff": null,
+      "identical": true
+    },
+    {
+      "qid": "time-10",
+      "query": "历年统计与大数据研究院硕士复试报到安排有什么变化？",
+      "n_expected": 50,
+      "n_got": 50,
+      "first_diff": null,
+      "identical": true
+    }
+  ]
+}

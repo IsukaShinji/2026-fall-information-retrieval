@@ -1,0 +1,77 @@
+{
+  "probe_cases": [
+    {
+      "case": "head_405_get_200",
+      "online": true,
+      "expected": true,
+      "ttl_s": 599.983,
+      "pass": true
+    },
+    {
+      "case": "head_501_get_200",
+      "online": true,
+      "expected": true,
+      "ttl_s": 599.997,
+      "pass": true
+    },
+    {
+      "case": "head_405_get_404",
+      "online": false,
+      "expected": false,
+      "ttl_s": 59.997,
+      "pass": true
+    },
+    {
+      "case": "head_200",
+      "online": true,
+      "expected": true,
+      "ttl_s": 599.999,
+      "pass": true
+    }
+  ],
+  "allow_cases": [
+    {
+      "case": "example.com",
+      "url": "https://example.com",
+      "allowed": false,
+      "expected": false,
+      "pass": true
+    },
+    {
+      "case": "ruc.edu.cn",
+      "url": "https://ruc.edu.cn",
+      "allowed": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "case": "art.ruc.edu.cn",
+      "url": "https://art.ruc.edu.cn/a",
+      "allowed": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "case": "uppercase_trailing_dot",
+      "url": "https://ART.RUC.EDU.CN./a",
+      "allowed": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "case": "evilruc.edu.cn",
+      "url": "https://evilruc.edu.cn/a",
+      "allowed": false,
+      "expected": false,
+      "pass": true
+    },
+    {
+      "case": "ruc.edu.cn.evil.com",
+      "url": "https://ruc.edu.cn.evil.com/a",
+      "allowed": false,
+      "expected": false,
+      "pass": true
+    }
+  ],
+  "pass": true
+}

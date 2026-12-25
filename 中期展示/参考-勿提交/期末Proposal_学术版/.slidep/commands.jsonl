@@ -1,0 +1,1 @@
+{"ts":"2026-11-05 20:21:36.994","cmd":"upsert-dsl","ms":3,"input":{"file":"E:\\大学学习\\大三\\大三第一学期\\智能信息检索导论\\项目文档\\展示\\期末Proposal_学术版\\期末Proposal_学术版.pptx","pageIndex":5},"output":{"ok":false,"error":"Error: ENOENT: no such file or directory, open 'E:\\大学学习\\大三\\大三第一学期\\智能信息检索导论\\项目文档\\展示\\期末Proposal_学术版\\期末Proposal_学术版\\slides\\06.slide'"}}

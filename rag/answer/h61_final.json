@@ -1,0 +1,135 @@
+{
+  "generated_at_utc": "2026-11-28T14:09:26.787649+00:00",
+  "server_sha256": "efdfbb58132256aecf4a5dcc6fde2eb031c8b3d792db820db1c5b31510956eb3",
+  "index_sha256": "1faf72a2cdfcbdd81c398073e3e523c0c024f159af165e8724a67f7a4e1aba80",
+  "version": "h51-20261128",
+  "baseline_label": "H55/H51 同口径；50 条分层与 20 条鲁棒性用 H50 最近一次实测（H55 未重跑）",
+  "metrics": [
+    {
+      "name": "dev（检索+问答 24 条）",
+      "current": {
+        "doc17": "14/17",
+        "hit_all": "11/17",
+        "mrr": 0.5343,
+        "answered": "16/18",
+        "refused_total": 7,
+        "degraded": 1,
+        "support": "52/54=0.963",
+        "judge_p95_ms": 32248.849
+      },
+      "baseline_h55": {
+        "doc17": "14/17",
+        "hit_all": "11/17",
+        "mrr": 0.5343,
+        "answered": "16/18",
+        "refused_total": 8,
+        "degraded": 0,
+        "support": "57/57=1.0",
+        "judge_p95_ms": 23283.669
+      },
+      "change": "检索持平；answered 持平；support 率 -0.037、P95 +38.5%",
+      "status": "pass_with_explanation",
+      "evidence_path": "rag/answer/h61_dev24.json; rag/answer/h61_dev_eval.json; rag/answer/h61_dev010_recheck.json; rag/answer/h61_dev017_recheck.json",
+      "explanation": "dev-004 因 H58 邻段扩展由 refused→answered；dev-017 批次 judge 45.173 s 命中 45 s 上限降级，dev-010 批次 2/4。同哈希复跑：dev-010 2/2（6.294 s）、dev-017 answered 11/11（15.080 s），合并归一 63/63=1.0，属 judge 尾部抖动而非证据缺口。H51 当时 dev-004/dev-013 与 6 条应拒答共 8 refused，本轮 dev-004 转 answered、dev-017 转 degraded，故 refused 7 + degraded 1。"
+    },
+    {
+      "name": "时间专项 10 条",
+      "current": {
+        "http_ok": "10/10",
+        "five_results": "10/10",
+        "same_order_vs_h58": "9/10",
+        "case1": "H59 镜像 dd8ce907 被去重后顺延"
+      },
+      "baseline_h55": {
+        "http_ok": "10/10",
+        "same_order": "10/10"
+      },
+      "change": "case1 top-5 组成变化，时间意图与因子未变",
+      "status": "pass_with_note",
+      "evidence_path": "rag/answer/h61_time_cases.json",
+      "explanation": "case1 的 2023 推免查询中 dd8ce907 与 f1b61943 Jaccard=1.0，被 H59 完全同文去重后顺延；time_intent/time_changed/time_reordered 均正常。"
+    },
+    {
+      "name": "F0 4 条",
+      "current": "4/4 identical",
+      "baseline_h55": "4/4",
+      "change": "0",
+      "status": "pass",
+      "evidence_path": "rag/answer/h61_f0_check.json",
+      "explanation": "四个非时间查询快照逐条一致。"
+    },
+    {
+      "name": "demo 8 条",
+      "current": {
+        "terminal": "8/8",
+        "expected_diff": 0,
+        "test007_first_pub_date": "2021-09-06",
+        "port8766": "degraded/model_unavailable"
+      },
+      "baseline_h55": {
+        "terminal": "8/8",
+        "dev004": "refused"
+      },
+      "change": "dev-004 refused→answered（H58/H60 新预期）",
+      "status": "pass",
+      "evidence_path": "rag/answer/h61_demo/demo_final.json",
+      "explanation": "按 H60 更新后的 rag/demo.md 预期比对，状态差异 0；8766 坏 base_url 正常降级。"
+    },
+    {
+      "name": "实体用例 6 条",
+      "current": "6/6",
+      "baseline_h55": "6/6",
+      "change": "0",
+      "status": "pass",
+      "evidence_path": "rag/answer/h61_entity6.json",
+      "explanation": "实体用例全过。"
+    },
+    {
+      "name": "50 条分层抽样",
+      "current": {
+        "searches": "50/50 200 非空",
+        "5xx": 0,
+        "anomaly_count": 8,
+        "ooc_refused": "9/10"
+      },
+      "baseline_h50": {
+        "anomaly_count": 8,
+        "ooc_refused": "10/10"
+      },
+      "change": "anomaly 持平；OOC 拒答 -1",
+      "status": "pass_with_explanation",
+      "evidence_path": "rag/answer/h61_sample50.json; rag/answer/h61_ooc039.json",
+      "explanation": "唯一 answered 的 H32-039（宿舍电费余额）命中校园卡自助服务页，2 claims 均 support，属“超语料”标签误判，不是无据作答；其余 9 条均拒答。"
+    },
+    {
+      "name": "20 条鲁棒性",
+      "current": {
+        "http_200": 30,
+        "http_400": 10,
+        "five_xx": 0,
+        "crashed": 0,
+        "ask_answered": 7,
+        "ask_refused": 6,
+        "ask_degraded": 2
+      },
+      "baseline_h50": {
+        "http_200": 30,
+        "http_400": 10,
+        "five_xx": 0,
+        "ask_answered": 9,
+        "ask_refused": 6,
+        "ask_degraded": 0
+      },
+      "change": "HTTP 层持平；ask 2 条 degraded",
+      "status": "pass_with_explanation",
+      "evidence_path": "rag/answer/h61_robust.json",
+      "explanation": "2 条 degraded 为 space（中国人民大学 招生 简章）与 tab（招生\\t简章）触发 verification_unavailable（judge 45 s 尾部，client_ms 约 47–48 s）；5 条纯特殊符号均 HTTP 400，无 5xx/崩溃；鲁棒性验收只要求无 5xx 且状态终态。"
+    }
+  ],
+  "notes": [
+    "未改 server.py / index.html / 检索 / 排序 / 系数 / prompt / judge / 索引 / sidecar。",
+    "server 项目与运行副本双份均为 efdfbb58；index 双份均为 1faf72a2。",
+    "current/SHA256SUMS 在文档更新后仅重算 MANIFEST.md 一项（server/index 未变）。"
+  ],
+  "verdict": "H61 验收通过（dev support 与 OOC 两项低于基线但有同哈希复跑/证据解释）"
+}

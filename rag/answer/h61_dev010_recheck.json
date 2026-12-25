@@ -1,0 +1,39 @@
+{
+  "query": "2017级英语口译专业培养方案的公共课和必修课学分要求是什么？",
+  "status": "answered",
+  "reason": null,
+  "answer": "2017级英语口译专业培养方案要求公共课不少于3学分，必修课不少于23学分[1][2]。",
+  "judge_ms": 6293.64,
+  "claims": [
+    {
+      "claim_id": "c1",
+      "text": "2017级英语口译专业培养方案要求公共课不少于3学分，必修课不少于23学分[1][2]。",
+      "citation_nums": [
+        1,
+        2
+      ],
+      "supported": true,
+      "support_count": 2,
+      "decisions": [
+        {
+          "pair_id": "c1_n1",
+          "claim_id": "c1",
+          "citation": 1,
+          "label": "support",
+          "source": "judge"
+        },
+        {
+          "pair_id": "c1_n2",
+          "claim_id": "c1",
+          "citation": 2,
+          "label": "support",
+          "source": "judge"
+        }
+      ]
+    }
+  ],
+  "citation_count": 2,
+  "support_count": 2,
+  "citation_support_rate": 1.0,
+  "unsupported_claim_ids": []
+}

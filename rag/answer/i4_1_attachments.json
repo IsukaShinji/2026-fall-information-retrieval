@@ -1,0 +1,1147 @@
+{
+  "meta": {
+    "started_at": "2026-11-29T16:10:40+0800",
+    "finished_at": "2026-11-29T16:12:44+0800",
+    "server_sha256": "3d4a44610d8cd4e8d032671a9ab60e5e9b0b3eec76406e232c5bfeb6cd42dea3",
+    "copy_server_sha256": "384d04779d00a5c963b3e063f2a67226e209480ae9ec4eb172db35dea4972ffa",
+    "index_sha256": "22b13cab13798a0e6363eb37acc7c8976c7cf1f966e0e39f167bb83b358f9910",
+    "evalset_sha256": "a759ec2d337abde063f861a79b1a625d6b76e541c67b49a19b214c18b613a83c",
+    "ports": [
+      8765,
+      8767
+    ],
+    "mapping_samples": [
+      {
+        "sha1": "7c56154c6288d8e4aac74e2683719a8ceb4f4ac9",
+        "manifest_content_path": "crawler/data/html/7c/7c56154c6288d8e4aac74e2683719a8ceb4f4ac9.html",
+        "local_path": "~/search3_work/html/7c/7c56154c6288d8e4aac74e2683719a8ceb4f4ac9.html",
+        "exists": true
+      },
+      {
+        "sha1": "af20cc7d0eb50ecf2a7d465c89d4760c66f1e78a",
+        "manifest_content_path": "crawler/data/html/af/af20cc7d0eb50ecf2a7d465c89d4760c66f1e78a.html",
+        "local_path": "~/search3_work/html/af/af20cc7d0eb50ecf2a7d465c89d4760c66f1e78a.html",
+        "exists": true
+      },
+      {
+        "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+        "manifest_content_path": "crawler/data/html/01/01ac9e54030043d3d56ab9ef8685b70383fa01d5.html",
+        "local_path": "~/search3_work/html/01/01ac9e54030043d3d56ab9ef8685b70383fa01d5.html",
+        "exists": true
+      }
+    ]
+  },
+  "scan": {
+    "candidates_tested": 12,
+    "cold_rows": [
+      {
+        "sha1": "00e25eb5311946a367f66c860d65d40770c3d74f",
+        "http_status": 200,
+        "count": 0,
+        "cold_ms": 63.644,
+        "error": null,
+        "attachments": []
+      },
+      {
+        "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+        "http_status": 200,
+        "count": 0,
+        "cold_ms": 4.901,
+        "error": null,
+        "attachments": []
+      },
+      {
+        "sha1": "01b43d41108bc89491523ea1cc4deb3211660fa6",
+        "http_status": 200,
+        "count": 0,
+        "cold_ms": 8.612,
+        "error": null,
+        "attachments": []
+      },
+      {
+        "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+        "http_status": 200,
+        "count": 2,
+        "cold_ms": 5.636,
+        "error": null,
+        "attachments": [
+          {
+            "title": "点击下载",
+            "url": "https://emba.rmbs.ruc.edu.cn/docs/2026-03/534b2783b2f94e1782d555d4c0cf4812.pdf",
+            "ext": "pdf"
+          },
+          {
+            "title": "商学院EMBA 2026年全国硕士研究生招生考试复试名单",
+            "url": "https://emba.rmbs.ruc.edu.cn/docs/2026-03/4621add8ba8c49d488891d03f5aab021.pdf",
+            "ext": "pdf"
+          }
+        ]
+      },
+      {
+        "sha1": "04da502525eed2b3618457b2008da89d4ac85bd4",
+        "http_status": 200,
+        "count": 0,
+        "cold_ms": 8.741,
+        "error": null,
+        "attachments": []
+      },
+      {
+        "sha1": "060dc4adbf0111c294eece7c04e8ed3d41d53e8a",
+        "http_status": 200,
+        "count": 6,
+        "cold_ms": 6.835,
+        "error": null,
+        "attachments": [
+          {
+            "title": "附件1",
+            "url": "https://ai.ruc.edu.cn/publish/ai/docs/2022-05/unpub_e9f6b64aef404af08a5503d8c4d35883.doc",
+            "ext": "doc"
+          },
+          {
+            "title": "附件2",
+            "url": "https://ai.ruc.edu.cn/publish/ai/docs/2022-05/unpub_2d5c31a623074cb98000e464cc0fc56f.doc",
+            "ext": "doc"
+          },
+          {
+            "title": "附件3",
+            "url": "https://ai.ruc.edu.cn/publish/ai/docs/2022-05/unpub_e1cbd208f8ea47f8b4d768180c5589ac.doc",
+            "ext": "doc"
+          },
+          {
+            "title": "中国人民大学高瓴人工智能学院 2022年优秀大学生夏令营申请表",
+            "url": "https://ai.ruc.edu.cn/publish/ai/docs/2022-05/unpub_d48f2f729db5471daea84524211b8f37.doc",
+            "ext": "doc"
+          },
+          {
+            "title": "成绩排名证明",
+            "url": "https://ai.ruc.edu.cn/publish/ai/docs/2022-05/unpub_772d24db2ebe4dcbb6cb894d5bb238fc.doc",
+            "ext": "doc"
+          },
+          {
+            "title": "专家推荐信",
+            "url": "https://ai.ruc.edu.cn/publish/ai/docs/2022-05/unpub_f64e1252bdbb42bdb4b18f0496c54ca1.doc",
+            "ext": "doc"
+          }
+        ]
+      },
+      {
+        "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+        "http_status": 200,
+        "count": 3,
+        "cold_ms": 8.547,
+        "error": null,
+        "attachments": [
+          {
+            "title": "本科应届毕业生报考中国人民大学硕士生承诺书",
+            "url": "http://slhr.ruc.edu.cn/docs/2026-03/c7efa4ec35154a46be66aeb22a166875.docx",
+            "ext": "docx"
+          },
+          {
+            "title": "中国人民大学2026年硕士研究生诚信复试承诺书",
+            "url": "http://slhr.ruc.edu.cn/docs/2026-03/c88e9927e04349fe8808832be1a7e928.doc",
+            "ext": "doc"
+          },
+          {
+            "title": "中国人民大学2026年硕士研究生复试考场规则",
+            "url": "http://slhr.ruc.edu.cn/docs/2026-03/cc3f54ca1ca34c5ebb7460b8d3a53f30.doc",
+            "ext": "doc"
+          }
+        ]
+      },
+      {
+        "sha1": "0839c9481c33062a3f5ae5efa98790c9867bf2ba",
+        "http_status": 200,
+        "count": 3,
+        "cold_ms": 5.646,
+        "error": null,
+        "attachments": [
+          {
+            "title": "附件1：本科应届毕业生报考中国人民大学硕士生承诺书",
+            "url": "http://isbd.ruc.edu.cn/docs/2026-03/da7d95d144f447a49cb3da9a6c6bc31e.docx",
+            "ext": "docx"
+          },
+          {
+            "title": "附件2：中国人民大学2026年硕士研究生诚信复试承诺书",
+            "url": "http://isbd.ruc.edu.cn/docs/2026-03/7ef924281fd840839ae2c20a6d8eac54.doc",
+            "ext": "doc"
+          },
+          {
+            "title": "附件3：中国人民大学2026年硕士研究生复试考场规则",
+            "url": "http://isbd.ruc.edu.cn/docs/2026-03/9f3e2e860c754c17b86752886bdbc31e.doc",
+            "ext": "doc"
+          }
+        ]
+      },
+      {
+        "sha1": "0b58d98727e6942b01a4e79646b5cda0680b1256",
+        "http_status": 200,
+        "count": 0,
+        "cold_ms": 5.794,
+        "error": null,
+        "attachments": []
+      },
+      {
+        "sha1": "0c4f92d1ce3d32168964f8e7599febc7f3389662",
+        "http_status": 200,
+        "count": 0,
+        "cold_ms": 5.703,
+        "error": null,
+        "attachments": []
+      },
+      {
+        "sha1": "0e84dbffc29f4829c3420b5eb3c909742b708636",
+        "http_status": 200,
+        "count": 1,
+        "cold_ms": 4.873,
+        "error": null,
+        "attachments": [
+          {
+            "title": "附：2024年中国人民大学高礼研究院金融科技辅修双学位实验班培养方案",
+            "url": "http://jiaowu.ruc.edu.cn/docs/2024-03/8e87c77e1475437186b5f648a599d639.pdf",
+            "ext": "pdf"
+          }
+        ]
+      },
+      {
+        "sha1": "0fa7ba8238eb65aa43aa769d836b41d9089203b8",
+        "http_status": 200,
+        "count": 0,
+        "cold_ms": 4.714,
+        "error": null,
+        "attachments": []
+      }
+    ],
+    "cold_p95_ms": 8.741,
+    "errors": []
+  },
+  "selected_with_attachments": [
+    {
+      "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+      "http_status": 200,
+      "count": 2,
+      "cold_ms": 5.636,
+      "error": null,
+      "attachments": [
+        {
+          "title": "点击下载",
+          "url": "https://emba.rmbs.ruc.edu.cn/docs/2026-03/534b2783b2f94e1782d555d4c0cf4812.pdf",
+          "ext": "pdf"
+        },
+        {
+          "title": "商学院EMBA 2026年全国硕士研究生招生考试复试名单",
+          "url": "https://emba.rmbs.ruc.edu.cn/docs/2026-03/4621add8ba8c49d488891d03f5aab021.pdf",
+          "ext": "pdf"
+        }
+      ]
+    },
+    {
+      "sha1": "060dc4adbf0111c294eece7c04e8ed3d41d53e8a",
+      "http_status": 200,
+      "count": 6,
+      "cold_ms": 6.835,
+      "error": null,
+      "attachments": [
+        {
+          "title": "附件1",
+          "url": "https://ai.ruc.edu.cn/publish/ai/docs/2022-05/unpub_e9f6b64aef404af08a5503d8c4d35883.doc",
+          "ext": "doc"
+        },
+        {
+          "title": "附件2",
+          "url": "https://ai.ruc.edu.cn/publish/ai/docs/2022-05/unpub_2d5c31a623074cb98000e464cc0fc56f.doc",
+          "ext": "doc"
+        },
+        {
+          "title": "附件3",
+          "url": "https://ai.ruc.edu.cn/publish/ai/docs/2022-05/unpub_e1cbd208f8ea47f8b4d768180c5589ac.doc",
+          "ext": "doc"
+        },
+        {
+          "title": "中国人民大学高瓴人工智能学院 2022年优秀大学生夏令营申请表",
+          "url": "https://ai.ruc.edu.cn/publish/ai/docs/2022-05/unpub_d48f2f729db5471daea84524211b8f37.doc",
+          "ext": "doc"
+        },
+        {
+          "title": "成绩排名证明",
+          "url": "https://ai.ruc.edu.cn/publish/ai/docs/2022-05/unpub_772d24db2ebe4dcbb6cb894d5bb238fc.doc",
+          "ext": "doc"
+        },
+        {
+          "title": "专家推荐信",
+          "url": "https://ai.ruc.edu.cn/publish/ai/docs/2022-05/unpub_f64e1252bdbb42bdb4b18f0496c54ca1.doc",
+          "ext": "doc"
+        }
+      ]
+    },
+    {
+      "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+      "http_status": 200,
+      "count": 3,
+      "cold_ms": 8.547,
+      "error": null,
+      "attachments": [
+        {
+          "title": "本科应届毕业生报考中国人民大学硕士生承诺书",
+          "url": "http://slhr.ruc.edu.cn/docs/2026-03/c7efa4ec35154a46be66aeb22a166875.docx",
+          "ext": "docx"
+        },
+        {
+          "title": "中国人民大学2026年硕士研究生诚信复试承诺书",
+          "url": "http://slhr.ruc.edu.cn/docs/2026-03/c88e9927e04349fe8808832be1a7e928.doc",
+          "ext": "doc"
+        },
+        {
+          "title": "中国人民大学2026年硕士研究生复试考场规则",
+          "url": "http://slhr.ruc.edu.cn/docs/2026-03/cc3f54ca1ca34c5ebb7460b8d3a53f30.doc",
+          "ext": "doc"
+        }
+      ]
+    },
+    {
+      "sha1": "0839c9481c33062a3f5ae5efa98790c9867bf2ba",
+      "http_status": 200,
+      "count": 3,
+      "cold_ms": 5.646,
+      "error": null,
+      "attachments": [
+        {
+          "title": "附件1：本科应届毕业生报考中国人民大学硕士生承诺书",
+          "url": "http://isbd.ruc.edu.cn/docs/2026-03/da7d95d144f447a49cb3da9a6c6bc31e.docx",
+          "ext": "docx"
+        },
+        {
+          "title": "附件2：中国人民大学2026年硕士研究生诚信复试承诺书",
+          "url": "http://isbd.ruc.edu.cn/docs/2026-03/7ef924281fd840839ae2c20a6d8eac54.doc",
+          "ext": "doc"
+        },
+        {
+          "title": "附件3：中国人民大学2026年硕士研究生复试考场规则",
+          "url": "http://isbd.ruc.edu.cn/docs/2026-03/9f3e2e860c754c17b86752886bdbc31e.doc",
+          "ext": "doc"
+        }
+      ]
+    },
+    {
+      "sha1": "0e84dbffc29f4829c3420b5eb3c909742b708636",
+      "http_status": 200,
+      "count": 1,
+      "cold_ms": 4.873,
+      "error": null,
+      "attachments": [
+        {
+          "title": "附：2024年中国人民大学高礼研究院金融科技辅修双学位实验班培养方案",
+          "url": "http://jiaowu.ruc.edu.cn/docs/2024-03/8e87c77e1475437186b5f648a599d639.pdf",
+          "ext": "pdf"
+        }
+      ]
+    }
+  ],
+  "selected_no_attachments": [
+    {
+      "sha1": "00e25eb5311946a367f66c860d65d40770c3d74f",
+      "http_status": 200,
+      "count": 0,
+      "cold_ms": 63.644,
+      "error": null,
+      "attachments": []
+    },
+    {
+      "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+      "http_status": 200,
+      "count": 0,
+      "cold_ms": 4.901,
+      "error": null,
+      "attachments": []
+    },
+    {
+      "sha1": "01b43d41108bc89491523ea1cc4deb3211660fa6",
+      "http_status": 200,
+      "count": 0,
+      "cold_ms": 8.612,
+      "error": null,
+      "attachments": []
+    },
+    {
+      "sha1": "04da502525eed2b3618457b2008da89d4ac85bd4",
+      "http_status": 200,
+      "count": 0,
+      "cold_ms": 8.741,
+      "error": null,
+      "attachments": []
+    },
+    {
+      "sha1": "0b58d98727e6942b01a4e79646b5cda0680b1256",
+      "http_status": 200,
+      "count": 0,
+      "cold_ms": 5.794,
+      "error": null,
+      "attachments": []
+    }
+  ],
+  "hot": {
+    "n": 50,
+    "hot_p95_ms": 1.277,
+    "rows": [
+      {
+        "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+        "repeat": 1,
+        "http_status": 200,
+        "count": 2,
+        "hot_ms": 1.151,
+        "error": null
+      },
+      {
+        "sha1": "060dc4adbf0111c294eece7c04e8ed3d41d53e8a",
+        "repeat": 1,
+        "http_status": 200,
+        "count": 6,
+        "hot_ms": 1.236,
+        "error": null
+      },
+      {
+        "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+        "repeat": 1,
+        "http_status": 200,
+        "count": 3,
+        "hot_ms": 1.09,
+        "error": null
+      },
+      {
+        "sha1": "0839c9481c33062a3f5ae5efa98790c9867bf2ba",
+        "repeat": 1,
+        "http_status": 200,
+        "count": 3,
+        "hot_ms": 1.014,
+        "error": null
+      },
+      {
+        "sha1": "0e84dbffc29f4829c3420b5eb3c909742b708636",
+        "repeat": 1,
+        "http_status": 200,
+        "count": 1,
+        "hot_ms": 1.11,
+        "error": null
+      },
+      {
+        "sha1": "00e25eb5311946a367f66c860d65d40770c3d74f",
+        "repeat": 1,
+        "http_status": 200,
+        "count": 0,
+        "hot_ms": 1.01,
+        "error": null
+      },
+      {
+        "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+        "repeat": 1,
+        "http_status": 200,
+        "count": 0,
+        "hot_ms": 1.277,
+        "error": null
+      },
+      {
+        "sha1": "01b43d41108bc89491523ea1cc4deb3211660fa6",
+        "repeat": 1,
+        "http_status": 200,
+        "count": 0,
+        "hot_ms": 0.925,
+        "error": null
+      },
+      {
+        "sha1": "04da502525eed2b3618457b2008da89d4ac85bd4",
+        "repeat": 1,
+        "http_status": 200,
+        "count": 0,
+        "hot_ms": 0.935,
+        "error": null
+      },
+      {
+        "sha1": "0b58d98727e6942b01a4e79646b5cda0680b1256",
+        "repeat": 1,
+        "http_status": 200,
+        "count": 0,
+        "hot_ms": 0.831,
+        "error": null
+      },
+      {
+        "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+        "repeat": 2,
+        "http_status": 200,
+        "count": 2,
+        "hot_ms": 0.773,
+        "error": null
+      },
+      {
+        "sha1": "060dc4adbf0111c294eece7c04e8ed3d41d53e8a",
+        "repeat": 2,
+        "http_status": 200,
+        "count": 6,
+        "hot_ms": 1.139,
+        "error": null
+      },
+      {
+        "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+        "repeat": 2,
+        "http_status": 200,
+        "count": 3,
+        "hot_ms": 1.004,
+        "error": null
+      },
+      {
+        "sha1": "0839c9481c33062a3f5ae5efa98790c9867bf2ba",
+        "repeat": 2,
+        "http_status": 200,
+        "count": 3,
+        "hot_ms": 0.881,
+        "error": null
+      },
+      {
+        "sha1": "0e84dbffc29f4829c3420b5eb3c909742b708636",
+        "repeat": 2,
+        "http_status": 200,
+        "count": 1,
+        "hot_ms": 0.827,
+        "error": null
+      },
+      {
+        "sha1": "00e25eb5311946a367f66c860d65d40770c3d74f",
+        "repeat": 2,
+        "http_status": 200,
+        "count": 0,
+        "hot_ms": 0.917,
+        "error": null
+      },
+      {
+        "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+        "repeat": 2,
+        "http_status": 200,
+        "count": 0,
+        "hot_ms": 1.374,
+        "error": null
+      },
+      {
+        "sha1": "01b43d41108bc89491523ea1cc4deb3211660fa6",
+        "repeat": 2,
+        "http_status": 200,
+        "count": 0,
+        "hot_ms": 0.83,
+        "error": null
+      },
+      {
+        "sha1": "04da502525eed2b3618457b2008da89d4ac85bd4",
+        "repeat": 2,
+        "http_status": 200,
+        "count": 0,
+        "hot_ms": 1.058,
+        "error": null
+      },
+      {
+        "sha1": "0b58d98727e6942b01a4e79646b5cda0680b1256",
+        "repeat": 2,
+        "http_status": 200,
+        "count": 0,
+        "hot_ms": 1.013,
+        "error": null
+      },
+      {
+        "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+        "repeat": 3,
+        "http_status": 200,
+        "count": 2,
+        "hot_ms": 1.053,
+        "error": null
+      },
+      {
+        "sha1": "060dc4adbf0111c294eece7c04e8ed3d41d53e8a",
+        "repeat": 3,
+        "http_status": 200,
+        "count": 6,
+        "hot_ms": 0.922,
+        "error": null
+      },
+      {
+        "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+        "repeat": 3,
+        "http_status": 200,
+        "count": 3,
+        "hot_ms": 1.022,
+        "error": null
+      },
+      {
+        "sha1": "0839c9481c33062a3f5ae5efa98790c9867bf2ba",
+        "repeat": 3,
+        "http_status": 200,
+        "count": 3,
+        "hot_ms": 0.858,
+        "error": null
+      },
+      {
+        "sha1": "0e84dbffc29f4829c3420b5eb3c909742b708636",
+        "repeat": 3,
+        "http_status": 200,
+        "count": 1,
+        "hot_ms": 0.853,
+        "error": null
+      },
+      {
+        "sha1": "00e25eb5311946a367f66c860d65d40770c3d74f",
+        "repeat": 3,
+        "http_status": 200,
+        "count": 0,
+        "hot_ms": 0.889,
+        "error": null
+      },
+      {
+        "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+        "repeat": 3,
+        "http_status": 200,
+        "count": 0,
+        "hot_ms": 0.939,
+        "error": null
+      },
+      {
+        "sha1": "01b43d41108bc89491523ea1cc4deb3211660fa6",
+        "repeat": 3,
+        "http_status": 200,
+        "count": 0,
+        "hot_ms": 0.907,
+        "error": null
+      },
+      {
+        "sha1": "04da502525eed2b3618457b2008da89d4ac85bd4",
+        "repeat": 3,
+        "http_status": 200,
+        "count": 0,
+        "hot_ms": 1.115,
+        "error": null
+      },
+      {
+        "sha1": "0b58d98727e6942b01a4e79646b5cda0680b1256",
+        "repeat": 3,
+        "http_status": 200,
+        "count": 0,
+        "hot_ms": 0.992,
+        "error": null
+      },
+      {
+        "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+        "repeat": 4,
+        "http_status": 200,
+        "count": 2,
+        "hot_ms": 0.88,
+        "error": null
+      },
+      {
+        "sha1": "060dc4adbf0111c294eece7c04e8ed3d41d53e8a",
+        "repeat": 4,
+        "http_status": 200,
+        "count": 6,
+        "hot_ms": 1.338,
+        "error": null
+      },
+      {
+        "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+        "repeat": 4,
+        "http_status": 200,
+        "count": 3,
+        "hot_ms": 0.896,
+        "error": null
+      },
+      {
+        "sha1": "0839c9481c33062a3f5ae5efa98790c9867bf2ba",
+        "repeat": 4,
+        "http_status": 200,
+        "count": 3,
+        "hot_ms": 1.04,
+        "error": null
+      },
+      {
+        "sha1": "0e84dbffc29f4829c3420b5eb3c909742b708636",
+        "repeat": 4,
+        "http_status": 200,
+        "count": 1,
+        "hot_ms": 0.881,
+        "error": null
+      },
+      {
+        "sha1": "00e25eb5311946a367f66c860d65d40770c3d74f",
+        "repeat": 4,
+        "http_status": 200,
+        "count": 0,
+        "hot_ms": 1.001,
+        "error": null
+      },
+      {
+        "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+        "repeat": 4,
+        "http_status": 200,
+        "count": 0,
+        "hot_ms": 1.113,
+        "error": null
+      },
+      {
+        "sha1": "01b43d41108bc89491523ea1cc4deb3211660fa6",
+        "repeat": 4,
+        "http_status": 200,
+        "count": 0,
+        "hot_ms": 0.994,
+        "error": null
+      },
+      {
+        "sha1": "04da502525eed2b3618457b2008da89d4ac85bd4",
+        "repeat": 4,
+        "http_status": 200,
+        "count": 0,
+        "hot_ms": 1.038,
+        "error": null
+      },
+      {
+        "sha1": "0b58d98727e6942b01a4e79646b5cda0680b1256",
+        "repeat": 4,
+        "http_status": 200,
+        "count": 0,
+        "hot_ms": 0.959,
+        "error": null
+      },
+      {
+        "sha1": "04d806d25fec4bb9335304895bbd922d77f40be6",
+        "repeat": 5,
+        "http_status": 200,
+        "count": 2,
+        "hot_ms": 1.009,
+        "error": null
+      },
+      {
+        "sha1": "060dc4adbf0111c294eece7c04e8ed3d41d53e8a",
+        "repeat": 5,
+        "http_status": 200,
+        "count": 6,
+        "hot_ms": 0.86,
+        "error": null
+      },
+      {
+        "sha1": "067fe82a1b9d0054046c28c7473d0aef8419298e",
+        "repeat": 5,
+        "http_status": 200,
+        "count": 3,
+        "hot_ms": 0.882,
+        "error": null
+      },
+      {
+        "sha1": "0839c9481c33062a3f5ae5efa98790c9867bf2ba",
+        "repeat": 5,
+        "http_status": 200,
+        "count": 3,
+        "hot_ms": 0.923,
+        "error": null
+      },
+      {
+        "sha1": "0e84dbffc29f4829c3420b5eb3c909742b708636",
+        "repeat": 5,
+        "http_status": 200,
+        "count": 1,
+        "hot_ms": 1.011,
+        "error": null
+      },
+      {
+        "sha1": "00e25eb5311946a367f66c860d65d40770c3d74f",
+        "repeat": 5,
+        "http_status": 200,
+        "count": 0,
+        "hot_ms": 1.103,
+        "error": null
+      },
+      {
+        "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+        "repeat": 5,
+        "http_status": 200,
+        "count": 0,
+        "hot_ms": 0.857,
+        "error": null
+      },
+      {
+        "sha1": "01b43d41108bc89491523ea1cc4deb3211660fa6",
+        "repeat": 5,
+        "http_status": 200,
+        "count": 0,
+        "hot_ms": 1.212,
+        "error": null
+      },
+      {
+        "sha1": "04da502525eed2b3618457b2008da89d4ac85bd4",
+        "repeat": 5,
+        "http_status": 200,
+        "count": 0,
+        "hot_ms": 1.179,
+        "error": null
+      },
+      {
+        "sha1": "0b58d98727e6942b01a4e79646b5cda0680b1256",
+        "repeat": 5,
+        "http_status": 200,
+        "count": 0,
+        "hot_ms": 0.909,
+        "error": null
+      }
+    ]
+  },
+  "comparisons": [
+    {
+      "qid": "p2-001",
+      "query": "2019年康奈尔国际房地产金融案例大赛（亚洲赛区）在哪里举行，比赛日期是哪天？",
+      "search": {
+        "base": {
+          "http_status": 200,
+          "elapsed_ms": 1115.405,
+          "error": null,
+          "sha1s": [
+            "0cdbdadac3967b700ac356678d520bfe38c52f25",
+            "00e25eb5311946a367f66c860d65d40770c3d74f",
+            "d7c87f7d0d80d883c3385d280f35f175e22b40d3",
+            "8183a85ed3de7c8becf12e39545259a4e5aca324",
+            "a472fec516d02862b22a8cf11098e567dcb1633e",
+            "85e842d7b39e50a98eda9778b700162af5189d25",
+            "ff95baa18a28d147851f2f4d4f265ed61a27935d",
+            "edc0a148c382dc335b39495ff4d6cc8019eaf6e4",
+            "c1220dbb26a50b69af932a336d528e58c2310f6b",
+            "bfc96019e55d89c37e74f7bce99724e86e39590a"
+          ]
+        },
+        "copy": {
+          "http_status": 200,
+          "elapsed_ms": 712.997,
+          "error": null,
+          "sha1s": [
+            "0cdbdadac3967b700ac356678d520bfe38c52f25",
+            "00e25eb5311946a367f66c860d65d40770c3d74f",
+            "d7c87f7d0d80d883c3385d280f35f175e22b40d3",
+            "8183a85ed3de7c8becf12e39545259a4e5aca324",
+            "a472fec516d02862b22a8cf11098e567dcb1633e",
+            "85e842d7b39e50a98eda9778b700162af5189d25",
+            "ff95baa18a28d147851f2f4d4f265ed61a27935d",
+            "edc0a148c382dc335b39495ff4d6cc8019eaf6e4",
+            "c1220dbb26a50b69af932a336d528e58c2310f6b",
+            "bfc96019e55d89c37e74f7bce99724e86e39590a"
+          ]
+        }
+      },
+      "ask": {
+        "base": {
+          "http_status": 200,
+          "elapsed_ms": 5570.207,
+          "error": null,
+          "status": "answered",
+          "sha1s": [
+            "0cdbdadac3967b700ac356678d520bfe38c52f25",
+            "0cdbdadac3967b700ac356678d520bfe38c52f25",
+            "d7c87f7d0d80d883c3385d280f35f175e22b40d3",
+            "00e25eb5311946a367f66c860d65d40770c3d74f",
+            "8183a85ed3de7c8becf12e39545259a4e5aca324"
+          ]
+        },
+        "copy": {
+          "http_status": 200,
+          "elapsed_ms": 4669.114,
+          "error": null,
+          "status": "answered",
+          "sha1s": [
+            "0cdbdadac3967b700ac356678d520bfe38c52f25",
+            "0cdbdadac3967b700ac356678d520bfe38c52f25",
+            "d7c87f7d0d80d883c3385d280f35f175e22b40d3",
+            "00e25eb5311946a367f66c860d65d40770c3d74f",
+            "8183a85ed3de7c8becf12e39545259a4e5aca324"
+          ]
+        }
+      },
+      "search_equal": true,
+      "ask_equal": true
+    },
+    {
+      "qid": "p2-002",
+      "query": "康奈尔国际房地产金融案例大赛亚洲赛区面向财政金融学院哪个年级、哪一级本科生选拔？",
+      "search": {
+        "base": {
+          "http_status": 200,
+          "elapsed_ms": 502.707,
+          "error": null,
+          "sha1s": [
+            "0cdbdadac3967b700ac356678d520bfe38c52f25",
+            "00e25eb5311946a367f66c860d65d40770c3d74f",
+            "d7c87f7d0d80d883c3385d280f35f175e22b40d3",
+            "8183a85ed3de7c8becf12e39545259a4e5aca324",
+            "85e842d7b39e50a98eda9778b700162af5189d25",
+            "a472fec516d02862b22a8cf11098e567dcb1633e",
+            "c1220dbb26a50b69af932a336d528e58c2310f6b",
+            "edc0a148c382dc335b39495ff4d6cc8019eaf6e4",
+            "ff95baa18a28d147851f2f4d4f265ed61a27935d",
+            "11333b2f463c496b2fbcc1b10b84f6e581aff0a5"
+          ]
+        },
+        "copy": {
+          "http_status": 200,
+          "elapsed_ms": 305.656,
+          "error": null,
+          "sha1s": [
+            "0cdbdadac3967b700ac356678d520bfe38c52f25",
+            "00e25eb5311946a367f66c860d65d40770c3d74f",
+            "d7c87f7d0d80d883c3385d280f35f175e22b40d3",
+            "8183a85ed3de7c8becf12e39545259a4e5aca324",
+            "85e842d7b39e50a98eda9778b700162af5189d25",
+            "a472fec516d02862b22a8cf11098e567dcb1633e",
+            "c1220dbb26a50b69af932a336d528e58c2310f6b",
+            "edc0a148c382dc335b39495ff4d6cc8019eaf6e4",
+            "ff95baa18a28d147851f2f4d4f265ed61a27935d",
+            "11333b2f463c496b2fbcc1b10b84f6e581aff0a5"
+          ]
+        }
+      },
+      "ask": {
+        "base": {
+          "http_status": 200,
+          "elapsed_ms": 10049.44,
+          "error": null,
+          "status": "answered",
+          "sha1s": [
+            "0cdbdadac3967b700ac356678d520bfe38c52f25",
+            "d7c87f7d0d80d883c3385d280f35f175e22b40d3",
+            "00e25eb5311946a367f66c860d65d40770c3d74f",
+            "0cdbdadac3967b700ac356678d520bfe38c52f25",
+            "d7c87f7d0d80d883c3385d280f35f175e22b40d3"
+          ]
+        },
+        "copy": {
+          "http_status": 200,
+          "elapsed_ms": 9025.98,
+          "error": null,
+          "status": "answered",
+          "sha1s": [
+            "0cdbdadac3967b700ac356678d520bfe38c52f25",
+            "d7c87f7d0d80d883c3385d280f35f175e22b40d3",
+            "00e25eb5311946a367f66c860d65d40770c3d74f",
+            "0cdbdadac3967b700ac356678d520bfe38c52f25",
+            "d7c87f7d0d80d883c3385d280f35f175e22b40d3"
+          ]
+        }
+      },
+      "search_equal": true,
+      "ask_equal": true
+    },
+    {
+      "qid": "p2-003",
+      "query": "东方女子学堂招生对申请者的年龄和学历最低要求是什么？",
+      "search": {
+        "base": {
+          "http_status": 200,
+          "elapsed_ms": 487.917,
+          "error": null,
+          "sha1s": [
+            "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+            "54545c532f2abd077b6c7c1b4e46dffa32cacf29",
+            "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+            "d94950a405eae7126adb1ca04dcf76c4abc52990",
+            "510672534113ea96b5a08651f1a65fb4bb0efc54",
+            "b7bc60b7d66f98cab16753fbf5468d0f09d613f9",
+            "58a63df696ba2c4ca70f7924dca1fe8c8070e74e",
+            "6c1ea652003cfa94573d0f05a63b3d21e146d06e",
+            "82cce96cde65e04f450ded86929035bb39448310",
+            "b02b4c898cd275857915d73b5adda3839c98a4ff"
+          ]
+        },
+        "copy": {
+          "http_status": 200,
+          "elapsed_ms": 196.257,
+          "error": null,
+          "sha1s": [
+            "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+            "54545c532f2abd077b6c7c1b4e46dffa32cacf29",
+            "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+            "d94950a405eae7126adb1ca04dcf76c4abc52990",
+            "510672534113ea96b5a08651f1a65fb4bb0efc54",
+            "b7bc60b7d66f98cab16753fbf5468d0f09d613f9",
+            "58a63df696ba2c4ca70f7924dca1fe8c8070e74e",
+            "6c1ea652003cfa94573d0f05a63b3d21e146d06e",
+            "82cce96cde65e04f450ded86929035bb39448310",
+            "b02b4c898cd275857915d73b5adda3839c98a4ff"
+          ]
+        }
+      },
+      "ask": {
+        "base": {
+          "http_status": 200,
+          "elapsed_ms": 5455.695,
+          "error": null,
+          "status": "answered",
+          "sha1s": [
+            "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+            "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+            "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+            "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+            "d94950a405eae7126adb1ca04dcf76c4abc52990"
+          ]
+        },
+        "copy": {
+          "http_status": 200,
+          "elapsed_ms": 6030.898,
+          "error": null,
+          "status": "answered",
+          "sha1s": [
+            "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+            "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+            "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+            "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+            "d94950a405eae7126adb1ca04dcf76c4abc52990"
+          ]
+        }
+      },
+      "search_equal": true,
+      "ask_equal": true
+    },
+    {
+      "qid": "p2-004",
+      "query": "外国语学院2021年硕士复试分数线中，英语语言文学和俄语语言文学的总分分别是多少？",
+      "search": {
+        "base": {
+          "http_status": 200,
+          "elapsed_ms": 800.932,
+          "error": null,
+          "sha1s": [
+            "2f0e4433b32bc9fe9d78a4f1e96af2abdae16162",
+            "01b43d41108bc89491523ea1cc4deb3211660fa6",
+            "6ea412520026f881772bacf14f3509a6c08fc29f",
+            "79eb1d6f4ac0aa75438cd9f5fdd40397f99c1670",
+            "17adfd1050c0b21f259fbd9e5464ed3c82b21cb5",
+            "bd93b993685416e184d0ef478c88a136c0c7d4a9",
+            "0acb150c9e9cde9582c84ceb769ce2c84694672f",
+            "d99b3641dfb7df266ab775358309738e6c43cef3",
+            "c0728a9c8cb03548a74642186692c73bd2c90d4e",
+            "533bc2573405edddbe36699625358fa094352f6e"
+          ]
+        },
+        "copy": {
+          "http_status": 200,
+          "elapsed_ms": 546.935,
+          "error": null,
+          "sha1s": [
+            "2f0e4433b32bc9fe9d78a4f1e96af2abdae16162",
+            "01b43d41108bc89491523ea1cc4deb3211660fa6",
+            "6ea412520026f881772bacf14f3509a6c08fc29f",
+            "79eb1d6f4ac0aa75438cd9f5fdd40397f99c1670",
+            "17adfd1050c0b21f259fbd9e5464ed3c82b21cb5",
+            "bd93b993685416e184d0ef478c88a136c0c7d4a9",
+            "0acb150c9e9cde9582c84ceb769ce2c84694672f",
+            "d99b3641dfb7df266ab775358309738e6c43cef3",
+            "c0728a9c8cb03548a74642186692c73bd2c90d4e",
+            "533bc2573405edddbe36699625358fa094352f6e"
+          ]
+        }
+      },
+      "ask": {
+        "base": {
+          "http_status": 200,
+          "elapsed_ms": 4607.994,
+          "error": null,
+          "status": "answered",
+          "sha1s": [
+            "01b43d41108bc89491523ea1cc4deb3211660fa6",
+            "2f0e4433b32bc9fe9d78a4f1e96af2abdae16162",
+            "2f0e4433b32bc9fe9d78a4f1e96af2abdae16162",
+            "01b43d41108bc89491523ea1cc4deb3211660fa6",
+            "6ea412520026f881772bacf14f3509a6c08fc29f"
+          ]
+        },
+        "copy": {
+          "http_status": 200,
+          "elapsed_ms": 4936.091,
+          "error": null,
+          "status": "answered",
+          "sha1s": [
+            "01b43d41108bc89491523ea1cc4deb3211660fa6",
+            "2f0e4433b32bc9fe9d78a4f1e96af2abdae16162",
+            "2f0e4433b32bc9fe9d78a4f1e96af2abdae16162",
+            "01b43d41108bc89491523ea1cc4deb3211660fa6",
+            "6ea412520026f881772bacf14f3509a6c08fc29f"
+          ]
+        }
+      },
+      "search_equal": true,
+      "ask_equal": true
+    },
+    {
+      "qid": "p2-037",
+      "query": "劳动经济系培养方案修订讨论会提出，课程设置应适应哪些需求并避免什么问题？",
+      "search": {
+        "base": {
+          "http_status": 200,
+          "elapsed_ms": 877.704,
+          "error": null,
+          "sha1s": [
+            "252702d89850825402c4d1f8c9cddf71ee7ea439",
+            "f8c57d9c2674fe70421248fc49ed86fedb5b2cc3",
+            "94bbcdc8f116878605dd3045d8e5f207cffd9bbc",
+            "a53959e75db45cf4df05e12537fa8d6fb1e1cdf8",
+            "bc7cf9b0e894c609ebff7b52cd00611b838c2687",
+            "3b2eebf89bb22bbf8d9a809638eb4b84196c52e6",
+            "f9bb9e5488a4fd7ec890a6a65072ac5c64bdc093",
+            "d353c47ef54d864cd8b73ae317b65fed4f961cc7",
+            "c1c12e43f645a67dc2a56103f6211eb7a7676750",
+            "5dcab7fc7b6a438914f31482867e1731ea0b8b6a"
+          ]
+        },
+        "copy": {
+          "http_status": 200,
+          "elapsed_ms": 634.537,
+          "error": null,
+          "sha1s": [
+            "252702d89850825402c4d1f8c9cddf71ee7ea439",
+            "f8c57d9c2674fe70421248fc49ed86fedb5b2cc3",
+            "94bbcdc8f116878605dd3045d8e5f207cffd9bbc",
+            "a53959e75db45cf4df05e12537fa8d6fb1e1cdf8",
+            "bc7cf9b0e894c609ebff7b52cd00611b838c2687",
+            "3b2eebf89bb22bbf8d9a809638eb4b84196c52e6",
+            "f9bb9e5488a4fd7ec890a6a65072ac5c64bdc093",
+            "d353c47ef54d864cd8b73ae317b65fed4f961cc7",
+            "c1c12e43f645a67dc2a56103f6211eb7a7676750",
+            "5dcab7fc7b6a438914f31482867e1731ea0b8b6a"
+          ]
+        }
+      },
+      "ask": {
+        "base": {
+          "http_status": 200,
+          "elapsed_ms": 7198.7,
+          "error": null,
+          "status": "answered",
+          "sha1s": [
+            "252702d89850825402c4d1f8c9cddf71ee7ea439",
+            "f8c57d9c2674fe70421248fc49ed86fedb5b2cc3",
+            "94bbcdc8f116878605dd3045d8e5f207cffd9bbc",
+            "bc7cf9b0e894c609ebff7b52cd00611b838c2687",
+            "93723e9d0fd763a540b6c5a5e75454dcf4fb2904"
+          ]
+        },
+        "copy": {
+          "http_status": 200,
+          "elapsed_ms": 49104.843,
+          "error": null,
+          "status": "degraded",
+          "sha1s": [
+            "252702d89850825402c4d1f8c9cddf71ee7ea439",
+            "f8c57d9c2674fe70421248fc49ed86fedb5b2cc3",
+            "94bbcdc8f116878605dd3045d8e5f207cffd9bbc",
+            "bc7cf9b0e894c609ebff7b52cd00611b838c2687",
+            "93723e9d0fd763a540b6c5a5e75454dcf4fb2904"
+          ]
+        }
+      },
+      "search_equal": true,
+      "ask_equal": true
+    }
+  ],
+  "checks": {
+    "mapping_samples_exist": true,
+    "errors_zero": true,
+    "cold_p95_le_300": true,
+    "hot_p95_le_10": true,
+    "search_all_equal": true,
+    "ask_all_equal": true
+  }
+}

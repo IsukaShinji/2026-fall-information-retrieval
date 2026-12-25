@@ -1,0 +1,319 @@
+{
+  "generated_at_utc": "2026-11-28T04:15:32.341102+00:00",
+  "server_version": "h41-20261128",
+  "server_sha256": "c09308d1003a537f566e0bd65f52c58f0db07ae663c6994ad623b7ad6224a30c",
+  "ask_limit": 60,
+  "qid": "dev-001",
+  "query": "中国人民大学艺术学院东方女子学堂招生简章对申请者有哪些条件要求？",
+  "target_sha1": "e2501a34072a017b4e7889afa1e9b30d5843d229",
+  "target_title": "通知公告 _中国人民大学新闻学院",
+  "semantics": "OR",
+  "hits": 176628,
+  "doc_pool": 50,
+  "used": [
+    "艺术",
+    "东方",
+    "女子",
+    "学堂",
+    "招生简章",
+    "申请者",
+    "哪些",
+    "条件",
+    "要求",
+    "？"
+  ],
+  "document_chain": {
+    "target": {
+      "bm25_rank": 3,
+      "sha1": "e2501a34072a017b4e7889afa1e9b30d5843d229",
+      "title": "通知公告 _中国人民大学新闻学院",
+      "doc_bm25": -29.19065874026609,
+      "factor": 0.6,
+      "bm25_after_factor": -17.514395244159655,
+      "doc_utility": 29.19065874026609,
+      "doc_adjusted_utility": 17.514395244159655,
+      "rank_after_factor": 5
+    },
+    "sixth_document_after_factor": {
+      "bm25_rank": 23,
+      "sha1": "a862b8fcb976c723b31c7ab890d89a3125f472e7",
+      "title": "著名相声表演艺术家李国盛来我院作讲座-中国人民大学艺术学院",
+      "doc_bm25": -20.510957638912792,
+      "factor": 0.85,
+      "bm25_after_factor": -17.43431399307587,
+      "doc_utility": 20.510957638912792,
+      "doc_adjusted_utility": 17.43431399307587,
+      "rank_after_factor": 6
+    },
+    "note": "BM25 越低越好；/ask 段落分越高越好，故文档侧等价用 utility=-bm25、乘后 utility=-bm25*factor，等价 bm25_after_factor=bm25*factor。"
+  },
+  "factor_diagnostic": {
+    "query_chars": 31,
+    "eligible": true,
+    "root": "艺术学院",
+    "roots": [
+      "艺术学院"
+    ],
+    "multi_root": false,
+    "matched_nodes": [
+      "东方女子学堂"
+    ],
+    "query_node": "东方女子学堂",
+    "kind": "child",
+    "docs": 50,
+    "content_docs": 49,
+    "exact": 1,
+    "same_root": 12,
+    "other_root": 28,
+    "no_unit": 9,
+    "same_root_content": 11,
+    "same_root_list": 1,
+    "other_root_content": 28,
+    "other_root_list": 0,
+    "no_unit_content": 9,
+    "no_unit_list": 0,
+    "downweighted": 49,
+    "changed": true
+  },
+  "paragraph_chain": {
+    "para_id": 2752882,
+    "base_answer_type": {
+      "rank_in_stage": 27,
+      "score": 0.8858211383529794,
+      "sha1": "e2501a34072a017b4e7889afa1e9b30d5843d229",
+      "doc_rank": 3,
+      "char_start": 2864,
+      "heading_path": "新闻学院2022级拔尖创新人才培养项目选拔方案",
+      "text_head": "（七）未来传播学堂 由新闻学院培养，旨在培养具有传播学专业知识、适应数字媒介时代要求、拥有复合知识结构、掌握全面专业技能和具备卓越发展潜质的公共传播人才。毕业生适合在党政机关、企业、传媒和其他社会组织中从事政治传播、品牌传播、危机传播、健康传播、数字传播、文化传播、公共关系等领域的工作。毕业时，新闻学院学生获文学学位、"
+    },
+    "after_time": {
+      "rank_in_stage": 27,
+      "score": 0.8858211383529794,
+      "sha1": "e2501a34072a017b4e7889afa1e9b30d5843d229",
+      "doc_rank": 3,
+      "char_start": 2864,
+      "heading_path": "新闻学院2022级拔尖创新人才培养项目选拔方案",
+      "text_head": "（七）未来传播学堂 由新闻学院培养，旨在培养具有传播学专业知识、适应数字媒介时代要求、拥有复合知识结构、掌握全面专业技能和具备卓越发展潜质的公共传播人才。毕业生适合在党政机关、企业、传媒和其他社会组织中从事政治传播、品牌传播、危机传播、健康传播、数字传播、文化传播、公共关系等领域的工作。毕业时，新闻学院学生获文学学位、"
+    },
+    "after_phrase": {
+      "rank_in_stage": 27,
+      "score": 0.8858211383529794,
+      "sha1": "e2501a34072a017b4e7889afa1e9b30d5843d229",
+      "doc_rank": 3,
+      "char_start": 2864,
+      "heading_path": "新闻学院2022级拔尖创新人才培养项目选拔方案",
+      "text_head": "（七）未来传播学堂 由新闻学院培养，旨在培养具有传播学专业知识、适应数字媒介时代要求、拥有复合知识结构、掌握全面专业技能和具备卓越发展潜质的公共传播人才。毕业生适合在党政机关、企业、传媒和其他社会组织中从事政治传播、品牌传播、危机传播、健康传播、数字传播、文化传播、公共关系等领域的工作。毕业时，新闻学院学生获文学学位、"
+    },
+    "factor_for_document": 0.6,
+    "factor_multiplied_explicitly": true,
+    "score_before_factor": 0.8858211383529794,
+    "score_after_factor": 0.5314926830117876,
+    "after_tree_stage": {
+      "rank_in_stage": 19,
+      "score": 0.5314926830117876,
+      "sha1": "e2501a34072a017b4e7889afa1e9b30d5843d229",
+      "doc_rank": 3,
+      "char_start": 2864,
+      "heading_path": "新闻学院2022级拔尖创新人才培养项目选拔方案",
+      "text_head": "（七）未来传播学堂 由新闻学院培养，旨在培养具有传播学专业知识、适应数字媒介时代要求、拥有复合知识结构、掌握全面专业技能和具备卓越发展潜质的公共传播人才。毕业生适合在党政机关、企业、传媒和其他社会组织中从事政治传播、品牌传播、危机传播、健康传播、数字传播、文化传播、公共关系等领域的工作。毕业时，新闻学院学生获文学学位、"
+    },
+    "after_entity_stage": {
+      "rank_in_stage": 19,
+      "score": 0.5314926830117876,
+      "sha1": "e2501a34072a017b4e7889afa1e9b30d5843d229",
+      "doc_rank": 3,
+      "char_start": 2864,
+      "heading_path": "新闻学院2022级拔尖创新人才培养项目选拔方案",
+      "text_head": "（七）未来传播学堂 由新闻学院培养，旨在培养具有传播学专业知识、适应数字媒介时代要求、拥有复合知识结构、掌握全面专业技能和具备卓越发展潜质的公共传播人才。毕业生适合在党政机关、企业、传媒和其他社会组织中从事政治传播、品牌传播、危机传播、健康传播、数字传播、文化传播、公共关系等领域的工作。毕业时，新闻学院学生获文学学位、"
+    },
+    "factor_arithmetic_ok": true,
+    "citation_position": 5,
+    "sixth_paragraph_final": {
+      "final_score": 0.5291961184376448,
+      "para_id": 604803,
+      "sha1": "e9d652e8e32090b586e4b0aae0bfd6c8ce88b361",
+      "title": "中国人民大学新闻学院",
+      "text_head": "遴选方案：\n1.遴选范围：2022级新闻学院、外国语学院本科生。\n2.遴选名额：新闻学院15名，外国语学院10名。\n3.遴选条件：拥有国际视野，希望从事跨文化传播交流活动，具有较高英语水平，身体健康。\n4.遴选方法：新闻学院组织专家组对申请者进行材料审核，确实名单后组织笔试和面试；外国语学院组织组织专家组对申请者进行材"
+    },
+    "sixth_gap_vs_target": -0.0022965645741428453
+  },
+  "time_meta": {
+    "type": "none",
+    "years": [],
+    "recency": false,
+    "upper": null,
+    "lower": null,
+    "is_range": false,
+    "canonical_year": null,
+    "docs": 0,
+    "content_docs": 0,
+    "list_docs": 0,
+    "eligible": 0,
+    "title_matched": 0,
+    "in_window": 0,
+    "has_recent": false,
+    "downweighted": 0,
+    "list_downweighted": 0,
+    "changed": false,
+    "reordered": false
+  },
+  "phrase_meta": {
+    "changed": false
+  },
+  "tree_meta": {
+    "query_chars": 31,
+    "eligible": true,
+    "root": "艺术学院",
+    "roots": [
+      "艺术学院"
+    ],
+    "multi_root": false,
+    "matched_nodes": [
+      "东方女子学堂"
+    ],
+    "query_node": "东方女子学堂",
+    "kind": "child",
+    "docs": 50,
+    "content_docs": 49,
+    "exact": 1,
+    "same_root": 12,
+    "other_root": 28,
+    "no_unit": 9,
+    "same_root_content": 11,
+    "same_root_list": 1,
+    "other_root_content": 28,
+    "other_root_list": 0,
+    "no_unit_content": 9,
+    "no_unit_list": 0,
+    "downweighted": 49,
+    "changed": true,
+    "reordered": true
+  },
+  "entity_meta": {
+    "query_entities": {
+      "degree": [],
+      "major": [],
+      "college": [
+        "艺术学院"
+      ]
+    },
+    "docs": 0,
+    "content_docs": 0,
+    "conflicting": 0,
+    "changed": false,
+    "downweighted": 0,
+    "conflicts": {},
+    "skipped": "college_only",
+    "reordered": false
+  },
+  "ask_meta": {
+    "type": "none",
+    "years": [],
+    "recency": false,
+    "upper": null,
+    "lower": null,
+    "is_range": false,
+    "canonical_year": null,
+    "docs": 0,
+    "content_docs": 0,
+    "list_docs": 0,
+    "eligible": 0,
+    "title_matched": 0,
+    "in_window": 0,
+    "has_recent": false,
+    "downweighted": 0,
+    "list_downweighted": 0,
+    "changed": false,
+    "reordered": false,
+    "phrase_changed": false,
+    "phrase_reordered": false,
+    "phrase": {
+      "changed": false,
+      "reordered": false
+    },
+    "entity_tree_changed": true,
+    "entity_tree_reordered": false,
+    "entity_tree": {
+      "query_chars": 31,
+      "eligible": true,
+      "root": "艺术学院",
+      "roots": [
+        "艺术学院"
+      ],
+      "multi_root": false,
+      "matched_nodes": [
+        "东方女子学堂"
+      ],
+      "query_node": "东方女子学堂",
+      "kind": "child",
+      "docs": 50,
+      "content_docs": 49,
+      "exact": 1,
+      "same_root": 12,
+      "other_root": 28,
+      "no_unit": 9,
+      "same_root_content": 11,
+      "same_root_list": 1,
+      "other_root_content": 28,
+      "other_root_list": 0,
+      "no_unit_content": 9,
+      "no_unit_list": 0,
+      "downweighted": 49,
+      "changed": true,
+      "reordered": false
+    },
+    "entity_changed": false,
+    "entity_reordered": false,
+    "entity": {
+      "query_entities": {
+        "degree": [],
+        "major": [],
+        "college": [
+          "艺术学院"
+        ]
+      },
+      "docs": 0,
+      "content_docs": 0,
+      "conflicting": 0,
+      "changed": false,
+      "downweighted": 0,
+      "conflicts": {},
+      "skipped": "college_only",
+      "reordered": false
+    },
+    "blank_titles_moved": 0,
+    "dedupe_removed": 0
+  },
+  "citations": [
+    {
+      "n": 1,
+      "para_id": 40916,
+      "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+      "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院"
+    },
+    {
+      "n": 2,
+      "para_id": 40915,
+      "sha1": "01ac9e54030043d3d56ab9ef8685b70383fa01d5",
+      "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院"
+    },
+    {
+      "n": 3,
+      "para_id": 3050807,
+      "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+      "title": "中国人民大学徐悲鸿艺术学院开办首届“优雅女子学堂”"
+    },
+    {
+      "n": 4,
+      "para_id": 3050805,
+      "sha1": "387bf6d03225f0a1f44efc00d7c040977a0e12ca",
+      "title": "中国人民大学徐悲鸿艺术学院开办首届“优雅女子学堂”"
+    },
+    {
+      "n": 5,
+      "para_id": 2752882,
+      "sha1": "e2501a34072a017b4e7889afa1e9b30d5843d229",
+      "title": "通知公告 _中国人民大学新闻学院"
+    }
+  ]
+}

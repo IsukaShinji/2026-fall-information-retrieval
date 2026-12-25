@@ -1,0 +1,213 @@
+{
+  "generated_at_utc": "2026-11-25T14:26:20.956300+00:00",
+  "entry": {
+    "command": "bash rag/run.sh --port 8765",
+    "port": 8765,
+    "health_status": "ok",
+    "version": "h11_2-20261125",
+    "doc_count": 544615,
+    "prompt_version": "v1"
+  },
+  "startup_guard": {
+    "missing_index_command": "python3 rag/current/server.py --index /nonexistent/index.sqlite --port 8799",
+    "exit_code": 3,
+    "message": "missing doc index: /nonexistent/index.sqlite"
+  },
+  "h7_3": {
+    "unit_passed": 29,
+    "unit_required": 29,
+    "unit_all_pass": true,
+    "cases_n": 6,
+    "cases_pass": true
+  },
+  "demo8": {
+    "ran": 8,
+    "all_terminal": true,
+    "verdict": "PASS",
+    "status_differences": [],
+    "items": [
+      {
+        "qid": "dev-001",
+        "port": 8765,
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "first_pub_date": null,
+        "took_ms": 7559.338
+      },
+      {
+        "qid": "dev-018",
+        "port": 8765,
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "first_pub_date": null,
+        "took_ms": 22758.481
+      },
+      {
+        "qid": "test-007",
+        "port": 8765,
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "first_pub_date": "2021-09-06",
+        "took_ms": 4978.727
+      },
+      {
+        "qid": "test-010",
+        "port": 8765,
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "first_pub_date": "2013-06-05",
+        "took_ms": 16446.326
+      },
+      {
+        "qid": "dev-019",
+        "port": 8765,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "first_pub_date": null,
+        "took_ms": 1076.98
+      },
+      {
+        "qid": "dev-024",
+        "port": 8765,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "first_pub_date": "2025-04-17",
+        "took_ms": 1761.044
+      },
+      {
+        "qid": "dev-004",
+        "port": 8765,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "first_pub_date": "2026-03-18",
+        "took_ms": 1760.413
+      },
+      {
+        "qid": "dev-001",
+        "port": 8766,
+        "status": "degraded",
+        "reason": "model_unavailable",
+        "citations": 5,
+        "first_pub_date": null,
+        "took_ms": 276.11
+      }
+    ]
+  },
+  "ask6": {
+    "all_terminal": true,
+    "case6_ok": true,
+    "items": [
+      {
+        "qid": "dev-001",
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "pub_dates": [
+          null,
+          null
+        ],
+        "future_query_answered": false
+      },
+      {
+        "qid": "dev-003",
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "pub_dates": [
+          "2023-06-06",
+          "2022-05-07"
+        ],
+        "future_query_answered": false
+      },
+      {
+        "qid": "dev-018",
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "pub_dates": [
+          null,
+          null
+        ],
+        "future_query_answered": false
+      },
+      {
+        "qid": "dev-019",
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "pub_dates": [
+          null,
+          "2018-09-01"
+        ],
+        "future_query_answered": false
+      },
+      {
+        "qid": "case1",
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "pub_dates": [
+          "2022-09-19",
+          "2022-09-19"
+        ],
+        "future_query_answered": false
+      },
+      {
+        "qid": "case6",
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "pub_dates": [
+          "2026-07-22",
+          "2009-04-08"
+        ],
+        "future_query_answered": false
+      }
+    ]
+  },
+  "http_400": {
+    "ask_symbol": 400,
+    "ask_underscore": 400,
+    "search_symbol": 400,
+    "search_underscore": 400
+  },
+  "ui_dom_400": {
+    "symbol_pass": true,
+    "underscore_pass": true,
+    "symbol_fetches": [
+      "/ask?q=!!!"
+    ],
+    "underscore_fetches": [
+      "/ask?q=___"
+    ]
+  },
+  "edge_ui": {
+    "status": "blocked",
+    "error": "UtilBindVsockAnyPort:307: socket failed 1",
+    "evidence_file": "rag/h13/h13_edge_blocked.txt",
+    "archived_evidence": [
+      "rag/h5h/h5h_ui.json",
+      "rag/h5i/h5i_ui.json"
+    ],
+    "index_hash": "6d8aa1d860eaee5882da7f8f29ad633ebd55c97c6c8a68e8ab7538d7dcd7c028"
+  },
+  "hashes": {
+    "current_files": 6,
+    "h13_files": 17,
+    "repo_manifests": 48,
+    "repo_valid_entries": 440,
+    "repo_comments": 1,
+    "repo_checked": "440/440",
+    "server_sha256": "9fca8b2bdc7f8cde382486984e7118e309513222f685eb7f938542bd8c30c426",
+    "server_baseline_h11_2": "7f54bf141dad9d8d23fe53aa4c65354dafc5b60d4daa2ac1616dc4d69e4825d6",
+    "warmup_terms_sha256": "5f03a9f5aac1297d81cc3ddff603052d604d32a9f445b385135de09cd5721ef5",
+    "index_sha256": "6d8aa1d860eaee5882da7f8f29ad633ebd55c97c6c8a68e8ab7538d7dcd7c028"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "generated_at_utc": "2026-11-28T00:53:22.172495+00:00",
+  "source": {
+    "raw_answer": "rag/answer/h38b_ab.json::dev-017::variants.v1.answer",
+    "official_online": "rag/answer/h38c_dev.json::rows[dev-017]",
+    "repeat_count": "rag/answer/h38c_dev.json::stability_probe.dev-017_repeat"
+  },
+  "splitter_isolation": {
+    "qid": "dev-017",
+    "raw_answer_sha256": "ba64f0883f75ce391272040e9423cd3bae00ff95a83696cd4b4bd3c75924231c",
+    "old_rule": "split after 。！？；\\\\n (semicolon boundary)",
+    "new_rule": "split after 。！？\\\\n (semicolon kept)",
+    "old_claim_count": 11,
+    "new_claim_count": 9,
+    "old_normalized_chars": 349,
+    "new_normalized_chars": 349,
+    "normalized_equal_by_sequence": true,
+    "normalized_equal_by_multiset": true,
+    "normalized_equal_by_charset": true,
+    "content_loss": false,
+    "lost_fragments": [],
+    "old_claims": [
+      {
+        "claim_id": "c1",
+        "text": "凡身体健康，能够正常参加所在单位工作，年龄在16至60周岁的在职女职工（含正式职工、合同制职工、聘用期超过一年的临时职工），都可以通过其所在单位的工会向中国职工保险互助会北京办事处及其授权机构申请参加本活动，成为会员。"
+      },
+      {
+        "claim_id": "c2",
+        "text": "参加本活动时已办理正式退休手续的或非本单位职工不可参加本活动。"
+      },
+      {
+        "claim_id": "c3",
+        "text": "本会只接受由基层工会统一组织职工参加本活动。"
+      },
+      {
+        "claim_id": "c4",
+        "text": "参加本活动的女职工不得少于全体女职工的80%；"
+      },
+      {
+        "claim_id": "c5",
+        "text": "女职工在100人以下的单位要全体参加。"
+      },
+      {
+        "claim_id": "c6",
+        "text": "参加本活动会费标准为每人25元（每份）。"
+      },
+      {
+        "claim_id": "c7",
+        "text": "会员所在单位应提供参加本活动的会员名单，包括姓名、性别、身份证号码、京卡•互助服务卡号码等信息。"
+      },
+      {
+        "claim_id": "c8",
+        "text": "在互助保障期内会员最多参加两份本活动，超出份数视为无效；"
+      },
+      {
+        "claim_id": "c9",
+        "text": "参加本活动，同一单位必须同等份数。"
+      },
+      {
+        "claim_id": "c10",
+        "text": "对已参加活动的单位，本保障期内新增人员参加活动原则上将在下一保障期本单位续保时统一办理。"
+      },
+      {
+        "claim_id": "c11",
+        "text": "本活动保障期为一年，期满续保另办手续。"
+      }
+    ],
+    "new_claims": [
+      {
+        "claim_id": "c1",
+        "text": "凡身体健康，能够正常参加所在单位工作，年龄在16至60周岁的在职女职工（含正式职工、合同制职工、聘用期超过一年的临时职工），都可以通过其所在单位的工会向中国职工保险互助会北京办事处及其授权机构申请参加本活动，成为会员。"
+      },
+      {
+        "claim_id": "c2",
+        "text": "参加本活动时已办理正式退休手续的或非本单位职工不可参加本活动。"
+      },
+      {
+        "claim_id": "c3",
+        "text": "本会只接受由基层工会统一组织职工参加本活动。"
+      },
+      {
+        "claim_id": "c4",
+        "text": "参加本活动的女职工不得少于全体女职工的80%；女职工在100人以下的单位要全体参加。"
+      },
+      {
+        "claim_id": "c5",
+        "text": "参加本活动会费标准为每人25元（每份）。"
+      },
+      {
+        "claim_id": "c6",
+        "text": "会员所在单位应提供参加本活动的会员名单，包括姓名、性别、身份证号码、京卡•互助服务卡号码等信息。"
+      },
+      {
+        "claim_id": "c7",
+        "text": "在互助保障期内会员最多参加两份本活动，超出份数视为无效；参加本活动，同一单位必须同等份数。"
+      },
+      {
+        "claim_id": "c8",
+        "text": "对已参加活动的单位，本保障期内新增人员参加活动原则上将在下一保障期本单位续保时统一办理。"
+      },
+      {
+        "claim_id": "c9",
+        "text": "本活动保障期为一年，期满续保另办手续。"
+      }
+    ]
+  },
+  "generation_variance": {
+    "qid": "dev-017",
+    "query": "在职女职工特殊疾病互助保障活动怎么办理？",
+    "observed_claim_counts": [
+      11,
+      7,
+      11
+    ],
+    "h38b_v1_claim_count": 11,
+    "official_h38c1_claim_count": 7,
+    "repeat_h38c1_claim_count": 11,
+    "missing_original_claims": [
+      {
+        "claim_id": "c10",
+        "text": "对已参加活动的单位，本保障期内新增人员参加活动原则上将在下一保障期本单位续保时统一办理。"
+      },
+      {
+        "claim_id": "c11",
+        "text": "本活动保障期为一年，期满续保另办手续。"
+      }
+    ],
+    "classification": "generation_variance",
+    "rerun_to_fit": false,
+    "note": "官方 7 claims 缺 c10/c11；既有 11-claim 输出保留，不为凑数重跑。"
+  },
+  "version": {
+    "server_version": "h38c-20261127",
+    "server_sha256": "b048f3fb2288cd6051db08c619ece672e31b234ca1a82a27ae326da4dea27d33"
+  },
+  "regression": {
+    "answered": 16,
+    "answerable": 18,
+    "support_rate": 1.0,
+    "evidence": "H38-C1 existing online run; C3 is version-only, no rerun."
+  }
+}

@@ -1,0 +1,2323 @@
+{
+  "generated_at_utc": "2026-11-26T10:10:20.794393+00:00",
+  "server": "http://127.0.0.1:8765",
+  "queries": {
+    "short": "东方女子学堂招生简章",
+    "full": "中国人民大学艺术学院东方女子学堂招生简章对申请者有哪些条件要求？"
+  },
+  "sampling": {
+    "temperature": 0,
+    "top_p": null,
+    "seed": null,
+    "source": "rag/current/server.py:call_llm"
+  },
+  "runs": [
+    {
+      "http_status": 200,
+      "status": "answered",
+      "reason": null,
+      "citations": 5,
+      "claims": 8,
+      "unsupported_claim_ids": [],
+      "citation_support_rate": 1.0,
+      "answer_chars": 349,
+      "answer": "证据标题为《中国人民大学艺术学院东方女子学堂招生简章》[1]；其培养目标是将传统国学文化与现代女性所需的时尚元素相结合，通过传统国学、书画艺术、文体表演、时尚礼仪等全方位的学习，既培养现代女性的职业技能，更注重身心气质的培养[1]。完成规定学习课程的学员，通过艺术学院的审核后颁发中国人民大学艺术学院结业证（红印、统一编号）[2]。报名须填写报名登记表（见附件），提供本人最后学历证书及身份证复印件[2]；并提交本人近期免冠一寸彩照6张、两寸彩照2张（蓝底或白底）[2]。由中国人民大学艺术学院东方女子学堂资格审查小组对报名学员进行资格审查，审查通过后，发放录取通知书[2]。报名时间即日起至2012年8月31止[2]。学校开课后，学员因故不能坚持学习者视作自动退学，已经交纳的学费不再退还[2]。",
+      "claim_texts": [
+        "证据标题为《中国人民大学艺术学院东方女子学堂招生简章》[1]；",
+        "其培养目标是将传统国学文化与现代女性所需的时尚元素相结合，通过传统国学、书画艺术、文体表演、时尚礼仪等全方位的学习，既培养现代女性的职业技能，更注重身心气质的培养[1]。",
+        "完成规定学习课程的学员，通过艺术学院的审核后颁发中国人民大学艺术学院结业证（红印、统一编号）[2]。",
+        "报名须填写报名登记表（见附件），提供本人最后学历证书及身份证复印件[2]；",
+        "并提交本人近期免冠一寸彩照6张、两寸彩照2张（蓝底或白底）[2]。",
+        "由中国人民大学艺术学院东方女子学堂资格审查小组对报名学员进行资格审查，审查通过后，发放录取通知书[2]。",
+        "报名时间即日起至2012年8月31止[2]。",
+        "学校开课后，学员因故不能坚持学习者视作自动退学，已经交纳的学费不再退还[2]。"
+      ],
+      "claim_citations": [
+        {
+          "claim_id": "c1",
+          "text": "证据标题为《中国人民大学艺术学院东方女子学堂招生简章》[1]；",
+          "citation_nums": [
+            1
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c2",
+          "text": "其培养目标是将传统国学文化与现代女性所需的时尚元素相结合，通过传统国学、书画艺术、文体表演、时尚礼仪等全方位的学习，既培养现代女性的职业技能，更注重身心气质的培养[1]。",
+          "citation_nums": [
+            1
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c3",
+          "text": "完成规定学习课程的学员，通过艺术学院的审核后颁发中国人民大学艺术学院结业证（红印、统一编号）[2]。",
+          "citation_nums": [
+            2
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c4",
+          "text": "报名须填写报名登记表（见附件），提供本人最后学历证书及身份证复印件[2]；",
+          "citation_nums": [
+            2
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c5",
+          "text": "并提交本人近期免冠一寸彩照6张、两寸彩照2张（蓝底或白底）[2]。",
+          "citation_nums": [
+            2
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c6",
+          "text": "由中国人民大学艺术学院东方女子学堂资格审查小组对报名学员进行资格审查，审查通过后，发放录取通知书[2]。",
+          "citation_nums": [
+            2
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c7",
+          "text": "报名时间即日起至2012年8月31止[2]。",
+          "citation_nums": [
+            2
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c8",
+          "text": "学校开课后，学员因故不能坚持学习者视作自动退学，已经交纳的学费不再退还[2]。",
+          "citation_nums": [
+            2
+          ],
+          "supported": true
+        }
+      ],
+      "citation_details": [
+        {
+          "n": 1,
+          "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+          "url": "http://art.ruc.edu.cn/info/1020/1190.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 2,
+          "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+          "url": "http://art.ruc.edu.cn/info/1020/1190.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 3,
+          "title": "政坛轶闻 _中国人民大学清史研究所",
+          "url": "http://iqh.ruc.edu.cn/old/qdzzsyj/ztyw/1a48b8c891c44aa18afa5930becadaa8.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 4,
+          "title": "政坛轶闻 _中国人民大学清史研究所",
+          "url": "http://iqh.ruc.edu.cn/old/qdzzsyj/ztyw/1a48b8c891c44aa18afa5930becadaa8.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 5,
+          "title": "思想_前沿新论 _中国人民大学清史研究所",
+          "url": "http://iqh.ruc.edu.cn/old/jssxwhsyj/xsqyyllyj/sx_qyxl/55de2a573ae74186a387f3589297f54b.htm",
+          "pub_date": null,
+          "validity": "none"
+        }
+      ],
+      "generation_ms": 5453.272,
+      "judge_ms": 12132.217,
+      "took_ms": 18454.561,
+      "model": "deepseek-flash",
+      "judge_model": "deepseek-v4-pro",
+      "self_judge": false,
+      "judge_independence": "same_key",
+      "time_intent": "none",
+      "time_changed": false,
+      "verification": {
+        "performed": true,
+        "available": true,
+        "claims": [
+          {
+            "claim_id": "c1",
+            "text": "证据标题为《中国人民大学艺术学院东方女子学堂招生简章》[1]；",
+            "citation_nums": [
+              1
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c1_n1",
+                "claim_id": "c1",
+                "citation": 1,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c2",
+            "text": "其培养目标是将传统国学文化与现代女性所需的时尚元素相结合，通过传统国学、书画艺术、文体表演、时尚礼仪等全方位的学习，既培养现代女性的职业技能，更注重身心气质的培养[1]。",
+            "citation_nums": [
+              1
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c2_n1",
+                "claim_id": "c2",
+                "citation": 1,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c3",
+            "text": "完成规定学习课程的学员，通过艺术学院的审核后颁发中国人民大学艺术学院结业证（红印、统一编号）[2]。",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c3_n2",
+                "claim_id": "c3",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c4",
+            "text": "报名须填写报名登记表（见附件），提供本人最后学历证书及身份证复印件[2]；",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c4_n2",
+                "claim_id": "c4",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c5",
+            "text": "并提交本人近期免冠一寸彩照6张、两寸彩照2张（蓝底或白底）[2]。",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c5_n2",
+                "claim_id": "c5",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c6",
+            "text": "由中国人民大学艺术学院东方女子学堂资格审查小组对报名学员进行资格审查，审查通过后，发放录取通知书[2]。",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c6_n2",
+                "claim_id": "c6",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c7",
+            "text": "报名时间即日起至2012年8月31止[2]。",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c7_n2",
+                "claim_id": "c7",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c8",
+            "text": "学校开课后，学员因故不能坚持学习者视作自动退学，已经交纳的学费不再退还[2]。",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c8_n2",
+                "claim_id": "c8",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          }
+        ],
+        "citation_count": 8,
+        "support_count": 8,
+        "citation_support_rate": 1.0,
+        "unsupported_claim_ids": [],
+        "judge_model": "deepseek-v4-pro",
+        "self_judge": false,
+        "judged_pair_count": 8,
+        "lexical_unrelated_count": 0
+      },
+      "elapsed_ms": 18495.786,
+      "case": "short",
+      "run": 1,
+      "query": "东方女子学堂招生简章"
+    },
+    {
+      "http_status": 200,
+      "status": "answered",
+      "reason": null,
+      "citations": 5,
+      "claims": 7,
+      "unsupported_claim_ids": [],
+      "citation_support_rate": 1.0,
+      "answer_chars": 346,
+      "answer": "中国人民大学艺术学院东方女子学堂招生简章由中国人民大学艺术学院发布[1]。培养目标是将传统国学文化与现代女性所需的时尚元素相结合，通过传统国学、书画艺术、文体表演、时尚礼仪等全方位的学习，既培养现代女性的职业技能，更注重身心气质的培养[1]。完成规定学习课程的学员，通过艺术学院的审核后颁发中国人民大学艺术学院结业证（红印、统一编号）[2]。报名须填写报名登记表，提供本人最后学历证书及身份证复印件，并提交本人近期免冠一寸彩照6张、两寸彩照2张（蓝底或白底）[2]。由中国人民大学艺术学院东方女子学堂资格审查小组对报名学员进行资格审查，审查通过后发放录取通知书[2]。报名时间为即日起至2012年8月31止[2]。学校开课后，学员因故不能坚持学习者视作自动退学，已经交纳的学费不再退还[2]。",
+      "claim_texts": [
+        "中国人民大学艺术学院东方女子学堂招生简章由中国人民大学艺术学院发布[1]。",
+        "培养目标是将传统国学文化与现代女性所需的时尚元素相结合，通过传统国学、书画艺术、文体表演、时尚礼仪等全方位的学习，既培养现代女性的职业技能，更注重身心气质的培养[1]。",
+        "完成规定学习课程的学员，通过艺术学院的审核后颁发中国人民大学艺术学院结业证（红印、统一编号）[2]。",
+        "报名须填写报名登记表，提供本人最后学历证书及身份证复印件，并提交本人近期免冠一寸彩照6张、两寸彩照2张（蓝底或白底）[2]。",
+        "由中国人民大学艺术学院东方女子学堂资格审查小组对报名学员进行资格审查，审查通过后发放录取通知书[2]。",
+        "报名时间为即日起至2012年8月31止[2]。",
+        "学校开课后，学员因故不能坚持学习者视作自动退学，已经交纳的学费不再退还[2]。"
+      ],
+      "claim_citations": [
+        {
+          "claim_id": "c1",
+          "text": "中国人民大学艺术学院东方女子学堂招生简章由中国人民大学艺术学院发布[1]。",
+          "citation_nums": [
+            1
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c2",
+          "text": "培养目标是将传统国学文化与现代女性所需的时尚元素相结合，通过传统国学、书画艺术、文体表演、时尚礼仪等全方位的学习，既培养现代女性的职业技能，更注重身心气质的培养[1]。",
+          "citation_nums": [
+            1
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c3",
+          "text": "完成规定学习课程的学员，通过艺术学院的审核后颁发中国人民大学艺术学院结业证（红印、统一编号）[2]。",
+          "citation_nums": [
+            2
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c4",
+          "text": "报名须填写报名登记表，提供本人最后学历证书及身份证复印件，并提交本人近期免冠一寸彩照6张、两寸彩照2张（蓝底或白底）[2]。",
+          "citation_nums": [
+            2
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c5",
+          "text": "由中国人民大学艺术学院东方女子学堂资格审查小组对报名学员进行资格审查，审查通过后发放录取通知书[2]。",
+          "citation_nums": [
+            2
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c6",
+          "text": "报名时间为即日起至2012年8月31止[2]。",
+          "citation_nums": [
+            2
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c7",
+          "text": "学校开课后，学员因故不能坚持学习者视作自动退学，已经交纳的学费不再退还[2]。",
+          "citation_nums": [
+            2
+          ],
+          "supported": true
+        }
+      ],
+      "citation_details": [
+        {
+          "n": 1,
+          "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+          "url": "http://art.ruc.edu.cn/info/1020/1190.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 2,
+          "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+          "url": "http://art.ruc.edu.cn/info/1020/1190.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 3,
+          "title": "政坛轶闻 _中国人民大学清史研究所",
+          "url": "http://iqh.ruc.edu.cn/old/qdzzsyj/ztyw/1a48b8c891c44aa18afa5930becadaa8.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 4,
+          "title": "政坛轶闻 _中国人民大学清史研究所",
+          "url": "http://iqh.ruc.edu.cn/old/qdzzsyj/ztyw/1a48b8c891c44aa18afa5930becadaa8.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 5,
+          "title": "思想_前沿新论 _中国人民大学清史研究所",
+          "url": "http://iqh.ruc.edu.cn/old/jssxwhsyj/xsqyyllyj/sx_qyxl/55de2a573ae74186a387f3589297f54b.htm",
+          "pub_date": null,
+          "validity": "none"
+        }
+      ],
+      "generation_ms": 5401.082,
+      "judge_ms": 27287.066,
+      "took_ms": 32829.933,
+      "model": "deepseek-flash",
+      "judge_model": "deepseek-v4-pro",
+      "self_judge": false,
+      "judge_independence": "same_key",
+      "time_intent": "none",
+      "time_changed": false,
+      "verification": {
+        "performed": true,
+        "available": true,
+        "claims": [
+          {
+            "claim_id": "c1",
+            "text": "中国人民大学艺术学院东方女子学堂招生简章由中国人民大学艺术学院发布[1]。",
+            "citation_nums": [
+              1
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c1_n1",
+                "claim_id": "c1",
+                "citation": 1,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c2",
+            "text": "培养目标是将传统国学文化与现代女性所需的时尚元素相结合，通过传统国学、书画艺术、文体表演、时尚礼仪等全方位的学习，既培养现代女性的职业技能，更注重身心气质的培养[1]。",
+            "citation_nums": [
+              1
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c2_n1",
+                "claim_id": "c2",
+                "citation": 1,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c3",
+            "text": "完成规定学习课程的学员，通过艺术学院的审核后颁发中国人民大学艺术学院结业证（红印、统一编号）[2]。",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c3_n2",
+                "claim_id": "c3",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c4",
+            "text": "报名须填写报名登记表，提供本人最后学历证书及身份证复印件，并提交本人近期免冠一寸彩照6张、两寸彩照2张（蓝底或白底）[2]。",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c4_n2",
+                "claim_id": "c4",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c5",
+            "text": "由中国人民大学艺术学院东方女子学堂资格审查小组对报名学员进行资格审查，审查通过后发放录取通知书[2]。",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c5_n2",
+                "claim_id": "c5",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c6",
+            "text": "报名时间为即日起至2012年8月31止[2]。",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c6_n2",
+                "claim_id": "c6",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c7",
+            "text": "学校开课后，学员因故不能坚持学习者视作自动退学，已经交纳的学费不再退还[2]。",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c7_n2",
+                "claim_id": "c7",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          }
+        ],
+        "citation_count": 7,
+        "support_count": 7,
+        "citation_support_rate": 1.0,
+        "unsupported_claim_ids": [],
+        "judge_model": "deepseek-v4-pro",
+        "self_judge": false,
+        "judged_pair_count": 7,
+        "lexical_unrelated_count": 0
+      },
+      "elapsed_ms": 32833.187,
+      "case": "short",
+      "run": 2,
+      "query": "东方女子学堂招生简章"
+    },
+    {
+      "http_status": 200,
+      "status": "answered",
+      "reason": null,
+      "citations": 5,
+      "claims": 8,
+      "unsupported_claim_ids": [],
+      "citation_support_rate": 1.0,
+      "answer_chars": 358,
+      "answer": "该简章标题为《中国人民大学艺术学院东方女子学堂招生简章》。[1]培养目标是将传统国学文化与现代女性所需的时尚元素相结合，通过传统国学、书画艺术、文体表演、时尚礼仪等全方位的学习，既培养现代女性的职业技能，更注重身心气质的培养。[1]报名须知列明填写报名登记表（见附件），提供本人最后学历证书及身份证复印件。[2]报名须知列明提交本人近期免冠一寸彩照6张、两寸彩照2张（蓝底或白底）。[2]由中国人民大学艺术学院东方女子学堂资格审查小组对报名学员进行资格审查，审查通过后发放录取通知书。[2]报名时间为即日起至2012年8月31日止。[2]完成规定学习课程的学员，通过艺术学院的审核后颁发中国人民大学艺术学院结业证（红印、统一编号）。[2]学校开课后，学员因故不能坚持学习者视作自动退学，已经交纳的学费不再退还。[2]",
+      "claim_texts": [
+        "该简章标题为《中国人民大学艺术学院东方女子学堂招生简章》。",
+        "培养目标是将传统国学文化与现代女性所需的时尚元素相结合，通过传统国学、书画艺术、文体表演、时尚礼仪等全方位的学习，既培养现代女性的职业技能，更注重身心气质的培养。",
+        "报名须知列明填写报名登记表（见附件），提供本人最后学历证书及身份证复印件。",
+        "报名须知列明提交本人近期免冠一寸彩照6张、两寸彩照2张（蓝底或白底）。",
+        "由中国人民大学艺术学院东方女子学堂资格审查小组对报名学员进行资格审查，审查通过后发放录取通知书。",
+        "报名时间为即日起至2012年8月31日止。",
+        "完成规定学习课程的学员，通过艺术学院的审核后颁发中国人民大学艺术学院结业证（红印、统一编号）。",
+        "学校开课后，学员因故不能坚持学习者视作自动退学，已经交纳的学费不再退还。"
+      ],
+      "claim_citations": [
+        {
+          "claim_id": "c1",
+          "text": "该简章标题为《中国人民大学艺术学院东方女子学堂招生简章》。",
+          "citation_nums": [
+            1
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c2",
+          "text": "培养目标是将传统国学文化与现代女性所需的时尚元素相结合，通过传统国学、书画艺术、文体表演、时尚礼仪等全方位的学习，既培养现代女性的职业技能，更注重身心气质的培养。",
+          "citation_nums": [
+            1
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c3",
+          "text": "报名须知列明填写报名登记表（见附件），提供本人最后学历证书及身份证复印件。",
+          "citation_nums": [
+            2
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c4",
+          "text": "报名须知列明提交本人近期免冠一寸彩照6张、两寸彩照2张（蓝底或白底）。",
+          "citation_nums": [
+            2
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c5",
+          "text": "由中国人民大学艺术学院东方女子学堂资格审查小组对报名学员进行资格审查，审查通过后发放录取通知书。",
+          "citation_nums": [
+            2
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c6",
+          "text": "报名时间为即日起至2012年8月31日止。",
+          "citation_nums": [
+            2
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c7",
+          "text": "完成规定学习课程的学员，通过艺术学院的审核后颁发中国人民大学艺术学院结业证（红印、统一编号）。",
+          "citation_nums": [
+            2
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c8",
+          "text": "学校开课后，学员因故不能坚持学习者视作自动退学，已经交纳的学费不再退还。",
+          "citation_nums": [
+            2
+          ],
+          "supported": true
+        }
+      ],
+      "citation_details": [
+        {
+          "n": 1,
+          "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+          "url": "http://art.ruc.edu.cn/info/1020/1190.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 2,
+          "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+          "url": "http://art.ruc.edu.cn/info/1020/1190.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 3,
+          "title": "政坛轶闻 _中国人民大学清史研究所",
+          "url": "http://iqh.ruc.edu.cn/old/qdzzsyj/ztyw/1a48b8c891c44aa18afa5930becadaa8.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 4,
+          "title": "政坛轶闻 _中国人民大学清史研究所",
+          "url": "http://iqh.ruc.edu.cn/old/qdzzsyj/ztyw/1a48b8c891c44aa18afa5930becadaa8.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 5,
+          "title": "思想_前沿新论 _中国人民大学清史研究所",
+          "url": "http://iqh.ruc.edu.cn/old/jssxwhsyj/xsqyyllyj/sx_qyxl/55de2a573ae74186a387f3589297f54b.htm",
+          "pub_date": null,
+          "validity": "none"
+        }
+      ],
+      "generation_ms": 8808.777,
+      "judge_ms": 9024.336,
+      "took_ms": 17979.541,
+      "model": "deepseek-flash",
+      "judge_model": "deepseek-v4-pro",
+      "self_judge": false,
+      "judge_independence": "same_key",
+      "time_intent": "none",
+      "time_changed": false,
+      "verification": {
+        "performed": true,
+        "available": true,
+        "claims": [
+          {
+            "claim_id": "c1",
+            "text": "该简章标题为《中国人民大学艺术学院东方女子学堂招生简章》。",
+            "citation_nums": [
+              1
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c1_n1",
+                "claim_id": "c1",
+                "citation": 1,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c2",
+            "text": "培养目标是将传统国学文化与现代女性所需的时尚元素相结合，通过传统国学、书画艺术、文体表演、时尚礼仪等全方位的学习，既培养现代女性的职业技能，更注重身心气质的培养。",
+            "citation_nums": [
+              1
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c2_n1",
+                "claim_id": "c2",
+                "citation": 1,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c3",
+            "text": "报名须知列明填写报名登记表（见附件），提供本人最后学历证书及身份证复印件。",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c3_n2",
+                "claim_id": "c3",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c4",
+            "text": "报名须知列明提交本人近期免冠一寸彩照6张、两寸彩照2张（蓝底或白底）。",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c4_n2",
+                "claim_id": "c4",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c5",
+            "text": "由中国人民大学艺术学院东方女子学堂资格审查小组对报名学员进行资格审查，审查通过后发放录取通知书。",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c5_n2",
+                "claim_id": "c5",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c6",
+            "text": "报名时间为即日起至2012年8月31日止。",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c6_n2",
+                "claim_id": "c6",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c7",
+            "text": "完成规定学习课程的学员，通过艺术学院的审核后颁发中国人民大学艺术学院结业证（红印、统一编号）。",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c7_n2",
+                "claim_id": "c7",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c8",
+            "text": "学校开课后，学员因故不能坚持学习者视作自动退学，已经交纳的学费不再退还。",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c8_n2",
+                "claim_id": "c8",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          }
+        ],
+        "citation_count": 8,
+        "support_count": 8,
+        "citation_support_rate": 1.0,
+        "unsupported_claim_ids": [],
+        "judge_model": "deepseek-v4-pro",
+        "self_judge": false,
+        "judged_pair_count": 8,
+        "lexical_unrelated_count": 0
+      },
+      "elapsed_ms": 17982.24,
+      "case": "short",
+      "run": 3,
+      "query": "东方女子学堂招生简章"
+    },
+    {
+      "http_status": 200,
+      "status": "answered",
+      "reason": null,
+      "citations": 5,
+      "claims": 8,
+      "unsupported_claim_ids": [],
+      "citation_support_rate": 1.0,
+      "answer_chars": 328,
+      "answer": "东方女子学堂的培养目标是将传统国学文化与现代女性所需的时尚元素相结合。[1]其通过传统国学、书画艺术、文体表演、时尚礼仪等全方位学习，既培养现代女性的职业技能，更注重身心气质的培养。[1]完成规定学习课程的学员，通过艺术学院审核后颁发中国人民大学艺术学院结业证（红印、统一编号）。[2]报名须填写报名登记表（见附件），提供本人最后学历证书及身份证复印件。[2]报名须提交本人近期免冠一寸彩照6张、两寸彩照2张（蓝底或白底）。[2]由中国人民大学艺术学院东方女子学堂资格审查小组对报名学员进行资格审查，审查通过后发放录取通知书。[2]报名时间为即日起至2012年8月31止。[2]学校开课后，学员因故不能坚持学习者视作自动退学，已经交纳的学费不再退还。[2]",
+      "claim_texts": [
+        "东方女子学堂的培养目标是将传统国学文化与现代女性所需的时尚元素相结合。",
+        "其通过传统国学、书画艺术、文体表演、时尚礼仪等全方位学习，既培养现代女性的职业技能，更注重身心气质的培养。",
+        "完成规定学习课程的学员，通过艺术学院审核后颁发中国人民大学艺术学院结业证（红印、统一编号）。",
+        "报名须填写报名登记表（见附件），提供本人最后学历证书及身份证复印件。",
+        "报名须提交本人近期免冠一寸彩照6张、两寸彩照2张（蓝底或白底）。",
+        "由中国人民大学艺术学院东方女子学堂资格审查小组对报名学员进行资格审查，审查通过后发放录取通知书。",
+        "报名时间为即日起至2012年8月31止。",
+        "学校开课后，学员因故不能坚持学习者视作自动退学，已经交纳的学费不再退还。"
+      ],
+      "claim_citations": [
+        {
+          "claim_id": "c1",
+          "text": "东方女子学堂的培养目标是将传统国学文化与现代女性所需的时尚元素相结合。",
+          "citation_nums": [
+            1
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c2",
+          "text": "其通过传统国学、书画艺术、文体表演、时尚礼仪等全方位学习，既培养现代女性的职业技能，更注重身心气质的培养。",
+          "citation_nums": [
+            1
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c3",
+          "text": "完成规定学习课程的学员，通过艺术学院审核后颁发中国人民大学艺术学院结业证（红印、统一编号）。",
+          "citation_nums": [
+            2
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c4",
+          "text": "报名须填写报名登记表（见附件），提供本人最后学历证书及身份证复印件。",
+          "citation_nums": [
+            2
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c5",
+          "text": "报名须提交本人近期免冠一寸彩照6张、两寸彩照2张（蓝底或白底）。",
+          "citation_nums": [
+            2
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c6",
+          "text": "由中国人民大学艺术学院东方女子学堂资格审查小组对报名学员进行资格审查，审查通过后发放录取通知书。",
+          "citation_nums": [
+            2
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c7",
+          "text": "报名时间为即日起至2012年8月31止。",
+          "citation_nums": [
+            2
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c8",
+          "text": "学校开课后，学员因故不能坚持学习者视作自动退学，已经交纳的学费不再退还。",
+          "citation_nums": [
+            2
+          ],
+          "supported": true
+        }
+      ],
+      "citation_details": [
+        {
+          "n": 1,
+          "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+          "url": "http://art.ruc.edu.cn/info/1020/1190.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 2,
+          "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+          "url": "http://art.ruc.edu.cn/info/1020/1190.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 3,
+          "title": "政坛轶闻 _中国人民大学清史研究所",
+          "url": "http://iqh.ruc.edu.cn/old/qdzzsyj/ztyw/1a48b8c891c44aa18afa5930becadaa8.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 4,
+          "title": "政坛轶闻 _中国人民大学清史研究所",
+          "url": "http://iqh.ruc.edu.cn/old/qdzzsyj/ztyw/1a48b8c891c44aa18afa5930becadaa8.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 5,
+          "title": "思想_前沿新论 _中国人民大学清史研究所",
+          "url": "http://iqh.ruc.edu.cn/old/jssxwhsyj/xsqyyllyj/sx_qyxl/55de2a573ae74186a387f3589297f54b.htm",
+          "pub_date": null,
+          "validity": "none"
+        }
+      ],
+      "generation_ms": 5662.733,
+      "judge_ms": 10601.548,
+      "took_ms": 16392.894,
+      "model": "deepseek-flash",
+      "judge_model": "deepseek-v4-pro",
+      "self_judge": false,
+      "judge_independence": "same_key",
+      "time_intent": "none",
+      "time_changed": false,
+      "verification": {
+        "performed": true,
+        "available": true,
+        "claims": [
+          {
+            "claim_id": "c1",
+            "text": "东方女子学堂的培养目标是将传统国学文化与现代女性所需的时尚元素相结合。",
+            "citation_nums": [
+              1
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c1_n1",
+                "claim_id": "c1",
+                "citation": 1,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c2",
+            "text": "其通过传统国学、书画艺术、文体表演、时尚礼仪等全方位学习，既培养现代女性的职业技能，更注重身心气质的培养。",
+            "citation_nums": [
+              1
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c2_n1",
+                "claim_id": "c2",
+                "citation": 1,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c3",
+            "text": "完成规定学习课程的学员，通过艺术学院审核后颁发中国人民大学艺术学院结业证（红印、统一编号）。",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c3_n2",
+                "claim_id": "c3",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c4",
+            "text": "报名须填写报名登记表（见附件），提供本人最后学历证书及身份证复印件。",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c4_n2",
+                "claim_id": "c4",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c5",
+            "text": "报名须提交本人近期免冠一寸彩照6张、两寸彩照2张（蓝底或白底）。",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c5_n2",
+                "claim_id": "c5",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c6",
+            "text": "由中国人民大学艺术学院东方女子学堂资格审查小组对报名学员进行资格审查，审查通过后发放录取通知书。",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c6_n2",
+                "claim_id": "c6",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c7",
+            "text": "报名时间为即日起至2012年8月31止。",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c7_n2",
+                "claim_id": "c7",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c8",
+            "text": "学校开课后，学员因故不能坚持学习者视作自动退学，已经交纳的学费不再退还。",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c8_n2",
+                "claim_id": "c8",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          }
+        ],
+        "citation_count": 8,
+        "support_count": 8,
+        "citation_support_rate": 1.0,
+        "unsupported_claim_ids": [],
+        "judge_model": "deepseek-v4-pro",
+        "self_judge": false,
+        "judged_pair_count": 8,
+        "lexical_unrelated_count": 0
+      },
+      "elapsed_ms": 16395.088,
+      "case": "short",
+      "run": 4,
+      "query": "东方女子学堂招生简章"
+    },
+    {
+      "http_status": 200,
+      "status": "answered",
+      "reason": null,
+      "citations": 5,
+      "claims": 8,
+      "unsupported_claim_ids": [],
+      "citation_support_rate": 1.0,
+      "answer_chars": 348,
+      "answer": "该简章标题为“中国人民大学艺术学院东方女子学堂招生简章”[1][2]。培养目标是将传统国学文化与现代女性所需的时尚元素相结合，通过传统国学、书画艺术、文体表演、时尚礼仪等全方位的学习，既培养现代女性的职业技能，更注重身心气质的培养[1]。完成规定学习课程的学员，通过艺术学院的审核后颁发中国人民大学艺术学院结业证（红印、统一编号）[2]。报名须填写报名登记表，提供本人最后学历证书及身份证复印件[2]。报名须提交本人近期免冠一寸彩照6张、两寸彩照2张（蓝底或白底）[2]。资格审查由中国人民大学艺术学院东方女子学堂资格审查小组对报名学员进行，审查通过后发放录取通知书[2]。报名时间即日起至2012年8月31止[2]。学校开课后，学员因故不能坚持学习者视作自动退学，已经交纳的学费不再退还[2]。",
+      "claim_texts": [
+        "该简章标题为“中国人民大学艺术学院东方女子学堂招生简章”[1][2]。",
+        "培养目标是将传统国学文化与现代女性所需的时尚元素相结合，通过传统国学、书画艺术、文体表演、时尚礼仪等全方位的学习，既培养现代女性的职业技能，更注重身心气质的培养[1]。",
+        "完成规定学习课程的学员，通过艺术学院的审核后颁发中国人民大学艺术学院结业证（红印、统一编号）[2]。",
+        "报名须填写报名登记表，提供本人最后学历证书及身份证复印件[2]。",
+        "报名须提交本人近期免冠一寸彩照6张、两寸彩照2张（蓝底或白底）[2]。",
+        "资格审查由中国人民大学艺术学院东方女子学堂资格审查小组对报名学员进行，审查通过后发放录取通知书[2]。",
+        "报名时间即日起至2012年8月31止[2]。",
+        "学校开课后，学员因故不能坚持学习者视作自动退学，已经交纳的学费不再退还[2]。"
+      ],
+      "claim_citations": [
+        {
+          "claim_id": "c1",
+          "text": "该简章标题为“中国人民大学艺术学院东方女子学堂招生简章”[1][2]。",
+          "citation_nums": [
+            1,
+            2
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c2",
+          "text": "培养目标是将传统国学文化与现代女性所需的时尚元素相结合，通过传统国学、书画艺术、文体表演、时尚礼仪等全方位的学习，既培养现代女性的职业技能，更注重身心气质的培养[1]。",
+          "citation_nums": [
+            1
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c3",
+          "text": "完成规定学习课程的学员，通过艺术学院的审核后颁发中国人民大学艺术学院结业证（红印、统一编号）[2]。",
+          "citation_nums": [
+            2
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c4",
+          "text": "报名须填写报名登记表，提供本人最后学历证书及身份证复印件[2]。",
+          "citation_nums": [
+            2
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c5",
+          "text": "报名须提交本人近期免冠一寸彩照6张、两寸彩照2张（蓝底或白底）[2]。",
+          "citation_nums": [
+            2
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c6",
+          "text": "资格审查由中国人民大学艺术学院东方女子学堂资格审查小组对报名学员进行，审查通过后发放录取通知书[2]。",
+          "citation_nums": [
+            2
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c7",
+          "text": "报名时间即日起至2012年8月31止[2]。",
+          "citation_nums": [
+            2
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c8",
+          "text": "学校开课后，学员因故不能坚持学习者视作自动退学，已经交纳的学费不再退还[2]。",
+          "citation_nums": [
+            2
+          ],
+          "supported": true
+        }
+      ],
+      "citation_details": [
+        {
+          "n": 1,
+          "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+          "url": "http://art.ruc.edu.cn/info/1020/1190.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 2,
+          "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+          "url": "http://art.ruc.edu.cn/info/1020/1190.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 3,
+          "title": "政坛轶闻 _中国人民大学清史研究所",
+          "url": "http://iqh.ruc.edu.cn/old/qdzzsyj/ztyw/1a48b8c891c44aa18afa5930becadaa8.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 4,
+          "title": "政坛轶闻 _中国人民大学清史研究所",
+          "url": "http://iqh.ruc.edu.cn/old/qdzzsyj/ztyw/1a48b8c891c44aa18afa5930becadaa8.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 5,
+          "title": "思想_前沿新论 _中国人民大学清史研究所",
+          "url": "http://iqh.ruc.edu.cn/old/jssxwhsyj/xsqyyllyj/sx_qyxl/55de2a573ae74186a387f3589297f54b.htm",
+          "pub_date": null,
+          "validity": "none"
+        }
+      ],
+      "generation_ms": 4357.081,
+      "judge_ms": 6424.791,
+      "took_ms": 10920.746,
+      "model": "deepseek-flash",
+      "judge_model": "deepseek-v4-pro",
+      "self_judge": false,
+      "judge_independence": "same_key",
+      "time_intent": "none",
+      "time_changed": false,
+      "verification": {
+        "performed": true,
+        "available": true,
+        "claims": [
+          {
+            "claim_id": "c1",
+            "text": "该简章标题为“中国人民大学艺术学院东方女子学堂招生简章”[1][2]。",
+            "citation_nums": [
+              1,
+              2
+            ],
+            "supported": true,
+            "support_count": 2,
+            "decisions": [
+              {
+                "pair_id": "c1_n1",
+                "claim_id": "c1",
+                "citation": 1,
+                "label": "support",
+                "source": "judge"
+              },
+              {
+                "pair_id": "c1_n2",
+                "claim_id": "c1",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c2",
+            "text": "培养目标是将传统国学文化与现代女性所需的时尚元素相结合，通过传统国学、书画艺术、文体表演、时尚礼仪等全方位的学习，既培养现代女性的职业技能，更注重身心气质的培养[1]。",
+            "citation_nums": [
+              1
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c2_n1",
+                "claim_id": "c2",
+                "citation": 1,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c3",
+            "text": "完成规定学习课程的学员，通过艺术学院的审核后颁发中国人民大学艺术学院结业证（红印、统一编号）[2]。",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c3_n2",
+                "claim_id": "c3",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c4",
+            "text": "报名须填写报名登记表，提供本人最后学历证书及身份证复印件[2]。",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c4_n2",
+                "claim_id": "c4",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c5",
+            "text": "报名须提交本人近期免冠一寸彩照6张、两寸彩照2张（蓝底或白底）[2]。",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c5_n2",
+                "claim_id": "c5",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c6",
+            "text": "资格审查由中国人民大学艺术学院东方女子学堂资格审查小组对报名学员进行，审查通过后发放录取通知书[2]。",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c6_n2",
+                "claim_id": "c6",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c7",
+            "text": "报名时间即日起至2012年8月31止[2]。",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c7_n2",
+                "claim_id": "c7",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c8",
+            "text": "学校开课后，学员因故不能坚持学习者视作自动退学，已经交纳的学费不再退还[2]。",
+            "citation_nums": [
+              2
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c8_n2",
+                "claim_id": "c8",
+                "citation": 2,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          }
+        ],
+        "citation_count": 9,
+        "support_count": 9,
+        "citation_support_rate": 1.0,
+        "unsupported_claim_ids": [],
+        "judge_model": "deepseek-v4-pro",
+        "self_judge": false,
+        "judged_pair_count": 9,
+        "lexical_unrelated_count": 0
+      },
+      "elapsed_ms": 10923.023,
+      "case": "short",
+      "run": 5,
+      "query": "东方女子学堂招生简章"
+    },
+    {
+      "http_status": 200,
+      "status": "answered",
+      "reason": null,
+      "citations": 5,
+      "claims": 3,
+      "unsupported_claim_ids": [],
+      "citation_support_rate": 1.0,
+      "answer_chars": 82,
+      "answer": "申请者需遵守国家法律、法规，品德端正，无不良嗜好，容貌端正 [1]。申请者需具备高中及以上学历，年龄为16-24周岁 [1]。条件优秀者可适当放宽学历要求 [1]。",
+      "claim_texts": [
+        "申请者需遵守国家法律、法规，品德端正，无不良嗜好，容貌端正 [1]。",
+        "申请者需具备高中及以上学历，年龄为16-24周岁 [1]。",
+        "条件优秀者可适当放宽学历要求 [1]。"
+      ],
+      "claim_citations": [
+        {
+          "claim_id": "c1",
+          "text": "申请者需遵守国家法律、法规，品德端正，无不良嗜好，容貌端正 [1]。",
+          "citation_nums": [
+            1
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c2",
+          "text": "申请者需具备高中及以上学历，年龄为16-24周岁 [1]。",
+          "citation_nums": [
+            1
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c3",
+          "text": "条件优秀者可适当放宽学历要求 [1]。",
+          "citation_nums": [
+            1
+          ],
+          "supported": true
+        }
+      ],
+      "citation_details": [
+        {
+          "n": 1,
+          "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+          "url": "http://art.ruc.edu.cn/info/1020/1190.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 2,
+          "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+          "url": "http://art.ruc.edu.cn/info/1020/1190.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 3,
+          "title": "中国人民大学徐悲鸿艺术学院开办首届“优雅女子学堂”",
+          "url": "https://www1.ruc.edu.cn/news/campus/department/16467.html",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 4,
+          "title": "中国人民大学徐悲鸿艺术学院开办首届“优雅女子学堂”",
+          "url": "https://www1.ruc.edu.cn/news/campus/department/16467.html",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 5,
+          "title": "通知公告 _中国人民大学新闻学院",
+          "url": "https://cmst.ruc.edu.cn/publish/jcr/zw/xwgg/tzgg/fc8c7751c879458abfed77eb22541592.htm",
+          "pub_date": "2022-09-05",
+          "validity": "valid"
+        }
+      ],
+      "generation_ms": 3795.548,
+      "judge_ms": 4336.177,
+      "took_ms": 8607.495,
+      "model": "deepseek-flash",
+      "judge_model": "deepseek-v4-pro",
+      "self_judge": false,
+      "judge_independence": "same_key",
+      "time_intent": "none",
+      "time_changed": false,
+      "verification": {
+        "performed": true,
+        "available": true,
+        "claims": [
+          {
+            "claim_id": "c1",
+            "text": "申请者需遵守国家法律、法规，品德端正，无不良嗜好，容貌端正 [1]。",
+            "citation_nums": [
+              1
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c1_n1",
+                "claim_id": "c1",
+                "citation": 1,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c2",
+            "text": "申请者需具备高中及以上学历，年龄为16-24周岁 [1]。",
+            "citation_nums": [
+              1
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c2_n1",
+                "claim_id": "c2",
+                "citation": 1,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c3",
+            "text": "条件优秀者可适当放宽学历要求 [1]。",
+            "citation_nums": [
+              1
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c3_n1",
+                "claim_id": "c3",
+                "citation": 1,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          }
+        ],
+        "citation_count": 3,
+        "support_count": 3,
+        "citation_support_rate": 1.0,
+        "unsupported_claim_ids": [],
+        "judge_model": "deepseek-v4-pro",
+        "self_judge": false,
+        "judged_pair_count": 3,
+        "lexical_unrelated_count": 0
+      },
+      "elapsed_ms": 8610.261,
+      "case": "full",
+      "run": 1,
+      "query": "中国人民大学艺术学院东方女子学堂招生简章对申请者有哪些条件要求？"
+    },
+    {
+      "http_status": 200,
+      "status": "answered",
+      "reason": null,
+      "citations": 5,
+      "claims": 3,
+      "unsupported_claim_ids": [],
+      "citation_support_rate": 1.0,
+      "answer_chars": 76,
+      "answer": "申请者须遵守国家法律、法规，品德端正，无不良嗜好，容貌端正[1]；须具有高中及以上学历，年龄为16-24周岁[1]；条件优秀者可适当放宽学历要求[1]。",
+      "claim_texts": [
+        "申请者须遵守国家法律、法规，品德端正，无不良嗜好，容貌端正[1]；",
+        "须具有高中及以上学历，年龄为16-24周岁[1]；",
+        "条件优秀者可适当放宽学历要求[1]。"
+      ],
+      "claim_citations": [
+        {
+          "claim_id": "c1",
+          "text": "申请者须遵守国家法律、法规，品德端正，无不良嗜好，容貌端正[1]；",
+          "citation_nums": [
+            1
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c2",
+          "text": "须具有高中及以上学历，年龄为16-24周岁[1]；",
+          "citation_nums": [
+            1
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c3",
+          "text": "条件优秀者可适当放宽学历要求[1]。",
+          "citation_nums": [
+            1
+          ],
+          "supported": true
+        }
+      ],
+      "citation_details": [
+        {
+          "n": 1,
+          "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+          "url": "http://art.ruc.edu.cn/info/1020/1190.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 2,
+          "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+          "url": "http://art.ruc.edu.cn/info/1020/1190.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 3,
+          "title": "中国人民大学徐悲鸿艺术学院开办首届“优雅女子学堂”",
+          "url": "https://www1.ruc.edu.cn/news/campus/department/16467.html",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 4,
+          "title": "中国人民大学徐悲鸿艺术学院开办首届“优雅女子学堂”",
+          "url": "https://www1.ruc.edu.cn/news/campus/department/16467.html",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 5,
+          "title": "通知公告 _中国人民大学新闻学院",
+          "url": "https://cmst.ruc.edu.cn/publish/jcr/zw/xwgg/tzgg/fc8c7751c879458abfed77eb22541592.htm",
+          "pub_date": "2022-09-05",
+          "validity": "valid"
+        }
+      ],
+      "generation_ms": 3011.176,
+      "judge_ms": 8136.852,
+      "took_ms": 11607.564,
+      "model": "deepseek-flash",
+      "judge_model": "deepseek-v4-pro",
+      "self_judge": false,
+      "judge_independence": "same_key",
+      "time_intent": "none",
+      "time_changed": false,
+      "verification": {
+        "performed": true,
+        "available": true,
+        "claims": [
+          {
+            "claim_id": "c1",
+            "text": "申请者须遵守国家法律、法规，品德端正，无不良嗜好，容貌端正[1]；",
+            "citation_nums": [
+              1
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c1_n1",
+                "claim_id": "c1",
+                "citation": 1,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c2",
+            "text": "须具有高中及以上学历，年龄为16-24周岁[1]；",
+            "citation_nums": [
+              1
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c2_n1",
+                "claim_id": "c2",
+                "citation": 1,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c3",
+            "text": "条件优秀者可适当放宽学历要求[1]。",
+            "citation_nums": [
+              1
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c3_n1",
+                "claim_id": "c3",
+                "citation": 1,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          }
+        ],
+        "citation_count": 3,
+        "support_count": 3,
+        "citation_support_rate": 1.0,
+        "unsupported_claim_ids": [],
+        "judge_model": "deepseek-v4-pro",
+        "self_judge": false,
+        "judged_pair_count": 3,
+        "lexical_unrelated_count": 0
+      },
+      "elapsed_ms": 11610.084,
+      "case": "full",
+      "run": 2,
+      "query": "中国人民大学艺术学院东方女子学堂招生简章对申请者有哪些条件要求？"
+    },
+    {
+      "http_status": 200,
+      "status": "answered",
+      "reason": null,
+      "citations": 5,
+      "claims": 3,
+      "unsupported_claim_ids": [],
+      "citation_support_rate": 1.0,
+      "answer_chars": 81,
+      "answer": "申请者需遵守国家法律、法规，品德端正，无不良嗜好，容貌端正。[1] 申请者需具有高中及以上学历，年龄为16-24周岁。[1] 条件优秀者可适当放宽学历要求。[1]",
+      "claim_texts": [
+        "申请者需遵守国家法律、法规，品德端正，无不良嗜好，容貌端正。",
+        "申请者需具有高中及以上学历，年龄为16-24周岁。",
+        "条件优秀者可适当放宽学历要求。"
+      ],
+      "claim_citations": [
+        {
+          "claim_id": "c1",
+          "text": "申请者需遵守国家法律、法规，品德端正，无不良嗜好，容貌端正。",
+          "citation_nums": [
+            1
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c2",
+          "text": "申请者需具有高中及以上学历，年龄为16-24周岁。",
+          "citation_nums": [
+            1
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c3",
+          "text": "条件优秀者可适当放宽学历要求。",
+          "citation_nums": [
+            1
+          ],
+          "supported": true
+        }
+      ],
+      "citation_details": [
+        {
+          "n": 1,
+          "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+          "url": "http://art.ruc.edu.cn/info/1020/1190.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 2,
+          "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+          "url": "http://art.ruc.edu.cn/info/1020/1190.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 3,
+          "title": "中国人民大学徐悲鸿艺术学院开办首届“优雅女子学堂”",
+          "url": "https://www1.ruc.edu.cn/news/campus/department/16467.html",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 4,
+          "title": "中国人民大学徐悲鸿艺术学院开办首届“优雅女子学堂”",
+          "url": "https://www1.ruc.edu.cn/news/campus/department/16467.html",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 5,
+          "title": "通知公告 _中国人民大学新闻学院",
+          "url": "https://cmst.ruc.edu.cn/publish/jcr/zw/xwgg/tzgg/fc8c7751c879458abfed77eb22541592.htm",
+          "pub_date": "2022-09-05",
+          "validity": "valid"
+        }
+      ],
+      "generation_ms": 2611.622,
+      "judge_ms": 4911.209,
+      "took_ms": 7990.955,
+      "model": "deepseek-flash",
+      "judge_model": "deepseek-v4-pro",
+      "self_judge": false,
+      "judge_independence": "same_key",
+      "time_intent": "none",
+      "time_changed": false,
+      "verification": {
+        "performed": true,
+        "available": true,
+        "claims": [
+          {
+            "claim_id": "c1",
+            "text": "申请者需遵守国家法律、法规，品德端正，无不良嗜好，容貌端正。",
+            "citation_nums": [
+              1
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c1_n1",
+                "claim_id": "c1",
+                "citation": 1,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c2",
+            "text": "申请者需具有高中及以上学历，年龄为16-24周岁。",
+            "citation_nums": [
+              1
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c2_n1",
+                "claim_id": "c2",
+                "citation": 1,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c3",
+            "text": "条件优秀者可适当放宽学历要求。",
+            "citation_nums": [
+              1
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c3_n1",
+                "claim_id": "c3",
+                "citation": 1,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          }
+        ],
+        "citation_count": 3,
+        "support_count": 3,
+        "citation_support_rate": 1.0,
+        "unsupported_claim_ids": [],
+        "judge_model": "deepseek-v4-pro",
+        "self_judge": false,
+        "judged_pair_count": 3,
+        "lexical_unrelated_count": 0
+      },
+      "elapsed_ms": 7993.321,
+      "case": "full",
+      "run": 3,
+      "query": "中国人民大学艺术学院东方女子学堂招生简章对申请者有哪些条件要求？"
+    },
+    {
+      "http_status": 200,
+      "status": "answered",
+      "reason": null,
+      "citations": 5,
+      "claims": 3,
+      "unsupported_claim_ids": [],
+      "citation_support_rate": 1.0,
+      "answer_chars": 78,
+      "answer": "申请者需遵守国家法律、法规，品德端正，无不良嗜好，容貌端正。[1]申请者需具有高中及以上学历，年龄16-24周岁。[1]条件优秀者可适当放宽学历要求。[1]",
+      "claim_texts": [
+        "申请者需遵守国家法律、法规，品德端正，无不良嗜好，容貌端正。",
+        "申请者需具有高中及以上学历，年龄16-24周岁。",
+        "条件优秀者可适当放宽学历要求。"
+      ],
+      "claim_citations": [
+        {
+          "claim_id": "c1",
+          "text": "申请者需遵守国家法律、法规，品德端正，无不良嗜好，容貌端正。",
+          "citation_nums": [
+            1
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c2",
+          "text": "申请者需具有高中及以上学历，年龄16-24周岁。",
+          "citation_nums": [
+            1
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c3",
+          "text": "条件优秀者可适当放宽学历要求。",
+          "citation_nums": [
+            1
+          ],
+          "supported": true
+        }
+      ],
+      "citation_details": [
+        {
+          "n": 1,
+          "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+          "url": "http://art.ruc.edu.cn/info/1020/1190.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 2,
+          "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+          "url": "http://art.ruc.edu.cn/info/1020/1190.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 3,
+          "title": "中国人民大学徐悲鸿艺术学院开办首届“优雅女子学堂”",
+          "url": "https://www1.ruc.edu.cn/news/campus/department/16467.html",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 4,
+          "title": "中国人民大学徐悲鸿艺术学院开办首届“优雅女子学堂”",
+          "url": "https://www1.ruc.edu.cn/news/campus/department/16467.html",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 5,
+          "title": "通知公告 _中国人民大学新闻学院",
+          "url": "https://cmst.ruc.edu.cn/publish/jcr/zw/xwgg/tzgg/fc8c7751c879458abfed77eb22541592.htm",
+          "pub_date": "2022-09-05",
+          "validity": "valid"
+        }
+      ],
+      "generation_ms": 3112.197,
+      "judge_ms": 3588.639,
+      "took_ms": 7172.656,
+      "model": "deepseek-flash",
+      "judge_model": "deepseek-v4-pro",
+      "self_judge": false,
+      "judge_independence": "same_key",
+      "time_intent": "none",
+      "time_changed": false,
+      "verification": {
+        "performed": true,
+        "available": true,
+        "claims": [
+          {
+            "claim_id": "c1",
+            "text": "申请者需遵守国家法律、法规，品德端正，无不良嗜好，容貌端正。",
+            "citation_nums": [
+              1
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c1_n1",
+                "claim_id": "c1",
+                "citation": 1,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c2",
+            "text": "申请者需具有高中及以上学历，年龄16-24周岁。",
+            "citation_nums": [
+              1
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c2_n1",
+                "claim_id": "c2",
+                "citation": 1,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c3",
+            "text": "条件优秀者可适当放宽学历要求。",
+            "citation_nums": [
+              1
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c3_n1",
+                "claim_id": "c3",
+                "citation": 1,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          }
+        ],
+        "citation_count": 3,
+        "support_count": 3,
+        "citation_support_rate": 1.0,
+        "unsupported_claim_ids": [],
+        "judge_model": "deepseek-v4-pro",
+        "self_judge": false,
+        "judged_pair_count": 3,
+        "lexical_unrelated_count": 0
+      },
+      "elapsed_ms": 7175.878,
+      "case": "full",
+      "run": 4,
+      "query": "中国人民大学艺术学院东方女子学堂招生简章对申请者有哪些条件要求？"
+    },
+    {
+      "http_status": 200,
+      "status": "answered",
+      "reason": null,
+      "citations": 5,
+      "claims": 3,
+      "unsupported_claim_ids": [],
+      "citation_support_rate": 1.0,
+      "answer_chars": 78,
+      "answer": "申请者应遵守国家法律、法规，品德端正，无不良嗜好，容貌端正[1]；申请者应具有高中及以上学历，年龄16-24周岁[1]；条件优秀者可适当放宽学历要求[1]。",
+      "claim_texts": [
+        "申请者应遵守国家法律、法规，品德端正，无不良嗜好，容貌端正[1]；",
+        "申请者应具有高中及以上学历，年龄16-24周岁[1]；",
+        "条件优秀者可适当放宽学历要求[1]。"
+      ],
+      "claim_citations": [
+        {
+          "claim_id": "c1",
+          "text": "申请者应遵守国家法律、法规，品德端正，无不良嗜好，容貌端正[1]；",
+          "citation_nums": [
+            1
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c2",
+          "text": "申请者应具有高中及以上学历，年龄16-24周岁[1]；",
+          "citation_nums": [
+            1
+          ],
+          "supported": true
+        },
+        {
+          "claim_id": "c3",
+          "text": "条件优秀者可适当放宽学历要求[1]。",
+          "citation_nums": [
+            1
+          ],
+          "supported": true
+        }
+      ],
+      "citation_details": [
+        {
+          "n": 1,
+          "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+          "url": "http://art.ruc.edu.cn/info/1020/1190.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 2,
+          "title": "中国人民大学艺术学院东方女子学堂招生简章-中国人民大学艺术学院",
+          "url": "http://art.ruc.edu.cn/info/1020/1190.htm",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 3,
+          "title": "中国人民大学徐悲鸿艺术学院开办首届“优雅女子学堂”",
+          "url": "https://www1.ruc.edu.cn/news/campus/department/16467.html",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 4,
+          "title": "中国人民大学徐悲鸿艺术学院开办首届“优雅女子学堂”",
+          "url": "https://www1.ruc.edu.cn/news/campus/department/16467.html",
+          "pub_date": null,
+          "validity": "none"
+        },
+        {
+          "n": 5,
+          "title": "通知公告 _中国人民大学新闻学院",
+          "url": "https://cmst.ruc.edu.cn/publish/jcr/zw/xwgg/tzgg/fc8c7751c879458abfed77eb22541592.htm",
+          "pub_date": "2022-09-05",
+          "validity": "valid"
+        }
+      ],
+      "generation_ms": 3754.202,
+      "judge_ms": 3774.963,
+      "took_ms": 7999.286,
+      "model": "deepseek-flash",
+      "judge_model": "deepseek-v4-pro",
+      "self_judge": false,
+      "judge_independence": "same_key",
+      "time_intent": "none",
+      "time_changed": false,
+      "verification": {
+        "performed": true,
+        "available": true,
+        "claims": [
+          {
+            "claim_id": "c1",
+            "text": "申请者应遵守国家法律、法规，品德端正，无不良嗜好，容貌端正[1]；",
+            "citation_nums": [
+              1
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c1_n1",
+                "claim_id": "c1",
+                "citation": 1,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c2",
+            "text": "申请者应具有高中及以上学历，年龄16-24周岁[1]；",
+            "citation_nums": [
+              1
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c2_n1",
+                "claim_id": "c2",
+                "citation": 1,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          },
+          {
+            "claim_id": "c3",
+            "text": "条件优秀者可适当放宽学历要求[1]。",
+            "citation_nums": [
+              1
+            ],
+            "supported": true,
+            "support_count": 1,
+            "decisions": [
+              {
+                "pair_id": "c3_n1",
+                "claim_id": "c3",
+                "citation": 1,
+                "label": "support",
+                "source": "judge"
+              }
+            ]
+          }
+        ],
+        "citation_count": 3,
+        "support_count": 3,
+        "citation_support_rate": 1.0,
+        "unsupported_claim_ids": [],
+        "judge_model": "deepseek-v4-pro",
+        "self_judge": false,
+        "judged_pair_count": 3,
+        "lexical_unrelated_count": 0
+      },
+      "elapsed_ms": 8001.975,
+      "case": "full",
+      "run": 5,
+      "query": "中国人民大学艺术学院东方女子学堂招生简章对申请者有哪些条件要求？"
+    }
+  ],
+  "summary": {
+    "short": {
+      "runs": 5,
+      "status_counts": {
+        "answered": 5
+      },
+      "reason_counts": {
+        "null": 5
+      },
+      "unsupported_runs": 0,
+      "claims": [
+        8,
+        7,
+        8,
+        8,
+        8
+      ],
+      "citations": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    "full": {
+      "runs": 5,
+      "status_counts": {
+        "answered": 5
+      },
+      "reason_counts": {
+        "null": 5
+      },
+      "unsupported_runs": 0,
+      "claims": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "citations": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ]
+    }
+  }
+}

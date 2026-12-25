@@ -1,0 +1,113 @@
+{
+  "generated_at": "2026-11-26",
+  "sources": {
+    "access_log": "~/search3_work/rag/logs/d0_access.jsonl",
+    "server_log": "~/search3_work/rag/logs/h17_8765.log",
+    "server_log_lines": 4,
+    "server_log_note": "仅 WARMUP 3 行 + LISTEN 1 行，无请求级明细"
+  },
+  "window": "2026-11-25T23:30:00+0800..2026-11-25T23:40:00+0800",
+  "events": [
+    {
+      "line": 1372,
+      "ts": "2026-11-25T23:33:52+0800",
+      "query": "东方女子学堂招生简章",
+      "http_status": 200,
+      "ask_status": "refused",
+      "reason": "unsupported_claim",
+      "evidence_count": 5,
+      "citation_count": 5,
+      "claims_count": null,
+      "judge_ms": 16338.283,
+      "generation_ms": 5041.581,
+      "took_ms": 21782.862,
+      "citation_support_rate": 0.777778,
+      "judge_error": null,
+      "judge_error_field": "absent",
+      "judge_return": "normal",
+      "classification": "true_unsupported_by_judge",
+      "notes": "support 0.777778 = 7/9 citation pairs；claim 正文未写入 access log"
+    },
+    {
+      "line": 1382,
+      "ts": "2026-11-25T23:35:24+0800",
+      "query": "清史国际",
+      "http_status": 200,
+      "ask_status": "refused",
+      "reason": "unsupported_claim",
+      "evidence_count": 5,
+      "citation_count": 5,
+      "claims_count": null,
+      "judge_ms": 11431.656,
+      "generation_ms": 4300.167,
+      "took_ms": 15873.409,
+      "citation_support_rate": 0.5,
+      "judge_error": null,
+      "judge_error_field": "absent",
+      "judge_return": "normal",
+      "classification": "true_unsupported_by_judge",
+      "notes": "support 0.5；claim 正文未写入 access log"
+    },
+    {
+      "line": 1389,
+      "ts": "2026-11-25T23:36:08+0800",
+      "query": "！！！",
+      "http_status": 400,
+      "ask_status": null,
+      "reason": null,
+      "took_ms": 0.992,
+      "classification": "bad_request_empty_query",
+      "notes": "23:36 整点附近的 unsupported 说法实际指向 23:33:52/23:35:24；23:36:08 是纯符号 400"
+    }
+  ],
+  "claim_text_recovery": {
+    "available": false,
+    "reason": "d0_access.jsonl 只记录 ask_status/reason/judge_ms/citation_support_rate，不保存 verification.claims；h17_8765.log 只有启动 4 行。无法从现有证据还原被判不支持的 claim 原文与对应证据。",
+    "nearby_same_query": {
+      "ts": "2026-11-25T23:38:42+0800",
+      "line": 1397,
+      "query": "东方女子学堂招生简章",
+      "ask_status": "answered",
+      "judge_ms": 16522.605,
+      "citation_support_rate": 1.0,
+      "note": "同一短 query 复跑为 answered，说明 23:33 的 unsupported 是 judge/生成非确定性的一次判定"
+    }
+  },
+  "distribution_2300_2400": {
+    "ask_requests": 21,
+    "answered": 11,
+    "refused": 7,
+    "refused_breakdown": {
+      "generator_insufficient": 5,
+      "unsupported_claim": 2
+    },
+    "degraded": 1,
+    "degraded_reason": {
+      "model_unavailable": 1
+    },
+    "http_400": 2
+  },
+  "judge_timeout": {
+    "configured_seconds": 30,
+    "max_judge_ms_in_hour": 26690.608,
+    "max_judge_event_ts": "2026-11-25T23:40:53+0800",
+    "conclusion": "两次 unsupported 的 judge 均未接近 30s；本小时最长 judge 26.691s，仍有 3.3s 尾部余量"
+  },
+  "manifest": {
+    "line_41_server": "0eb9227ba2630a44425137eda593dd40a9c98fa81c9b56ec9d64d87f1c40934c",
+    "line_43_index": "7162d14aaf93406d2ba0356bb80dca02b74b36e0c8e7825bd054ca6980df1be7",
+    "line_44_run_sh": "07d84e95931871a11cdd1819c90d8a00740474ac07596f4ea977c1e1c1eb89df",
+    "manifest_hash": "7ad39a9745085d67d58cb1e573c3b76690c7e20b37101c8886212a35cb7be53c"
+  },
+  "run_sh": {
+    "line_43": "exec \"$PYTHON\" -B \"$SERVER\" --date \"$DATE\" \"$@\"",
+    "pycache_after_start": 0,
+    "health_status": 200,
+    "health_version": "h17-20261125"
+  },
+  "current_hash_verification": {
+    "entries": 6,
+    "passed": 6,
+    "failed": 0
+  }
+}

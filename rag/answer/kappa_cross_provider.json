@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "checked_at": "2026-11-29T22:39:53+08:00",
+    "status": "skipped_no_second_provider_key",
+    "generation_base": "https://api.deepseek.com",
+    "judge_base_configured": false,
+    "judge_key_configured": false,
+    "judge_model": "deepseek-v4-pro",
+    "effective_judge_base_same_as_generation": true,
+    "kappa_items": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/rag/e2/kappa_items.jsonl",
+    "kappa_items_sha256": "a681ecf5dda043fab9922ffbdccc5662a8d314731b0c6117ba4fd18f9bab38c0",
+    "action": "No kappa rerun; no configuration changed; no second-provider request made."
+  },
+  "reason": "RAG_LLM_JUDGE_BASE_URL and RAG_LLM_JUDGE_API_KEY are not configured for a provider different from DeepSeek."
+}

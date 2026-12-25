@@ -1,0 +1,12 @@
+# H1.1 sidecar 有效性与来源审计
+- 结论：sidecar 544,615 行、quick_check=ok；抓取截止 2026-10-23，晚于截止 18 条，其中窗口内 5、晚于基准日 13。
+- A1 by source：{"P1:dc.date": 8, "P8:body_near_title": 10}；by year：{"2026": 8, "2027": 10}。
+- A2 by source：{"P8:body_near_title": 5}。
+- B：date_pages=10,187；URL 年可比 2,037；不一致 465（22.83%）；URL 无年份 8,049。
+- cjjc：manifest 6,761；selected 2,334，范围 2012-11-01–2027-06-23；全量 URL 年 {"2013": 428, "2014": 310, "2015": 273, "2016": 268, "2017": 248, "2018": 284, "2019": 248, "2020": 240, "2021": 242, "2022": 228, "2023": 223, "2024": 223, "2025": 224}，可比 2299，不一致 186（8.09%）。
+- libproxy：manifest 144；selected 67，范围 2023-11-06–2027-06-08；全量 URL 年 {"2000": 1}，可比 0，不一致 0。
+- C：starttime 5（事件开始）；activisendtimes 60（60/60 发稿时间）；updatetime1 174（更新时间）；time1 159（泛化“时间”）。
+- C 判定：H2 按预定义排除 starttime/activisendtimes/updatetime1；但 activisendtimes 名称与“发稿时间”语义冲突，展示后需复核；time1 暂不纳入高置信降权。
+- D：P1≠P2 且冲突的合格行 16,126；抽样 25 条，表 `h1_1_conflict_review.csv`；P2 context 未存，未读 HTML。
+- 文件：`h1_1_audit.json`、`h1_1_conflict_review.csv`、`h1_1_report.md`、`h1_1_audit.py`。
+- 重跑：`~/search3_venv/bin/python ~/search3_work/rag/h1_1/h1_1_audit.py`

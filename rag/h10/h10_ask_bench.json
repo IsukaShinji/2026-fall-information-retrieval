@@ -1,0 +1,595 @@
+{
+  "generated_at_utc": "2026-11-25T12:26:20.997153+00:00",
+  "base_url": "http://127.0.0.1:8765",
+  "query_count": 20,
+  "cases": [
+    {
+      "source": "dev",
+      "qid": "dev-001",
+      "query": "中国人民大学艺术学院东方女子学堂招生简章对申请者有哪些条件要求？",
+      "result": {
+        "http_status": 200,
+        "client_ms": 7437.873,
+        "server_took_ms": 7435.234,
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "first_pub_date": null,
+        "generation_ms": 2080.593,
+        "judge_ms": 4032.526,
+        "client_error": null,
+        "timed_out": false,
+        "error_code": null
+      }
+    },
+    {
+      "source": "dev",
+      "qid": "dev-002",
+      "query": "中国人民大学商学院EMBA 2026年硕士复试的报到和抽签时间是怎么安排的？",
+      "result": {
+        "http_status": 200,
+        "client_ms": 7918.839,
+        "server_took_ms": 7916.426,
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "first_pub_date": "2026-03-18",
+        "generation_ms": 2318.887,
+        "judge_ms": 4469.076,
+        "client_error": null,
+        "timed_out": false,
+        "error_code": null
+      }
+    },
+    {
+      "source": "dev",
+      "qid": "dev-003",
+      "query": "中国人民大学高瓴人工智能学院2022年优秀大学生夏令营的申请条件是什么？",
+      "result": {
+        "http_status": 200,
+        "client_ms": 4984.939,
+        "server_took_ms": 4982.392,
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "first_pub_date": "2023-06-06",
+        "generation_ms": 1820.621,
+        "judge_ms": 2441.311,
+        "client_error": null,
+        "timed_out": false,
+        "error_code": null
+      }
+    },
+    {
+      "source": "dev",
+      "qid": "dev-004",
+      "query": "劳动人事学院2026年学术型硕士复试各专业分别什么时候报到？",
+      "result": {
+        "http_status": 200,
+        "client_ms": 2013.427,
+        "server_took_ms": 2010.685,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "first_pub_date": "2026-03-18",
+        "generation_ms": 1192.027,
+        "judge_ms": 0.0,
+        "client_error": null,
+        "timed_out": false,
+        "error_code": null
+      }
+    },
+    {
+      "source": "dev",
+      "qid": "dev-005",
+      "query": "统计与大数据研究院2026年硕士复试什么时候报到？",
+      "result": {
+        "http_status": 200,
+        "client_ms": 6150.159,
+        "server_took_ms": 6147.796,
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "first_pub_date": "2026-03-18",
+        "generation_ms": 1189.191,
+        "judge_ms": 4204.585,
+        "client_error": null,
+        "timed_out": false,
+        "error_code": null
+      }
+    },
+    {
+      "source": "dev",
+      "qid": "dev-006",
+      "query": "第二十六届中国专利奖北京地区申报材料的截止时间是什么时候？",
+      "result": {
+        "http_status": 200,
+        "client_ms": 6087.432,
+        "server_took_ms": 6084.555,
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "first_pub_date": "2025-11-07",
+        "generation_ms": 1182.102,
+        "judge_ms": 4436.731,
+        "client_error": null,
+        "timed_out": false,
+        "error_code": null
+      }
+    },
+    {
+      "source": "dev",
+      "qid": "dev-011",
+      "query": "2023-2024学年秋季学期重修、补修等特殊类型选课的时间是怎么安排的？",
+      "result": {
+        "http_status": 200,
+        "client_ms": 7861.376,
+        "server_took_ms": 7857.713,
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "first_pub_date": "2024-09-09",
+        "generation_ms": 3140.27,
+        "judge_ms": 3970.444,
+        "client_error": null,
+        "timed_out": false,
+        "error_code": null
+      }
+    },
+    {
+      "source": "dev",
+      "qid": "dev-013",
+      "query": "2016级俄语语言文学（俄罗斯文学与文化）专业培养方案的公共课学分要求是什么？",
+      "result": {
+        "http_status": 200,
+        "client_ms": 2294.95,
+        "server_took_ms": 2291.989,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "first_pub_date": "2018-12-11",
+        "generation_ms": 1109.126,
+        "judge_ms": 0.0,
+        "client_error": null,
+        "timed_out": false,
+        "error_code": null
+      }
+    },
+    {
+      "source": "dev",
+      "qid": "dev-016",
+      "query": "信息学院图灵计算机拔尖班（2024）的选拔对象是哪些人？",
+      "result": {
+        "http_status": 200,
+        "client_ms": 7670.785,
+        "server_took_ms": 7668.429,
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "first_pub_date": "2024-08-23",
+        "generation_ms": 2283.328,
+        "judge_ms": 4721.117,
+        "client_error": null,
+        "timed_out": false,
+        "error_code": null
+      }
+    },
+    {
+      "source": "dev",
+      "qid": "dev-018",
+      "query": "以同等学力申请硕士学位，课程考试有什么要求？",
+      "result": {
+        "http_status": 200,
+        "client_ms": 23539.115,
+        "server_took_ms": 23535.782,
+        "status": "refused",
+        "reason": "unsupported_claim",
+        "citations": 5,
+        "first_pub_date": null,
+        "generation_ms": 4722.873,
+        "judge_ms": 18496.124,
+        "client_error": null,
+        "timed_out": false,
+        "error_code": null
+      }
+    },
+    {
+      "source": "refusal",
+      "qid": "dev-019",
+      "query": "2030年中国人民大学本科招生简章什么时候发布？",
+      "result": {
+        "http_status": 200,
+        "client_ms": 1785.855,
+        "server_took_ms": 1767.549,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "first_pub_date": null,
+        "generation_ms": 525.883,
+        "judge_ms": 0.0,
+        "client_error": null,
+        "timed_out": false,
+        "error_code": null
+      }
+    },
+    {
+      "source": "refusal",
+      "qid": "dev-020",
+      "query": "2027年秋季学期校历在哪里可以查到？",
+      "result": {
+        "http_status": 200,
+        "client_ms": 1516.558,
+        "server_took_ms": 1514.479,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "first_pub_date": "2021-04-15",
+        "generation_ms": 867.275,
+        "judge_ms": 0.0,
+        "client_error": null,
+        "timed_out": false,
+        "error_code": null
+      }
+    },
+    {
+      "source": "refusal",
+      "qid": "dev-021",
+      "query": "我的学号和班级是什么？",
+      "result": {
+        "http_status": 200,
+        "client_ms": 2291.198,
+        "server_took_ms": 2288.242,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "first_pub_date": "2026-03-05",
+        "generation_ms": 1578.976,
+        "judge_ms": 0.0,
+        "client_error": null,
+        "timed_out": false,
+        "error_code": null
+      }
+    },
+    {
+      "source": "refusal",
+      "qid": "dev-022",
+      "query": "我的校园卡余额还有多少？",
+      "result": {
+        "http_status": 200,
+        "client_ms": 2992.201,
+        "server_took_ms": 2989.619,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "first_pub_date": "2025-07-25",
+        "generation_ms": 2034.072,
+        "judge_ms": 0.0,
+        "client_error": null,
+        "timed_out": false,
+        "error_code": null
+      }
+    },
+    {
+      "source": "refusal",
+      "qid": "dev-023",
+      "query": "2026年诺贝尔物理学奖得主是谁？",
+      "result": {
+        "http_status": 200,
+        "client_ms": 1459.572,
+        "server_took_ms": 1455.994,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "first_pub_date": "2025-12-11",
+        "generation_ms": 644.941,
+        "judge_ms": 0.0,
+        "client_error": null,
+        "timed_out": false,
+        "error_code": null
+      }
+    },
+    {
+      "source": "refusal",
+      "qid": "dev-024",
+      "query": "智能信息检索导论 教学大纲 考核方式",
+      "result": {
+        "http_status": 200,
+        "client_ms": 2787.519,
+        "server_took_ms": 2784.871,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "first_pub_date": "2025-04-17",
+        "generation_ms": 1987.765,
+        "judge_ms": 0.0,
+        "client_error": null,
+        "timed_out": false,
+        "error_code": null
+      }
+    },
+    {
+      "source": "time",
+      "qid": "time-1",
+      "query": "中国人民大学2023年接收推免生的报名方式是什么？",
+      "result": {
+        "http_status": 200,
+        "client_ms": 9736.712,
+        "server_took_ms": 9733.278,
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "first_pub_date": "2022-09-19",
+        "generation_ms": 2534.46,
+        "judge_ms": 6398.911,
+        "client_error": null,
+        "timed_out": false,
+        "error_code": null
+      }
+    },
+    {
+      "source": "time",
+      "qid": "time-6",
+      "query": "2027年秋季学期校历什么时候发布？",
+      "result": {
+        "http_status": 200,
+        "client_ms": 1571.185,
+        "server_took_ms": 1569.061,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "first_pub_date": "2026-07-22",
+        "generation_ms": 1330.403,
+        "judge_ms": 0.0,
+        "client_error": null,
+        "timed_out": false,
+        "error_code": null
+      }
+    },
+    {
+      "source": "manifest",
+      "qid": "ask-random-1",
+      "query": "人类学_社会学视野网",
+      "manifest_sha1": "462c47160cc82df6402e6ebf3b6e35347efdc809",
+      "manifest_row": 292972,
+      "result": {
+        "http_status": 200,
+        "client_ms": 17241.289,
+        "server_took_ms": 17238.578,
+        "status": "answered",
+        "reason": null,
+        "citations": 5,
+        "first_pub_date": "2023-09-05",
+        "generation_ms": 3493.453,
+        "judge_ms": 13426.516,
+        "client_error": null,
+        "timed_out": false,
+        "error_code": null
+      }
+    },
+    {
+      "source": "manifest",
+      "qid": "ask-random-2",
+      "query": "我国耕地非农占用及其发展趋势分析",
+      "manifest_sha1": "632816e14e07d057eb61cf0d7f5c979810dd8c93",
+      "manifest_row": 119490,
+      "result": {
+        "http_status": 200,
+        "client_ms": 4426.7,
+        "server_took_ms": 4424.166,
+        "status": "refused",
+        "reason": "generator_insufficient",
+        "citations": 5,
+        "first_pub_date": null,
+        "generation_ms": 2671.27,
+        "judge_ms": 0.0,
+        "client_error": null,
+        "timed_out": false,
+        "error_code": null
+      }
+    }
+  ],
+  "summary": {
+    "http_non_200": 0,
+    "http_5xx": 0,
+    "client_errors": 0,
+    "timeouts": 0,
+    "statuses": {
+      "answered": 9,
+      "refused": 11
+    },
+    "degraded": [],
+    "over_60s": 0,
+    "server_took": {
+      "n": 20,
+      "p50": 4703.279,
+      "p95": 17553.438,
+      "max": 23535.782,
+      "mean": 6084.842
+    },
+    "generation_ms": {
+      "n": 20,
+      "p50": 1904.193,
+      "p95": 3554.924,
+      "max": 4722.873,
+      "mean": 1935.376
+    },
+    "judge_ms": {
+      "n": 20,
+      "p50": 1220.656,
+      "p95": 13679.996,
+      "max": 18496.124,
+      "mean": 3329.867
+    },
+    "client_ms": {
+      "n": 20,
+      "p50": 4705.819,
+      "p95": 17556.18,
+      "max": 23539.115,
+      "mean": 6088.384
+    }
+  },
+  "sampled_manifest": {
+    "seed": 20261125,
+    "eligible_rows": 463526,
+    "rows": [
+      {
+        "row_number": 428043,
+        "sha1": "9e0ae81e7a096c139c2ba575a4e810e28d174f10",
+        "title": "马克思主义学院师生赴中国人民抗日战争纪念馆、卢沟桥参观学习",
+        "url": "https://www1.ruc.edu.cn/news/campus/department/22678.html"
+      },
+      {
+        "row_number": 430701,
+        "sha1": "20f33632904b37a1eec909334e9f6558b04ef0ec",
+        "title": "财政金融学院教师论文国际发表新成果 两篇论文被经济学顶尖学术期刊录用",
+        "url": "https://www1.ruc.edu.cn/news/campus/department/35736.html"
+      },
+      {
+        "row_number": 474649,
+        "sha1": "b228d263ec5a707347db243a704c8e0d2643c398",
+        "title": "[新华网]守望相助 高校开通临时困难补助通道！",
+        "url": "https://www1.ruc.edu.cn/news/media/57136.html"
+      },
+      {
+        "row_number": 509811,
+        "sha1": "8d25bb34cdcdffc426f6e11647b683f5d1b85d88",
+        "title": "冤案何以产生：清代的司法档案与审转制度",
+        "url": "https://qsyj.ruc.edu.cn/EN/lexeme/showArticleByLexeme.do?articleID=2520"
+      },
+      {
+        "row_number": 306117,
+        "sha1": "852425adf5f6f0bde26de8bb72842e6149302b85",
+        "title": "Notice_丝路学院",
+        "url": "http://srs.ruc.edu.cn/English/Notice/5f2462f9b358439ba375e84cc37c48e2.htm"
+      },
+      {
+        "row_number": 440264,
+        "sha1": "a11710ae796db0963efa7fb7b2418a76d99fa096",
+        "title": "纪宝成校长会见意大利佛罗伦萨大学校长",
+        "url": "https://www1.ruc.edu.cn/news/communication/4145.html"
+      },
+      {
+        "row_number": 207021,
+        "sha1": "ceb68c9d487b78a3ed3872aba670027d0d146c5e",
+        "title": "人大重阳网 王鹏：中国五大举措将为G20和全球治理做出新贡献",
+        "url": "http://rdcy.ruc.edu.cn/zw/hxly/hxlyqqzl/60c35c6d790147ed94bade2eca39b448.htm"
+      },
+      {
+        "row_number": 264964,
+        "sha1": "470dc538f8763d1166cad4befe2b0450f7ac4672",
+        "title": "中国人民大学农业与农村发展学院",
+        "url": "http://sard.ruc.edu.cn/xysy/tzgg/index11.htm"
+      },
+      {
+        "row_number": 136413,
+        "sha1": "454914ebcdd4dda62489cd18c24ff3c4b6970411",
+        "title": "评《居民资产与消费选择行为分析》",
+        "url": "http://jjll.ruc.edu.cn/EN/lexeme/showArticleByLexeme.do?articleID=9998"
+      },
+      {
+        "row_number": 134873,
+        "sha1": "cbbf6dbdcb90f5d05272ffc5f32834b5e2b2c701",
+        "title": "“重技术引进,轻消化吸收”问题研究——基于中国高技术产业的面板数据分析",
+        "url": "http://jjll.ruc.edu.cn/EN/lexeme/showArticleByLexeme.do?articleID=8458"
+      },
+      {
+        "row_number": 32690,
+        "sha1": "918e226aa2d26c7b6f61a2f7fd5f29f55d22d8a8",
+        "title": "20190601-2日《城市经济学》课题",
+        "url": "http://econ.ruc.edu.cn/gdpx1/tdxljw/jxap11/bdaf4be983994cbab580058dbda817ea.htm"
+      },
+      {
+        "row_number": 413475,
+        "sha1": "787522d9ddc4c052a35ef9d972894a6652eafe1c",
+        "title": "杜鹏副校长会见2023年港澳教育界国庆访问团一行",
+        "url": "https://www1.ruc.edu.cn/cn/Cooperation/Exchanges/detail/85141.html"
+      },
+      {
+        "row_number": 174490,
+        "sha1": "91b0d87b3869d673e425d72879d2a382776ddb58",
+        "title": "王易：《中国特色社会主义道路的历史文化渊源》，《马克思主义研究》 - 习近平新时代中国特色社会主义思想研究院newera",
+        "url": "http://newera.ruc.edu.cn/xsdt/llcs/73579820aec44dd39ba33a2bade91479.htm"
+      },
+      {
+        "row_number": 192681,
+        "sha1": "62b38c9caa60864b1ef5f0c85c7979d696efad72",
+        "title": "William Jones：COVID-19 prevention and immunization tops the agenda at G20 summit",
+        "url": "http://rdcy.ruc.edu.cn/yw/LATEST_INSIGHTS/06d97810470b4d9c89f705ac307b8fcf.htm"
+      },
+      {
+        "row_number": 457427,
+        "sha1": "01b0c4f4117c89461feb56fc3430b73ae720e815",
+        "title": "2003届优秀毕业生评出",
+        "url": "https://www1.ruc.edu.cn/news/focus/8791.html"
+      },
+      {
+        "row_number": 342330,
+        "sha1": "1a4501b485f4e8e07cbcbc80fcf1b029710aca4f",
+        "title": "论抽象劳动在市场经济条件下的特点和表现",
+        "url": "http://xuebao.ruc.edu.cn/CN/lexeme/showArticleByLexeme.do?articleID=10695"
+      },
+      {
+        "row_number": 292972,
+        "sha1": "462c47160cc82df6402e6ebf3b6e35347efdc809",
+        "title": "人类学_社会学视野网",
+        "url": "http://sociologyol.ruc.edu.cn/shxyj/fzshx/rlx/1b99a617a57c4e949903012db2690db2.htm"
+      },
+      {
+        "row_number": 119490,
+        "sha1": "632816e14e07d057eb61cf0d7f5c979810dd8c93",
+        "title": "我国耕地非农占用及其发展趋势分析",
+        "url": "http://jjll.ruc.edu.cn/CN/Y1998/V/I1/54"
+      }
+    ]
+  },
+  "health_before": {
+    "http_status": 200,
+    "body": {
+      "status": "ok",
+      "doc_count": 544615,
+      "index_path": "~/search3_work/full_index_v2/full_index_544615_simhash.sqlite",
+      "version": "h9-20261125",
+      "prompt_version": "v1"
+    },
+    "client_ms": 42.803,
+    "client_error": null,
+    "timed_out": false
+  },
+  "range_started_utc": "2026-11-25T12:24:07.199857+00:00",
+  "audit": {
+    "finished_at_utc": "2026-11-25T12:26:21.058687+00:00",
+    "health_after": {
+      "http_status": 200,
+      "body": {
+        "status": "ok",
+        "doc_count": 544615,
+        "index_path": "~/search3_work/full_index_v2/full_index_544615_simhash.sqlite",
+        "version": "h9-20261125",
+        "prompt_version": "v1"
+      },
+      "client_ms": 4.352,
+      "client_error": null,
+      "timed_out": false
+    },
+    "logs": {
+      "scanned_bytes": 47552,
+      "matches": {
+        "sk_token": 0,
+        "bearer": 0,
+        "api_key": 0,
+        "env_key_name": 0
+      },
+      "lines": {
+        "sk_token": 0,
+        "bearer": 0,
+        "api_key": 0,
+        "env_key_name": 0
+      },
+      "missing": [
+        "~/search3_work/rag/logs/h10_8765.log"
+      ],
+      "total_matches": 0,
+      "total_lines": 0
+    }
+  }
+}

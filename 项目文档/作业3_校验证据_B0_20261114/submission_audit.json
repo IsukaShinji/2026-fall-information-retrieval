@@ -1,0 +1,98 @@
+{
+  "items": {
+    "1_files_and_package": true,
+    "run_A.xlsx_header": true,
+    "run_A.xlsx_id": true,
+    "run_A.xlsx_rank": true,
+    "run_A.xlsx_query_exact": true,
+    "run_A.xlsx_content": true,
+    "run_A.xlsx_dedupe": true,
+    "run_B.xlsx_header": true,
+    "run_B.xlsx_id": true,
+    "run_B.xlsx_rank": true,
+    "run_B.xlsx_query_exact": true,
+    "run_B.xlsx_content": true,
+    "run_B.xlsx_dedupe": true,
+    "all_runs_url_in_temp": true,
+    "all_eight": true
+  },
+  "details": {
+    "1_files_and_package": {
+      "zip": "~/search3_work/deliverables_v3_20261114_submit/IsukaShinjiIsukaShinji_作业3.zip",
+      "zip_members": [
+        "run1.xlsx",
+        "run2.xlsx"
+      ],
+      "required_members": [
+        "run1.xlsx",
+        "run2.xlsx"
+      ]
+    },
+    "run_A.xlsx": {
+      "rows": 1680,
+      "queries": 168,
+      "query_exact": true,
+      "first_query_diff": null,
+      "verify": {
+        "file": "~/search3_work/deliverables_v3_20261114_submit/run_A.xlsx",
+        "rows": 1680,
+        "header": [
+          "id",
+          "query",
+          "rank",
+          "URL",
+          "content"
+        ],
+        "id_ok": true,
+        "rank_ok": true,
+        "urls_ok": 1680,
+        "urls_missing": 0,
+        "empty_content": 0,
+        "over_max": 0,
+        "content_prefix_mismatch": 0,
+        "replacement_chars": 0,
+        "forbidden_content_rows": 0,
+        "same_sha1_dups": 0,
+        "near_dup_pairs": 0,
+        "query_count": 168
+      }
+    },
+    "run_B.xlsx": {
+      "rows": 1680,
+      "queries": 168,
+      "query_exact": true,
+      "first_query_diff": null,
+      "verify": {
+        "file": "~/search3_work/deliverables_v3_20261114_submit/run_B.xlsx",
+        "rows": 1680,
+        "header": [
+          "id",
+          "query",
+          "rank",
+          "URL",
+          "content"
+        ],
+        "id_ok": true,
+        "rank_ok": true,
+        "urls_ok": 1680,
+        "urls_missing": 0,
+        "empty_content": 0,
+        "over_max": 0,
+        "content_prefix_mismatch": 0,
+        "replacement_chars": 0,
+        "forbidden_content_rows": 0,
+        "same_sha1_dups": 0,
+        "near_dup_pairs": 0,
+        "query_count": 168
+      }
+    },
+    "urls": {
+      "xlsx_url_rows": 3360,
+      "xlsx_unique_urls": 1447,
+      "temp_url_count": 753315,
+      "found": 1447,
+      "missing": 0,
+      "missing_sample": []
+    }
+  }
+}

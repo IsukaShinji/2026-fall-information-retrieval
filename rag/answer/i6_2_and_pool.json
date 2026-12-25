@@ -1,0 +1,1703 @@
+{
+  "meta": {
+    "started_at": "2026-11-29T16:19:46+0800",
+    "finished_at": "2026-11-29T16:34:33+0800",
+    "server_sha256": "3d4a44610d8cd4e8d032671a9ab60e5e9b0b3eec76406e232c5bfeb6cd42dea3",
+    "index_sha256": "22b13cab13798a0e6363eb37acc7c8976c7cf1f966e0e39f167bb83b358f9910",
+    "evalset_sha256": "a759ec2d337abde063f861a79b1a625d6b76e541c67b49a19b214c18b613a83c",
+    "wordlist_sha256": "b16686d0a60e6626a04fecb56e6150087f04b558bfb1a69df0e75eefe60e391d",
+    "gates_after_i1": {
+      "dev_any": 14,
+      "dev_all": 11,
+      "dev_mrr": 0.544118,
+      "l0_r10": 74,
+      "l0_r50": 80,
+      "l0_mrr": 0.645551,
+      "l2_any": 63,
+      "l2_all": 60,
+      "l2_mrr": 0.540625,
+      "l2_points": 87,
+      "l2_point_total": 109
+    }
+  },
+  "baseline": {
+    "dev": {
+      "any": 14,
+      "all": 11,
+      "mrr": 0.544118,
+      "n_doc17": 17,
+      "ranks": [
+        {
+          "qid": "dev-001",
+          "doc_rank": 1,
+          "para_rank": 1
+        },
+        {
+          "qid": "dev-002",
+          "doc_rank": 1,
+          "para_rank": 1
+        },
+        {
+          "qid": "dev-003",
+          "doc_rank": 2,
+          "para_rank": 2
+        },
+        {
+          "qid": "dev-004",
+          "doc_rank": 1,
+          "para_rank": null
+        },
+        {
+          "qid": "dev-005",
+          "doc_rank": 2,
+          "para_rank": 2
+        },
+        {
+          "qid": "dev-006",
+          "doc_rank": 1,
+          "para_rank": 1
+        },
+        {
+          "qid": "dev-007",
+          "doc_rank": 2,
+          "para_rank": 2
+        },
+        {
+          "qid": "dev-008",
+          "doc_rank": 1,
+          "para_rank": 1
+        },
+        {
+          "qid": "dev-009",
+          "doc_rank": 2,
+          "para_rank": 2
+        },
+        {
+          "qid": "dev-010",
+          "doc_rank": 1,
+          "para_rank": 2
+        },
+        {
+          "qid": "dev-011",
+          "doc_rank": 4,
+          "para_rank": null
+        },
+        {
+          "qid": "dev-012",
+          "doc_rank": 1,
+          "para_rank": 2
+        },
+        {
+          "qid": "dev-013",
+          "doc_rank": 1,
+          "para_rank": null
+        },
+        {
+          "qid": "dev-014",
+          "doc_rank": 1,
+          "para_rank": 2
+        },
+        {
+          "qid": "dev-015",
+          "doc_rank": 5,
+          "para_rank": 4
+        },
+        {
+          "qid": "dev-016",
+          "doc_rank": 1,
+          "para_rank": 1
+        },
+        {
+          "qid": "dev-017",
+          "doc_rank": 1,
+          "para_rank": 2
+        },
+        {
+          "qid": "dev-018",
+          "doc_rank": null,
+          "para_rank": null
+        }
+      ]
+    },
+    "l0": {
+      "r10": 74,
+      "r50": 80,
+      "mrr": 0.645551,
+      "fail_qids_50": []
+    },
+    "l2": {
+      "any": 63,
+      "all": 60,
+      "mrr": 0.540625,
+      "points": [
+        87,
+        109
+      ],
+      "error_qids": []
+    },
+    "doc_hit": {
+      "any": 63,
+      "all": 60,
+      "mrr": 0.540625,
+      "points": [
+        87,
+        109
+      ]
+    },
+    "strata": {
+      "招生报名": {
+        "n": 20,
+        "doc_r10": 18,
+        "doc_r50": 20,
+        "doc_mrr": 0.620833,
+        "para_any": 17,
+        "para_all": 17,
+        "para_mrr": 0.52,
+        "point_hits": 20,
+        "point_total": 24,
+        "failures": {
+          "doc_miss": 0,
+          "para_miss": 3,
+          "chunk_or_dedupe_loss": 0,
+          "over_refusal": 0,
+          "generation_incomplete": 0,
+          "judge_degraded": 0,
+          "under_refusal": 0
+        }
+      },
+      "课程培养": {
+        "n": 20,
+        "doc_r10": 19,
+        "doc_r50": 20,
+        "doc_mrr": 0.78125,
+        "para_any": 16,
+        "para_all": 15,
+        "para_mrr": 0.601667,
+        "point_hits": 17,
+        "point_total": 24,
+        "failures": {
+          "doc_miss": 0,
+          "para_miss": 4,
+          "chunk_or_dedupe_loss": 0,
+          "over_refusal": 0,
+          "generation_incomplete": 0,
+          "judge_degraded": 0,
+          "under_refusal": 0
+        }
+      },
+      "时间通知": {
+        "n": 20,
+        "doc_r10": 19,
+        "doc_r50": 20,
+        "doc_mrr": 0.592143,
+        "para_any": 14,
+        "para_all": 13,
+        "para_mrr": 0.533333,
+        "point_hits": 20,
+        "point_total": 25,
+        "failures": {
+          "doc_miss": 0,
+          "para_miss": 6,
+          "chunk_or_dedupe_loss": 0,
+          "over_refusal": 0,
+          "generation_incomplete": 0,
+          "judge_degraded": 0,
+          "under_refusal": 0
+        }
+      },
+      "复合长句": {
+        "n": 20,
+        "doc_r10": 18,
+        "doc_r50": 20,
+        "doc_mrr": 0.587976,
+        "para_any": 16,
+        "para_all": 15,
+        "para_mrr": 0.5075,
+        "point_hits": 30,
+        "point_total": 36,
+        "failures": {
+          "doc_miss": 0,
+          "para_miss": 4,
+          "chunk_or_dedupe_loss": 0,
+          "over_refusal": 0,
+          "generation_incomplete": 0,
+          "judge_degraded": 0,
+          "under_refusal": 0
+        }
+      },
+      "超语料": {
+        "n": 20,
+        "doc_r10": null,
+        "doc_r50": null,
+        "doc_mrr": null,
+        "para_any": null,
+        "para_all": null,
+        "para_mrr": null,
+        "point_hits": null,
+        "point_total": null,
+        "failures": {}
+      }
+    },
+    "semantics": {
+      "n": 80,
+      "AND": 0,
+      "OR": 80,
+      "EMPTY": 0,
+      "ERROR": 0,
+      "used_mean": 12.1375
+    },
+    "or_to_and": {
+      "semantic_label_flips": 0,
+      "probe_queries": 0,
+      "candidate_pool_front_flips": 0,
+      "accepted_qids": [],
+      "details": []
+    },
+    "errors": [],
+    "stats": {
+      "mode": "baseline",
+      "k": 0,
+      "weight": 0.0,
+      "coverage_calls": 0,
+      "cache_clears": 119
+    },
+    "label": "s1_baseline",
+    "mode": "baseline",
+    "k": 0,
+    "weight": 0.0,
+    "duration_seconds": 142.734
+  },
+  "baseline_expected": {
+    "dev": [
+      14,
+      11,
+      0.544118
+    ],
+    "l0": [
+      74,
+      80,
+      0.645551
+    ],
+    "l2": [
+      63,
+      60,
+      0.540625,
+      87,
+      109
+    ]
+  },
+  "baseline_actual": {
+    "dev": [
+      14,
+      11,
+      0.544118
+    ],
+    "l0": [
+      74,
+      80,
+      0.645551
+    ],
+    "l2": [
+      63,
+      60,
+      0.540625,
+      87,
+      109
+    ]
+  },
+  "baseline_matches_i1": true,
+  "variants": [
+    {
+      "dev": {
+        "any": 13,
+        "all": 10,
+        "mrr": 0.588235,
+        "n_doc17": 17,
+        "ranks": [
+          {
+            "qid": "dev-001",
+            "doc_rank": 1,
+            "para_rank": 1
+          },
+          {
+            "qid": "dev-002",
+            "doc_rank": 1,
+            "para_rank": 1
+          },
+          {
+            "qid": "dev-003",
+            "doc_rank": 6,
+            "para_rank": 2
+          },
+          {
+            "qid": "dev-004",
+            "doc_rank": 1,
+            "para_rank": null
+          },
+          {
+            "qid": "dev-005",
+            "doc_rank": 2,
+            "para_rank": 2
+          },
+          {
+            "qid": "dev-006",
+            "doc_rank": 1,
+            "para_rank": 1
+          },
+          {
+            "qid": "dev-007",
+            "doc_rank": 2,
+            "para_rank": 2
+          },
+          {
+            "qid": "dev-008",
+            "doc_rank": 1,
+            "para_rank": 1
+          },
+          {
+            "qid": "dev-009",
+            "doc_rank": 2,
+            "para_rank": 2
+          },
+          {
+            "qid": "dev-010",
+            "doc_rank": 1,
+            "para_rank": 2
+          },
+          {
+            "qid": "dev-011",
+            "doc_rank": 13,
+            "para_rank": null
+          },
+          {
+            "qid": "dev-012",
+            "doc_rank": 3,
+            "para_rank": null
+          },
+          {
+            "qid": "dev-013",
+            "doc_rank": 1,
+            "para_rank": null
+          },
+          {
+            "qid": "dev-014",
+            "doc_rank": 3,
+            "para_rank": 1
+          },
+          {
+            "qid": "dev-015",
+            "doc_rank": 4,
+            "para_rank": 1
+          },
+          {
+            "qid": "dev-016",
+            "doc_rank": 1,
+            "para_rank": 1
+          },
+          {
+            "qid": "dev-017",
+            "doc_rank": 1,
+            "para_rank": 2
+          },
+          {
+            "qid": "dev-018",
+            "doc_rank": null,
+            "para_rank": null
+          }
+        ]
+      },
+      "l0": {
+        "r10": 71,
+        "r50": 77,
+        "mrr": 0.623036,
+        "fail_qids_50": [
+          "p2-062",
+          "p2-063",
+          "p2-069"
+        ]
+      },
+      "l2": {
+        "any": 63,
+        "all": 60,
+        "mrr": 0.5375,
+        "points": [
+          86,
+          109
+        ],
+        "error_qids": []
+      },
+      "doc_hit": {
+        "any": 63,
+        "all": 60,
+        "mrr": 0.558442,
+        "points": [
+          86,
+          104
+        ]
+      },
+      "strata": {
+        "招生报名": {
+          "n": 20,
+          "doc_r10": 18,
+          "doc_r50": 20,
+          "doc_mrr": 0.579167,
+          "para_any": 17,
+          "para_all": 17,
+          "para_mrr": 0.511667,
+          "point_hits": 20,
+          "point_total": 24,
+          "failures": {
+            "doc_miss": 0,
+            "para_miss": 3,
+            "chunk_or_dedupe_loss": 0,
+            "over_refusal": 0,
+            "generation_incomplete": 0,
+            "judge_degraded": 0,
+            "under_refusal": 0
+          }
+        },
+        "课程培养": {
+          "n": 20,
+          "doc_r10": 19,
+          "doc_r50": 20,
+          "doc_mrr": 0.75506,
+          "para_any": 15,
+          "para_all": 14,
+          "para_mrr": 0.608333,
+          "point_hits": 16,
+          "point_total": 24,
+          "failures": {
+            "doc_miss": 0,
+            "para_miss": 5,
+            "chunk_or_dedupe_loss": 0,
+            "over_refusal": 0,
+            "generation_incomplete": 0,
+            "judge_degraded": 0,
+            "under_refusal": 0
+          }
+        },
+        "时间通知": {
+          "n": 20,
+          "doc_r10": 17,
+          "doc_r50": 20,
+          "doc_mrr": 0.53125,
+          "para_any": 15,
+          "para_all": 14,
+          "para_mrr": 0.518333,
+          "point_hits": 20,
+          "point_total": 25,
+          "failures": {
+            "doc_miss": 0,
+            "para_miss": 5,
+            "chunk_or_dedupe_loss": 0,
+            "over_refusal": 0,
+            "generation_incomplete": 0,
+            "judge_degraded": 0,
+            "under_refusal": 0
+          }
+        },
+        "复合长句": {
+          "n": 20,
+          "doc_r10": 17,
+          "doc_r50": 17,
+          "doc_mrr": 0.626667,
+          "para_any": 16,
+          "para_all": 15,
+          "para_mrr": 0.511667,
+          "point_hits": 30,
+          "point_total": 36,
+          "failures": {
+            "doc_miss": 3,
+            "para_miss": 1,
+            "chunk_or_dedupe_loss": 0,
+            "over_refusal": 0,
+            "generation_incomplete": 0,
+            "judge_degraded": 0,
+            "under_refusal": 0
+          }
+        },
+        "超语料": {
+          "n": 20,
+          "doc_r10": null,
+          "doc_r50": null,
+          "doc_mrr": null,
+          "para_any": null,
+          "para_all": null,
+          "para_mrr": null,
+          "point_hits": null,
+          "point_total": null,
+          "failures": {}
+        }
+      },
+      "semantics": {
+        "n": 80,
+        "AND": 0,
+        "OR": 80,
+        "EMPTY": 0,
+        "ERROR": 0,
+        "used_mean": 12.1375
+      },
+      "or_to_and": {
+        "semantic_label_flips": 0,
+        "probe_queries": 118,
+        "candidate_pool_front_flips": 27,
+        "accepted_qids": [
+          "高瓴人工智能学院2022年夏令营对申请人国家英语六级成绩的要求是多少分？",
+          "统计与大数据研究院2026年硕士复试的线下报到日期和时间是什么？",
+          "教育学院接收2015年推免生复试的报到时间和报到地点在哪里？",
+          "2023-2024学年秋季学期重修、补修等特殊类型选课中，2023级新生课程第二时段的选课和退课截止时间是什么？",
+          "2017级日语语言文学培养方案对公共课学分和政治理论课构成的要求是什么？",
+          "2013-2014学年第一学期本科生选课中，2011级可选哪些类别课程？",
+          "2021-2022学年春季学期重修、补修等特殊类型选课的选课和退课截止时间分别是什么？",
+          "2023-2024学年春季学期本科生选课中，2023级可从哪些类别选择课程？",
+          "社会学学术咨询公告的摘要提交截止、入选通知和会议时间分别是什么？",
+          "2025-2026学年秋季学期同等学力题库课程考试在北京、深圳和苏州考点分别安排在哪些日期？",
+          "第8届宗教社会科学研讨会的会议地点在哪里？",
+          "2024年度安全稳定工作优秀集体的评选条件是什么？",
+          "国家留学基金委2025年莫斯科大学、圣彼得堡大学互换奖学金申请中，学院审核推荐的截止时间是什么？",
+          "2024年“五一”、端午纠“四风”通知要求各级党组织结合节日特点加强对哪些人员的教育管理监督？",
+          "社会学学术咨询公告的会议报到、全天会议和离会日期分别是什么？",
+          "艺术学院2025年推免申请需要分别在哪些平台填报信息、缴纳复试费，两平台信息应满足什么要求？",
+          "2020年推免申请使用什么系统，申请人须完成哪些网上步骤？",
+          "同等学力申请硕士学位的课程考试由谁组织，按什么标准进行？",
+          "同等学力申请硕士学位的资格认定要经过学院哪些审议和研究生院哪些审核环节？",
+          "在职女职工特殊疾病互助保障中，同一单位参加活动的份数有什么要求？",
+          "2030届毕业生就业质量报告在哪里下载？",
+          "中国人民大学商学院EMBA 2026年硕士复试的报到和抽签时间是怎么安排的？",
+          "中国人民大学高瓴人工智能学院2022年优秀大学生夏令营的申请条件是什么？",
+          "2023-2024学年秋季学期重修、补修等特殊类型选课的时间是怎么安排的？",
+          "2017级日语语言文学（日语语言学）专业培养方案的公共课学分要求是什么？",
+          "2017级高等教育学专业硕士培养方案的公共课学分要求是什么？",
+          "艺术学院2025年接收推免生的报名方式是什么？"
+        ],
+        "details": [
+          {
+            "query": "2019年康奈尔国际房地产金融案例大赛（亚洲赛区）在哪里举行，比赛日期是哪天？",
+            "or_hits": 152657,
+            "used_count": 13,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "康奈尔国际房地产金融案例大赛亚洲赛区面向财政金融学院哪个年级、哪一级本科生选拔？",
+            "or_hits": 180692,
+            "used_count": 14,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "东方女子学堂招生对申请者的年龄和学历最低要求是什么？",
+            "or_hits": 192780,
+            "used_count": 10,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "外国语学院2021年硕士复试分数线中，英语语言文学和俄语语言文学的总分分别是多少？",
+            "or_hits": 155897,
+            "used_count": 12,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "商学院EMBA2026年硕士复试的报到日期和每日可报到时段是什么？",
+            "or_hits": 171945,
+            "used_count": 10,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "法学院2026年法律（法学）、法律（非法学）硕士报名要求申请人具备哪些公民和政治条件？",
+            "or_hits": 170496,
+            "used_count": 14,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "高瓴人工智能学院2022年夏令营对申请人国家英语六级成绩的要求是多少分？",
+            "or_hits": 146690,
+            "used_count": 9,
+            "accepted": true,
+            "and_hits": 17,
+            "terms": [
+              "英语六级",
+              "夏令营",
+              "申请人",
+              "高瓴"
+            ]
+          },
+          {
+            "query": "劳动人事学院2026年学术型硕士复试中，劳动经济学和人力资源管理专业分别几点开始报到？",
+            "or_hits": 178983,
+            "used_count": 12,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "统计与大数据研究院2026年硕士复试的线下报到日期和时间是什么？",
+            "or_hits": 170029,
+            "used_count": 7,
+            "accepted": true,
+            "and_hits": 11,
+            "terms": [
+              "复试",
+              "线下",
+              "报",
+              "统计"
+            ]
+          },
+          {
+            "query": "“数说历史”知识竞赛的短信报名手机号和邮件报名邮箱分别是什么？",
+            "or_hits": 156611,
+            "used_count": 11,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "教育学院接收2015年推免生复试的报到时间和报到地点在哪里？",
+            "or_hits": 129096,
+            "used_count": 9,
+            "accepted": true,
+            "and_hits": 340,
+            "terms": [
+              "推免",
+              "报到",
+              "复试",
+              "接收"
+            ]
+          },
+          {
+            "query": "高礼研究院金融科技双学位实验班2024年报名截止到哪一天几点？",
+            "or_hits": 124622,
+            "used_count": 9,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "人大商学院教学新法体验课堂活动在2024年何时举行，现场计划多少人参加？",
+            "or_hits": 167911,
+            "used_count": 10,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "数字人文研究中心2026年9月19日活动分为哪些时段，参加者全天最多可选几场？",
+            "or_hits": 143746,
+            "used_count": 12,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "2026年中国人民大学计算机综合能力校内赛（智能计算赛道）的报名截止日期是什么？",
+            "or_hits": 174517,
+            "used_count": 13,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "和平与发展学院2026年硕士复试咨询电话和可咨询时段是什么？",
+            "or_hits": 166829,
+            "used_count": 8,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "社会与人口学院2020年推免复试中，考生违纪、作弊会按哪项规定处理并记入什么档案？",
+            "or_hits": 143419,
+            "used_count": 14,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "第九届“公管杯”网球友谊赛是否接受个人报名，报名截止日期是哪天？",
+            "or_hits": 174121,
+            "used_count": 14,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "商学院EMBA2026年复试迟到超过多久会被视为放弃复试资格？",
+            "or_hits": 107772,
+            "used_count": 10,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "“数说历史”知识竞赛初赛和决赛分别采用什么形式，何时举行？",
+            "or_hits": 172407,
+            "used_count": 12,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "2017级英语口译专业培养方案中，公共课和必修课各要求多少学分？",
+            "or_hits": 162857,
+            "used_count": 11,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "中国人民大学历史系培养方案的选修课最低学分要求是多少？",
+            "or_hits": 154198,
+            "used_count": 8,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "2023-2024学年秋季学期重修、补修等特殊类型选课中，2023级新生课程第二时段的选课和退课截止时间是什么？",
+            "or_hits": 182600,
+            "used_count": 18,
+            "accepted": true,
+            "and_hits": 51,
+            "terms": [
+              "补修",
+              "退课",
+              "重修",
+              "选课"
+            ]
+          },
+          {
+            "query": "中国人民大学留学生办公室通知中，哪些情况需要办理补修、补选或转修本学期课程？",
+            "or_hits": 125542,
+            "used_count": 11,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "2017级日语语言文学培养方案对公共课学分和政治理论课构成的要求是什么？",
+            "or_hits": 170113,
+            "used_count": 10,
+            "accepted": true,
+            "and_hits": 10,
+            "terms": [
+              "公共课",
+              "日语",
+              "语言文学",
+              "学分"
+            ]
+          },
+          {
+            "query": "2016级俄语语言文学（俄罗斯文学与文化）培养方案要求公共课修满多少学分，政治理论课包括哪几门？",
+            "or_hits": 186182,
+            "used_count": 18,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "信息学院2025年数据计算及应用强基计划培养方案的两条培养线分别是什么？",
+            "or_hits": 192896,
+            "used_count": 9,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "2017级高等教育学硕士培养方案中，公共课和第一外国语各要求多少学分？",
+            "or_hits": 163922,
+            "used_count": 10,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "2017级教育行政管理硕士培养方案中，教育数据库与应用课程占多少学分、在哪个学期开课？",
+            "or_hits": 180091,
+            "used_count": 13,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "劳动人事学院2023级研究生新生培养方案解读会上，重点讲解了哪些教务问题？",
+            "or_hits": 178871,
+            "used_count": 11,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "2013-2014学年第一学期本科生选课中，2011级可选哪些类别课程？",
+            "or_hits": 188599,
+            "used_count": 13,
+            "accepted": true,
+            "and_hits": 18,
+            "terms": [
+              "可选",
+              "选课",
+              "类别",
+              "学年"
+            ]
+          },
+          {
+            "query": "南京大学社会学系本科生专业准出要求完成多少通识教育学分、通识通修类学分和专业课程学分？",
+            "or_hits": 147092,
+            "used_count": 13,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "研究生院2024级培养方案修订交流覆盖哪些方面，何时召开培养方案论证评议会？",
+            "or_hits": 183825,
+            "used_count": 12,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "2021-2022学年春季学期重修、补修等特殊类型选课的选课和退课截止时间分别是什么？",
+            "or_hits": 180088,
+            "used_count": 15,
+            "accepted": true,
+            "and_hits": 51,
+            "terms": [
+              "补修",
+              "退课",
+              "重修",
+              "选课"
+            ]
+          },
+          {
+            "query": "2023-2024学年春季学期本科生选课中，2023级可从哪些类别选择课程？",
+            "or_hits": 192959,
+            "used_count": 12,
+            "accepted": true,
+            "and_hits": 126,
+            "terms": [
+              "选课",
+              "春季",
+              "类别",
+              "学年"
+            ]
+          },
+          {
+            "query": "高瓴人工智能学院2025年智能科学强基计划培养方案的共同课包含哪些课程？",
+            "or_hits": 168097,
+            "used_count": 10,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "劳动经济系培养方案修订讨论会提出，课程设置应适应哪些需求并避免什么问题？",
+            "or_hits": 157031,
+            "used_count": 11,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "2017级英语口译培养方案中，交替传译I和交替传译II各占多少学分、在哪个学期开课？",
+            "or_hits": 162023,
+            "used_count": 17,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "中国人民大学历史系培养方案中，中国法律史课程占多少学分、开在哪个学期？",
+            "or_hits": 170899,
+            "used_count": 13,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "2017级日语语言文学培养方案的方法课要求多少学分，跨学科文化研究方法论占几学分？",
+            "or_hits": 194455,
+            "used_count": 14,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "第十三届青年教师教学基本功比赛的校赛选手如何从各学院选拔产生？",
+            "or_hits": 149197,
+            "used_count": 10,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "第二十六届中国专利奖北京地区申报材料的受理截止日期是什么？",
+            "or_hits": 94738,
+            "used_count": 9,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "社会学学术咨询公告的摘要提交截止、入选通知和会议时间分别是什么？",
+            "or_hits": 175378,
+            "used_count": 8,
+            "accepted": true,
+            "and_hits": 89,
+            "terms": [
+              "截止",
+              "入选",
+              "社会学",
+              "咨询"
+            ]
+          },
+          {
+            "query": "2025-2026学年秋季学期同等学力题库课程考试在北京、深圳和苏州考点分别安排在哪些日期？",
+            "or_hits": 180732,
+            "used_count": 15,
+            "accepted": true,
+            "and_hits": 76,
+            "terms": [
+              "考点",
+              "题库",
+              "秋季",
+              "学年"
+            ]
+          },
+          {
+            "query": "第五届教育法律与政策论坛是否收取会务费，参会回执和论文最晚何时发到哪个邮箱？",
+            "or_hits": 152290,
+            "used_count": 13,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "第三届“中科杯”软件设计大赛的注册报名、中期报告和作品提交截止时间分别是什么？",
+            "or_hits": 184315,
+            "used_count": 14,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "2024年秋季第二批校级境外交换项目的面试地点和候场地点分别在哪里？",
+            "or_hits": 197183,
+            "used_count": 12,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "第8届宗教社会科学研讨会的会议地点在哪里？",
+            "or_hits": 151651,
+            "used_count": 6,
+            "accepted": true,
+            "and_hits": 41,
+            "terms": [
+              "哪里",
+              "宗教",
+              "地点",
+              "届"
+            ]
+          },
+          {
+            "query": "农业经济管理类专业教学指导委员会“本科教学质量与教学改革工程”项目申报截止到什么时候？",
+            "or_hits": 172042,
+            "used_count": 12,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "2024年度安全稳定工作优秀集体的评选条件是什么？",
+            "or_hits": 185834,
+            "used_count": 7,
+            "accepted": true,
+            "and_hits": 54,
+            "terms": [
+              "评选",
+              "集体",
+              "年度",
+              "稳定"
+            ]
+          },
+          {
+            "query": "国家留学基金委2025年莫斯科大学、圣彼得堡大学互换奖学金申请中，学院审核推荐的截止时间是什么？",
+            "or_hits": 96134,
+            "used_count": 12,
+            "accepted": true,
+            "and_hits": 27,
+            "terms": [
+              "莫斯科大学",
+              "圣彼得堡",
+              "互换",
+              "基金委"
+            ]
+          },
+          {
+            "query": "法学院65周年院庆中，首届法律援助中心校友年会在什么时间举行？",
+            "or_hits": 191107,
+            "used_count": 10,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "人大—小米大模型联合重点实验室学生俱乐部成立仪式在什么时间段举行？",
+            "or_hits": 172377,
+            "used_count": 10,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "中国人民大学家书博物馆报名材料最晚何时提交，发送到哪个邮箱？",
+            "or_hits": 198449,
+            "used_count": 12,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "中国人民大学商学院管理案例与教学创新研究中心会议的会务费和交通住宿费用如何承担？",
+            "or_hits": 168536,
+            "used_count": 8,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "2022第四届数字人文大会论文摘要和个人简介最晚何时提交，发送到哪个邮箱？",
+            "or_hits": 181269,
+            "used_count": 11,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "2024年“五一”、端午纠“四风”通知要求各级党组织结合节日特点加强对哪些人员的教育管理监督？",
+            "or_hits": 194803,
+            "used_count": 16,
+            "accepted": true,
+            "and_hits": 11,
+            "terms": [
+              "纠",
+              "端午",
+              "四风",
+              "五一"
+            ]
+          },
+          {
+            "query": "社会学学术咨询公告的会议报到、全天会议和离会日期分别是什么？",
+            "or_hits": 175110,
+            "used_count": 9,
+            "accepted": true,
+            "and_hits": 27,
+            "terms": [
+              "离会",
+              "全天",
+              "报",
+              "社会学"
+            ]
+          },
+          {
+            "query": "第三届“中科杯”软件设计大赛每队最多几人，官方报名网站是什么？",
+            "or_hits": 196897,
+            "used_count": 14,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "法学院65周年院庆中，首届法律援助中心校友年会和《人大法学》创刊十周年座谈会分别在什么时间举行？",
+            "or_hits": 160204,
+            "used_count": 15,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "党员领导干部述职述廉包括哪些主要内容，通常在什么时点进行？",
+            "or_hits": 160676,
+            "used_count": 9,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "艺术学院2025年推免申请需要分别在哪些平台填报信息、缴纳复试费，两平台信息应满足什么要求？",
+            "or_hits": 175652,
+            "used_count": 14,
+            "accepted": true,
+            "and_hits": 368,
+            "terms": [
+              "推免",
+              "费",
+              "复试",
+              "填报"
+            ]
+          },
+          {
+            "query": "2020年推免申请使用什么系统，申请人须完成哪些网上步骤？",
+            "or_hits": 186149,
+            "used_count": 11,
+            "accepted": true,
+            "and_hits": 83,
+            "terms": [
+              "推免",
+              "步骤",
+              "申请人",
+              "须"
+            ]
+          },
+          {
+            "query": "信息学院图灵计算机拔尖班的选拔对象是哪一级学生，对高考录取有专业调整限制的新生有什么要求？",
+            "or_hits": 153279,
+            "used_count": 14,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "佛教与宗教学理论研究所高级访问学者需要具备哪些职称、机构和教学研究年限条件？",
+            "or_hits": 164377,
+            "used_count": 12,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "党费收缴有哪些禁止性规定，党费使用应坚持什么原则和重点方向？",
+            "or_hits": 179486,
+            "used_count": 10,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "学生考试违纪处分办法中，携带相关资料抄袭、协助他人抄袭和抢夺他人试卷分别属于哪些违纪情形？",
+            "or_hits": 165521,
+            "used_count": 17,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "在职女职工特殊疾病互助保障中，新增人员何时办理，参加后观察期多久？",
+            "or_hits": 149521,
+            "used_count": 13,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "同等学力申请硕士学位的课程考试由谁组织，按什么标准进行？",
+            "or_hits": 195839,
+            "used_count": 9,
+            "accepted": true,
+            "and_hits": 17,
+            "terms": [
+              "硕士学位",
+              "考试",
+              "谁",
+              "申请"
+            ]
+          },
+          {
+            "query": "“低空智能与智慧治理”博士综合考核材料最晚何时提交，报到当日还需准备什么？",
+            "or_hits": 185086,
+            "used_count": 15,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "学校教材选用由哪个机构负责，教材委员会办公室具体承担哪些工作？",
+            "or_hits": 186123,
+            "used_count": 10,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "联合培养博士2026年综合考核何时何地报到，报到时《思想政治素质和品德鉴定表》需提交什么形式的材料？",
+            "or_hits": 197548,
+            "used_count": 17,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "电子印章相关材料应包含哪些内容，制作管理单位可否优先通过数据共享方式获取？",
+            "or_hits": 187693,
+            "used_count": 13,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "疫情防控期间保卫处对离校返校和校内队员体温检测提出了哪些要求？",
+            "or_hits": 179367,
+            "used_count": 13,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "学位授予点自主调整时需向省级学位委员会报送什么，每年何时报国务院学位委员会审批？",
+            "or_hits": 199951,
+            "used_count": 15,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "法学院2026年港澳台博士申请需提交几封推荐书，港澳考生身份证明包括哪些证件？",
+            "or_hits": 150415,
+            "used_count": 14,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "同等学力申请硕士学位的资格认定要经过学院哪些审议和研究生院哪些审核环节？",
+            "or_hits": 158570,
+            "used_count": 11,
+            "accepted": true,
+            "and_hits": 110,
+            "terms": [
+              "审议",
+              "认定",
+              "硕士学位",
+              "资格"
+            ]
+          },
+          {
+            "query": "信息学院图灵计算机拔尖班对申请者的学习态度、创新意识和创造力有什么要求？",
+            "or_hits": 157095,
+            "used_count": 11,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "在职女职工特殊疾病互助保障中，同一单位参加活动的份数有什么要求？",
+            "or_hits": 163718,
+            "used_count": 10,
+            "accepted": true,
+            "and_hits": 13,
+            "terms": [
+              "份数",
+              "女职工",
+              "互助",
+              "疾病"
+            ]
+          },
+          {
+            "query": "联合培养博士综合考核报到时未能提交的纸质材料，最晚应在何时通过什么方式寄出？",
+            "or_hits": 171036,
+            "used_count": 12,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "2031年中国人民大学本科招生章程什么时候公布？",
+            "or_hits": 162519,
+            "used_count": 7,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "2028年春季学期校历在哪里下载？",
+            "or_hits": 144993,
+            "used_count": 7,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "我的宿舍房间号是多少？",
+            "or_hits": ">=10",
+            "used_count": 5,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "我的饭卡今天消费了多少钱？",
+            "or_hits": 76453,
+            "used_count": 6,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "我的校园网账号密码是什么？",
+            "or_hits": 903,
+            "used_count": 3,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "今天的空气质量指数是多少？",
+            "or_hits": 69665,
+            "used_count": 5,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "明天北京地铁4号线是否延误？",
+            "or_hits": 190277,
+            "used_count": 6,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "2027年世界杯冠军是谁？",
+            "or_hits": 32586,
+            "used_count": 5,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "中国人民大学深圳校区2028年招生计划是什么？",
+            "or_hits": ">=10",
+            "used_count": 7,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "学校食堂今天晚上有哪些菜？",
+            "or_hits": 52179,
+            "used_count": 6,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "我的绩点在班级排第几名？",
+            "or_hits": 11203,
+            "used_count": 5,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "现在图书馆还有多少空座位？",
+            "or_hits": 164682,
+            "used_count": 5,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "2027年诺贝尔文学奖得主是谁？",
+            "or_hits": 30901,
+            "used_count": 5,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "2027年图灵奖得主是谁？",
+            "or_hits": 30865,
+            "used_count": 5,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "中国人民大学2027年少年班招生简章在哪里？",
+            "or_hits": 32279,
+            "used_count": 5,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "北京地铁学生卡怎么办理？",
+            "or_hits": 43098,
+            "used_count": 5,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "2026年双色球开奖号码是多少？",
+            "or_hits": 69430,
+            "used_count": 5,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "今天下午学校班车司机的手机号是多少？",
+            "or_hits": 124354,
+            "used_count": 7,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "我的录取通知书快递单号是多少？",
+            "or_hits": 96370,
+            "used_count": 6,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "2030届毕业生就业质量报告在哪里下载？",
+            "or_hits": 149015,
+            "used_count": 7,
+            "accepted": true,
+            "and_hits": 11,
+            "terms": [
+              "2030",
+              "哪里",
+              "毕业生",
+              "质量"
+            ]
+          },
+          {
+            "query": "中国人民大学艺术学院东方女子学堂招生简章对申请者有哪些条件要求？",
+            "or_hits": 176628,
+            "used_count": 10,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "中国人民大学商学院EMBA 2026年硕士复试的报到和抽签时间是怎么安排的？",
+            "or_hits": 190349,
+            "used_count": 10,
+            "accepted": true,
+            "and_hits": 27,
+            "terms": [
+              "抽签",
+              "报到",
+              "复试",
+              "EMBA"
+            ]
+          },
+          {
+            "query": "中国人民大学高瓴人工智能学院2022年优秀大学生夏令营的申请条件是什么？",
+            "or_hits": 169780,
+            "used_count": 8,
+            "accepted": true,
+            "and_hits": 68,
+            "terms": [
+              "夏令营",
+              "高瓴",
+              "大学生",
+              "人工智能"
+            ]
+          },
+          {
+            "query": "劳动人事学院2026年学术型硕士复试各专业分别什么时候报到？",
+            "or_hits": 194986,
+            "used_count": 8,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "统计与大数据研究院2026年硕士复试什么时候报到？",
+            "or_hits": 198154,
+            "used_count": 7,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "第二十六届中国专利奖北京地区申报材料的截止时间是什么时候？",
+            "or_hits": 62978,
+            "used_count": 8,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "2025-2026学年秋季学期同等学力人员申请硕士学位题库课程考试的考点监督举报电话是多少？",
+            "or_hits": 169834,
+            "used_count": 15,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "第三届“中科杯”全国软件设计大赛的报名流程是什么？",
+            "or_hits": 151617,
+            "used_count": 10,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "2024年秋季第二批校级境外交换学习项目及港澳地区高校交换项目的面试地点在哪里？",
+            "or_hits": 154606,
+            "used_count": 11,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "2017级英语口译专业培养方案的公共课和必修课学分要求是什么？",
+            "or_hits": 154493,
+            "used_count": 9,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "2023-2024学年秋季学期重修、补修等特殊类型选课的时间是怎么安排的？",
+            "or_hits": 179544,
+            "used_count": 14,
+            "accepted": true,
+            "and_hits": 43,
+            "terms": [
+              "补修",
+              "重修",
+              "选课",
+              "秋季"
+            ]
+          },
+          {
+            "query": "2017级日语语言文学（日语语言学）专业培养方案的公共课学分要求是什么？",
+            "or_hits": 149155,
+            "used_count": 11,
+            "accepted": true,
+            "and_hits": 10,
+            "terms": [
+              "公共课",
+              "日语",
+              "语言文学",
+              "学分"
+            ]
+          },
+          {
+            "query": "2016级俄语语言文学（俄罗斯文学与文化）专业培养方案的公共课学分要求是什么？",
+            "or_hits": 172604,
+            "used_count": 12,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "2017级高等教育学专业硕士培养方案的公共课学分要求是什么？",
+            "or_hits": 195864,
+            "used_count": 8,
+            "accepted": true,
+            "and_hits": 48,
+            "terms": [
+              "公共课",
+              "学分",
+              "高等教育",
+              "方案"
+            ]
+          },
+          {
+            "query": "艺术学院2025年接收推免生的报名方式是什么？",
+            "or_hits": 162803,
+            "used_count": 7,
+            "accepted": true,
+            "and_hits": 151,
+            "terms": [
+              "推免",
+              "接收",
+              "生",
+              "艺术"
+            ]
+          },
+          {
+            "query": "信息学院图灵计算机拔尖班（2024）的选拔对象是哪些人？",
+            "or_hits": 153880,
+            "used_count": 11,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "在职女职工特殊疾病互助保障活动怎么办理？",
+            "or_hits": 179152,
+            "used_count": 9,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          },
+          {
+            "query": "以同等学力申请硕士学位，课程考试有什么要求？",
+            "or_hits": ">=10",
+            "used_count": 9,
+            "accepted": false,
+            "and_hits": 0,
+            "terms": []
+          }
+        ]
+      },
+      "errors": [],
+      "stats": {
+        "mode": "i6_2",
+        "k": 4,
+        "weight": 0.0,
+        "coverage_calls": 0,
+        "cache_clears": 119,
+        "patched_fast_query_and_search": true
+      },
+      "label": "and4",
+      "mode": "i6_2",
+      "k": 4,
+      "weight": 0.0,
+      "duration_seconds": 87.15,
+      "delta_vs_s1": {
+        "dev_any": -1,
+        "dev_all": -1,
+        "dev_mrr": 0.044117,
+        "l0_r10": -3,
+        "l0_r50": -3,
+        "l0_mrr": -0.022515,
+        "l2_any": 0,
+        "l2_all": 0,
+        "l2_mrr": -0.003125,
+        "l2_points": -1
+      },
+      "gate": {
+        "pass": false,
+        "checks": {
+          "dev_any": false,
+          "dev_all": false,
+          "dev_mrr": true,
+          "l0_r10": false,
+          "l0_r50": false,
+          "l0_mrr": false,
+          "l2_any": true,
+          "l2_all": true,
+          "l2_mrr": false,
+          "l2_points": false,
+          "errors_zero": true
+        }
+      }
+    }
+  ],
+  "failures": [
+    "and4"
+  ],
+  "recommendation": null
+}

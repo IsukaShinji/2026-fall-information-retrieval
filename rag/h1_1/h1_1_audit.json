@@ -1,0 +1,413 @@
+{
+  "generated_at": "2026-11-22T13:23:55+08:00",
+  "sidecar": "~/search3_work/date_sidecar_v1/date.sqlite",
+  "manifest": "~/search3_work/manifest_full_544615.csv",
+  "rows": 544615,
+  "quick_check": "ok",
+  "cutoff": "2026-10-23",
+  "as_of": "2026-11-22",
+  "future_window": {
+    "A1": {
+      "count": 18,
+      "by_source": {
+        "P8:body_near_title": 10,
+        "P1:dc.date": 8
+      },
+      "by_year": {
+        "2026": 8,
+        "2027": 10
+      }
+    },
+    "A2": {
+      "count": 5,
+      "by_source": {
+        "P8:body_near_title": 5
+      }
+    },
+    "A3": [
+      {
+        "sha1": "b13a7ebc3855183449aec5d968baeaeac5f8e58b",
+        "url": "https://zaizhiyan.rmbs.ruc.edu.cn/web/noticeinfo.php?nid=257",
+        "pub_date": "2027-11-18",
+        "source": "P8:body_near_title",
+        "confidence": "medium"
+      },
+      {
+        "sha1": "09e7042c99acee197cbde7f012415e59f8052c0f",
+        "url": "http://cjjc.ruc.edu.cn/EN/Y2023/V45/I4/116",
+        "pub_date": "2027-06-23",
+        "source": "P1:dc.date",
+        "confidence": "high"
+      },
+      {
+        "sha1": "3f02066644bb4eb07cab4ebe1d00f5f513d6cc90",
+        "url": "http://cjjc.ruc.edu.cn/EN/Y2023/V45/I4/138",
+        "pub_date": "2027-06-23",
+        "source": "P1:dc.date",
+        "confidence": "high"
+      },
+      {
+        "sha1": "85050bad3c269d5b46921edf059966e7aa425bc9",
+        "url": "http://cjjc.ruc.edu.cn/EN/Y2023/V45/I4/157",
+        "pub_date": "2027-06-23",
+        "source": "P1:dc.date",
+        "confidence": "high"
+      },
+      {
+        "sha1": "d45d8b074830ff42efd62a198f802f941002dcf1",
+        "url": "http://cjjc.ruc.edu.cn/EN/Y2023/V45/I4/25",
+        "pub_date": "2027-06-23",
+        "source": "P1:dc.date",
+        "confidence": "high"
+      },
+      {
+        "sha1": "edb6e71f9b6d71c4587f2e28178fc4d1a361bb73",
+        "url": "http://cjjc.ruc.edu.cn/EN/Y2023/V45/I4/50",
+        "pub_date": "2027-06-23",
+        "source": "P1:dc.date",
+        "confidence": "high"
+      },
+      {
+        "sha1": "22d253dba520c7d1cb0ea65810ce8ae58a8fad74",
+        "url": "http://cjjc.ruc.edu.cn/EN/Y2023/V45/I4/6",
+        "pub_date": "2027-06-23",
+        "source": "P1:dc.date",
+        "confidence": "high"
+      },
+      {
+        "sha1": "1bd7bca0203e3ea10e4ff84a53f693293b95c952",
+        "url": "http://cjjc.ruc.edu.cn/EN/Y2023/V45/I4/70",
+        "pub_date": "2027-06-23",
+        "source": "P1:dc.date",
+        "confidence": "high"
+      },
+      {
+        "sha1": "3711d1182bfd360a9cbfe5a18bd21ebd1c1420b9",
+        "url": "http://cjjc.ruc.edu.cn/EN/Y2023/V45/I4/91",
+        "pub_date": "2027-06-23",
+        "source": "P1:dc.date",
+        "confidence": "high"
+      },
+      {
+        "sha1": "029694f9b35ce9394f80f8f68d0356cb98e3d5bf",
+        "url": "https://libproxy.ruc.edu.cn/ermsClient/eresourceInfo.do?rid=707",
+        "pub_date": "2027-06-08",
+        "source": "P8:body_near_title",
+        "confidence": "medium"
+      },
+      {
+        "sha1": "baa71b9e26d29442e4b819432b4cf884a8225293",
+        "url": "https://libproxy.ruc.edu.cn/ermsClient/eresourceInfo.do?rid=307",
+        "pub_date": "2026-12-31",
+        "source": "P8:body_near_title",
+        "confidence": "medium"
+      },
+      {
+        "sha1": "7f75735ef60c14d062cbb6895f2b0917ef31dca1",
+        "url": "https://libproxy.ruc.edu.cn/ermsClient/eresourceInfo.do?rid=1163",
+        "pub_date": "2026-12-15",
+        "source": "P8:body_near_title",
+        "confidence": "medium"
+      },
+      {
+        "sha1": "dabbc62a3617e5fbb7a8d21f56ec61c7c44c8b24",
+        "url": "https://libproxy.ruc.edu.cn/ermsClient/eresourceInfo.do?rid=1173",
+        "pub_date": "2026-11-30",
+        "source": "P8:body_near_title",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "host_audit": {
+    "date_pages_total": 10187,
+    "manifest_rows": 544615,
+    "url_year_pages": 2138,
+    "selected_pages": 9482,
+    "comparable": 2037,
+    "mismatch": 465,
+    "mismatch_rate": 0.22827687776141384,
+    "top_mismatch_hosts": {
+      "jscc.ruc.edu.cn": 140,
+      "keyan.ruc.edu.cn": 45,
+      "ipft.ruc.edu.cn": 33,
+      "sgl.ruc.edu.cn": 25,
+      "alumni.ruc.edu.cn": 22,
+      "erm.ruc.edu.cn": 16,
+      "ztzx.ruc.edu.cn": 14,
+      "ae.ruc.edu.cn": 12,
+      "hantui.ruc.edu.cn": 12,
+      "psy.ruc.edu.cn": 12
+    },
+    "hosts": {
+      "cjjc.ruc.edu.cn": {
+        "manifest_total": 6761,
+        "date_pages": 0,
+        "selected_nonnull": 0,
+        "comparable": 0,
+        "mismatch": 0,
+        "selected_min": null,
+        "selected_max": null,
+        "url_year_min": null,
+        "url_year_max": null,
+        "selected_years": {},
+        "url_years": {},
+        "all_selected_nonnull": 2334,
+        "all_selected_min": "2012-11-01",
+        "all_selected_max": "2027-06-23",
+        "all_comparable": 2299,
+        "all_mismatch": 186,
+        "all_mismatch_rate": 0.08090474119182253,
+        "all_url_years": {
+          "2013": 428,
+          "2014": 310,
+          "2015": 273,
+          "2016": 268,
+          "2017": 248,
+          "2018": 284,
+          "2019": 248,
+          "2020": 240,
+          "2021": 242,
+          "2022": 228,
+          "2023": 223,
+          "2024": 223,
+          "2025": 224
+        },
+        "all_url_year_min": 2013,
+        "all_url_year_max": 2025
+      },
+      "libproxy.ruc.edu.cn": {
+        "manifest_total": 144,
+        "date_pages": 0,
+        "selected_nonnull": 0,
+        "comparable": 0,
+        "mismatch": 0,
+        "selected_min": null,
+        "selected_max": null,
+        "url_year_min": null,
+        "url_year_max": null,
+        "selected_years": {},
+        "url_years": {},
+        "all_selected_nonnull": 67,
+        "all_selected_min": "2023-11-06",
+        "all_selected_max": "2027-06-08",
+        "all_comparable": 0,
+        "all_mismatch": 0,
+        "all_mismatch_rate": null,
+        "all_url_years": {
+          "2000": 1
+        },
+        "all_url_year_min": 2000,
+        "all_url_year_max": 2000
+      }
+    }
+  },
+  "event_sources": {
+    "P6:attr=starttime": {
+      "count": 5,
+      "min": "2017-03-08",
+      "max": "2020-12-04",
+      "after_cutoff": 0,
+      "context_keyword_counts": {},
+      "samples": [
+        {
+          "sha1": "efdbbf160b9fea4b9e166b2378c51fbeed6f5c80",
+          "url": "http://ctd.ruc.edu.cn/web/activity_detail.php?id=36",
+          "pub_date": "2017-03-08",
+          "confidence": "high",
+          "raw": "2017-03-08",
+          "context": "2017-03-08 09:30:00"
+        },
+        {
+          "sha1": "b30165f8181558a27de4d9a5f2f029d2aaa8ac0f",
+          "url": "http://ctd.ruc.edu.cn/web/activity_detail.php?id=37",
+          "pub_date": "2017-03-29",
+          "confidence": "high",
+          "raw": "2017-03-29",
+          "context": "2017-03-29 14:30:00"
+        },
+        {
+          "sha1": "7687047f162055b947b349fe70b986c4f33a7970",
+          "url": "http://ctd.ruc.edu.cn/web/activity_detail.php?id=43",
+          "pub_date": "2019-04-17",
+          "confidence": "high",
+          "raw": "2019-04-17",
+          "context": "2019-04-17 00:00:00"
+        },
+        {
+          "sha1": "940f4b747e32538ec26b0c81e49af143e8af9bd1",
+          "url": "http://ctd.ruc.edu.cn/web/activity_detail.php?id=50",
+          "pub_date": "2019-12-13",
+          "confidence": "high",
+          "raw": "2019-12-13",
+          "context": "2019-12-13 00:00:00"
+        },
+        {
+          "sha1": "55966e739681538b80ccb87751dc7242caccc9f6",
+          "url": "http://ctd.ruc.edu.cn/web/activity_detail.php?id=62",
+          "pub_date": "2020-12-04",
+          "confidence": "high",
+          "raw": "2020-12-04",
+          "context": "2020-12-04 14:30:00"
+        }
+      ]
+    },
+    "P6:attr=activisendtimes": {
+      "count": 60,
+      "min": "2012-07-17",
+      "max": "2026-07-22",
+      "after_cutoff": 0,
+      "context_keyword_counts": {
+        "发稿时间": 60,
+        "时间:": 60
+      },
+      "samples": [
+        {
+          "sha1": "cbc372ebfe93c2c3d1c873bcb83059d2bb57a44f",
+          "url": "https://zaizhiyan.rmbs.ruc.edu.cn/web/activityinfo.php?aid=7",
+          "pub_date": "2012-07-17",
+          "confidence": "high",
+          "raw": "2012-07-17",
+          "context": "发稿时间: 2012-07-17"
+        },
+        {
+          "sha1": "060f2d7e86c993756f223e88f2434027774a86e4",
+          "url": "https://zaizhiyan.rmbs.ruc.edu.cn/web/activityinfo.php?aid=8",
+          "pub_date": "2012-09-11",
+          "confidence": "high",
+          "raw": "2012-09-11",
+          "context": "发稿时间: 2012-09-11"
+        },
+        {
+          "sha1": "3485bfac7eb6ce363cfa7bda5f468f6ee614869f",
+          "url": "https://zaizhiyan.rmbs.ruc.edu.cn/web/activityinfo.php?aid=12",
+          "pub_date": "2012-12-03",
+          "confidence": "high",
+          "raw": "2012-12-03",
+          "context": "发稿时间: 2012-12-03"
+        },
+        {
+          "sha1": "e1c089ef2240ee3d2f9a2a9c7f35b2268d3d33d0",
+          "url": "https://zaizhiyan.rmbs.ruc.edu.cn/web/activityinfo.php?aid=14",
+          "pub_date": "2012-12-04",
+          "confidence": "high",
+          "raw": "2012-12-04",
+          "context": "发稿时间: 2012-12-04"
+        },
+        {
+          "sha1": "8f8b1926a7498c67a8f1ba1b57874787c5022772",
+          "url": "https://zaizhiyan.rmbs.ruc.edu.cn/web/activityinfo.php?aid=16",
+          "pub_date": "2013-01-09",
+          "confidence": "high",
+          "raw": "2013-01-09",
+          "context": "发稿时间: 2013-01-09"
+        }
+      ]
+    },
+    "P6:attr=updatetime1": {
+      "count": 174,
+      "min": "2010-12-29",
+      "max": "2026-10-12",
+      "after_cutoff": 0,
+      "context_keyword_counts": {},
+      "samples": [
+        {
+          "sha1": "982da4d1f12606e2cf1bfdedc1fd40ee78310d70",
+          "url": "http://law.ruc.edu.cn/tc/ShowArticle.asp?29954.html",
+          "pub_date": "2010-12-29",
+          "confidence": "high",
+          "raw": "2010/12/29",
+          "context": "（2010/12/29 11:41:00）"
+        },
+        {
+          "sha1": "405a3918e46047e194df4370533909853806c0a2",
+          "url": "http://law.ruc.edu.cn/tc/ShowArticle.asp?30322.html",
+          "pub_date": "2011-02-24",
+          "confidence": "high",
+          "raw": "2011/2/24",
+          "context": "（2011/2/24 10:22:00）"
+        },
+        {
+          "sha1": "7edd6529d7da6fb1234751831bb061e782ceb75d",
+          "url": "http://www.law.ruc.edu.cn/tc/ShowArticle.asp?55679.html",
+          "pub_date": "2019-12-23",
+          "confidence": "high",
+          "raw": "2019/12/23",
+          "context": "（2019/12/23 16:01:48）"
+        },
+        {
+          "sha1": "c24248dad24cf58be651157235b166b68b8dde0a",
+          "url": "http://law.ruc.edu.cn/tc/ShowArticle.asp?55679.html",
+          "pub_date": "2019-12-23",
+          "confidence": "high",
+          "raw": "2019/12/23",
+          "context": "（2019/12/23 16:01:48）"
+        },
+        {
+          "sha1": "a835bb7971271975e4e63233e41a928fbcd74c6e",
+          "url": "http://law.ruc.edu.cn/tc/ShowArticle.asp?56822.html",
+          "pub_date": "2020-12-18",
+          "confidence": "high",
+          "raw": "2020/12/18",
+          "context": "（2020/12/18 10:33:59）"
+        }
+      ]
+    },
+    "P6:attr=time1": {
+      "count": 159,
+      "min": "2008-05-01",
+      "max": "2026-05-05",
+      "after_cutoff": 0,
+      "context_keyword_counts": {
+        "时间：": 159
+      },
+      "samples": [
+        {
+          "sha1": "354c6a0f55651ead79da049badc363db19aee968",
+          "url": "http://xsc.ruc.edu.cn/index/xwzx/3.htm",
+          "pub_date": "2008-05-01",
+          "confidence": "high",
+          "raw": "2008-05-01",
+          "context": "时间：2008-05-01"
+        },
+        {
+          "sha1": "4e70903829e879111ec9aca168f8ce1f6e9b338a",
+          "url": "http://xsc.ruc.edu.cn/index/xwzx/8.htm",
+          "pub_date": "2008-05-01",
+          "confidence": "high",
+          "raw": "2008-05-01",
+          "context": "时间：2008-05-01"
+        },
+        {
+          "sha1": "569a9bb9fd7375aef9a18a38739ce8bc877b9532",
+          "url": "http://xsc.ruc.edu.cn/index/xwzx/9.htm",
+          "pub_date": "2008-05-01",
+          "confidence": "high",
+          "raw": "2008-05-01",
+          "context": "时间：2008-05-01"
+        },
+        {
+          "sha1": "5cf2243738e58c0177ca1441b375d20b04706373",
+          "url": "http://xsc.ruc.edu.cn/index/xwzx/7.htm",
+          "pub_date": "2008-05-01",
+          "confidence": "high",
+          "raw": "2008-05-01",
+          "context": "时间：2008-05-01"
+        },
+        {
+          "sha1": "7179ac579a49e8bf4a7634c2be7b6bdd3af1ddb3",
+          "url": "http://xsc.ruc.edu.cn/index/xwzx/6.htm",
+          "pub_date": "2008-05-01",
+          "confidence": "high",
+          "raw": "2008-05-01",
+          "context": "时间：2008-05-01"
+        }
+      ]
+    }
+  },
+  "conflict_review": {
+    "eligible_p1_p2_rows": 16126,
+    "sampled": 25,
+    "csv": "~/search3_work/rag/h1_1/h1_1_conflict_review.csv",
+    "context_note": "sidecar 未存 P2 上下文；未读 HTML，因此 P2 context 为空。"
+  }
+}

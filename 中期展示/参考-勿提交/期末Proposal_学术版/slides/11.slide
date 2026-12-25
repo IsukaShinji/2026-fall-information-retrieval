@@ -1,0 +1,39 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, position: 'relative' }} notes={`最后说风险和边界。\n\n最大的风险不是排序算法，而是三件工程上的事：数据集在九号盘上读写很慢；六十三万个 HTML 的解析和分词是纯粹的体力活；索引体积可能超出预期。应对办法分别是把工作目录放到达 ext4 上、用一万页的 pilot 设门槛、以及用无内容的倒排表避免重复存储正文。\n\n边界我说清楚：单轮问答是基线，多轮、向量召回和精排都算扩展项，不计入核心交付。这不是能力问题，是范围纪律——四周时间做不完，不如把基线做扎实。\n\n最后想请老师重点反馈两件事：引用准确率该怎么评价才合理，以及 PageRank 作为 RAG 检索先验，值不值得当成核心消融。`}>
+    <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 72, background: '#1E4FA8', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold' }}>风险、边界与结论</Text>
+        <Text style={{ fontSize: 16, color: '#C9D8F0' }}>10 · RISKS</Text>
+    </Box>
+    <Box style={{ position: 'absolute', left: 60, top: 100, width: 1160, height: 552, flexDirection: 'column' }}>
+        <Box style={{ flexDirection: 'row', gap: 40 }}>
+            <Box style={{ flex: 1, flexDirection: 'column' }}>
+                <Text style={{ fontSize: 20, color: '#D9534F', fontWeight: 'bold', paddingBottom: 10, borderBottom: '1px solid #E5E7EB' }}>主要风险</Text>
+                <Box style={{ flexDirection: 'column', gap: 12, marginTop: 14 }}>
+                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.55 }}>· 9p 文件系统读写慢，全量解析可能超时</Text>
+                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.55 }}>· 63 万 HTML 的解析与分词耗时不可控</Text>
+                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.55 }}>· 倒排索引体积可能超出磁盘与内存预算</Text>
+                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.55 }}>· LLM 生成延迟与演示时的网络稳定性</Text>
+                </Box>
+            </Box>
+            <Box style={{ flex: 1, flexDirection: 'column' }}>
+                <Text style={{ fontSize: 20, color: '#1E4FA8', fontWeight: 'bold', paddingBottom: 10, borderBottom: '1px solid #E5E7EB' }}>应对措施</Text>
+                <Box style={{ flexDirection: 'column', gap: 12, marginTop: 14 }}>
+                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.55 }}>· 工作目录放 ext4，不写 /mnt/e</Text>
+                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.55 }}>· 1 万页 pilot 设门槛，先量后跑</Text>
+                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.55 }}>· 倒排表不重复存正文，按需回读</Text>
+                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.55 }}>· 预生成演示答案缓存，保留搜索兜底</Text>
+                </Box>
+            </Box>
+        </Box>
+        <Box style={{ marginTop: 30, borderLeft: '3px solid #8B97A8', paddingLeft: 18 }}>
+            <Text style={{ fontSize: 20, color: '#4A5568', lineHeight: 1.6 }}><span style={{ color: '#1A2230', fontWeight: 'bold' }}>范围边界</span>：单轮 RAG 为基线；多轮、向量召回、精排为扩展项，不计入核心交付。</Text>
+        </Box>
+        <Box style={{ marginTop: 26, background: '#1E4FA8', padding: '26px 30px', flexDirection: 'column' }}>
+            <Text style={{ fontSize: 28, color: '#FFFFFF', fontWeight: 'bold', lineHeight: 1.5 }}>用已有链接图与检索基线，做一个可核验、可评测、可退化的校园问答系统。</Text>
+            <Text style={{ fontSize: 18, color: '#C9D8F0', marginTop: 12 }}>请老师重点反馈：① 引用准确率的评价口径是否合理 ② PageRank 作为检索先验是否值得作为核心消融</Text>
+        </Box>
+    </Box>
+    <Box style={{ position: 'absolute', left: 60, top: 668, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#8B97A8' }}>增强校园搜索引擎 · 第 10 周 Proposal</Text>
+        <Text style={{ fontSize: 14, color: '#8B97A8' }}>11 / 11</Text>
+    </Box>
+</Slide>

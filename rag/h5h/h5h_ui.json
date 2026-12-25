@@ -1,0 +1,51 @@
+{
+    "url":  "http://127.0.0.1:8765/",
+    "render":  {
+                   "sourceYears":  [
+
+                                   ],
+                   "sourceStale":  [
+                                       "信息为 5 年前，可能已过期",
+                                       "信息为 5 年前，可能已过期",
+                                       "信息为 5 年前，可能已过期",
+                                       "信息为 12 年前，可能已过期",
+                                       "信息为 5 年前，可能已过期"
+                                   ],
+                   "stale5":  4,
+                   "stale12":  1,
+                   "searchYears":  [
+                                       "2021 年",
+                                       "日期异常",
+                                       "2021 年",
+                                       "年份未知",
+                                       "年份未知"
+                                   ],
+                   "searchInvalid":  [
+                                         "日期异常"
+                                     ],
+                   "maxYearChecks":  {
+                                         "valid2026":  2026,
+                                         "old1999":  null,
+                                         "future2027":  null,
+                                         "embedded":  null,
+                                         "trailing":  null,
+                                         "valid2021":  2021
+                                     },
+                   "answeredOk":  true,
+                   "jumpOk":  true,
+                   "refusedOk":  true,
+                   "refusedSearchUrl":  "?mode=search\u0026q=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E5%A4%A7%E5%AD%A6",
+                   "refusedSearchOk":  true,
+                   "degradedOk":  true,
+                   "searchModeOk":  true,
+                   "askModeOk":  true,
+                   "askNoteOk":  true
+               },
+    "layout":  {
+                   "bodyWidth":  375,
+                   "rootWidth":  375,
+                   "innerWidth":  375,
+                   "noHorizontalOverflow":  true
+               },
+    "pass":  true
+}

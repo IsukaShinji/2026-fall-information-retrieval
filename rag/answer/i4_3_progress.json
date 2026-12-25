@@ -1,0 +1,92 @@
+{
+  "checked_at": "2026-11-29T08:29:52.153Z",
+  "base": "http://127.0.0.1:8767",
+  "method": "Node executed the copied page runAsk/requestJson against live 8767",
+  "cases": [
+    {
+      "qid": "dev-003",
+      "query": "中国人民大学高瓴人工智能学院2022年优秀大学生夏令营的申请条件是什么？",
+      "events": [
+        {
+          "at_ms": 0.23,
+          "message": "正在检索候选…",
+          "kind": "loading"
+        },
+        {
+          "at_ms": 445.227,
+          "message": "已检索到 10 条候选 · 445 ms",
+          "kind": "loading"
+        },
+        {
+          "at_ms": 4829.808,
+          "message": "请求已结束 · 4830 ms",
+          "kind": "warn"
+        }
+      ],
+      "first_feedback_ms": 445.227,
+      "candidate_count": 10,
+      "pass": true,
+      "final": {
+        "status": "answered",
+        "took_ms": 4376.884
+      }
+    },
+    {
+      "qid": "dev-004",
+      "query": "劳动人事学院2026年学术型硕士复试各专业分别什么时候报到？",
+      "events": [
+        {
+          "at_ms": 0.015,
+          "message": "正在检索候选…",
+          "kind": "loading"
+        },
+        {
+          "at_ms": 412.088,
+          "message": "已检索到 10 条候选 · 412 ms",
+          "kind": "loading"
+        },
+        {
+          "at_ms": 5263.329,
+          "message": "请求已结束 · 5263 ms",
+          "kind": "warn"
+        }
+      ],
+      "first_feedback_ms": 412.088,
+      "candidate_count": 10,
+      "pass": true,
+      "final": {
+        "status": "answered",
+        "took_ms": 4844.6
+      }
+    },
+    {
+      "qid": "dev-006",
+      "query": "第二十六届中国专利奖北京地区申报材料的截止时间是什么时候？",
+      "events": [
+        {
+          "at_ms": 0.011,
+          "message": "正在检索候选…",
+          "kind": "loading"
+        },
+        {
+          "at_ms": 154.998,
+          "message": "已检索到 10 条候选 · 155 ms",
+          "kind": "loading"
+        },
+        {
+          "at_ms": 3908.566,
+          "message": "请求已结束 · 3909 ms",
+          "kind": "warn"
+        }
+      ],
+      "first_feedback_ms": 154.998,
+      "candidate_count": 10,
+      "pass": true,
+      "final": {
+        "status": "answered",
+        "took_ms": 3749.382
+      }
+    }
+  ],
+  "pass": true
+}

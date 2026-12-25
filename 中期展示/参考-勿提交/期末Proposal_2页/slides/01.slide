@@ -1,0 +1,44 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, position: 'relative' }}>
+    <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 76, background: '#1E4FA8', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 56px' }}>
+        <Text style={{ fontSize: 36, color: '#FFFFFF', fontWeight: 'bold' }}>增强校园搜索引擎：让答案可核验</Text>
+        <Text style={{ fontSize: 16, color: '#C9D8F0' }}>选择 2 · 单人 · 第 10 周 Proposal</Text>
+    </Box>
+    <Box style={{ position: 'absolute', left: 56, top: 106, width: 1168, height: 584, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 40, color: '#1A2230', fontWeight: 'bold', lineHeight: 1.5 }}>把“返回十条链接”，推进到<span style={{ color: '#1E4FA8' }}>“给出带证据、可核验的答案”</span>。</Text>
+        <Text style={{ fontSize: 22, color: '#4A5568', lineHeight: 1.6, marginTop: 18 }}>单靠召回不够；难点是把多约束证据拼成一个可核验的答案。</Text>
+        <Box style={{ flexDirection: 'row', gap: 26, alignItems: 'center', marginTop: 14 }}>
+            <Text style={{ fontSize: 20, color: '#1A2230', fontWeight: 'bold' }}>IsukaShinji</Text>
+            <Text style={{ fontSize: 20, color: '#4A5568' }}>IsukaShinji</Text>
+        </Box>
+        <Box style={{ flexDirection: 'row', gap: 44, marginTop: 34 }}>
+            <Box style={{ flexDirection: 'column' }}>
+                <Text style={{ fontSize: 64, color: '#1E4FA8', fontWeight: 'bold', lineHeight: 1.05 }}>74 万</Text>
+                <Text style={{ fontSize: 18, color: '#4A5568', marginTop: 8 }}>已有抓取结果（快照）</Text>
+            </Box>
+            <Box style={{ flexDirection: 'column' }}>
+                <Text style={{ fontSize: 64, color: '#1E4FA8', fontWeight: 'bold', lineHeight: 1.05 }}>63 万</Text>
+                <Text style={{ fontSize: 18, color: '#4A5568', marginTop: 8 }}>唯一文档（去重后）</Text>
+            </Box>
+            <Box style={{ flexDirection: 'column' }}>
+                <Text style={{ fontSize: 64, color: '#1E4FA8', fontWeight: 'bold', lineHeight: 1.05 }}>168</Text>
+                <Text style={{ fontSize: 18, color: '#4A5568', marginTop: 8 }}>测试 query（提交用）</Text>
+            </Box>
+        </Box>
+        <Text style={{ fontSize: 18, color: '#8B97A8', marginTop: 12 }}>另有近 3000 万条链接关系；全局 PageRank 已就绪，可作质量先验。</Text>
+        <Box style={{ height: 1, background: '#E5E7EB', marginTop: 28 }} />
+        <Box style={{ flexDirection: 'row', gap: 36, marginTop: 22 }}>
+            <Box style={{ width: 330, flexDirection: 'column' }}>
+                <Text style={{ fontSize: 18, color: '#8B97A8', fontWeight: 'bold' }}>H1 支撑假设</Text>
+                <Text style={{ fontSize: 20, color: '#4A5568', marginTop: 8, lineHeight: 1.45 }}>PageRank 能否提升证据召回</Text>
+            </Box>
+            <Box style={{ flex: 1, flexDirection: 'column', borderLeft: '4px solid #1E4FA8', paddingLeft: 22 }}>
+                <Text style={{ fontSize: 20, color: '#1E4FA8', fontWeight: 'bold' }}>H2 主线假设</Text>
+                <Text style={{ fontSize: 26, color: '#1A2230', fontWeight: 'bold', marginTop: 8, lineHeight: 1.4 }}>引用约束 + 校验，能否降低无支撑陈述</Text>
+            </Box>
+            <Box style={{ width: 280, flexDirection: 'column' }}>
+                <Text style={{ fontSize: 18, color: '#8B97A8', fontWeight: 'bold' }}>H3 评测假设</Text>
+                <Text style={{ fontSize: 20, color: '#4A5568', marginTop: 8, lineHeight: 1.45 }}>模型裁判与人工是否一致</Text>
+            </Box>
+        </Box>
+    </Box>
+</Slide>

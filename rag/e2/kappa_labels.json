@@ -1,0 +1,1502 @@
+[
+  {
+    "item_id": "A-0001",
+    "label": "support",
+    "ts": "2026-11-21T15:07:23.133Z"
+  },
+  {
+    "item_id": "A-0002",
+    "label": "support",
+    "ts": "2026-11-21T15:07:27.666Z"
+  },
+  {
+    "item_id": "A-0003",
+    "label": "support",
+    "ts": "2026-11-21T15:07:29.889Z"
+  },
+  {
+    "item_id": "A-0004",
+    "label": "support",
+    "ts": "2026-11-21T15:07:32.004Z"
+  },
+  {
+    "item_id": "A-0005",
+    "label": "support",
+    "ts": "2026-11-21T15:07:34.775Z"
+  },
+  {
+    "item_id": "A-0006",
+    "label": "support",
+    "ts": "2026-11-21T15:07:39.279Z"
+  },
+  {
+    "item_id": "A-0007",
+    "label": "support",
+    "ts": "2026-11-21T15:07:45.462Z"
+  },
+  {
+    "item_id": "A-0008",
+    "label": "support",
+    "ts": "2026-11-21T15:07:47.061Z"
+  },
+  {
+    "item_id": "A-0009",
+    "label": "support",
+    "ts": "2026-11-21T15:07:48.061Z"
+  },
+  {
+    "item_id": "A-0010",
+    "label": "support",
+    "ts": "2026-11-21T15:07:49.578Z"
+  },
+  {
+    "item_id": "A-0011",
+    "label": "support",
+    "ts": "2026-11-21T15:07:51.861Z"
+  },
+  {
+    "item_id": "A-0012",
+    "label": "support",
+    "ts": "2026-11-21T15:07:53.413Z"
+  },
+  {
+    "item_id": "A-0013",
+    "label": "support",
+    "ts": "2026-11-21T15:07:54.373Z"
+  },
+  {
+    "item_id": "A-0014",
+    "label": "support",
+    "ts": "2026-11-21T15:07:58.588Z"
+  },
+  {
+    "item_id": "A-0015",
+    "label": "support",
+    "ts": "2026-11-21T15:08:02.354Z"
+  },
+  {
+    "item_id": "A-0016",
+    "label": "support",
+    "ts": "2026-11-21T15:08:04.563Z"
+  },
+  {
+    "item_id": "A-0017",
+    "label": "support",
+    "ts": "2026-11-21T15:08:06.117Z"
+  },
+  {
+    "item_id": "A-0018",
+    "label": "support",
+    "ts": "2026-11-21T15:08:12.617Z"
+  },
+  {
+    "item_id": "A-0019",
+    "label": "support",
+    "ts": "2026-11-21T15:08:16.394Z"
+  },
+  {
+    "item_id": "A-0020",
+    "label": "support",
+    "ts": "2026-11-21T15:08:18.202Z"
+  },
+  {
+    "item_id": "A-0021",
+    "label": "support",
+    "ts": "2026-11-21T15:08:20.747Z"
+  },
+  {
+    "item_id": "A-0022",
+    "label": "support",
+    "ts": "2026-11-21T15:08:21.860Z"
+  },
+  {
+    "item_id": "A-0023",
+    "label": "support",
+    "ts": "2026-11-21T15:08:23.992Z"
+  },
+  {
+    "item_id": "A-0024",
+    "label": "support",
+    "ts": "2026-11-21T15:08:24.753Z"
+  },
+  {
+    "item_id": "A-0025",
+    "label": "support",
+    "ts": "2026-11-21T15:08:25.694Z"
+  },
+  {
+    "item_id": "A-0026",
+    "label": "support",
+    "ts": "2026-11-21T15:08:27.640Z"
+  },
+  {
+    "item_id": "A-0027",
+    "label": "support",
+    "ts": "2026-11-21T15:08:28.877Z"
+  },
+  {
+    "item_id": "A-0028",
+    "label": "support",
+    "ts": "2026-11-21T15:08:29.779Z"
+  },
+  {
+    "item_id": "A-0029",
+    "label": "support",
+    "ts": "2026-11-21T15:08:32.988Z"
+  },
+  {
+    "item_id": "A-0030",
+    "label": "support",
+    "ts": "2026-11-21T15:08:36.877Z"
+  },
+  {
+    "item_id": "A-0031",
+    "label": "support",
+    "ts": "2026-11-21T15:08:38.897Z"
+  },
+  {
+    "item_id": "A-0032",
+    "label": "support",
+    "ts": "2026-11-21T15:08:40.766Z"
+  },
+  {
+    "item_id": "A-0033",
+    "label": "support",
+    "ts": "2026-11-21T15:08:46.236Z"
+  },
+  {
+    "item_id": "A-0034",
+    "label": "support",
+    "ts": "2026-11-21T15:08:47.878Z"
+  },
+  {
+    "item_id": "A-0035",
+    "label": "support",
+    "ts": "2026-11-21T15:08:51.580Z"
+  },
+  {
+    "item_id": "A-0036",
+    "label": "support",
+    "ts": "2026-11-21T15:08:53.344Z"
+  },
+  {
+    "item_id": "A-0037",
+    "label": "support",
+    "ts": "2026-11-21T15:08:55.290Z"
+  },
+  {
+    "item_id": "A-0038",
+    "label": "support",
+    "ts": "2026-11-21T15:08:56.541Z"
+  },
+  {
+    "item_id": "A-0039",
+    "label": "support",
+    "ts": "2026-11-21T15:08:57.595Z"
+  },
+  {
+    "item_id": "A-0040",
+    "label": "support",
+    "ts": "2026-11-21T15:08:58.483Z"
+  },
+  {
+    "item_id": "A-0041",
+    "label": "support",
+    "ts": "2026-11-21T15:08:58.837Z"
+  },
+  {
+    "item_id": "A-0042",
+    "label": "support",
+    "ts": "2026-11-21T15:08:59.174Z"
+  },
+  {
+    "item_id": "A-0043",
+    "label": "support",
+    "ts": "2026-11-21T15:08:59.803Z"
+  },
+  {
+    "item_id": "A-0044",
+    "label": "support",
+    "ts": "2026-11-21T15:09:00.140Z"
+  },
+  {
+    "item_id": "A-0045",
+    "label": "support",
+    "ts": "2026-11-21T15:09:00.451Z"
+  },
+  {
+    "item_id": "A-0046",
+    "label": "support",
+    "ts": "2026-11-21T15:09:02.376Z"
+  },
+  {
+    "item_id": "A-0047",
+    "label": "support",
+    "ts": "2026-11-21T15:09:02.806Z"
+  },
+  {
+    "item_id": "A-0048",
+    "label": "support",
+    "ts": "2026-11-21T15:09:03.147Z"
+  },
+  {
+    "item_id": "A-0049",
+    "label": "support",
+    "ts": "2026-11-21T15:09:03.513Z"
+  },
+  {
+    "item_id": "A-0050",
+    "label": "support",
+    "ts": "2026-11-21T15:09:03.880Z"
+  },
+  {
+    "item_id": "A-0051",
+    "label": "support",
+    "ts": "2026-11-21T15:09:06.247Z"
+  },
+  {
+    "item_id": "A-0052",
+    "label": "support",
+    "ts": "2026-11-21T15:09:06.923Z"
+  },
+  {
+    "item_id": "A-0053",
+    "label": "support",
+    "ts": "2026-11-21T15:09:07.522Z"
+  },
+  {
+    "item_id": "A-0054",
+    "label": "support",
+    "ts": "2026-11-21T15:09:10.083Z"
+  },
+  {
+    "item_id": "A-0055",
+    "label": "support",
+    "ts": "2026-11-21T15:09:10.752Z"
+  },
+  {
+    "item_id": "A-0056",
+    "label": "support",
+    "ts": "2026-11-21T15:09:11.184Z"
+  },
+  {
+    "item_id": "A-0057",
+    "label": "support",
+    "ts": "2026-11-21T15:09:11.581Z"
+  },
+  {
+    "item_id": "A-0058",
+    "label": "support",
+    "ts": "2026-11-21T15:09:12.014Z"
+  },
+  {
+    "item_id": "A-0059",
+    "label": "support",
+    "ts": "2026-11-21T15:09:13.350Z"
+  },
+  {
+    "item_id": "A-0060",
+    "label": "support",
+    "ts": "2026-11-21T15:09:13.823Z"
+  },
+  {
+    "item_id": "A-0061",
+    "label": "support",
+    "ts": "2026-11-21T15:09:14.645Z"
+  },
+  {
+    "item_id": "A-0062",
+    "label": "support",
+    "ts": "2026-11-21T15:09:15.678Z"
+  },
+  {
+    "item_id": "A-0063",
+    "label": "support",
+    "ts": "2026-11-21T15:09:16.694Z"
+  },
+  {
+    "item_id": "A-0064",
+    "label": "support",
+    "ts": "2026-11-21T15:09:17.197Z"
+  },
+  {
+    "item_id": "A-0065",
+    "label": "support",
+    "ts": "2026-11-21T15:09:17.893Z"
+  },
+  {
+    "item_id": "A-0066",
+    "label": "support",
+    "ts": "2026-11-21T15:09:18.608Z"
+  },
+  {
+    "item_id": "A-0067",
+    "label": "support",
+    "ts": "2026-11-21T15:09:19.171Z"
+  },
+  {
+    "item_id": "A-0068",
+    "label": "support",
+    "ts": "2026-11-21T15:09:19.779Z"
+  },
+  {
+    "item_id": "A-0069",
+    "label": "support",
+    "ts": "2026-11-21T15:09:20.448Z"
+  },
+  {
+    "item_id": "A-0070",
+    "label": "support",
+    "ts": "2026-11-21T15:09:21.041Z"
+  },
+  {
+    "item_id": "A-0071",
+    "label": "support",
+    "ts": "2026-11-21T15:09:21.817Z"
+  },
+  {
+    "item_id": "A-0072",
+    "label": "support",
+    "ts": "2026-11-21T15:09:25.228Z"
+  },
+  {
+    "item_id": "A-0073",
+    "label": "support",
+    "ts": "2026-11-21T15:09:25.824Z"
+  },
+  {
+    "item_id": "A-0074",
+    "label": "support",
+    "ts": "2026-11-21T15:09:26.561Z"
+  },
+  {
+    "item_id": "A-0075",
+    "label": "support",
+    "ts": "2026-11-21T15:09:28.876Z"
+  },
+  {
+    "item_id": "A-0076",
+    "label": "support",
+    "ts": "2026-11-21T15:09:30.055Z"
+  },
+  {
+    "item_id": "A-0077",
+    "label": "support",
+    "ts": "2026-11-21T15:09:31.020Z"
+  },
+  {
+    "item_id": "A-0078",
+    "label": "support",
+    "ts": "2026-11-21T15:09:31.671Z"
+  },
+  {
+    "item_id": "A-0079",
+    "label": "support",
+    "ts": "2026-11-21T15:09:32.985Z"
+  },
+  {
+    "item_id": "A-0080",
+    "label": "support",
+    "ts": "2026-11-21T15:09:34.032Z"
+  },
+  {
+    "item_id": "A-0081",
+    "label": "support",
+    "ts": "2026-11-21T15:09:49.959Z"
+  },
+  {
+    "item_id": "A-0082",
+    "label": "support",
+    "ts": "2026-11-21T15:09:51.281Z"
+  },
+  {
+    "item_id": "A-0083",
+    "label": "support",
+    "ts": "2026-11-21T15:10:01.441Z"
+  },
+  {
+    "item_id": "A-0084",
+    "label": "support",
+    "ts": "2026-11-21T15:10:21.751Z"
+  },
+  {
+    "item_id": "A-0085",
+    "label": "support",
+    "ts": "2026-11-21T15:10:23.818Z"
+  },
+  {
+    "item_id": "A-0086",
+    "label": "support",
+    "ts": "2026-11-21T15:10:28.704Z"
+  },
+  {
+    "item_id": "A-0087",
+    "label": "support",
+    "ts": "2026-11-21T15:10:29.393Z"
+  },
+  {
+    "item_id": "A-0088",
+    "label": "support",
+    "ts": "2026-11-21T15:10:29.867Z"
+  },
+  {
+    "item_id": "A-0089",
+    "label": "support",
+    "ts": "2026-11-21T15:10:30.255Z"
+  },
+  {
+    "item_id": "A-0090",
+    "label": "support",
+    "ts": "2026-11-21T15:10:31.012Z"
+  },
+  {
+    "item_id": "A-0091",
+    "label": "support",
+    "ts": "2026-11-21T15:10:32.208Z"
+  },
+  {
+    "item_id": "A-0092",
+    "label": "support",
+    "ts": "2026-11-21T15:10:34.503Z"
+  },
+  {
+    "item_id": "A-0093",
+    "label": "support",
+    "ts": "2026-11-21T15:10:35.429Z"
+  },
+  {
+    "item_id": "A-0094",
+    "label": "support",
+    "ts": "2026-11-21T15:10:36.761Z"
+  },
+  {
+    "item_id": "A-0095",
+    "label": "support",
+    "ts": "2026-11-21T15:10:37.674Z"
+  },
+  {
+    "item_id": "A-0096",
+    "label": "support",
+    "ts": "2026-11-21T15:10:43.796Z"
+  },
+  {
+    "item_id": "A-0097",
+    "label": "support",
+    "ts": "2026-11-21T15:10:45.409Z"
+  },
+  {
+    "item_id": "A-0098",
+    "label": "support",
+    "ts": "2026-11-21T15:10:46.718Z"
+  },
+  {
+    "item_id": "A-0099",
+    "label": "support",
+    "ts": "2026-11-21T15:10:50.246Z"
+  },
+  {
+    "item_id": "A-0100",
+    "label": "support",
+    "ts": "2026-11-21T15:10:53.528Z"
+  },
+  {
+    "item_id": "B-0001",
+    "label": "covered",
+    "ts": "2026-11-21T14:52:42.449Z"
+  },
+  {
+    "item_id": "B-0002",
+    "label": "covered",
+    "ts": "2026-11-21T14:52:43.594Z"
+  },
+  {
+    "item_id": "B-0003",
+    "label": "covered",
+    "ts": "2026-11-21T14:52:44.689Z"
+  },
+  {
+    "item_id": "B-0004",
+    "label": "covered",
+    "ts": "2026-11-21T14:53:10.392Z"
+  },
+  {
+    "item_id": "B-0005",
+    "label": "covered",
+    "ts": "2026-11-21T14:53:15.506Z"
+  },
+  {
+    "item_id": "B-0006",
+    "label": "not_covered",
+    "ts": "2026-11-21T14:53:31.419Z"
+  },
+  {
+    "item_id": "B-0007",
+    "label": "covered",
+    "ts": "2026-11-21T14:53:35.658Z"
+  },
+  {
+    "item_id": "B-0008",
+    "label": "covered",
+    "ts": "2026-11-21T14:53:38.188Z"
+  },
+  {
+    "item_id": "B-0009",
+    "label": "covered",
+    "ts": "2026-11-21T14:53:41.885Z"
+  },
+  {
+    "item_id": "B-0010",
+    "label": "not_covered",
+    "ts": "2026-11-21T14:53:46.303Z"
+  },
+  {
+    "item_id": "B-0011",
+    "label": "not_covered",
+    "ts": "2026-11-21T14:53:50.282Z"
+  },
+  {
+    "item_id": "B-0012",
+    "label": "not_covered",
+    "ts": "2026-11-21T14:53:51.434Z"
+  },
+  {
+    "item_id": "B-0013",
+    "label": "covered",
+    "ts": "2026-11-21T14:53:57.729Z"
+  },
+  {
+    "item_id": "B-0014",
+    "label": "not_covered",
+    "ts": "2026-11-21T14:54:00.624Z"
+  },
+  {
+    "item_id": "B-0015",
+    "label": "not_covered",
+    "ts": "2026-11-21T14:54:03.886Z"
+  },
+  {
+    "item_id": "B-0016",
+    "label": "covered",
+    "ts": "2026-11-21T14:54:07.287Z"
+  },
+  {
+    "item_id": "B-0017",
+    "label": "not_covered",
+    "ts": "2026-11-21T14:54:09.697Z"
+  },
+  {
+    "item_id": "B-0018",
+    "label": "not_covered",
+    "ts": "2026-11-21T14:54:11.500Z"
+  },
+  {
+    "item_id": "B-0019",
+    "label": "not_covered",
+    "ts": "2026-11-21T14:54:18.506Z"
+  },
+  {
+    "item_id": "B-0020",
+    "label": "not_covered",
+    "ts": "2026-11-21T14:54:24.526Z"
+  },
+  {
+    "item_id": "B-0021",
+    "label": "covered",
+    "ts": "2026-11-21T14:54:31.595Z"
+  },
+  {
+    "item_id": "B-0022",
+    "label": "not_covered",
+    "ts": "2026-11-21T14:54:41.662Z"
+  },
+  {
+    "item_id": "B-0023",
+    "label": "not_covered",
+    "ts": "2026-11-21T14:54:47.991Z"
+  },
+  {
+    "item_id": "B-0024",
+    "label": "covered",
+    "ts": "2026-11-21T14:54:50.051Z"
+  },
+  {
+    "item_id": "B-0025",
+    "label": "not_covered",
+    "ts": "2026-11-21T14:54:51.581Z"
+  },
+  {
+    "item_id": "B-0026",
+    "label": "not_covered",
+    "ts": "2026-11-21T14:54:59.367Z"
+  },
+  {
+    "item_id": "B-0027",
+    "label": "covered",
+    "ts": "2026-11-21T14:55:15.434Z"
+  },
+  {
+    "item_id": "B-0028",
+    "label": "covered",
+    "ts": "2026-11-21T14:55:23.935Z"
+  },
+  {
+    "item_id": "B-0029",
+    "label": "not_covered",
+    "ts": "2026-11-21T14:55:30.893Z"
+  },
+  {
+    "item_id": "B-0030",
+    "label": "not_covered",
+    "ts": "2026-11-21T14:55:34.012Z"
+  },
+  {
+    "item_id": "B-0031",
+    "label": "not_covered",
+    "ts": "2026-11-21T14:56:15.547Z"
+  },
+  {
+    "item_id": "B-0032",
+    "label": "not_covered",
+    "ts": "2026-11-21T14:56:16.980Z"
+  },
+  {
+    "item_id": "B-0033",
+    "label": "covered",
+    "ts": "2026-11-21T14:56:19.280Z"
+  },
+  {
+    "item_id": "B-0034",
+    "label": "not_covered",
+    "ts": "2026-11-21T14:56:24.985Z"
+  },
+  {
+    "item_id": "B-0035",
+    "label": "not_covered",
+    "ts": "2026-11-21T14:56:27.971Z"
+  },
+  {
+    "item_id": "B-0036",
+    "label": "not_covered",
+    "ts": "2026-11-21T14:56:30.001Z"
+  },
+  {
+    "item_id": "B-0037",
+    "label": "not_covered",
+    "ts": "2026-11-21T14:56:31.440Z"
+  },
+  {
+    "item_id": "B-0038",
+    "label": "not_covered",
+    "ts": "2026-11-21T14:56:33.978Z"
+  },
+  {
+    "item_id": "B-0039",
+    "label": "covered",
+    "ts": "2026-11-21T14:56:39.066Z"
+  },
+  {
+    "item_id": "B-0040",
+    "label": "not_covered",
+    "ts": "2026-11-21T14:56:40.404Z"
+  },
+  {
+    "item_id": "B-0041",
+    "label": "not_covered",
+    "ts": "2026-11-21T14:56:45.083Z"
+  },
+  {
+    "item_id": "B-0042",
+    "label": "covered",
+    "ts": "2026-11-21T14:56:50.736Z"
+  },
+  {
+    "item_id": "B-0043",
+    "label": "covered",
+    "ts": "2026-11-21T14:56:54.906Z"
+  },
+  {
+    "item_id": "B-0044",
+    "label": "covered",
+    "ts": "2026-11-21T14:57:12.997Z"
+  },
+  {
+    "item_id": "B-0045",
+    "label": "covered",
+    "ts": "2026-11-21T14:58:16.636Z"
+  },
+  {
+    "item_id": "B-0046",
+    "label": "covered",
+    "ts": "2026-11-21T14:58:20.502Z"
+  },
+  {
+    "item_id": "B-0047",
+    "label": "covered",
+    "ts": "2026-11-21T14:58:34.131Z"
+  },
+  {
+    "item_id": "B-0048",
+    "label": "covered",
+    "ts": "2026-11-21T15:00:13.690Z"
+  },
+  {
+    "item_id": "B-0049",
+    "label": "covered",
+    "ts": "2026-11-21T15:00:20.951Z"
+  },
+  {
+    "item_id": "B-0050",
+    "label": "not_covered",
+    "ts": "2026-11-21T15:00:26.730Z"
+  },
+  {
+    "item_id": "B-0051",
+    "label": "covered",
+    "ts": "2026-11-21T15:00:35.891Z"
+  },
+  {
+    "item_id": "B-0052",
+    "label": "not_covered",
+    "ts": "2026-11-21T15:00:55.547Z"
+  },
+  {
+    "item_id": "B-0053",
+    "label": "covered",
+    "ts": "2026-11-21T15:01:03.553Z"
+  },
+  {
+    "item_id": "B-0054",
+    "label": "covered",
+    "ts": "2026-11-21T15:01:07.624Z"
+  },
+  {
+    "item_id": "B-0055",
+    "label": "covered",
+    "ts": "2026-11-21T15:01:28.802Z"
+  },
+  {
+    "item_id": "B-0056",
+    "label": "covered",
+    "ts": "2026-11-21T15:02:35.514Z"
+  },
+  {
+    "item_id": "B-0057",
+    "label": "covered",
+    "ts": "2026-11-21T15:01:51.342Z"
+  },
+  {
+    "item_id": "B-0058",
+    "label": "covered",
+    "ts": "2026-11-21T15:02:00.884Z"
+  },
+  {
+    "item_id": "B-0059",
+    "label": "covered",
+    "ts": "2026-11-21T15:03:16.536Z"
+  },
+  {
+    "item_id": "B-0060",
+    "label": "covered",
+    "ts": "2026-11-21T15:03:20.980Z"
+  },
+  {
+    "item_id": "B-0061",
+    "label": "covered",
+    "ts": "2026-11-21T15:03:27.176Z"
+  },
+  {
+    "item_id": "B-0062",
+    "label": "not_covered",
+    "ts": "2026-11-21T15:03:34.856Z"
+  },
+  {
+    "item_id": "B-0063",
+    "label": "not_covered",
+    "ts": "2026-11-21T15:04:32.926Z"
+  },
+  {
+    "item_id": "B-0064",
+    "label": "not_covered",
+    "ts": "2026-11-21T15:04:34.107Z"
+  },
+  {
+    "item_id": "B-0065",
+    "label": "not_covered",
+    "ts": "2026-11-21T15:04:34.728Z"
+  },
+  {
+    "item_id": "B-0066",
+    "label": "not_covered",
+    "ts": "2026-11-21T15:04:35.578Z"
+  },
+  {
+    "item_id": "B-0067",
+    "label": "not_covered",
+    "ts": "2026-11-21T15:04:36.268Z"
+  },
+  {
+    "item_id": "B-0068",
+    "label": "not_covered",
+    "ts": "2026-11-21T15:04:37.054Z"
+  },
+  {
+    "item_id": "B-0069",
+    "label": "not_covered",
+    "ts": "2026-11-21T15:04:37.681Z"
+  },
+  {
+    "item_id": "B-0070",
+    "label": "not_covered",
+    "ts": "2026-11-21T15:04:38.330Z"
+  },
+  {
+    "item_id": "B-0071",
+    "label": "covered",
+    "ts": "2026-11-21T15:04:40.117Z"
+  },
+  {
+    "item_id": "B-0072",
+    "label": "covered",
+    "ts": "2026-11-21T15:04:43.155Z"
+  },
+  {
+    "item_id": "B-0073",
+    "label": "covered",
+    "ts": "2026-11-21T15:04:46.804Z"
+  },
+  {
+    "item_id": "B-0074",
+    "label": "covered",
+    "ts": "2026-11-21T15:04:48.917Z"
+  },
+  {
+    "item_id": "B-0075",
+    "label": "covered",
+    "ts": "2026-11-21T15:04:50.146Z"
+  },
+  {
+    "item_id": "B-0076",
+    "label": "covered",
+    "ts": "2026-11-21T15:04:54.320Z"
+  },
+  {
+    "item_id": "B-0077",
+    "label": "covered",
+    "ts": "2026-11-21T15:04:56.501Z"
+  },
+  {
+    "item_id": "B-0078",
+    "label": "covered",
+    "ts": "2026-11-21T15:04:58.358Z"
+  },
+  {
+    "item_id": "B-0079",
+    "label": "covered",
+    "ts": "2026-11-21T15:05:22.107Z"
+  },
+  {
+    "item_id": "B-0080",
+    "label": "covered",
+    "ts": "2026-11-21T15:05:27.698Z"
+  },
+  {
+    "item_id": "B-0081",
+    "label": "covered",
+    "ts": "2026-11-21T15:05:29.565Z"
+  },
+  {
+    "item_id": "B-0082",
+    "label": "not_covered",
+    "ts": "2026-11-21T15:05:31.617Z"
+  },
+  {
+    "item_id": "B-0083",
+    "label": "not_covered",
+    "ts": "2026-11-21T15:05:32.281Z"
+  },
+  {
+    "item_id": "B-0084",
+    "label": "covered",
+    "ts": "2026-11-21T15:05:35.128Z"
+  },
+  {
+    "item_id": "B-0085",
+    "label": "covered",
+    "ts": "2026-11-21T15:05:37.759Z"
+  },
+  {
+    "item_id": "B-0086",
+    "label": "not_covered",
+    "ts": "2026-11-21T15:05:39.421Z"
+  },
+  {
+    "item_id": "B-0087",
+    "label": "not_covered",
+    "ts": "2026-11-21T15:05:40.105Z"
+  },
+  {
+    "item_id": "B-0088",
+    "label": "not_covered",
+    "ts": "2026-11-21T15:05:40.709Z"
+  },
+  {
+    "item_id": "B-0089",
+    "label": "covered",
+    "ts": "2026-11-21T15:05:44.170Z"
+  },
+  {
+    "item_id": "B-0090",
+    "label": "covered",
+    "ts": "2026-11-21T15:05:45.753Z"
+  },
+  {
+    "item_id": "B-0091",
+    "label": "covered",
+    "ts": "2026-11-21T15:05:48.706Z"
+  },
+  {
+    "item_id": "B-0092",
+    "label": "covered",
+    "ts": "2026-11-21T15:05:49.949Z"
+  },
+  {
+    "item_id": "B-0093",
+    "label": "not_covered",
+    "ts": "2026-11-21T15:06:03.222Z"
+  },
+  {
+    "item_id": "B-0094",
+    "label": "not_covered",
+    "ts": "2026-11-21T15:07:00.895Z"
+  },
+  {
+    "item_id": "B-0095",
+    "label": "not_covered",
+    "ts": "2026-11-21T15:07:01.398Z"
+  },
+  {
+    "item_id": "B-0096",
+    "label": "not_covered",
+    "ts": "2026-11-21T15:07:01.946Z"
+  },
+  {
+    "item_id": "B-0097",
+    "label": "covered",
+    "ts": "2026-11-21T15:07:03.909Z"
+  },
+  {
+    "item_id": "B-0098",
+    "label": "covered",
+    "ts": "2026-11-21T15:07:08.372Z"
+  },
+  {
+    "item_id": "B-0099",
+    "label": "covered",
+    "ts": "2026-11-21T15:07:09.252Z"
+  },
+  {
+    "item_id": "B-0100",
+    "label": "not_covered",
+    "ts": "2026-11-21T15:07:10.955Z"
+  },
+  {
+    "item_id": "B-0101",
+    "label": "not_covered",
+    "ts": "2026-11-21T15:07:12.063Z"
+  },
+  {
+    "item_id": "B-0102",
+    "label": "not_covered",
+    "ts": "2026-11-21T15:07:12.533Z"
+  },
+  {
+    "item_id": "C-0001",
+    "label": "should_answer",
+    "ts": "2026-11-21T13:59:50.984Z"
+  },
+  {
+    "item_id": "C-0002",
+    "label": "should_answer",
+    "ts": "2026-11-21T14:01:43.933Z"
+  },
+  {
+    "item_id": "C-0003",
+    "label": "should_answer",
+    "ts": "2026-11-21T14:02:22.476Z"
+  },
+  {
+    "item_id": "C-0004",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:03:23.680Z"
+  },
+  {
+    "item_id": "C-0005",
+    "label": "should_answer",
+    "ts": "2026-11-21T14:03:38.279Z"
+  },
+  {
+    "item_id": "C-0006",
+    "label": "should_answer",
+    "ts": "2026-11-21T14:04:07.208Z"
+  },
+  {
+    "item_id": "C-0007",
+    "label": "should_answer",
+    "ts": "2026-11-21T14:04:24.124Z"
+  },
+  {
+    "item_id": "C-0008",
+    "label": "should_answer",
+    "ts": "2026-11-21T14:04:35.766Z"
+  },
+  {
+    "item_id": "C-0009",
+    "label": "should_answer",
+    "ts": "2026-11-21T14:04:55.651Z"
+  },
+  {
+    "item_id": "C-0010",
+    "label": "should_answer",
+    "ts": "2026-11-21T14:05:13.958Z"
+  },
+  {
+    "item_id": "C-0011",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:05:39.034Z"
+  },
+  {
+    "item_id": "C-0012",
+    "label": "should_answer",
+    "ts": "2026-11-21T14:05:51.297Z"
+  },
+  {
+    "item_id": "C-0013",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:06:05.953Z"
+  },
+  {
+    "item_id": "C-0014",
+    "label": "should_answer",
+    "ts": "2026-11-21T14:06:29.691Z"
+  },
+  {
+    "item_id": "C-0015",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:07:10.371Z"
+  },
+  {
+    "item_id": "C-0016",
+    "label": "should_answer",
+    "ts": "2026-11-21T14:09:20.144Z"
+  },
+  {
+    "item_id": "C-0017",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:09:47.452Z"
+  },
+  {
+    "item_id": "C-0018",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:12:08.511Z"
+  },
+  {
+    "item_id": "C-0019",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:17:01.264Z"
+  },
+  {
+    "item_id": "C-0020",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:17:09.636Z"
+  },
+  {
+    "item_id": "C-0021",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:17:19.225Z"
+  },
+  {
+    "item_id": "C-0022",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:17:22.799Z"
+  },
+  {
+    "item_id": "C-0023",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:17:33.039Z"
+  },
+  {
+    "item_id": "C-0024",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:17:46.257Z"
+  },
+  {
+    "item_id": "C-0025",
+    "label": "should_answer",
+    "ts": "2026-11-21T14:20:20.845Z"
+  },
+  {
+    "item_id": "C-0026",
+    "label": "should_answer",
+    "ts": "2026-11-21T14:20:24.153Z"
+  },
+  {
+    "item_id": "C-0027",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:21:03.019Z"
+  },
+  {
+    "item_id": "C-0028",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:22:55.097Z"
+  },
+  {
+    "item_id": "C-0029",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:25:04.931Z"
+  },
+  {
+    "item_id": "C-0030",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:25:09.643Z"
+  },
+  {
+    "item_id": "C-0031",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:25:39.065Z"
+  },
+  {
+    "item_id": "C-0032",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:29:22.291Z"
+  },
+  {
+    "item_id": "C-0033",
+    "label": "should_answer",
+    "ts": "2026-11-21T14:29:36.829Z"
+  },
+  {
+    "item_id": "C-0034",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:29:51.437Z"
+  },
+  {
+    "item_id": "C-0035",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:30:26.660Z"
+  },
+  {
+    "item_id": "C-0036",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:31:07.664Z"
+  },
+  {
+    "item_id": "C-0037",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:31:55.151Z"
+  },
+  {
+    "item_id": "C-0038",
+    "label": "should_answer",
+    "ts": "2026-11-21T14:32:06.449Z"
+  },
+  {
+    "item_id": "C-0039",
+    "label": "should_answer",
+    "ts": "2026-11-21T14:32:14.949Z"
+  },
+  {
+    "item_id": "C-0040",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:43:22.410Z"
+  },
+  {
+    "item_id": "C-0041",
+    "label": "should_answer",
+    "ts": "2026-11-21T14:45:01.570Z"
+  },
+  {
+    "item_id": "C-0042",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:45:14.680Z"
+  },
+  {
+    "item_id": "C-0043",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:45:17.630Z"
+  },
+  {
+    "item_id": "C-0044",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:45:20.055Z"
+  },
+  {
+    "item_id": "C-0045",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:45:21.781Z"
+  },
+  {
+    "item_id": "C-0046",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:45:28.332Z"
+  },
+  {
+    "item_id": "C-0047",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:45:30.716Z"
+  },
+  {
+    "item_id": "C-0048",
+    "label": "should_refuse",
+    "ts": "2026-11-21T14:45:35.564Z"
+  },
+  {
+    "item_id": "D-0001",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:33:54.644Z"
+  },
+  {
+    "item_id": "D-0002",
+    "label": "contradict",
+    "ts": "2026-11-21T13:34:11.312Z"
+  },
+  {
+    "item_id": "D-0003",
+    "label": "partial",
+    "ts": "2026-11-21T13:43:46.368Z"
+  },
+  {
+    "item_id": "D-0004",
+    "label": "contradict",
+    "ts": "2026-11-21T13:43:16.473Z"
+  },
+  {
+    "item_id": "D-0005",
+    "label": "support",
+    "ts": "2026-11-21T13:44:24.918Z"
+  },
+  {
+    "item_id": "D-0006",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:44:33.260Z"
+  },
+  {
+    "item_id": "D-0007",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:44:39.925Z"
+  },
+  {
+    "item_id": "D-0008",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:44:48.723Z"
+  },
+  {
+    "item_id": "D-0009",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:44:54.733Z"
+  },
+  {
+    "item_id": "D-0010",
+    "label": "contradict",
+    "ts": "2026-11-21T13:45:12.809Z"
+  },
+  {
+    "item_id": "D-0011",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:45:19.239Z"
+  },
+  {
+    "item_id": "D-0012",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:45:47.888Z"
+  },
+  {
+    "item_id": "D-0013",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:47:06.368Z"
+  },
+  {
+    "item_id": "D-0014",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:47:36.317Z"
+  },
+  {
+    "item_id": "D-0015",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:48:04.425Z"
+  },
+  {
+    "item_id": "D-0016",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:49:04.086Z"
+  },
+  {
+    "item_id": "D-0017",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:49:14.287Z"
+  },
+  {
+    "item_id": "D-0018",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:49:37.185Z"
+  },
+  {
+    "item_id": "D-0019",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:50:09.530Z"
+  },
+  {
+    "item_id": "D-0020",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:50:18.063Z"
+  },
+  {
+    "item_id": "D-0021",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:50:24.449Z"
+  },
+  {
+    "item_id": "D-0022",
+    "label": "partial",
+    "ts": "2026-11-21T13:51:29.021Z"
+  },
+  {
+    "item_id": "D-0023",
+    "label": "contradict",
+    "ts": "2026-11-21T13:54:16.691Z"
+  },
+  {
+    "item_id": "D-0024",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:54:26.374Z"
+  },
+  {
+    "item_id": "D-0025",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:54:39.977Z"
+  },
+  {
+    "item_id": "D-0026",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:56:14.678Z"
+  },
+  {
+    "item_id": "D-0027",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:56:20.960Z"
+  },
+  {
+    "item_id": "D-0028",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:56:27.785Z"
+  },
+  {
+    "item_id": "D-0029",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:56:34.923Z"
+  },
+  {
+    "item_id": "D-0030",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:56:42.262Z"
+  },
+  {
+    "item_id": "D-0031",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:56:46.566Z"
+  },
+  {
+    "item_id": "D-0032",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:56:48.746Z"
+  },
+  {
+    "item_id": "D-0033",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:56:55.152Z"
+  },
+  {
+    "item_id": "D-0034",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:56:59.638Z"
+  },
+  {
+    "item_id": "D-0035",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:57:05.030Z"
+  },
+  {
+    "item_id": "D-0036",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:57:26.150Z"
+  },
+  {
+    "item_id": "D-0037",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:57:45.084Z"
+  },
+  {
+    "item_id": "D-0038",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:57:54.103Z"
+  },
+  {
+    "item_id": "D-0039",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:57:58.554Z"
+  },
+  {
+    "item_id": "D-0040",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:58:16.167Z"
+  },
+  {
+    "item_id": "D-0041",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:58:19.924Z"
+  },
+  {
+    "item_id": "D-0042",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:58:23.319Z"
+  },
+  {
+    "item_id": "D-0043",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:58:29.138Z"
+  },
+  {
+    "item_id": "D-0044",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:58:41.711Z"
+  },
+  {
+    "item_id": "D-0045",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:58:46.276Z"
+  },
+  {
+    "item_id": "D-0046",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:58:50.479Z"
+  },
+  {
+    "item_id": "D-0047",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:58:56.721Z"
+  },
+  {
+    "item_id": "D-0048",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:59:00.563Z"
+  },
+  {
+    "item_id": "D-0049",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:59:04.287Z"
+  },
+  {
+    "item_id": "D-0050",
+    "label": "unrelated",
+    "ts": "2026-11-21T13:59:09.600Z"
+  }
+]

@@ -1,0 +1,56 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, position: 'relative' }} notes={`系统分成两条链路。离线是重活：把 63 万个 HTML 抽正文、按段落切块、建 BM25 倒排，同时留下文档表和段落表，段落表是后面引用的基础。\n\n在线只做两件事：检索和生成。查询进来先召回，再按 PageRank 和字段重排，取前 k 个段落拼成带编号的上下文，交给模型生成。生成之后还有一道校验：引用编号是否有效、引用的段落是否真的支持结论，不满足就拒答。\n\n两条链路分开还有一个工程上的好处：模型挂了、或者断网了，检索这一侧依然完整可用。`}>
+    <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 72, background: '#1E4FA8', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold' }}>系统架构：离线索引 + 在线问答</Text>
+        <Text style={{ fontSize: 16, color: '#C9D8F0' }}>05 · ARCHITECTURE</Text>
+    </Box>
+    <Box style={{ position: 'absolute', left: 60, top: 100, width: 1160, height: 552, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 20, color: '#1E4FA8', fontWeight: 'bold' }}>离线链路（一次性，重计算）</Text>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 8, marginTop: 14 }}>
+            <Box style={{ width: 183, height: 84, border: '1px solid #D6DCE5', background: '#F7F9FC', padding: 12, flexDirection: 'column' }}>
+                <Text style={{ fontSize: 18, color: '#1A2230', fontWeight: 'bold' }}>HTML</Text>
+                <Text style={{ fontSize: 14, color: '#8B97A8', marginTop: 4 }}>63 万文件</Text>
+            </Box>
+            <Text style={{ fontSize: 20, color: '#3D7BD9' }}>→</Text>
+            <Box style={{ width: 183, height: 84, border: '1px solid #D6DCE5', padding: 12, flexDirection: 'column' }}>
+                <Text style={{ fontSize: 18, color: '#1A2230', fontWeight: 'bold' }}>正文抽取</Text>
+                <Text style={{ fontSize: 14, color: '#8B97A8', marginTop: 4 }}>去模板与导航</Text>
+            </Box>
+            <Text style={{ fontSize: 20, color: '#3D7BD9' }}>→</Text>
+            <Box style={{ width: 183, height: 84, border: '1px solid #D6DCE5', padding: 12, flexDirection: 'column' }}>
+                <Text style={{ fontSize: 18, color: '#1A2230', fontWeight: 'bold' }}>段落切块</Text>
+                <Text style={{ fontSize: 14, color: '#8B97A8', marginTop: 4 }}>引用映射的单位</Text>
+            </Box>
+            <Text style={{ fontSize: 20, color: '#3D7BD9' }}>→</Text>
+            <Box style={{ width: 183, height: 84, border: '1px solid #D6DCE5', padding: 12, flexDirection: 'column' }}>
+                <Text style={{ fontSize: 18, color: '#1A2230', fontWeight: 'bold' }}>BM25 倒排</Text>
+                <Text style={{ fontSize: 14, color: '#8B97A8', marginTop: 4 }}>jieba 预分词</Text>
+            </Box>
+            <Text style={{ fontSize: 20, color: '#3D7BD9' }}>→</Text>
+            <Box style={{ width: 203, height: 84, border: '1px solid #D6DCE5', background: '#E8EFF8', padding: 12, flexDirection: 'column' }}>
+                <Text style={{ fontSize: 18, color: '#1E4FA8', fontWeight: 'bold' }}>文档表 / 段落表</Text>
+                <Text style={{ fontSize: 14, color: '#4A5568', marginTop: 4 }}>URL ↔ 内容 ↔ 段落</Text>
+            </Box>
+        </Box>
+        <Text style={{ fontSize: 20, color: '#1E4FA8', fontWeight: 'bold', marginTop: 40 }}>在线链路（单次查询，秒级）</Text>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 8, marginTop: 14 }}>
+            <Box style={{ width: 150, height: 84, border: '1px solid #D6DCE5', padding: 12 }}><Text style={{ fontSize: 18, color: '#1A2230', fontWeight: 'bold' }}>查询</Text></Box>
+            <Text style={{ fontSize: 18, color: '#3D7BD9' }}>→</Text>
+            <Box style={{ width: 150, height: 84, border: '1px solid #D6DCE5', padding: 12 }}><Text style={{ fontSize: 18, color: '#1A2230', fontWeight: 'bold' }}>BM25 召回</Text></Box>
+            <Text style={{ fontSize: 18, color: '#3D7BD9' }}>→</Text>
+            <Box style={{ width: 170, height: 84, border: '1px solid #D6DCE5', padding: 12 }}><Text style={{ fontSize: 18, color: '#1A2230', fontWeight: 'bold' }}>PageRank 重排</Text></Box>
+            <Text style={{ fontSize: 18, color: '#3D7BD9' }}>→</Text>
+            <Box style={{ width: 150, height: 84, border: '1px solid #D6DCE5', padding: 12 }}><Text style={{ fontSize: 18, color: '#1A2230', fontWeight: 'bold' }}>top-k 段落</Text></Box>
+            <Text style={{ fontSize: 18, color: '#3D7BD9' }}>→</Text>
+            <Box style={{ width: 150, height: 84, border: '1px solid #D6DCE5', padding: 12 }}><Text style={{ fontSize: 18, color: '#1A2230', fontWeight: 'bold' }}>LLM 生成</Text></Box>
+            <Text style={{ fontSize: 18, color: '#3D7BD9' }}>→</Text>
+            <Box style={{ width: 170, height: 84, border: '1px solid #1E4FA8', background: '#E8EFF8', padding: 12 }}><Text style={{ fontSize: 18, color: '#1E4FA8', fontWeight: 'bold' }}>引用校验 / 拒答</Text></Box>
+        </Box>
+        <Box style={{ marginTop: 40, borderLeft: '3px solid #D9534F', paddingLeft: 18 }}>
+            <Text style={{ fontSize: 20, color: '#4A5568', lineHeight: 1.6 }}>最后一道闸门：引用编号无效、或引用段落不支持结论时，输出“无法从现有校园网页确认”。</Text>
+        </Box>
+    </Box>
+    <Box style={{ position: 'absolute', left: 60, top: 668, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#8B97A8' }}>增强校园搜索引擎 · 第 10 周 Proposal</Text>
+        <Text style={{ fontSize: 14, color: '#8B97A8' }}>06 / 11</Text>
+    </Box>
+</Slide>

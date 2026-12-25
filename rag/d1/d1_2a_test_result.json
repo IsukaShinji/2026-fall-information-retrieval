@@ -1,0 +1,187 @@
+{
+ "base": "http://127.0.0.1:8765",
+ "health": {
+  "status": "ok",
+  "doc_count": 544615,
+  "index_path": "~/search3_work/full_index_v2/full_index_544615_simhash.sqlite",
+  "version": "d1.2a-20261121"
+ },
+ "answerable_qids": [
+  "dev-001",
+  "dev-002",
+  "dev-003",
+  "dev-005",
+  "dev-006"
+ ],
+ "excluded_known_c1_miss": [
+  "dev-004",
+  "dev-011",
+  "dev-013"
+ ],
+ "offline_cases": {
+  "valid_citation": {
+   "status": "answered",
+   "answer": "答案 [1]",
+   "reason": null
+  },
+  "out_of_range": {
+   "status": "refused",
+   "answer": null,
+   "reason": "invalid_citation"
+  },
+  "no_citation": {
+   "status": "refused",
+   "answer": null,
+   "reason": "no_citation"
+  },
+  "insufficient": {
+   "status": "refused",
+   "answer": null,
+   "reason": "generator_insufficient"
+  },
+  "empty_answer": {
+   "status": "refused",
+   "answer": null,
+   "reason": "generator_insufficient"
+  },
+  "malformed_json": {
+   "status": "degraded",
+   "answer": null,
+   "reason": "parse_error"
+  }
+ },
+ "offline_checks": {
+  "valid_answered": true,
+  "out_of_range_invalid": true,
+  "no_citation_refused": true,
+  "insufficient_refused": true,
+  "empty_refused": true,
+  "malformed_json_degraded": true
+ },
+ "answers": [
+  {
+   "qid": "dev-001",
+   "http_status": 200,
+   "status": "answered",
+   "reason": null,
+   "citation_nums": [
+    1,
+    1,
+    1
+   ],
+   "evidence_count": 5,
+   "citation_mapping_ok": true,
+   "valid": true,
+   "client_ms": 5323.735,
+   "took_ms": 5320.851
+  },
+  {
+   "qid": "dev-002",
+   "http_status": 200,
+   "status": "answered",
+   "reason": null,
+   "citation_nums": [
+    1,
+    1,
+    1
+   ],
+   "evidence_count": 5,
+   "citation_mapping_ok": true,
+   "valid": true,
+   "client_ms": 4772.825,
+   "took_ms": 4770.379
+  },
+  {
+   "qid": "dev-003",
+   "http_status": 200,
+   "status": "answered",
+   "reason": null,
+   "citation_nums": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "evidence_count": 5,
+   "citation_mapping_ok": true,
+   "valid": true,
+   "client_ms": 4448.257,
+   "took_ms": 4446.219
+  },
+  {
+   "qid": "dev-005",
+   "http_status": 200,
+   "status": "answered",
+   "reason": null,
+   "citation_nums": [
+    2
+   ],
+   "evidence_count": 5,
+   "citation_mapping_ok": true,
+   "valid": true,
+   "client_ms": 3139.793,
+   "took_ms": 3137.508
+  },
+  {
+   "qid": "dev-006",
+   "http_status": 200,
+   "status": "answered",
+   "reason": null,
+   "citation_nums": [
+    1,
+    2
+   ],
+   "evidence_count": 5,
+   "citation_mapping_ok": true,
+   "valid": true,
+   "client_ms": 2687.508,
+   "took_ms": 2684.939
+  }
+ ],
+ "refusals": [
+  {
+   "qid": "dev-019",
+   "http_status": 200,
+   "status": "refused",
+   "reason": "generator_insufficient",
+   "answer": null,
+   "evidence_count": 5,
+   "valid": true,
+   "client_ms": 2476.873,
+   "took_ms": 2474.823
+  },
+  {
+   "qid": "dev-024",
+   "http_status": 200,
+   "status": "refused",
+   "reason": "generator_insufficient",
+   "answer": null,
+   "evidence_count": 5,
+   "valid": true,
+   "client_ms": 1795.106,
+   "took_ms": 1792.741
+  }
+ ],
+ "bad_base": {
+  "ready": true,
+  "http_status": 200,
+  "status": "degraded",
+  "reason": "model_unavailable",
+  "answer": null,
+  "evidence_count": 5,
+  "search_status": 200,
+  "client_ms": 2641.421
+ },
+ "checks": {
+  "health_200": true,
+  "offline_state_machine": true,
+  "five_answered": true,
+  "two_refused": true,
+  "bad_base_degraded": true,
+  "bad_base_evidence_5": true,
+  "bad_search_200": true,
+  "logs_no_key": true,
+  "logs_no_authorization": true
+ },
+ "pass": true
+}

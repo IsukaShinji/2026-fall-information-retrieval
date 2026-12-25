@@ -1,0 +1,33 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, position: 'relative' }} notes={`这一页是我这个 proposal 最想讲清楚的部分：我把三个"卖点"改写成三个可以被推翻的假设。\n\n第一个，PageRank 作为检索先验，能不能提高 nDCG@10？我会做有无 PageRank 的消融实验，如果没用，我会如实报告没用，而不是硬说它有效。\n\n第二个，编号引用这个约束，能不能降低没有证据支撑的陈述比例？这可以量化，比较有约束和无约束两组答案。\n\n第三个，大模型当裁判和人工判断的一致性够不够高？这决定我能不能用它承担一部分自动评价。三个假设都会给出一致性指标，不只给结论。`}>
+    <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 72, background: '#1E4FA8', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold' }}>三个可检验假设</Text>
+        <Text style={{ fontSize: 16, color: '#C9D8F0' }}>04 · HYPOTHESES</Text>
+    </Box>
+    <Box style={{ position: 'absolute', left: 60, top: 104, width: 1160, height: 548, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 20, color: '#4A5568', lineHeight: 1.6 }}>不预设结论：三条都以“能否被消融或对照推翻”的方式表述。</Text>
+        <Box style={{ flexDirection: 'row', gap: 24, marginTop: 28 }}>
+            <Box style={{ flex: 1, flexDirection: 'column', border: '1px solid #D6DCE5', borderTop: '3px solid #1E4FA8', padding: 24, height: 320 }}>
+                <Text style={{ fontSize: 18, color: '#3D7BD9', fontWeight: 'bold' }}>H1 · 链接先验</Text>
+                <Text style={{ fontSize: 24, color: '#1A2230', fontWeight: 'bold', lineHeight: 1.45, marginTop: 12 }}>加入 PageRank 能否提升检索 nDCG@10？</Text>
+                <Box style={{ height: 1, background: '#E5E7EB', marginTop: 16 }} />
+                <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.65, marginTop: 14 }}>检验：有无 PageRank 特征的对照实验，固定其余配置，比较 nDCG@10 与 MAP。</Text>
+            </Box>
+            <Box style={{ flex: 1, flexDirection: 'column', border: '1px solid #D6DCE5', borderTop: '3px solid #1E4FA8', padding: 24, height: 320 }}>
+                <Text style={{ fontSize: 18, color: '#3D7BD9', fontWeight: 'bold' }}>H2 · 证据约束</Text>
+                <Text style={{ fontSize: 24, color: '#1A2230', fontWeight: 'bold', lineHeight: 1.45, marginTop: 12 }}>编号引用能否降低无支撑陈述的比例？</Text>
+                <Box style={{ height: 1, background: '#E5E7EB', marginTop: 16 }} />
+                <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.65, marginTop: 14 }}>检验：同一批问题，比较有引用约束与无约束两组答案的无支撑陈述率。</Text>
+            </Box>
+            <Box style={{ flex: 1, flexDirection: 'column', border: '1px solid #D6DCE5', borderTop: '3px solid #1E4FA8', padding: 24, height: 320 }}>
+                <Text style={{ fontSize: 18, color: '#3D7BD9', fontWeight: 'bold' }}>H3 · 评测闭环</Text>
+                <Text style={{ fontSize: 24, color: '#1A2230', fontWeight: 'bold', lineHeight: 1.45, marginTop: 12 }}>LLM 裁判与人工标注的一致性够高吗？</Text>
+                <Box style={{ height: 1, background: '#E5E7EB', marginTop: 16 }} />
+                <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.65, marginTop: 14 }}>检验：自标约 300 对样本，与裁判打分做 κ 与 Spearman 检验。</Text>
+            </Box>
+        </Box>
+    </Box>
+    <Box style={{ position: 'absolute', left: 60, top: 668, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#8B97A8' }}>增强校园搜索引擎 · 第 10 周 Proposal</Text>
+        <Text style={{ fontSize: 14, color: '#8B97A8' }}>05 / 11</Text>
+    </Box>
+</Slide>

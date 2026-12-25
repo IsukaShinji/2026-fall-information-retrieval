@@ -1,0 +1,499 @@
+{
+ "diags": {
+  "ds.ruc.edu.cn": {
+   "host": "ds.ruc.edu.cn",
+   "dns": "10.21.1.123",
+   "tcp80": "超时",
+   "tcp_ms": ""
+  },
+  "ims.ruc.edu.cn": {
+   "host": "ims.ruc.edu.cn",
+   "dns": "10.21.1.123",
+   "tcp80": "超时",
+   "tcp_ms": ""
+  },
+  "scg.ruc.edu.cn": {
+   "host": "scg.ruc.edu.cn",
+   "dns": "10.21.1.123",
+   "tcp80": "超时",
+   "tcp_ms": ""
+  }
+ },
+ "results": {
+  "4": {
+   "url": "http://ims.ruc.edu.cn/index.htm",
+   "ok": false,
+   "status": "502",
+   "seconds": 0.02,
+   "bytes": 0,
+   "title": "",
+   "summary": "",
+   "error": "HTTP 502",
+   "tries": 1,
+   "final_url": "",
+   "content_type": "",
+   "host_diag": {
+    "host": "ims.ruc.edu.cn",
+    "dns": "10.21.1.123",
+    "tcp80": "超时",
+    "tcp_ms": ""
+   }
+  },
+  "16": {
+   "url": "http://ds.ruc.edu.cn/",
+   "ok": false,
+   "status": "502",
+   "seconds": 0.02,
+   "bytes": 0,
+   "title": "",
+   "summary": "",
+   "error": "HTTP 502",
+   "tries": 1,
+   "final_url": "",
+   "content_type": "",
+   "host_diag": {
+    "host": "ds.ruc.edu.cn",
+    "dns": "10.21.1.123",
+    "tcp80": "超时",
+    "tcp_ms": ""
+   }
+  },
+  "8": {
+   "url": "http://scg.ruc.edu.cn/index/index.html",
+   "ok": false,
+   "status": "502",
+   "seconds": 0.02,
+   "bytes": 0,
+   "title": "",
+   "summary": "",
+   "error": "HTTP 502",
+   "tries": 1,
+   "final_url": "",
+   "content_type": "",
+   "host_diag": {
+    "host": "scg.ruc.edu.cn",
+    "dns": "10.21.1.123",
+    "tcp80": "超时",
+    "tcp_ms": ""
+   }
+  },
+  "14": {
+   "url": "http://scg.ruc.edu.cn/index.php/index/index/index.html",
+   "ok": false,
+   "status": "502",
+   "seconds": 0.02,
+   "bytes": 0,
+   "title": "",
+   "summary": "",
+   "error": "HTTP 502",
+   "tries": 1,
+   "final_url": "",
+   "content_type": "",
+   "host_diag": {
+    "host": "scg.ruc.edu.cn",
+    "dns": "10.21.1.123",
+    "tcp80": "超时",
+    "tcp_ms": ""
+   }
+  },
+  "10": {
+   "url": "http://scg.ruc.edu.cn/index.php/index/index.html",
+   "ok": false,
+   "status": "502",
+   "seconds": 0.02,
+   "bytes": 0,
+   "title": "",
+   "summary": "",
+   "error": "HTTP 502",
+   "tries": 1,
+   "final_url": "",
+   "content_type": "",
+   "host_diag": {
+    "host": "scg.ruc.edu.cn",
+    "dns": "10.21.1.123",
+    "tcp80": "超时",
+    "tcp_ms": ""
+   }
+  },
+  "6": {
+   "url": "http://scg.ruc.edu.cn/index/news-15-1.html",
+   "ok": false,
+   "status": "502",
+   "seconds": 0.03,
+   "bytes": 0,
+   "title": "",
+   "summary": "",
+   "error": "HTTP 502",
+   "tries": 1,
+   "final_url": "",
+   "content_type": "",
+   "host_diag": {
+    "host": "scg.ruc.edu.cn",
+    "dns": "10.21.1.123",
+    "tcp80": "超时",
+    "tcp_ms": ""
+   }
+  },
+  "12": {
+   "url": "http://scg.ruc.edu.cn/index/index/index.html",
+   "ok": false,
+   "status": "502",
+   "seconds": 0.02,
+   "bytes": 0,
+   "title": "",
+   "summary": "",
+   "error": "HTTP 502",
+   "tries": 1,
+   "final_url": "",
+   "content_type": "",
+   "host_diag": {
+    "host": "scg.ruc.edu.cn",
+    "dns": "10.21.1.123",
+    "tcp80": "超时",
+    "tcp_ms": ""
+   }
+  },
+  "18": {
+   "url": "http://scg.ruc.edu.cn/index/application.html",
+   "ok": false,
+   "status": "502",
+   "seconds": 0.02,
+   "bytes": 0,
+   "title": "",
+   "summary": "",
+   "error": "HTTP 502",
+   "tries": 1,
+   "final_url": "",
+   "content_type": "",
+   "host_diag": {
+    "host": "scg.ruc.edu.cn",
+    "dns": "10.21.1.123",
+    "tcp80": "超时",
+    "tcp_ms": ""
+   }
+  },
+  "26": {
+   "url": "http://scg.ruc.edu.cn/index.php/index/regisedit.html",
+   "ok": false,
+   "status": "502",
+   "seconds": 0.01,
+   "bytes": 0,
+   "title": "",
+   "summary": "",
+   "error": "HTTP 502",
+   "tries": 1,
+   "final_url": "",
+   "content_type": "",
+   "host_diag": {
+    "host": "scg.ruc.edu.cn",
+    "dns": "10.21.1.123",
+    "tcp80": "超时",
+    "tcp_ms": ""
+   }
+  },
+  "22": {
+   "url": "http://scg.ruc.edu.cn/index.php/index/login.html",
+   "ok": false,
+   "status": "502",
+   "seconds": 0.01,
+   "bytes": 0,
+   "title": "",
+   "summary": "",
+   "error": "HTTP 502",
+   "tries": 1,
+   "final_url": "",
+   "content_type": "",
+   "host_diag": {
+    "host": "scg.ruc.edu.cn",
+    "dns": "10.21.1.123",
+    "tcp80": "超时",
+    "tcp_ms": ""
+   }
+  },
+  "20": {
+   "url": "http://scg.ruc.edu.cn/index/login.html",
+   "ok": false,
+   "status": "502",
+   "seconds": 0.01,
+   "bytes": 0,
+   "title": "",
+   "summary": "",
+   "error": "HTTP 502",
+   "tries": 1,
+   "final_url": "",
+   "content_type": "",
+   "host_diag": {
+    "host": "scg.ruc.edu.cn",
+    "dns": "10.21.1.123",
+    "tcp80": "超时",
+    "tcp_ms": ""
+   }
+  },
+  "24": {
+   "url": "http://scg.ruc.edu.cn/index/regisedit.html",
+   "ok": false,
+   "status": "502",
+   "seconds": 0.01,
+   "bytes": 0,
+   "title": "",
+   "summary": "",
+   "error": "HTTP 502",
+   "tries": 1,
+   "final_url": "",
+   "content_type": "",
+   "host_diag": {
+    "host": "scg.ruc.edu.cn",
+    "dns": "10.21.1.123",
+    "tcp80": "超时",
+    "tcp_ms": ""
+   }
+  },
+  "32": {
+   "url": "http://scg.ruc.edu.cn/index.php/index/change.html",
+   "ok": false,
+   "status": "502",
+   "seconds": 0.01,
+   "bytes": 0,
+   "title": "",
+   "summary": "",
+   "error": "HTTP 502",
+   "tries": 1,
+   "final_url": "",
+   "content_type": "",
+   "host_diag": {
+    "host": "scg.ruc.edu.cn",
+    "dns": "10.21.1.123",
+    "tcp80": "超时",
+    "tcp_ms": ""
+   }
+  },
+  "30": {
+   "url": "http://scg.ruc.edu.cn/index/change.html",
+   "ok": false,
+   "status": "502",
+   "seconds": 0.01,
+   "bytes": 0,
+   "title": "",
+   "summary": "",
+   "error": "HTTP 502",
+   "tries": 1,
+   "final_url": "",
+   "content_type": "",
+   "host_diag": {
+    "host": "scg.ruc.edu.cn",
+    "dns": "10.21.1.123",
+    "tcp80": "超时",
+    "tcp_ms": ""
+   }
+  },
+  "40": {
+   "url": "http://ims.ruc.edu.cn/Home/Registeronline/index.htm",
+   "ok": false,
+   "status": "502",
+   "seconds": 0.01,
+   "bytes": 0,
+   "title": "",
+   "summary": "",
+   "error": "HTTP 502",
+   "tries": 1,
+   "final_url": "",
+   "content_type": "",
+   "host_diag": {
+    "host": "ims.ruc.edu.cn",
+    "dns": "10.21.1.123",
+    "tcp80": "超时",
+    "tcp_ms": ""
+   }
+  },
+  "34": {
+   "url": "http://scg.ruc.edu.cn/index.php/index/register.html",
+   "ok": false,
+   "status": "502",
+   "seconds": 0.01,
+   "bytes": 0,
+   "title": "",
+   "summary": "",
+   "error": "HTTP 502",
+   "tries": 1,
+   "final_url": "",
+   "content_type": "",
+   "host_diag": {
+    "host": "scg.ruc.edu.cn",
+    "dns": "10.21.1.123",
+    "tcp80": "超时",
+    "tcp_ms": ""
+   }
+  },
+  "36": {
+   "url": "http://ims.ruc.edu.cn/Home/",
+   "ok": false,
+   "status": "502",
+   "seconds": 0.01,
+   "bytes": 0,
+   "title": "",
+   "summary": "",
+   "error": "HTTP 502",
+   "tries": 1,
+   "final_url": "",
+   "content_type": "",
+   "host_diag": {
+    "host": "ims.ruc.edu.cn",
+    "dns": "10.21.1.123",
+    "tcp80": "超时",
+    "tcp_ms": ""
+   }
+  },
+  "46": {
+   "url": "http://ds.ruc.edu.cn/gywm/index.htm",
+   "ok": false,
+   "status": "502",
+   "seconds": 0.0,
+   "bytes": 0,
+   "title": "",
+   "summary": "",
+   "error": "HTTP 502",
+   "tries": 1,
+   "final_url": "",
+   "content_type": "",
+   "host_diag": {
+    "host": "ds.ruc.edu.cn",
+    "dns": "10.21.1.123",
+    "tcp80": "超时",
+    "tcp_ms": ""
+   }
+  },
+  "38": {
+   "url": "http://ims.ruc.edu.cn/Home/Accommodation/index.htm",
+   "ok": false,
+   "status": "502",
+   "seconds": 0.01,
+   "bytes": 0,
+   "title": "",
+   "summary": "",
+   "error": "HTTP 502",
+   "tries": 1,
+   "final_url": "",
+   "content_type": "",
+   "host_diag": {
+    "host": "ims.ruc.edu.cn",
+    "dns": "10.21.1.123",
+    "tcp80": "超时",
+    "tcp_ms": ""
+   }
+  },
+  "44": {
+   "url": "http://ims.ruc.edu.cn/yqlj/index.htm",
+   "ok": false,
+   "status": "502",
+   "seconds": 0.01,
+   "bytes": 0,
+   "title": "",
+   "summary": "",
+   "error": "HTTP 502",
+   "tries": 1,
+   "final_url": "",
+   "content_type": "",
+   "host_diag": {
+    "host": "ims.ruc.edu.cn",
+    "dns": "10.21.1.123",
+    "tcp80": "超时",
+    "tcp_ms": ""
+   }
+  },
+  "42": {
+   "url": "http://ims.ruc.edu.cn/kydt/index.htm",
+   "ok": false,
+   "status": "502",
+   "seconds": 0.01,
+   "bytes": 0,
+   "title": "",
+   "summary": "",
+   "error": "HTTP 502",
+   "tries": 1,
+   "final_url": "",
+   "content_type": "",
+   "host_diag": {
+    "host": "ims.ruc.edu.cn",
+    "dns": "10.21.1.123",
+    "tcp80": "超时",
+    "tcp_ms": ""
+   }
+  },
+  "52": {
+   "url": "http://scg.ruc.edu.cn/index.php/index/logout.html",
+   "ok": false,
+   "status": "502",
+   "seconds": 0.0,
+   "bytes": 0,
+   "title": "",
+   "summary": "",
+   "error": "HTTP 502",
+   "tries": 1,
+   "final_url": "",
+   "content_type": "",
+   "host_diag": {
+    "host": "scg.ruc.edu.cn",
+    "dns": "10.21.1.123",
+    "tcp80": "超时",
+    "tcp_ms": ""
+   }
+  },
+  "28": {
+   "url": "http://scg.ruc.edu.cn/index/register.html",
+   "ok": false,
+   "status": "502",
+   "seconds": 0.02,
+   "bytes": 0,
+   "title": "",
+   "summary": "",
+   "error": "HTTP 502",
+   "tries": 1,
+   "final_url": "",
+   "content_type": "",
+   "host_diag": {
+    "host": "scg.ruc.edu.cn",
+    "dns": "10.21.1.123",
+    "tcp80": "超时",
+    "tcp_ms": ""
+   }
+  },
+  "50": {
+   "url": "http://scg.ruc.edu.cn/index/logout.html",
+   "ok": false,
+   "status": "502",
+   "seconds": 0.03,
+   "bytes": 0,
+   "title": "",
+   "summary": "",
+   "error": "HTTP 502",
+   "tries": 1,
+   "final_url": "",
+   "content_type": "",
+   "host_diag": {
+    "host": "scg.ruc.edu.cn",
+    "dns": "10.21.1.123",
+    "tcp80": "超时",
+    "tcp_ms": ""
+   }
+  },
+  "48": {
+   "url": "http://ds.ruc.edu.cn/yjcg/index.htm",
+   "ok": false,
+   "status": "502",
+   "seconds": 0.03,
+   "bytes": 0,
+   "title": "",
+   "summary": "",
+   "error": "HTTP 502",
+   "tries": 1,
+   "final_url": "",
+   "content_type": "",
+   "host_diag": {
+    "host": "ds.ruc.edu.cn",
+    "dns": "10.21.1.123",
+    "tcp80": "超时",
+    "tcp_ms": ""
+   }
+  }
+ }
+}

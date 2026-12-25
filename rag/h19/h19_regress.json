@@ -1,0 +1,58 @@
+{
+  "generated_at_utc": "2026-11-25T15:40:01.018035+00:00",
+  "server_sha256": "0eb9227ba2630a44425137eda593dd40a9c98fa81c9b56ec9d64d87f1c40934c",
+  "server_version": "h17-20261125",
+  "dev": {
+    "all18": {
+      "n": 18,
+      "hit_any": 14,
+      "hit_all": 11,
+      "mrr": 0.5046,
+      "fail_qids": [
+        "dev-004",
+        "dev-011",
+        "dev-013",
+        "dev-018"
+      ]
+    },
+    "doc17": {
+      "n": 17,
+      "hit_any": 14,
+      "hit_all": 11,
+      "mrr": 0.5343,
+      "fail_qids": [
+        "dev-004",
+        "dev-011",
+        "dev-013"
+      ]
+    },
+    "pass": true
+  },
+  "time": {
+    "n": 10,
+    "all_10_top5_unchanged": true,
+    "pass": true
+  },
+  "f0": {
+    "pass": true,
+    "identical": [
+      "dev-001",
+      "dev-006",
+      "dev-008",
+      "dev-024"
+    ]
+  },
+  "h7_3": {
+    "unit": {
+      "passed": 29,
+      "required": 29,
+      "pass": true
+    },
+    "cases": {
+      "n": 6,
+      "pass": true
+    },
+    "pass": true
+  },
+  "pass": true
+}

@@ -1,0 +1,286 @@
+{
+  "generated_at_utc": "2026-11-24T11:45:38.678561+00:00",
+  "server_version": "h5a-20261124",
+  "cases": [
+    {
+      "query": "今年报到之前需要准备什么",
+      "expected_type": "current",
+      "expected_years": [],
+      "got": {
+        "type": "current",
+        "years": [],
+        "recency": true
+      },
+      "pass": true
+    },
+    {
+      "query": "最新规定以前怎么执行",
+      "expected_type": "current",
+      "expected_years": [],
+      "got": {
+        "type": "current",
+        "years": [],
+        "recency": true
+      },
+      "pass": true
+    },
+    {
+      "query": "2026届推免",
+      "expected_type": "explicit",
+      "expected_years": [
+        2026
+      ],
+      "got": {
+        "type": "explicit",
+        "years": [
+          2026
+        ],
+        "recency": false
+      },
+      "pass": true
+    },
+    {
+      "query": "2025-2026年度校历",
+      "expected_type": "explicit",
+      "expected_years": [
+        2025,
+        2026
+      ],
+      "got": {
+        "type": "explicit",
+        "years": [
+          2025,
+          2026
+        ],
+        "recency": false
+      },
+      "pass": true
+    },
+    {
+      "query": "1999年规定",
+      "expected_type": "explicit",
+      "expected_years": [
+        1999
+      ],
+      "got": {
+        "type": "explicit",
+        "years": [
+          1999
+        ],
+        "recency": false
+      },
+      "pass": true
+    }
+  ],
+  "required_6": [
+    {
+      "query": "今年报到之前需要准备什么",
+      "expected_type": "current",
+      "expected_years": [],
+      "got": {
+        "type": "current",
+        "years": [],
+        "recency": true
+      },
+      "pass": true
+    },
+    {
+      "query": "最新规定以前怎么执行",
+      "expected_type": "current",
+      "expected_years": [],
+      "got": {
+        "type": "current",
+        "years": [],
+        "recency": true
+      },
+      "pass": true
+    },
+    {
+      "query": "2026届推免",
+      "expected_type": "explicit",
+      "expected_years": [
+        2026
+      ],
+      "got": {
+        "type": "explicit",
+        "years": [
+          2026
+        ],
+        "recency": false
+      },
+      "pass": true
+    },
+    {
+      "query": "2025-2026年度校历",
+      "expected_type": "explicit",
+      "expected_years": [
+        2025,
+        2026
+      ],
+      "got": {
+        "type": "explicit",
+        "years": [
+          2025,
+          2026
+        ],
+        "recency": false
+      },
+      "pass": true
+    },
+    {
+      "query": "1999年规定",
+      "expected_type": "explicit",
+      "expected_years": [
+        1999
+      ],
+      "got": {
+        "type": "explicit",
+        "years": [
+          1999
+        ],
+        "recency": false
+      },
+      "pass": true
+    },
+    {
+      "title": "联系电话62512023",
+      "expected": [],
+      "got": [],
+      "pass": true
+    }
+  ],
+  "title_checks": [
+    {
+      "title": "联系电话62512023",
+      "expected": [],
+      "got": [],
+      "pass": true
+    },
+    {
+      "title": "2023年推免通知",
+      "expected": [
+        2023
+      ],
+      "got": [
+        2023
+      ],
+      "pass": true
+    },
+    {
+      "title": "2026届招聘",
+      "expected": [
+        2026
+      ],
+      "got": [
+        2026
+      ],
+      "pass": true
+    },
+    {
+      "title": "编号202301",
+      "expected": [],
+      "got": [],
+      "pass": true
+    },
+    {
+      "title": "金额20240元",
+      "expected": [],
+      "got": [],
+      "pass": true
+    },
+    {
+      "title": "2025-2026年度校历",
+      "expected": [
+        2025,
+        2026
+      ],
+      "got": [
+        2025,
+        2026
+      ],
+      "pass": true
+    }
+  ],
+  "page_class_checks": [
+    {
+      "sha1": "h5a-page-0",
+      "row": [
+        1,
+        900
+      ],
+      "expected": "content_page",
+      "got": "content_page",
+      "pass": true
+    },
+    {
+      "sha1": "h5a-page-1",
+      "row": [
+        1,
+        500
+      ],
+      "expected": "list_page",
+      "got": "list_page",
+      "pass": true
+    },
+    {
+      "sha1": "h5a-page-2",
+      "row": [
+        2,
+        500
+      ],
+      "expected": "content_page",
+      "got": "content_page",
+      "pass": true
+    },
+    {
+      "sha1": "h5a-page-3",
+      "row": [
+        5,
+        499
+      ],
+      "expected": "list_page",
+      "got": "list_page",
+      "pass": true
+    }
+  ],
+  "future_guard_checks": [
+    {
+      "title_hit_not_downweighted": true,
+      "old_non_title_downweighted": true,
+      "title_matched": 1,
+      "pass": true
+    },
+    {
+      "factors_empty": true,
+      "future_guard": true,
+      "pass": true
+    }
+  ],
+  "date_defense_checks": [
+    {
+      "pub_date": null,
+      "eligible": 0,
+      "expected_eligible": 0,
+      "pass": true
+    },
+    {
+      "pub_date": "20x6-01-01",
+      "eligible": 0,
+      "expected_eligible": 0,
+      "pass": true
+    },
+    {
+      "pub_date": 20260101,
+      "eligible": 0,
+      "expected_eligible": 0,
+      "pass": true
+    },
+    {
+      "pub_date": "2026-09-30",
+      "eligible": 1,
+      "expected_eligible": 1,
+      "pass": true
+    }
+  ],
+  "pass": true
+}

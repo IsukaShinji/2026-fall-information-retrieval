@@ -1,0 +1,42 @@
+{
+  "source": "/mnt/e/大学学习/大三/大三第一学期/智能信息检索导论/rag/e2/kappa_items.jsonl",
+  "b_points_total": 102,
+  "noise_confirmed": 11,
+  "noise_per_rule": {
+    "operation_tip": 2,
+    "promo": 4,
+    "footer": 4,
+    "short_heading": 1
+  },
+  "b_points_after_clean": 91,
+  "human_coverage": {
+    "before": {
+      "covered": 54,
+      "denominator": 102,
+      "rate": 0.5294
+    },
+    "after": {
+      "covered": 47,
+      "denominator": 91,
+      "rate": 0.5165
+    }
+  },
+  "judge_coverage": {
+    "before": {
+      "covered": 35,
+      "denominator": 102,
+      "rate": 0.3431
+    },
+    "after": {
+      "covered": 35,
+      "denominator": 91,
+      "rate": 0.3846
+    }
+  },
+  "reviewed_not_noise": [
+    "B-0012",
+    "B-0024",
+    "B-0060",
+    "B-0098"
+  ]
+}

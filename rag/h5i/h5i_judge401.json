@@ -1,0 +1,23 @@
+{
+  "generated_at_utc": "2026-11-24T15:20:40.253134+00:00",
+  "query": "中国人民大学艺术学院东方女子学堂招生简章对申请者有哪些条件要求？",
+  "http_status": 200,
+  "ask_status": "degraded",
+  "reason": "verification_unavailable",
+  "judge_error": "http_401",
+  "judge_independence": "same_key",
+  "citations": 5,
+  "generation_ms": 2471.958,
+  "judge_ms": 179.275,
+  "checks": {
+    "ask_http_200": true,
+    "ask_status_degraded": true,
+    "verification_unavailable": true,
+    "judge_error_401": true,
+    "independence_same_key": true,
+    "health_after_200": true,
+    "log_has_no_fake_key": true,
+    "log_has_no_bearer": true
+  },
+  "pass": true
+}

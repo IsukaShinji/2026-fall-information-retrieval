@@ -1,0 +1,36 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, position: 'relative' }} notes={`校园信息是分散的：新闻、通知、招生、培养方案、各学院与职能部门的页面各自成体系，没有统一入口。\n\n更要紧的是，真实的校园问题通常是复合的。举个我实际遇到的例子：四六级报名，不只是"报名时间"，还包括谁有资格报、照片怎么传、怎么缴费、没抢到怎么候补。\n\n关键词检索能把这些页面找回来，但比对和拼接仍然由用户完成；而直接问大模型，它可能把几个学校的规定混在一起，还说得很有把握。这两者之间的断层，就是这个项目要处理的对象。`}>
+    <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 72, background: '#1E4FA8', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: '0 60px' }}>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold' }}>问题：搜索结果不是答案</Text>
+        <Text style={{ fontSize: 16, color: '#C9D8F0' }}>02 · PROBLEM</Text>
+    </Box>
+    <Box style={{ position: 'absolute', left: 60, top: 100, width: 1160, height: 552, flexDirection: 'column' }}>
+        <Box style={{ flexDirection: 'row', gap: 24 }}>
+            <Box style={{ flex: 1, flexDirection: 'column', borderTop: '2px solid #1E4FA8', paddingTop: 16 }}>
+                <Text style={{ fontSize: 20, color: '#3D7BD9', fontWeight: 'bold' }}>Ⅰ 信息分散</Text>
+                <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.65, marginTop: 10 }}>新闻、通知、招生、培养方案、学院与职能部门页面各成体系，缺少统一入口。</Text>
+            </Box>
+            <Box style={{ flex: 1, flexDirection: 'column', borderTop: '2px solid #1E4FA8', paddingTop: 16 }}>
+                <Text style={{ fontSize: 20, color: '#3D7BD9', fontWeight: 'bold' }}>Ⅱ 约束复合</Text>
+                <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.65, marginTop: 10 }}>真实问题往往同时含时间、资格、地点、材料与办理流程多个约束。</Text>
+            </Box>
+        </Box>
+        <Box style={{ flexDirection: 'row', gap: 24, marginTop: 44 }}>
+            <Box style={{ flex: 1, flexDirection: 'column', borderTop: '2px solid #1E4FA8', paddingTop: 16 }}>
+                <Text style={{ fontSize: 20, color: '#3D7BD9', fontWeight: 'bold' }}>Ⅲ 需要拼装</Text>
+                <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.65, marginTop: 10 }}>关键词检索能召回页面，但打开、比对、拼接答案的工作仍由用户承担。</Text>
+            </Box>
+            <Box style={{ flex: 1, flexDirection: 'column', borderTop: '2px solid #D9534F', paddingTop: 16 }}>
+                <Text style={{ fontSize: 20, color: '#D9534F', fontWeight: 'bold' }}>Ⅳ 幻觉风险</Text>
+                <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.65, marginTop: 10 }}>直接问大模型，答案流畅但无法判断依据；跨校规定混用时尤其危险。</Text>
+            </Box>
+        </Box>
+        <Box style={{ marginTop: 46, background: '#F7F9FC', border: '1px solid #D6DCE5', padding: '22px 26px', flexDirection: 'column' }}>
+            <Text style={{ fontSize: 18, color: '#8B97A8' }}>实例</Text>
+            <Text style={{ fontSize: 22, color: '#1A2230', lineHeight: 1.6, marginTop: 8 }}>四六级报名：不只需要“报名时间”，还要资格条件、照片规格、缴费方式与候补规则——四条约束分散在三到四个页面上。</Text>
+        </Box>
+    </Box>
+    <Box style={{ position: 'absolute', left: 60, top: 668, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#8B97A8' }}>增强校园搜索引擎 · 第 10 周 Proposal</Text>
+        <Text style={{ fontSize: 14, color: '#8B97A8' }}>03 / 11</Text>
+    </Box>
+</Slide>

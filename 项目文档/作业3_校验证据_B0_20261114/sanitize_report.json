@@ -1,0 +1,18 @@
+{
+  "src": "~/search3_work/deliverables_v3_20261114_final",
+  "out": "~/search3_work/deliverables_v3_20261114_submit",
+  "runs": {
+    "run_A": {
+      "src": "~/search3_work/deliverables_v3_20261114_final/run_A.xlsx",
+      "dst": "~/search3_work/deliverables_v3_20261114_submit/run_A.xlsx",
+      "rows_touched": 10,
+      "replacement_chars_removed": 40
+    },
+    "run_B": {
+      "src": "~/search3_work/deliverables_v3_20261114_final/run_B.xlsx",
+      "dst": "~/search3_work/deliverables_v3_20261114_submit/run_B.xlsx",
+      "rows_touched": 10,
+      "replacement_chars_removed": 40
+    }
+  }
+}

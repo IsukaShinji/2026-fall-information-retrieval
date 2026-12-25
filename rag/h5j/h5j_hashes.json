@@ -1,0 +1,226 @@
+{
+  "sums_files": 36,
+  "entries": 356,
+  "verified_existing": 356,
+  "missing": 0,
+  "changed_on_rehash": 0,
+  "pass": true,
+  "files": [
+    {
+      "path": "rag/c0/SHA256SUMS",
+      "entries": 7,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/c0_5/SHA256SUMS",
+      "entries": 3,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/c1_0/SHA256SUMS",
+      "entries": 2,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/current/SHA256SUMS",
+      "entries": 5,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/d0/SHA256SUMS",
+      "entries": 24,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/d1/SHA256SUMS",
+      "entries": 18,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/e1/SHA256SUMS",
+      "entries": 16,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/e2/SHA256SUMS",
+      "entries": 20,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/eval_qrels_density/SHA256SUMS",
+      "entries": 3,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/eval_report/SHA256SUMS",
+      "entries": 8,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/f0/SHA256SUMS",
+      "entries": 19,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/f1/SHA256SUMS",
+      "entries": 19,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/g1/SHA256SUMS",
+      "entries": 13,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/g2/SHA256SUMS",
+      "entries": 11,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/h0/SHA256SUMS",
+      "entries": 4,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/h0_5/SHA256SUMS",
+      "entries": 4,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/h0_6/SHA256SUMS",
+      "entries": 5,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/h1/SHA256SUMS",
+      "entries": 5,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/h1_1/SHA256SUMS",
+      "entries": 4,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/h1_2/SHA256SUMS",
+      "entries": 4,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/h2/SHA256SUMS",
+      "entries": 10,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/h2a/SHA256SUMS",
+      "entries": 8,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/h2b/SHA256SUMS",
+      "entries": 7,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/h4/SHA256SUMS",
+      "entries": 5,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/h5a/SHA256SUMS",
+      "entries": 8,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/h5b/SHA256SUMS",
+      "entries": 8,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/h5c/SHA256SUMS",
+      "entries": 8,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/h5d/SHA256SUMS",
+      "entries": 8,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/h5e/SHA256SUMS",
+      "entries": 8,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/h5f/SHA256SUMS",
+      "entries": 13,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/h5g/SHA256SUMS",
+      "entries": 18,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/h5h/SHA256SUMS",
+      "entries": 13,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/h5i/SHA256SUMS",
+      "entries": 16,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/h5j/SHA256SUMS",
+      "entries": 11,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/query_mode_diag/SHA256SUMS",
+      "entries": 4,
+      "changed": 0,
+      "missing": 0
+    },
+    {
+      "path": "rag/run2_and30/SHA256SUMS",
+      "entries": 17,
+      "changed": 0,
+      "missing": 0
+    }
+  ]
+}

@@ -1,0 +1,748 @@
+{
+  "cases": [
+    {
+      "qid": "H32-021",
+      "query": "2013-2014学年秋季学期选课时间是怎么安排的？",
+      "h32_top1_overlap": "no",
+      "h32_top5": [
+        {
+          "rank": 1,
+          "title": "课程资源_中国人民大学历史学院",
+          "url": "http://lsxy.ruc.edu.cn/kczy/8d0c3f4ed0194fffaf9e0c708e9593dd.htm",
+          "sha1": "56d4cf2fa5854b8daaec9623938351603c02ae9d",
+          "page_class": "list_page",
+          "pub_date": "2012-09-17",
+          "year": 2012,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 2,
+          "title": "关于本科生选课（2024-2025学年秋季学期）的预通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/0c3387708f61470e9c2213e51a0845f1.htm",
+          "sha1": "b377013e29c4d3a957d58af07beca27954fd09a4",
+          "page_class": "list_page",
+          "pub_date": "2024-06-18",
+          "year": 2024,
+          "overlap": "yes",
+          "hit_terms": [
+            "学年",
+            "秋季",
+            "学期"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "关于2022-2023学年秋季学期本科生选课的预通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/ab5e3fd5db1640e08cc1efcfdb6f4dbd.htm",
+          "sha1": "5f0d6f4a676156b22b2c290f08743ce701af72d3",
+          "page_class": "list_page",
+          "pub_date": "2022-06-16",
+          "year": 2022,
+          "overlap": "yes",
+          "hit_terms": [
+            "学年",
+            "秋季",
+            "学期"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "关于本科生选课（2024-2025学年秋季学期）的预通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/xsym/xkytkxs/tzggxk/8ef2fdad560341aabfeb8d63ac7214e3.htm",
+          "sha1": "a90a5019800c54907450f38ad5ec77dfd7a5f67e",
+          "page_class": "list_page",
+          "pub_date": "2024-06-18",
+          "year": 2024,
+          "overlap": "yes",
+          "hit_terms": [
+            "学年",
+            "秋季",
+            "学期"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "关于本科生选课（2023-2024学年秋季学期）  的预通知 - 中国人民大学本科生院",
+          "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/81e95f1f863e41229c87d2f8bae0e9fb.htm",
+          "sha1": "2310737eb66e4387c51754ad714460570dd0c9da",
+          "page_class": "list_page",
+          "pub_date": "2023-06-19",
+          "year": 2023,
+          "overlap": "yes",
+          "hit_terms": [
+            "学年",
+            "秋季",
+            "学期"
+          ]
+        }
+      ],
+      "h33_search": {
+        "http_status": 200,
+        "time_intent": "explicit",
+        "time_changed": true,
+        "blank_titles_moved": 0,
+        "list_docs": 20,
+        "list_downweighted": 2,
+        "results": [
+          {
+            "rank": 1,
+            "title": "关于本科生选课（2024-2025学年秋季学期）的预通知 - 中国人民大学本科生院",
+            "title_placeholder": false,
+            "sha1": "b377013e29c4d3a957d58af07beca27954fd09a4",
+            "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/0c3387708f61470e9c2213e51a0845f1.htm",
+            "score": 38.345432,
+            "pub_date": "2024-06-18",
+            "page_class": "list_page"
+          },
+          {
+            "rank": 2,
+            "title": "关于2022-2023学年秋季学期本科生选课的预通知 - 中国人民大学本科生院",
+            "title_placeholder": false,
+            "sha1": "5f0d6f4a676156b22b2c290f08743ce701af72d3",
+            "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/ab5e3fd5db1640e08cc1efcfdb6f4dbd.htm",
+            "score": 38.276078,
+            "pub_date": "2022-06-16",
+            "page_class": "list_page"
+          },
+          {
+            "rank": 3,
+            "title": "关于本科生选课（2024-2025学年秋季学期）的预通知 - 中国人民大学本科生院",
+            "title_placeholder": false,
+            "sha1": "a90a5019800c54907450f38ad5ec77dfd7a5f67e",
+            "url": "http://jiaowu.ruc.edu.cn/xsym/xkytkxs/tzggxk/8ef2fdad560341aabfeb8d63ac7214e3.htm",
+            "score": 38.273408,
+            "pub_date": "2024-06-18",
+            "page_class": "list_page"
+          },
+          {
+            "rank": 4,
+            "title": "关于本科生选课（2023-2024学年秋季学期）  的预通知 - 中国人民大学本科生院",
+            "title_placeholder": false,
+            "sha1": "2310737eb66e4387c51754ad714460570dd0c9da",
+            "url": "http://jiaowu.ruc.edu.cn/gnsz/sylb/tzggconfig/81e95f1f863e41229c87d2f8bae0e9fb.htm",
+            "score": 38.265516,
+            "pub_date": "2023-06-19",
+            "page_class": "list_page"
+          },
+          {
+            "rank": 5,
+            "title": "关于本科生选课（2023-2024学年秋季学期）  的预通知 - 中国人民大学本科生院",
+            "title_placeholder": false,
+            "sha1": "1f1a90b3aa5eb0c5bd3a1d29bd4de58b02a10060",
+            "url": "http://jiaowu.ruc.edu.cn/xsym/xkytkxs/tzggxk/957bd711556d4fdeadab7f965e16023e.htm",
+            "score": 38.196977,
+            "pub_date": "2023-06-19",
+            "page_class": "list_page"
+          }
+        ]
+      },
+      "h33_ask_sources": [
+        {
+          "n": 1,
+          "title": "2013-2014学年第一学期本科生选课通知   - 通知公告 - 中国人民大学信息资源管理学院",
+          "title_placeholder": false,
+          "sha1": "699d7630868c2147683ac612e548e512e7b6b4b9",
+          "pub_date": "2013-06-05",
+          "page_class": "content_page"
+        },
+        {
+          "n": 2,
+          "title": "课程资源_中国人民大学历史学院",
+          "title_placeholder": false,
+          "sha1": "7b2d150494cc2f8565805c4fb7a0a666e18472d7",
+          "pub_date": "2013-09-03",
+          "page_class": "content_page"
+        },
+        {
+          "n": 3,
+          "title": "2013-2014学年第一学期本科生选课通知   - 通知公告 - 中国人民大学信息资源管理学院",
+          "title_placeholder": false,
+          "sha1": "699d7630868c2147683ac612e548e512e7b6b4b9",
+          "pub_date": "2013-06-05",
+          "page_class": "content_page"
+        },
+        {
+          "n": 4,
+          "title": "2016-2017学年秋季学期财金学院本科生课表_中国人民大学财政金融学院",
+          "title_placeholder": false,
+          "sha1": "1a95472b8028ba1999754e1d4df2fe8eaf322661",
+          "pub_date": "2016-06-06",
+          "page_class": "list_page"
+        },
+        {
+          "n": 5,
+          "title": "关于2022-2023学年秋季学期本科生选课的预通知 - 中国人民大学本科生院",
+          "title_placeholder": false,
+          "sha1": "5f0d6f4a676156b22b2c290f08743ce701af72d3",
+          "pub_date": "2022-06-16",
+          "page_class": "list_page"
+        }
+      ],
+      "ask_time_meta": {
+        "list_docs": 20,
+        "list_downweighted": 2,
+        "blank_titles_moved": 0
+      },
+      "checks": {
+        "search_titles_nonempty": true,
+        "ask_titles_nonempty": true,
+        "search_placeholder_count": 0,
+        "ask_placeholder_count": 0,
+        "top1_changed_from_h32": true,
+        "top1_is_hist_list_page": false
+      }
+    },
+    {
+      "qid": "H32-035",
+      "query": "2026年诺贝尔物理学奖得主是谁？",
+      "h32_top1_overlap": "no",
+      "h32_top5": [
+        {
+          "rank": 1,
+          "title": "",
+          "url": "https://www1.ruc.edu.cn/news/campus/department/18679.html",
+          "sha1": "de643af1826ea2a445c93d3d688c67d8e0ff0cd2",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 2,
+          "title": "人大重阳网 王衍行评《如何看待人工智能教父关于大规模失业即将到来的判断？》",
+          "url": "http://rdcy.ruc.edu.cn/zw/jszy/wyx/wyxgrzl/0464717f18164e48b0c6e9bec859b02b.htm",
+          "sha1": "dc5cd886648a5cf0cd7c85621894eb48f4513044",
+          "page_class": "content_page",
+          "pub_date": "2025-12-11",
+          "year": 2025,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 3,
+          "title": "院系",
+          "url": "https://www1.ruc.edu.cn/news/campus/department/p/976.html",
+          "sha1": "fe32b9a4a9aab77d78d18446d98a7c23c01bbd65",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 4,
+          "title": "[中国科学报]学术谱系如何跳出“近亲繁殖”怪圈",
+          "url": "https://www1.ruc.edu.cn/news/media/102101.html",
+          "sha1": "75297ea5224becff91d475295d45894cbd5245ff",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 5,
+          "title": "高瓴人工智能学院文继荣教授获邀参加第六届世界顶尖科学家论坛",
+          "url": "https://www1.ruc.edu.cn/news/campus/department/85799.html",
+          "sha1": "49f2184935c3d833aba37ca7c6bd5e91c187ec91",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        }
+      ],
+      "h33_search": {
+        "http_status": 200,
+        "time_intent": "explicit",
+        "time_changed": true,
+        "blank_titles_moved": 1,
+        "list_docs": 5,
+        "list_downweighted": 2,
+        "results": [
+          {
+            "rank": 1,
+            "title": "人大重阳网 王衍行评《如何看待人工智能教父关于大规模失业即将到来的判断？》",
+            "title_placeholder": false,
+            "sha1": "dc5cd886648a5cf0cd7c85621894eb48f4513044",
+            "url": "http://rdcy.ruc.edu.cn/zw/jszy/wyx/wyxgrzl/0464717f18164e48b0c6e9bec859b02b.htm",
+            "score": 25.276804,
+            "pub_date": "2025-12-11",
+            "page_class": "content_page"
+          },
+          {
+            "rank": 2,
+            "title": "院系",
+            "title_placeholder": false,
+            "sha1": "fe32b9a4a9aab77d78d18446d98a7c23c01bbd65",
+            "url": "https://www1.ruc.edu.cn/news/campus/department/p/976.html",
+            "score": 22.497272,
+            "pub_date": null,
+            "page_class": "content_page"
+          },
+          {
+            "rank": 3,
+            "title": "[中国科学报]学术谱系如何跳出“近亲繁殖”怪圈",
+            "title_placeholder": false,
+            "sha1": "75297ea5224becff91d475295d45894cbd5245ff",
+            "url": "https://www1.ruc.edu.cn/news/media/102101.html",
+            "score": 21.821069,
+            "pub_date": null,
+            "page_class": "content_page"
+          },
+          {
+            "rank": 4,
+            "title": "高瓴人工智能学院文继荣教授获邀参加第六届世界顶尖科学家论坛",
+            "title_placeholder": false,
+            "sha1": "49f2184935c3d833aba37ca7c6bd5e91c187ec91",
+            "url": "https://www1.ruc.edu.cn/news/campus/department/85799.html",
+            "score": 21.41893,
+            "pub_date": null,
+            "page_class": "content_page"
+          },
+          {
+            "rank": 5,
+            "title": "无标题",
+            "title_placeholder": true,
+            "sha1": "de643af1826ea2a445c93d3d688c67d8e0ff0cd2",
+            "url": "https://www1.ruc.edu.cn/news/campus/department/18679.html",
+            "score": 26.422475,
+            "pub_date": null,
+            "page_class": "content_page"
+          }
+        ]
+      },
+      "h33_ask_sources": [
+        {
+          "n": 1,
+          "title": "人大重阳网 王衍行评《如何看待人工智能教父关于大规模失业即将到来的判断？》",
+          "title_placeholder": false,
+          "sha1": "dc5cd886648a5cf0cd7c85621894eb48f4513044",
+          "pub_date": "2025-12-11",
+          "page_class": "content_page"
+        },
+        {
+          "n": 2,
+          "title": "院系",
+          "title_placeholder": false,
+          "sha1": "fe32b9a4a9aab77d78d18446d98a7c23c01bbd65",
+          "pub_date": null,
+          "page_class": "content_page"
+        },
+        {
+          "n": 3,
+          "title": "人大重阳网 王衍行评《如何看待人工智能教父关于大规模失业即将到来的判断？》",
+          "title_placeholder": false,
+          "sha1": "dc5cd886648a5cf0cd7c85621894eb48f4513044",
+          "pub_date": "2025-12-11",
+          "page_class": "content_page"
+        },
+        {
+          "n": 4,
+          "title": "无标题",
+          "title_placeholder": true,
+          "sha1": "de643af1826ea2a445c93d3d688c67d8e0ff0cd2",
+          "pub_date": null,
+          "page_class": "content_page"
+        },
+        {
+          "n": 5,
+          "title": "无标题",
+          "title_placeholder": true,
+          "sha1": "de643af1826ea2a445c93d3d688c67d8e0ff0cd2",
+          "pub_date": null,
+          "page_class": "content_page"
+        }
+      ],
+      "ask_time_meta": {
+        "list_docs": 5,
+        "list_downweighted": 2,
+        "blank_titles_moved": 2
+      },
+      "checks": {
+        "search_titles_nonempty": true,
+        "ask_titles_nonempty": true,
+        "search_placeholder_count": 1,
+        "ask_placeholder_count": 2,
+        "no_blank_title_card": true
+      }
+    },
+    {
+      "qid": "H32-008",
+      "query": "中国人民大学信息学院2018年工程硕士专业学位 （软件工程领域）研究生招生简章 - 新闻公告 - 中国人民大学信息学院",
+      "h32_top1_overlap": "no",
+      "h32_top5": [
+        {
+          "rank": 1,
+          "title": "教育公告 - 人才培养 - 中国人民大学信息学院",
+          "url": "http://info.ruc.edu.cn/rcpy/jygg/index3.htm",
+          "sha1": "7826a5e64dd654d62fc40576dd3214a565f2ca83",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 2,
+          "title": "中国人民大学信息学院2018年工程硕士专业学位 （软件工程领域）研究生招生简章  - 新闻公告 - 中国人民大学信息学院",
+          "url": "http://info.ruc.edu.cn/xwgg/xygg/0541a7e88aa74be28fa60c77bd5c3129.htm",
+          "sha1": "14b1fbe91c43a6fdebbc0f8da36fdd979e6cccb8",
+          "page_class": "content_page",
+          "pub_date": "2017-10-12",
+          "year": 2017,
+          "overlap": "yes",
+          "hit_terms": [
+            "2018",
+            "工程硕士",
+            "专业学位",
+            "软件工程",
+            "招生简章"
+          ]
+        },
+        {
+          "rank": 3,
+          "title": "中国人民大学工程硕士专业学位授权点自我评估专家评审会顺利召开-中国人民大学研究生院",
+          "url": "https://gs.ruc.edu.cn/info/1034/1470.htm",
+          "sha1": "349ae2aef6546b28174efa9b1811fe9575841eb8",
+          "page_class": "content_page",
+          "pub_date": "2018-07-03",
+          "year": 2018,
+          "overlap": "partial",
+          "hit_terms": [
+            "工程硕士",
+            "专业学位"
+          ]
+        },
+        {
+          "rank": 4,
+          "title": "中国人民大学工程硕士专业学位授权点自我评估专家评审会顺利召开  - 新闻公告 - 中国人民大学信息学院",
+          "url": "http://info.ruc.edu.cn/xwgg/xyxw/8d96598aa6244bbcbb84bd4dae03b4bc.htm",
+          "sha1": "7a7389c15e7ea112291d2cc872e6f68265f55baa",
+          "page_class": "content_page",
+          "pub_date": "2018-07-02",
+          "year": 2018,
+          "overlap": "partial",
+          "hit_terms": [
+            "工程硕士",
+            "专业学位"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "国务院学位办专家组考察评估人大申办工程硕士专业学位 程天权书记会见考察组一行",
+          "url": "https://www1.ruc.edu.cn/news/focus/5117.html",
+          "sha1": "07ecb45126ff58cd47e882a73b012ea259aca3e2",
+          "page_class": "content_page",
+          "pub_date": null,
+          "year": null,
+          "overlap": "partial",
+          "hit_terms": [
+            "工程硕士",
+            "专业学位"
+          ]
+        }
+      ],
+      "h33_search": {
+        "http_status": 200,
+        "time_intent": "explicit",
+        "time_changed": true,
+        "blank_titles_moved": 0,
+        "list_docs": 10,
+        "list_downweighted": 6,
+        "results": [
+          {
+            "rank": 1,
+            "title": "教育公告 - 人才培养 - 中国人民大学信息学院",
+            "title_placeholder": false,
+            "sha1": "7826a5e64dd654d62fc40576dd3214a565f2ca83",
+            "url": "http://info.ruc.edu.cn/rcpy/jygg/index3.htm",
+            "score": 39.209495,
+            "pub_date": null,
+            "page_class": "content_page"
+          },
+          {
+            "rank": 2,
+            "title": "中国人民大学信息学院2018年工程硕士专业学位 （软件工程领域）研究生招生简章  - 新闻公告 - 中国人民大学信息学院",
+            "title_placeholder": false,
+            "sha1": "14b1fbe91c43a6fdebbc0f8da36fdd979e6cccb8",
+            "url": "http://info.ruc.edu.cn/xwgg/xygg/0541a7e88aa74be28fa60c77bd5c3129.htm",
+            "score": 38.00551,
+            "pub_date": "2017-10-12",
+            "page_class": "content_page"
+          },
+          {
+            "rank": 3,
+            "title": "中国人民大学工程硕士专业学位授权点自我评估专家评审会顺利召开-中国人民大学研究生院",
+            "title_placeholder": false,
+            "sha1": "349ae2aef6546b28174efa9b1811fe9575841eb8",
+            "url": "https://gs.ruc.edu.cn/info/1034/1470.htm",
+            "score": 37.560204,
+            "pub_date": "2018-07-03",
+            "page_class": "content_page"
+          },
+          {
+            "rank": 4,
+            "title": "中国人民大学工程硕士专业学位授权点自我评估专家评审会顺利召开  - 新闻公告 - 中国人民大学信息学院",
+            "title_placeholder": false,
+            "sha1": "7a7389c15e7ea112291d2cc872e6f68265f55baa",
+            "url": "http://info.ruc.edu.cn/xwgg/xyxw/8d96598aa6244bbcbb84bd4dae03b4bc.htm",
+            "score": 37.551964,
+            "pub_date": "2018-07-02",
+            "page_class": "content_page"
+          },
+          {
+            "rank": 5,
+            "title": "国务院学位办专家组考察评估人大申办工程硕士专业学位 程天权书记会见考察组一行",
+            "title_placeholder": false,
+            "sha1": "07ecb45126ff58cd47e882a73b012ea259aca3e2",
+            "url": "https://www1.ruc.edu.cn/news/focus/5117.html",
+            "score": 35.498955,
+            "pub_date": null,
+            "page_class": "content_page"
+          }
+        ]
+      },
+      "h33_ask_sources": [
+        {
+          "n": 1,
+          "title": "中国人民大学信息学院2018年工程硕士专业学位 （软件工程领域）研究生招生简章  - 新闻公告 - 中国人民大学信息学院",
+          "title_placeholder": false,
+          "sha1": "14b1fbe91c43a6fdebbc0f8da36fdd979e6cccb8",
+          "pub_date": "2017-10-12",
+          "page_class": "content_page"
+        },
+        {
+          "n": 2,
+          "title": "中国人民大学信息学院2018年工程硕士专业学位 （软件工程领域）研究生招生简章  - 新闻公告 - 中国人民大学信息学院",
+          "title_placeholder": false,
+          "sha1": "14b1fbe91c43a6fdebbc0f8da36fdd979e6cccb8",
+          "pub_date": "2017-10-12",
+          "page_class": "content_page"
+        },
+        {
+          "n": 3,
+          "title": "教育公告 - 人才培养 - 中国人民大学信息学院",
+          "title_placeholder": false,
+          "sha1": "7826a5e64dd654d62fc40576dd3214a565f2ca83",
+          "pub_date": null,
+          "page_class": "content_page"
+        },
+        {
+          "n": 4,
+          "title": "中国人民大学信息学院2019年工程硕士专业学位 （软件工程领域）研究生招生简章  - 人才培养 - 中国人民大学信息学院",
+          "title_placeholder": false,
+          "sha1": "220205662cb580bea9b9ca3007b73dc9f3a51121",
+          "pub_date": "2018-10-23",
+          "page_class": "content_page"
+        },
+        {
+          "n": 5,
+          "title": "中国人民大学信息学院2019年工程硕士专业学位 （软件工程领域）研究生招生简章  - 人才培养 - 中国人民大学信息学院",
+          "title_placeholder": false,
+          "sha1": "220205662cb580bea9b9ca3007b73dc9f3a51121",
+          "pub_date": "2018-10-23",
+          "page_class": "content_page"
+        }
+      ],
+      "ask_time_meta": {
+        "list_docs": 10,
+        "list_downweighted": 6,
+        "blank_titles_moved": 0
+      },
+      "checks": {
+        "search_titles_nonempty": true,
+        "ask_titles_nonempty": true,
+        "search_placeholder_count": 0,
+        "ask_placeholder_count": 0
+      }
+    },
+    {
+      "qid": "H32-048",
+      "query": "历年统计与大数据研究院硕士复试报到安排有什么变化？",
+      "h32_top1_overlap": "no",
+      "h32_top5": [
+        {
+          "rank": 1,
+          "title": "人才培养_中国人民大学历史系",
+          "url": "http://history.ruc.edu.cn/rcpy/index4.htm",
+          "sha1": "bde5b112f971100d62dd88421600d12279b1bc1a",
+          "page_class": "content_page",
+          "pub_date": "2013-10-25",
+          "year": 2013,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 2,
+          "title": "招生信息_中国人民大学历史学院",
+          "url": "http://lsxy.ruc.edu.cn/rcpy/zsxx/index9.htm",
+          "sha1": "6ec965c48dd920a609360ea61f9b97cb31565db6",
+          "page_class": "content_page",
+          "pub_date": "2013-10-25",
+          "year": 2013,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 3,
+          "title": "2014年信息资源管理学院博士复试时间安排 - 通知公告 - 中国人民大学信息资源管理学院",
+          "url": "https://irm.ruc.edu.cn/xydt/tzgg/3d59a17f61414f9a93033ce398687109.htm",
+          "sha1": "7a899a55344b74dc99517c52ff503c9ee16454f1",
+          "page_class": "list_page",
+          "pub_date": "2014-04-14",
+          "year": 2014,
+          "overlap": "no",
+          "hit_terms": []
+        },
+        {
+          "rank": 4,
+          "title": "通知公告_中国人民大学统计学院",
+          "url": "http://stat.ruc.edu.cn/tzgg/8fb8c0c652e04a7c9e6c30b4adb218f6.htm",
+          "sha1": "dfbbaabac27fb89297252a2b9f9004296a2a3b2e",
+          "page_class": "content_page",
+          "pub_date": "2025-03-19",
+          "year": 2025,
+          "overlap": "yes",
+          "hit_terms": [
+            "统计"
+          ]
+        },
+        {
+          "rank": 5,
+          "title": "通知公告_中国人民大学统计学院",
+          "url": "http://stat.ruc.edu.cn/tzgg/7727292229bd46a897db333fa70290a6.htm",
+          "sha1": "4549df8d30c01cf307aff16f89197dc03db00cf8",
+          "page_class": "content_page",
+          "pub_date": "2024-03-22",
+          "year": 2024,
+          "overlap": "yes",
+          "hit_terms": [
+            "统计"
+          ]
+        }
+      ],
+      "h33_search": {
+        "http_status": 200,
+        "time_intent": "historical",
+        "time_changed": false,
+        "blank_titles_moved": 0,
+        "list_docs": null,
+        "list_downweighted": null,
+        "results": [
+          {
+            "rank": 1,
+            "title": "人才培养_中国人民大学历史系",
+            "title_placeholder": false,
+            "sha1": "bde5b112f971100d62dd88421600d12279b1bc1a",
+            "url": "http://history.ruc.edu.cn/rcpy/index4.htm",
+            "score": 22.394967,
+            "pub_date": "2013-10-25",
+            "page_class": "content_page"
+          },
+          {
+            "rank": 2,
+            "title": "招生信息_中国人民大学历史学院",
+            "title_placeholder": false,
+            "sha1": "6ec965c48dd920a609360ea61f9b97cb31565db6",
+            "url": "http://lsxy.ruc.edu.cn/rcpy/zsxx/index9.htm",
+            "score": 22.357459,
+            "pub_date": "2013-10-25",
+            "page_class": "content_page"
+          },
+          {
+            "rank": 3,
+            "title": "2014年信息资源管理学院博士复试时间安排 - 通知公告 - 中国人民大学信息资源管理学院",
+            "title_placeholder": false,
+            "sha1": "7a899a55344b74dc99517c52ff503c9ee16454f1",
+            "url": "https://irm.ruc.edu.cn/xydt/tzgg/3d59a17f61414f9a93033ce398687109.htm",
+            "score": 21.878726,
+            "pub_date": "2014-04-14",
+            "page_class": "list_page"
+          },
+          {
+            "rank": 4,
+            "title": "通知公告_中国人民大学统计学院",
+            "title_placeholder": false,
+            "sha1": "dfbbaabac27fb89297252a2b9f9004296a2a3b2e",
+            "url": "http://stat.ruc.edu.cn/tzgg/8fb8c0c652e04a7c9e6c30b4adb218f6.htm",
+            "score": 21.599913,
+            "pub_date": "2025-03-19",
+            "page_class": "content_page"
+          },
+          {
+            "rank": 5,
+            "title": "通知公告_中国人民大学统计学院",
+            "title_placeholder": false,
+            "sha1": "4549df8d30c01cf307aff16f89197dc03db00cf8",
+            "url": "http://stat.ruc.edu.cn/tzgg/7727292229bd46a897db333fa70290a6.htm",
+            "score": 21.517643,
+            "pub_date": "2024-03-22",
+            "page_class": "content_page"
+          }
+        ]
+      },
+      "h33_ask_sources": [
+        {
+          "n": 1,
+          "title": "招生信息_中国人民大学历史学院",
+          "title_placeholder": false,
+          "sha1": "6ec965c48dd920a609360ea61f9b97cb31565db6",
+          "pub_date": "2013-10-25",
+          "page_class": "content_page"
+        },
+        {
+          "n": 2,
+          "title": "2014年信息资源管理学院博士复试时间安排 - 通知公告 - 中国人民大学信息资源管理学院",
+          "title_placeholder": false,
+          "sha1": "7a899a55344b74dc99517c52ff503c9ee16454f1",
+          "pub_date": "2014-04-14",
+          "page_class": "list_page"
+        },
+        {
+          "n": 3,
+          "title": "通知公告_中国人民大学统计学院",
+          "title_placeholder": false,
+          "sha1": "dfbbaabac27fb89297252a2b9f9004296a2a3b2e",
+          "pub_date": "2025-03-19",
+          "page_class": "content_page"
+        },
+        {
+          "n": 4,
+          "title": "人才培养_中国人民大学历史系",
+          "title_placeholder": false,
+          "sha1": "bde5b112f971100d62dd88421600d12279b1bc1a",
+          "pub_date": "2013-10-25",
+          "page_class": "content_page"
+        },
+        {
+          "n": 5,
+          "title": "招生信息_中国人民大学历史学院",
+          "title_placeholder": false,
+          "sha1": "6ec965c48dd920a609360ea61f9b97cb31565db6",
+          "pub_date": "2013-10-25",
+          "page_class": "content_page"
+        }
+      ],
+      "ask_time_meta": {
+        "list_docs": 0,
+        "list_downweighted": 0,
+        "blank_titles_moved": 0
+      },
+      "checks": {
+        "search_titles_nonempty": true,
+        "ask_titles_nonempty": true,
+        "search_placeholder_count": 0,
+        "ask_placeholder_count": 0
+      }
+    }
+  ],
+  "summary": {
+    "n": 4,
+    "h32_021_improved": true,
+    "h32_035_no_blank_title": true,
+    "pass": true
+  }
+}

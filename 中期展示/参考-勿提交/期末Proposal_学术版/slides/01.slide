@@ -1,0 +1,16 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, position: 'relative' }} notes={`我是IsukaShinji，这学期选的是选择二：增强校园搜索引擎，单人做。今天想讲的不是"我又做了一个聊天机器人"，而是一件更具体的事：让校园搜索的答案可以被核验。\n\n一句话概括我的主张——把校园搜索从"返回十条链接"，推进到"给出带证据、可核验的答案"。后面十分钟，我会说明为什么值得做、我凭什么能做、以及怎么证明它真的变好了。`}>
+    <Box style={{ position: 'absolute', left: 0, top: 0, width: 14, height: 720, background: '#1E4FA8' }} />
+    <Box style={{ position: 'absolute', left: 14, top: 0, width: 6, height: 720, background: '#E8EFF8' }} />
+    <Box style={{ position: 'absolute', left: 110, top: 96, width: 1000, height: 520, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 18, color: '#3D7BD9', letterSpacing: 2, fontWeight: 'bold' }}>智能信息检索导论 · 第 10 周 PROPOSAL</Text>
+        <Text style={{ fontSize: 64, color: '#1E4FA8', fontWeight: 'bold', marginTop: 26, lineHeight: 1.2 }}>增强校园搜索引擎</Text>
+        <Text style={{ fontSize: 30, color: '#1A2230', marginTop: 14, lineHeight: 1.4 }}>融合链接先验与证据溯源的 RAG 问答</Text>
+        <Box style={{ width: 520, height: 1, background: '#D6DCE5', marginTop: 34 }} />
+        <Text style={{ fontSize: 22, color: '#4A5568', marginTop: 30, lineHeight: 1.75, width: 880 }}>把校园搜索从「返回十条链接」，推进到「<span style={{ color: '#1E4FA8', fontWeight: 'bold' }}>给出带证据、可核验的答案</span>」。</Text>
+        <Box style={{ marginTop: 56, flexDirection: 'row', gap: 40, alignItems: 'center' }}>
+            <Text style={{ fontSize: 18, color: '#8B97A8' }}>选择 2 · 单人项目</Text>
+            <Text style={{ fontSize: 18, color: '#8B97A8' }}>汇报人：IsukaShinji</Text>
+            <Text style={{ fontSize: 18, color: '#8B97A8' }}>2026 秋</Text>
+        </Box>
+    </Box>
+</Slide>

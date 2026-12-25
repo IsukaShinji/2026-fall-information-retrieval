@@ -1,0 +1,27 @@
+{
+  "generated_at_utc": "2026-11-24T14:55:58.778807+00:00",
+  "checks": {
+    "health": {
+      "status": 200,
+      "version": "h5h-20261124",
+      "pass": true
+    },
+    "empty_search": {
+      "status": 400,
+      "message": "查询无有效词项",
+      "pass": true
+    },
+    "empty_ask": {
+      "status": 400,
+      "message": "查询无有效词项",
+      "pass": true
+    },
+    "normal_search": {
+      "status": 200,
+      "results": 3,
+      "date_fields": true,
+      "pass": true
+    }
+  },
+  "pass": true
+}

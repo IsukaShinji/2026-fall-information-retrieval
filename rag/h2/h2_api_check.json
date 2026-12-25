@@ -1,0 +1,572 @@
+{
+  "base_url": "http://127.0.0.1:8765",
+  "f0_checks": [
+    {
+      "qid": "dev-001",
+      "query": "中国人民大学艺术学院东方女子学堂招生简章对申请者有哪些条件要求？",
+      "status": 200,
+      "took_ms": 1089.5,
+      "time_intent": "none",
+      "time_changed": false,
+      "time_reordered": false,
+      "date_fields_ok": true,
+      "score_monotonic": true,
+      "identical_to_f0": true,
+      "diff_count": 0
+    },
+    {
+      "qid": "dev-002",
+      "query": "中国人民大学商学院EMBA 2026年硕士复试的报到和抽签时间是怎么安排的？",
+      "status": 200,
+      "took_ms": 847.1,
+      "time_intent": "explicit",
+      "time_changed": true,
+      "time_reordered": true,
+      "date_fields_ok": true,
+      "score_monotonic": true,
+      "identical_to_f0": false,
+      "diff_count": 7
+    },
+    {
+      "qid": "dev-003",
+      "query": "中国人民大学高瓴人工智能学院2022年优秀大学生夏令营的申请条件是什么？",
+      "status": 200,
+      "took_ms": 518.1,
+      "time_intent": "explicit",
+      "time_changed": true,
+      "time_reordered": true,
+      "date_fields_ok": true,
+      "score_monotonic": true,
+      "identical_to_f0": false,
+      "diff_count": 10
+    },
+    {
+      "qid": "dev-004",
+      "query": "劳动人事学院2026年学术型硕士复试各专业分别什么时候报到？",
+      "status": 200,
+      "took_ms": 563.9,
+      "time_intent": "explicit",
+      "time_changed": true,
+      "time_reordered": true,
+      "date_fields_ok": true,
+      "score_monotonic": true,
+      "identical_to_f0": false,
+      "diff_count": 8
+    },
+    {
+      "qid": "dev-005",
+      "query": "统计与大数据研究院2026年硕士复试什么时候报到？",
+      "status": 200,
+      "took_ms": 567.6,
+      "time_intent": "explicit",
+      "time_changed": true,
+      "time_reordered": true,
+      "date_fields_ok": true,
+      "score_monotonic": true,
+      "identical_to_f0": false,
+      "diff_count": 3
+    },
+    {
+      "qid": "dev-006",
+      "query": "第二十六届中国专利奖北京地区申报材料的截止时间是什么时候？",
+      "status": 200,
+      "took_ms": 262.4,
+      "time_intent": "none",
+      "time_changed": false,
+      "time_reordered": false,
+      "date_fields_ok": true,
+      "score_monotonic": true,
+      "identical_to_f0": true,
+      "diff_count": 0
+    },
+    {
+      "qid": "dev-007",
+      "query": "2025-2026学年秋季学期同等学力人员申请硕士学位题库课程考试的考点监督举报电话是多少？",
+      "status": 200,
+      "took_ms": 474.6,
+      "time_intent": "explicit",
+      "time_changed": false,
+      "time_reordered": false,
+      "date_fields_ok": true,
+      "score_monotonic": true,
+      "identical_to_f0": true,
+      "diff_count": 0
+    },
+    {
+      "qid": "dev-008",
+      "query": "第三届“中科杯”全国软件设计大赛的报名流程是什么？",
+      "status": 200,
+      "took_ms": 370.6,
+      "time_intent": "none",
+      "time_changed": false,
+      "time_reordered": false,
+      "date_fields_ok": true,
+      "score_monotonic": true,
+      "identical_to_f0": true,
+      "diff_count": 0
+    },
+    {
+      "qid": "dev-019",
+      "query": "2030年中国人民大学本科招生简章什么时候发布？",
+      "status": 200,
+      "took_ms": 254.4,
+      "time_intent": "explicit",
+      "time_changed": false,
+      "time_reordered": false,
+      "date_fields_ok": true,
+      "score_monotonic": true,
+      "identical_to_f0": true,
+      "diff_count": 0
+    },
+    {
+      "qid": "dev-024",
+      "query": "智能信息检索导论 教学大纲 考核方式",
+      "status": 200,
+      "took_ms": 259.6,
+      "time_intent": "none",
+      "time_changed": false,
+      "time_reordered": false,
+      "date_fields_ok": true,
+      "score_monotonic": true,
+      "identical_to_f0": true,
+      "diff_count": 0
+    }
+  ],
+  "f0_non_time_identical": true,
+  "f0_time_changed": [
+    "dev-002",
+    "dev-003",
+    "dev-004",
+    "dev-005"
+  ],
+  "time_cases": [
+    {
+      "query": "中国人民大学2023年接收推免生的报名方式是什么？",
+      "search": {
+        "status": 200,
+        "took_ms": 390.7,
+        "time_intent": "explicit",
+        "time_changed": true,
+        "time_reordered": true,
+        "time_meta": {
+          "type": "explicit",
+          "years": [
+            2023
+          ],
+          "recency": false,
+          "docs": 50,
+          "content_docs": 50,
+          "eligible": 45,
+          "title_matched": 2,
+          "in_window": 16,
+          "has_recent": false,
+          "downweighted": 29,
+          "changed": true
+        },
+        "years": [
+          "2022",
+          "2022",
+          "2024",
+          "2024",
+          "2023"
+        ],
+        "validity": [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        "date_fields_ok": true,
+        "score_monotonic": true
+      },
+      "ask": {
+        "status": 503,
+        "error": "llm_not_configured"
+      }
+    },
+    {
+      "query": "2013-2014学年秋季学期选课时间是怎么安排的？",
+      "search": {
+        "status": 200,
+        "took_ms": 353.5,
+        "time_intent": "explicit",
+        "time_changed": false,
+        "time_reordered": false,
+        "time_meta": {
+          "type": "explicit",
+          "years": [
+            2013,
+            2014
+          ],
+          "recency": false,
+          "docs": 50,
+          "content_docs": 30,
+          "eligible": 29,
+          "title_matched": 1,
+          "in_window": 6,
+          "has_recent": false,
+          "downweighted": 23,
+          "changed": false,
+          "visible_in_window": true
+        },
+        "years": [
+          "2012",
+          "2024",
+          "2022",
+          "2024",
+          "2023"
+        ],
+        "validity": [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        "date_fields_ok": true,
+        "score_monotonic": true
+      },
+      "ask": {
+        "status": 503,
+        "error": "llm_not_configured"
+      }
+    },
+    {
+      "query": "中国人民大学最新本科招生简章在哪里查看？",
+      "search": {
+        "status": 200,
+        "took_ms": 250.0,
+        "time_intent": "current",
+        "time_changed": false,
+        "time_reordered": false,
+        "time_meta": {
+          "type": "current",
+          "years": [],
+          "recency": true,
+          "docs": 50,
+          "content_docs": 40,
+          "eligible": 26,
+          "title_matched": 0,
+          "in_window": 0,
+          "has_recent": true,
+          "downweighted": 7,
+          "changed": false,
+          "visible_in_window": true
+        },
+        "years": [
+          "2021",
+          null,
+          null,
+          "2021",
+          "2026"
+        ],
+        "validity": [
+          "valid",
+          "none",
+          "none",
+          "valid",
+          "valid"
+        ],
+        "date_fields_ok": true,
+        "score_monotonic": true
+      },
+      "ask": {
+        "status": 503,
+        "error": "llm_not_configured"
+      }
+    },
+    {
+      "query": "今年商学院EMBA复试报到时间是什么时候？",
+      "search": {
+        "status": 200,
+        "took_ms": 387.6,
+        "time_intent": "relative",
+        "time_changed": true,
+        "time_reordered": true,
+        "time_meta": {
+          "type": "relative",
+          "years": [
+            2026
+          ],
+          "recency": true,
+          "docs": 50,
+          "content_docs": 45,
+          "eligible": 45,
+          "title_matched": 0,
+          "in_window": 7,
+          "has_recent": false,
+          "downweighted": 38,
+          "changed": true
+        },
+        "years": [
+          "2026",
+          "2018",
+          "2026",
+          "2026",
+          "2024"
+        ],
+        "validity": [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        "date_fields_ok": true,
+        "score_monotonic": true
+      },
+      "ask": {
+        "status": 503,
+        "error": "llm_not_configured"
+      }
+    },
+    {
+      "query": "2020年以前同等学力人员申请硕士学位课程考试有什么要求？",
+      "search": {
+        "status": 200,
+        "took_ms": 438.1,
+        "time_intent": "historical",
+        "time_changed": false,
+        "time_reordered": false,
+        "time_meta": {
+          "type": "historical",
+          "changed": false
+        },
+        "years": [
+          "2023",
+          "2025",
+          "2021",
+          "2018",
+          null
+        ],
+        "validity": [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "none"
+        ],
+        "date_fields_ok": true,
+        "score_monotonic": true
+      },
+      "ask": {
+        "status": 503,
+        "error": "llm_not_configured"
+      }
+    },
+    {
+      "query": "2027年秋季学期校历什么时候发布？",
+      "search": {
+        "status": 200,
+        "took_ms": 212.0,
+        "time_intent": "explicit",
+        "time_changed": false,
+        "time_reordered": false,
+        "time_meta": {
+          "type": "explicit",
+          "years": [
+            2027
+          ],
+          "recency": false,
+          "docs": 50,
+          "content_docs": 41,
+          "eligible": 30,
+          "title_matched": 0,
+          "in_window": 0,
+          "has_recent": false,
+          "downweighted": 0,
+          "changed": false,
+          "future_guard": true
+        },
+        "years": [
+          "2026",
+          "2022",
+          "2022",
+          "2009",
+          "2023"
+        ],
+        "validity": [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        "date_fields_ok": true,
+        "score_monotonic": true
+      },
+      "ask": {
+        "status": 503,
+        "error": "llm_not_configured"
+      }
+    },
+    {
+      "query": "中国人民大学高瓴人工智能学院2022年优秀大学生夏令营申请条件是什么？",
+      "search": {
+        "status": 200,
+        "took_ms": 472.8,
+        "time_intent": "explicit",
+        "time_changed": true,
+        "time_reordered": true,
+        "time_meta": {
+          "type": "explicit",
+          "years": [
+            2022
+          ],
+          "recency": false,
+          "docs": 50,
+          "content_docs": 43,
+          "eligible": 28,
+          "title_matched": 2,
+          "in_window": 14,
+          "has_recent": false,
+          "downweighted": 14,
+          "changed": true
+        },
+        "years": [
+          "2023",
+          "2022",
+          "2021",
+          "2021",
+          "2019"
+        ],
+        "validity": [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        "date_fields_ok": true,
+        "score_monotonic": true
+      },
+      "ask": {
+        "status": 503,
+        "error": "llm_not_configured"
+      }
+    },
+    {
+      "query": "2019年校级境外交换学习项目面试地点在哪里？",
+      "search": {
+        "status": 200,
+        "took_ms": 387.9,
+        "time_intent": "explicit",
+        "time_changed": true,
+        "time_reordered": true,
+        "time_meta": {
+          "type": "explicit",
+          "years": [
+            2019
+          ],
+          "recency": false,
+          "docs": 50,
+          "content_docs": 45,
+          "eligible": 45,
+          "title_matched": 1,
+          "in_window": 2,
+          "has_recent": false,
+          "downweighted": 43,
+          "changed": true
+        },
+        "years": [
+          null,
+          "2024",
+          "2024",
+          "2023",
+          "2023"
+        ],
+        "validity": [
+          "none",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        "date_fields_ok": true,
+        "score_monotonic": true
+      },
+      "ask": {
+        "status": 503,
+        "error": "llm_not_configured"
+      }
+    },
+    {
+      "query": "目前在职女职工特殊疾病互助保障活动怎么办理？",
+      "search": {
+        "status": 200,
+        "took_ms": 330.8,
+        "time_intent": "current",
+        "time_changed": true,
+        "time_reordered": true,
+        "time_meta": {
+          "type": "current",
+          "years": [],
+          "recency": true,
+          "docs": 50,
+          "content_docs": 35,
+          "eligible": 31,
+          "title_matched": 0,
+          "in_window": 0,
+          "has_recent": true,
+          "downweighted": 27,
+          "changed": true
+        },
+        "years": [
+          "2024",
+          null,
+          null,
+          null,
+          "2012"
+        ],
+        "validity": [
+          "valid",
+          "none",
+          "none",
+          "none",
+          "valid"
+        ],
+        "date_fields_ok": true,
+        "score_monotonic": true
+      },
+      "ask": {
+        "status": 503,
+        "error": "llm_not_configured"
+      }
+    },
+    {
+      "query": "历年统计与大数据研究院硕士复试报到安排有什么变化？",
+      "search": {
+        "status": 200,
+        "took_ms": 505.2,
+        "time_intent": "historical",
+        "time_changed": false,
+        "time_reordered": false,
+        "time_meta": {
+          "type": "historical",
+          "changed": false
+        },
+        "years": [
+          "2013",
+          "2013",
+          "2014",
+          "2025",
+          "2024"
+        ],
+        "validity": [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        "date_fields_ok": true,
+        "score_monotonic": true
+      },
+      "ask": {
+        "status": 503,
+        "error": "llm_not_configured"
+      }
+    }
+  ]
+}

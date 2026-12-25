@@ -1,0 +1,186 @@
+{
+  "generated_at_utc": "2026-11-24T11:58:54.232677+00:00",
+  "server_version": "h5b-20261124",
+  "required": [
+    {
+      "case": "2027校历→future_guard",
+      "intent": {
+        "type": "explicit",
+        "years": [
+          2027
+        ],
+        "recency": false,
+        "ranges": [],
+        "is_range": false,
+        "canonical_year": 2027
+      },
+      "future_guard": true,
+      "changed": false,
+      "factors": {},
+      "pass": true
+    },
+    {
+      "case": "2020年以前→historical_upper",
+      "intent": {
+        "type": "historical_upper",
+        "years": [
+          2020
+        ],
+        "recency": false,
+        "upper": 2020,
+        "ranges": [],
+        "is_range": false,
+        "canonical_year": 2020
+      },
+      "factors": {
+        "upper-2022": 0.8
+      },
+      "pass": true
+    },
+    {
+      "case": "2018年最新修订→recency保护",
+      "intent": {
+        "type": "explicit",
+        "years": [
+          2018
+        ],
+        "recency": true,
+        "ranges": [],
+        "is_range": false,
+        "canonical_year": 2018
+      },
+      "factors": {
+        "recency-2015": 0.8,
+        "recency-2024": 0.8
+      },
+      "pass": true
+    },
+    {
+      "case": "1999年规定→标题命中",
+      "intent": {
+        "type": "explicit",
+        "years": [
+          1999
+        ],
+        "recency": false,
+        "ranges": [],
+        "is_range": false,
+        "canonical_year": 1999
+      },
+      "title_info": {
+        "years": [
+          1999
+        ],
+        "ranges": []
+      },
+      "pass": true
+    },
+    {
+      "case": "2020-2023年度→年份补全",
+      "intent": {
+        "type": "explicit",
+        "years": [
+          2020,
+          2021,
+          2022,
+          2023
+        ],
+        "recency": false,
+        "ranges": [
+          [
+            2020,
+            2023
+          ]
+        ],
+        "is_range": true,
+        "canonical_year": 2020
+      },
+      "pass": true
+    },
+    {
+      "case": "2026—2027学年→规范名2026",
+      "intent": {
+        "type": "explicit",
+        "years": [
+          2026,
+          2027
+        ],
+        "recency": false,
+        "ranges": [
+          [
+            2026,
+            2027
+          ]
+        ],
+        "is_range": true,
+        "canonical_year": 2026
+      },
+      "pass": true
+    },
+    {
+      "case": "2026年最新→explicit+recency",
+      "intent": {
+        "type": "explicit",
+        "years": [
+          2026
+        ],
+        "recency": true,
+        "ranges": [],
+        "is_range": false,
+        "canonical_year": 2026
+      },
+      "factors": {
+        "recent-2024": 0.8
+      },
+      "pass": true
+    },
+    {
+      "case": "今年报到之前→current",
+      "intent": {
+        "type": "current",
+        "years": [],
+        "recency": true
+      },
+      "pass": true
+    }
+  ],
+  "supporting": {
+    "since": {
+      "type": "since",
+      "years": [
+        2020
+      ],
+      "recency": false,
+      "lower": 2020,
+      "ranges": [],
+      "is_range": false,
+      "canonical_year": 2020
+    },
+    "range_over_five": {
+      "type": "explicit",
+      "years": [
+        2020,
+        2099
+      ],
+      "recency": false,
+      "ranges": [
+        [
+          2020,
+          2099
+        ]
+      ],
+      "is_range": true,
+      "canonical_year": 2020
+    },
+    "title_range_single_2027": {
+      "years": [],
+      "ranges": [
+        [
+          2026,
+          2027
+        ]
+      ]
+    }
+  },
+  "pass": true
+}

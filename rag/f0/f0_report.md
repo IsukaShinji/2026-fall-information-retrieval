@@ -1,0 +1,15 @@
+# F0 前端单页报告（2026-11-21）
+- 结论：PASS；`GET /` 返回 200 与 `text/html; charset=utf-8`，未知路径 404；`/search`、`/ask` 未改，后端仅新增 `/` 分支与固定静态页读取。
+- 搜索态：`/search` 10 条结果卡显示 rank、标题、URL、snippet、PR 与年份；改动前后 10 个 URL 顺序完全一致。
+- 问答态：dev-001 为 answered，答案中的 `[n]` 可点击，来源区显示 1..5 的标题、URL、年份和 ≤200 字摘录。
+- 三态：dev-019 为 refused（原因中文说明、证据、改用搜索）；8766 实例 bad LLM 为 degraded（自动 `/search` 展示 10 条结果）。
+- 年份：只从 title/URL 取 `20\d{2}` 最大值并显示 badge；无年份显示“年份未知”，不参与排序。
+- 375px：DevTools 强制视口后 `innerWidth=375`、`scrollWidth=375`、结果卡宽 353、模式切换可见；外部资源请求 0。
+- chip：真实点击后 `scrollY 0→237`、来源 1 高亮；强制对应来源 5 后 `scrollY 237→1687`、来源 5 高亮。
+- 交互：搜索/问答切换标题与 `aria-selected` 均更新；空 q 显示“请输入问题或关键词。”且不发请求。
+- 契约：baseline 与 after 的 `/search` 顶层键相同；`/ask` answered/refused 顶层键相同，citation 数均为 5。
+- 截图：`f0_search.png`、`f0_answered.png`、`f0_refused.png`、`f0_degraded.png`、`f0_mobile_375.png`（375px 为真实设备模拟）。
+- 归档：`rag/f0/server.py`、`rag/f0/static/index.html`、`rag/f0/screenshots/`、`rag/f0/evidence/`；运行副本在 `~/search3_work/rag/app/`。
+- 哈希：`rag/f0/SHA256SUMS` 重算；`rag/d1/SHA256SUMS` 的 server.py 条目同步更新。
+- 重跑：`~/search3_work/rag/app/run_with_env.sh --port 8765`，浏览器打开 `http://127.0.0.1:8765/`；降级用 `--port 8766 --llm-base-url http://127.0.0.1:9`。
+- 限制：未人为等待 120 秒；超时分支按 `AbortController(120000)` 走 degraded，degraded 主路径已用不可达 LLM 实测。
